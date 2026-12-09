@@ -1,0 +1,29 @@
+UNIVERSAL_LOG 8.39.1-unified-monolith-v824-v825-reintegrated — Universal Threshold & Falsification Report
+Control: t | Target: x | n = 240 | Fluxes: 1
+Grade: A — strong evidence (under this protocol — independent replication required)
+Threshold T0 (level_shift): t = 120 | effect_d = 2.856 CI95% [2.311, 3.628] | p_screen = 0.0050 | p_refined = 0.0005 | p_raw[target_permutation_scan] = 0.0005 | p_holm(m=4) = 0.0020
+Pre/Post (mean): pre_stat = 0.1724 | post_stat = 3.241
+Direction L1: up | Regime L3: transition | Signal L4: strong | p_channel_adjusted = 0.001999000499750125
+L5 roughness contrast around T0 (120/120 pts, 14 dimension estimators):
+  LevinaBickel            : left=6.7594  right=5.4261  delta=-1.3333
+  TwoNN                   : left=4.9188  right=4.2361  delta=-0.6827
+  PCA_Participation       : left=7.7477  right=7.3072  delta=-0.4404
+  Danco                   : left=4.4579  right=4.7624  delta=+0.3045
+  LocalPCA                : left=5.6691  right=5.3830  delta=-0.2861
+  DFA                     : left=0.6039  right=0.4960  delta=-0.1080
+  GrassbergerProcaccia    : left=2.5328  right=2.6391  delta=+0.1063
+  CorrelationD2           : left=2.9321  right=3.0238  delta=+0.0917
+Evaluated channels (m=4): level=120.0 (d=2.86, p_adj=0.0020) | jump=120.0 (d=3.03, p_adj=0.0325) | slope=159.0 (t=-7.94, p_adj=0.0199) | vol=130.0 (d=-0.65, p_adj=0.0045) | deseas=N/A (d=nan, p_adj=nan)
+Multi-regime (v7.7.0+): single_regime_confirmed (1 breaks, 2 regimes): [120 (d=+3.36, p_surr=0.0033)]
+Walk-forward persistence (strictly causal, past-only detector/window/refit): 0.75 (voted=4, abstained=0, conservative=0.75) | Multi-window stability: 1.0
+Rename invariance: True (P3)
+Axis regularity: regular | Axis nature: longitudinal_ordered (auto_geometric, tie_ratio=0.000) | dt_cv=0.000, dt_ratio=1.00, slope_units=per_unit_t
+Manifest: sha256=0e8619e728ed037c... values_sha256=48fec42a78a5860e... seed=42 mode=fast elapsed=2.08s
+Limits: detection + falsification only. Independent replication required before action.
+
+UNIFIED OBSERVATION SUPERVISOR (V8.13.0)
+Status: ok | analyzed=1 / selected=1
+Axis semantics: geometrically_ordered_but_temporal_meaning_unverified | temporal order verified=False
+T_log agent geometry: (d_class - 4) * ln(n_contiguous); estimator-median permutation-null T_log remains a distinct statistic.
+Per-observable estimates are in unified_agent_results.csv; sparse cells are in unified_holographic_tensor_cells.csv.
+No pooled scalar is emitted: class disagreement is preserved.

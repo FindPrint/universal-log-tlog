@@ -1,0 +1,142 @@
+{
+  "lb_validation": [
+    {
+      "kind": 0,
+      "m": 3,
+      "tau": 807,
+      "orig": 13.467114120674061,
+      "fast": 13.467114120674061,
+      "orig_status": "levina_bickel_candidate",
+      "fast_status": "levina_bickel_candidate",
+      "orig_n_valid": 1400,
+      "fast_n_valid": 1400,
+      "t_orig_s": 0.686,
+      "t_fast_s": 0.1068
+    },
+    {
+      "kind": 0,
+      "m": 5,
+      "tau": 807,
+      "orig": 57.5526797251474,
+      "fast": 57.5526797251474,
+      "orig_status": "levina_bickel_candidate",
+      "fast_status": "levina_bickel_candidate",
+      "orig_n_valid": 962,
+      "fast_n_valid": 962,
+      "t_orig_s": 0.798,
+      "t_fast_s": 0.0961
+    },
+    {
+      "kind": 1,
+      "m": 3,
+      "tau": 24,
+      "orig": 2.4340273630840987,
+      "fast": 2.4340273630840987,
+      "orig_status": "levina_bickel_candidate",
+      "fast_status": "levina_bickel_candidate",
+      "orig_n_valid": 1400,
+      "fast_n_valid": 1400,
+      "t_orig_s": 0.693,
+      "t_fast_s": 0.0997
+    },
+    {
+      "kind": 1,
+      "m": 5,
+      "tau": 24,
+      "orig": 2.939140350805321,
+      "fast": 2.939140350805321,
+      "orig_status": "levina_bickel_candidate",
+      "fast_status": "levina_bickel_candidate",
+      "orig_n_valid": 1400,
+      "fast_n_valid": 1400,
+      "t_orig_s": 0.692,
+      "t_fast_s": 0.111
+    },
+    {
+      "kind": 2,
+      "m": 3,
+      "tau": 1,
+      "orig": 3.4490380249301,
+      "fast": 3.4490380249301,
+      "orig_status": "levina_bickel_candidate",
+      "fast_status": "levina_bickel_candidate",
+      "orig_n_valid": 1400,
+      "fast_n_valid": 1400,
+      "t_orig_s": 0.64,
+      "t_fast_s": 0.1462
+    },
+    {
+      "kind": 2,
+      "m": 5,
+      "tau": 1,
+      "orig": 5.737752014360121,
+      "fast": 5.737752014360121,
+      "orig_status": "levina_bickel_candidate",
+      "fast_status": "levina_bickel_candidate",
+      "orig_n_valid": 1400,
+      "fast_n_valid": 1400,
+      "t_orig_s": 0.632,
+      "t_fast_s": 0.1049
+    }
+  ],
+  "pilot_cells": [
+    {
+      "domain": "ising_2d",
+      "cell": "L24_T1.00",
+      "pilot_traj": 4,
+      "series": 16,
+      "gen_s_per_traj": 1.6984,
+      "est_s_per_series": 0.2729
+    },
+    {
+      "domain": "lorenz_rossler",
+      "cell": "lorenz_rho28",
+      "pilot_traj": 4,
+      "series": 12,
+      "gen_s_per_traj": 1.2841,
+      "est_s_per_series": 0.2713
+    },
+    {
+      "domain": "periodic_oscillator",
+      "cell": "omega1_sigma0",
+      "pilot_traj": 4,
+      "series": 8,
+      "gen_s_per_traj": 0.0004,
+      "est_s_per_series": 0.1522
+    },
+    {
+      "domain": "fgn",
+      "cell": "H0.7",
+      "pilot_traj": 4,
+      "series": 4,
+      "gen_s_per_traj": 0.0018,
+      "est_s_per_series": 0.4963
+    },
+    {
+      "domain": "fbm",
+      "cell": "H0.7",
+      "pilot_traj": 4,
+      "series": 4,
+      "gen_s_per_traj": 0.0017,
+      "est_s_per_series": 0.1055
+    },
+    {
+      "domain": "binomial_cascade",
+      "cell": "p0.80",
+      "pilot_traj": 4,
+      "series": 4,
+      "gen_s_per_traj": 0.0004,
+      "est_s_per_series": 0.3467
+    },
+    {
+      "domain": "garch_synthetic",
+      "cell": "a0.08_b0.9",
+      "pilot_traj": 4,
+      "series": 8,
+      "gen_s_per_traj": 0.0253,
+      "est_s_per_series": 0.4085
+    }
+  ],
+  "total_series": 7702,
+  "note": "graines pilote v837-pilote, trajectoires pilote jamais réutilisées"
+}

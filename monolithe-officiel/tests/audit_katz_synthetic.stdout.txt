@@ -1,0 +1,55 @@
+{
+  "version": "v8.25.0-katz-planar-geometry-contract-repair",
+  "n": 512,
+  "signals": [
+    {
+      "signal": "constant",
+      "planar_katz": 1.0,
+      "planar_status": "ok",
+      "unit_square_variant": 1.0,
+      "v824_amplitude_only_quarantined": null,
+      "planar_inside_typical_1_2": true
+    },
+    {
+      "signal": "linear_ramp",
+      "planar_katz": 1.0,
+      "planar_status": "ok",
+      "unit_square_variant": 1.0,
+      "v824_amplitude_only_quarantined": 1.0,
+      "planar_inside_typical_1_2": true
+    },
+    {
+      "signal": "sine_low",
+      "planar_katz": 1.0000542010786746,
+      "planar_status": "ok",
+      "unit_square_variant": 1.3939701234970634,
+      "v824_amplitude_only_quarantined": 1.6606569095146126,
+      "planar_inside_typical_1_2": true
+    },
+    {
+      "signal": "sine_high",
+      "planar_katz": 1.0183460878556936,
+      "planar_status": "ok",
+      "unit_square_variant": 3.9388593201918196,
+      "v824_amplitude_only_quarantined": 7.965742161883083,
+      "planar_inside_typical_1_2": true
+    },
+    {
+      "signal": "alternating_unit",
+      "planar_katz": 1.1481520474137559,
+      "planar_status": "ok",
+      "unit_square_variant": 17.994458381171867,
+      "v824_amplitude_only_quarantined": 3190.902029362625,
+      "planar_inside_typical_1_2": true
+    },
+    {
+      "signal": "alternating_high_amplitude",
+      "planar_katz": 6.178882125064597,
+      "planar_status": "ok",
+      "unit_square_variant": 17.994458381171867,
+      "v824_amplitude_only_quarantined": 3190.902029362625,
+      "planar_inside_typical_1_2": false
+    }
+  ],
+  "warning": "The tests distinguish common geometric invariance from one-axis unit changes. No hard 1-2 clipping is applied."
+}

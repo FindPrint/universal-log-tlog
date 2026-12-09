@@ -1,0 +1,219 @@
+{
+  "version": "v8.22.0-estimand-repair-mathematical-validation",
+  "all_passed": true,
+  "passed": 27,
+  "n_tests": 27,
+  "checks": [
+    {
+      "name": "D2 uniform 1D cloud",
+      "passed": true,
+      "observed": 0.995032413403536,
+      "expected": 1,
+      "detail": "status=stable_scaling_window r2=0.9999648336335261"
+    },
+    {
+      "name": "D2 uniform 2D cloud",
+      "passed": true,
+      "observed": 1.915863129013697,
+      "expected": 2,
+      "detail": "status=stable_scaling_window r2=0.9997923700856828"
+    },
+    {
+      "name": "D2 uniform 3D cloud",
+      "passed": true,
+      "observed": 2.7670895787418996,
+      "expected": 3,
+      "detail": "status=stable_scaling_window r2=0.9995094480906308"
+    },
+    {
+      "name": "Theiler window reduces eligible pair count",
+      "passed": true,
+      "observed": [
+        1124250,
+        1114356
+      ],
+      "expected": "strictly decreasing",
+      "detail": "time-adjacent pairs are excluded"
+    },
+    {
+      "name": "TwoNN recovers a uniform 2D cloud",
+      "passed": true,
+      "observed": 1.983788536274649,
+      "expected": 2.0,
+      "detail": ""
+    },
+    {
+      "name": "Levina-Bickel MLE recovers a uniform 2D cloud",
+      "passed": true,
+      "observed": 2.2080384092580427,
+      "expected": 2.0,
+      "detail": ""
+    },
+    {
+      "name": "D1 uniform 1D cloud",
+      "passed": true,
+      "observed": 0.9992452497558778,
+      "expected": 1,
+      "detail": "status=multi_resolution_scaling_candidate r2=0.9999999292661147 fit_bins=[2, 3, 4, 6, 8, 12, 16]"
+    },
+    {
+      "name": "D1 uniform 2D cloud",
+      "passed": true,
+      "observed": 1.9901491062900238,
+      "expected": 2,
+      "detail": "status=multi_resolution_scaling_candidate r2=0.9999926401736412 fit_bins=[2, 3, 4, 6, 8, 12, 16]"
+    },
+    {
+      "name": "D1 uniform 3D cloud",
+      "passed": true,
+      "observed": 2.9659504659406575,
+      "expected": 3,
+      "detail": "status=multi_resolution_scaling_candidate r2=0.99996220609181 fit_bins=[2, 3, 4, 6, 8]"
+    },
+    {
+      "name": "PCA rank95 recovers clean 2D linear subspace",
+      "passed": true,
+      "observed": 2,
+      "expected": 2,
+      "detail": ""
+    },
+    {
+      "name": "PCA participation ratio remains a distinct output",
+      "passed": true,
+      "observed": 1.999799688178114,
+      "expected": "separate estimand",
+      "detail": ""
+    },
+    {
+      "name": "Local PCA returns a distribution of local ranks",
+      "passed": true,
+      "observed": 500,
+      "expected": ">=10 valid centers",
+      "detail": ""
+    },
+    {
+      "name": "Graph growth dimension 1D torus",
+      "passed": true,
+      "observed": 0.9318396898051979,
+      "expected": 1,
+      "detail": "r2=0.9993777667384123 radii=[2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]"
+    },
+    {
+      "name": "Graph growth dimension 2D torus",
+      "passed": true,
+      "observed": 1.8697652614824747,
+      "expected": 2,
+      "detail": "r2=0.9999247329921993 radii=[5, 6, 7, 8, 9, 10, 11, 12]"
+    },
+    {
+      "name": "Graph growth dimension 3D torus",
+      "passed": true,
+      "observed": 2.823182940881453,
+      "expected": 3,
+      "detail": "r2=0.9999900052580324 radii=[8, 9, 10, 11]"
+    },
+    {
+      "name": "Natural visibility graph builder returns a sparse undirected graph",
+      "passed": true,
+      "observed": {
+        "nodes": 128,
+        "edges": 127
+      },
+      "expected": "128 nodes, symmetric adjacency",
+      "detail": ""
+    },
+    {
+      "name": "Disconnected graph is not assigned one pooled growth dimension",
+      "passed": true,
+      "observed": "disconnected_graph",
+      "expected": "disconnected_graph",
+      "detail": ""
+    },
+    {
+      "name": "Fisher-Rao identity distance is zero",
+      "passed": true,
+      "observed": 0.0,
+      "expected": 0.0,
+      "detail": ""
+    },
+    {
+      "name": "Fisher-Rao disjoint supports are pi apart",
+      "passed": true,
+      "observed": 3.141592653589793,
+      "expected": 3.141592653589793,
+      "detail": ""
+    },
+    {
+      "name": "Fisher-Rao two-point quarter-circle identity",
+      "passed": true,
+      "observed": 1.5707963267948966,
+      "expected": 1.5707963267948966,
+      "detail": ""
+    },
+    {
+      "name": "Fisher-Rao window matrix is symmetric with zero diagonal",
+      "passed": true,
+      "observed": {
+        "shape": [
+          19,
+          19
+        ],
+        "max": 0.5621108051440709
+      },
+      "expected": "symmetric/zero diagonal",
+      "detail": ""
+    },
+    {
+      "name": "Fisher-Rao is a native signature, not T_log dimension",
+      "passed": true,
+      "observed": "Fisher_Rao_distance_matrix",
+      "expected": "native metric signature",
+      "detail": ""
+    },
+    {
+      "name": "MFDFA produces full declared curves",
+      "passed": true,
+      "observed": {
+        "Hq": 5,
+        "tau_q": 5,
+        "alpha_q": 5,
+        "f_alpha": 5,
+        "delta_alpha": 0.14520629642244287
+      },
+      "expected": "separate H(q),tau(q),alpha(q),f(alpha),Delta-alpha",
+      "detail": ""
+    },
+    {
+      "name": "MFDFA signature is not treated as a dimension",
+      "passed": true,
+      "observed": "multifractal_scaling_spectrum",
+      "expected": "native multifractal signature",
+      "detail": ""
+    },
+    {
+      "name": "MFDFA white-noise H(q) is near 0.5 on the declared scale grid",
+      "passed": true,
+      "observed": 0.4930569927608289,
+      "expected": 0.5,
+      "detail": "finite-sample monofractal sanity check only"
+    },
+    {
+      "name": "T_log candidate preserves negative sign for d<4",
+      "passed": true,
+      "observed": [
+        -5.545177444479562,
+        -5.991464547107982
+      ],
+      "expected": "both negative",
+      "detail": ""
+    },
+    {
+      "name": "T_log candidate is explicitly not scientifically validated",
+      "passed": true,
+      "observed": "candidate_arithmetic_only",
+      "expected": "candidate_arithmetic_only",
+      "detail": ""
+    }
+  ],
+  "scope": "Synthetic truth checks for selected mathematical objects only; not proof of universal d_ref=4 or domain transfer."
+}

@@ -1,0 +1,54 @@
+/usr/lib/python3/dist-packages/numpy/lib/function_base.py:2897: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/usr/lib/python3/dist-packages/numpy/lib/function_base.py:2898: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+Traceback (most recent call last):
+  File "/home/hatch/workspace/user/files/Universal_Log_V8_39_0_Monolith.py_0_lk5q.txt", line 22778, in <module>
+    _rc = main()
+          ^^^^^^
+  File "/home/hatch/workspace/user/files/Universal_Log_V8_39_0_Monolith.py_0_lk5q.txt", line 22769, in _main_v839
+    return _main_v823(args)
+           ^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/user/files/Universal_Log_V8_39_0_Monolith.py_0_lk5q.txt", line 21954, in _main_v823
+    return _main_v822(args)
+           ^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/user/files/Universal_Log_V8_39_0_Monolith.py_0_lk5q.txt", line 21393, in _main_v822
+    return _main_v8211(args)
+           ^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/user/files/Universal_Log_V8_39_0_Monolith.py_0_lk5q.txt", line 20426, in _main_v8211
+    return _main_v821(args)
+           ^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/user/files/Universal_Log_V8_39_0_Monolith.py_0_lk5q.txt", line 20008, in _main_v821
+    return _main_v820(args)
+           ^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/user/files/Universal_Log_V8_39_0_Monolith.py_0_lk5q.txt", line 19127, in _main_v820
+    return _main_v819(args)
+           ^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/user/files/Universal_Log_V8_39_0_Monolith.py_0_lk5q.txt", line 18614, in _main_v819
+    return _main_v818(args)
+           ^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/user/files/Universal_Log_V8_39_0_Monolith.py_0_lk5q.txt", line 18036, in _main_v818
+    return _main_v817(args)
+           ^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/user/files/Universal_Log_V8_39_0_Monolith.py_0_lk5q.txt", line 17532, in _main_v817
+    return _main_v815(args)
+           ^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/user/files/Universal_Log_V8_39_0_Monolith.py_0_lk5q.txt", line 16801, in _main_v815
+    return _MAIN_V813_ORIGINAL(args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/user/files/Universal_Log_V8_39_0_Monolith.py_0_lk5q.txt", line 10526, in main
+    res = run_regression_tests()
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/user/files/Universal_Log_V8_39_0_Monolith.py_0_lk5q.txt", line 15978, in run_regression_tests
+    base = _RUN_REGRESSION_TESTS_V812()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/user/files/Universal_Log_V8_39_0_Monolith.py_0_lk5q.txt", line 9456, in run_regression_tests
+    ht_full_p2, ex_full_p2 = build_holographic_tensor_for_series(
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/user/files/Universal_Log_V8_39_0_Monolith.py_0_lk5q.txt", line 15164, in build_holographic_tensor_for_series
+    nt_res = apply_four_noise_tests_per_estimator(x, window=max(30, min(80, n // 3)), step=max(2, n // 30), seed=seed)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/user/files/Universal_Log_V8_39_0_Monolith.py_0_lk5q.txt", line 12966, in apply_four_noise_tests_per_estimator
+    if run.size >= 8:
+       ^^^^^^^^
+AttributeError: 'tuple' object has no attribute 'size'

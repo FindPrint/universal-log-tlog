@@ -1,0 +1,32 @@
+Traceback (most recent call last):
+  File "/home/hatch/workspace/projet-tlog-chatgpt/dossier-propre/fichiers-uniques/UNIVERSAL_LOG_v8_24_confirmatory_falsification.py", line 858, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/home/hatch/workspace/projet-tlog-chatgpt/dossier-propre/fichiers-uniques/UNIVERSAL_LOG_v8_24_confirmatory_falsification.py", line 850, in main
+    return _run_synthetic_cli(args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/projet-tlog-chatgpt/dossier-propre/fichiers-uniques/UNIVERSAL_LOG_v8_24_confirmatory_falsification.py", line 796, in _run_synthetic_cli
+    _write_json(out / "v824_synthetic_falsification.json", result)
+  File "/home/hatch/workspace/projet-tlog-chatgpt/dossier-propre/fichiers-uniques/UNIVERSAL_LOG_v8_24_confirmatory_falsification.py", line 788, in _write_json
+    path.write_text(json.dumps(obj, indent=2, ensure_ascii=False, allow_nan=False), encoding="utf-8")
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/usr/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.12/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/usr/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.12/json/encoder.py", line 317, in _iterencode_list
+    yield buf + _floatstr(value)
+                ^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 240, in floatstr
+    raise ValueError(
+ValueError: Out of range float values are not JSON compliant: nan

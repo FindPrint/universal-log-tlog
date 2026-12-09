@@ -1,0 +1,73 @@
+{
+  "version": "v8.25.0-katz-planar-geometry-contract-repair",
+  "all_passed": true,
+  "passed": 11,
+  "n_tests": 11,
+  "tests": [
+    {
+      "name": "planar Katz matches inherited V8.23/V8.12 implementation",
+      "passed": true,
+      "detail": [
+        1.0523646167349903,
+        1.0523646167349903
+      ]
+    },
+    {
+      "name": "monotone straight line gives Katz 1",
+      "passed": true,
+      "detail": 1.0
+    },
+    {
+      "name": "common isotropic coordinate scaling leaves Katz unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "vertical translation leaves Katz unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "one-axis amplitude scaling is explicitly not assumed invariant",
+      "passed": true,
+      "detail": [
+        1.0523646167349903,
+        1.4773912678387657
+      ]
+    },
+    {
+      "name": "unit-square exploratory variant is positive-affine amplitude invariant",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "V8.24 amplitude-only output is separately quarantined",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "out-of-typical-range Katz is preserved, never clipped",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "coordinate sensitivity grid retains all 25 declared combinations",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "invalid coordinate units are rejected explicitly",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "legacy amplitude-only port differs from planar formula on a nontrivial signal",
+      "passed": true,
+      "detail": [
+        1.7310851590028704,
+        1.0523646167349903
+      ]
+    }
+  ],
+  "scope": "Algorithmic property tests for Katz formula/geometry only; no universal validity of the 1-2 range is claimed."
+}

@@ -1,0 +1,35 @@
+Traceback (most recent call last):
+  File "/home/hatch/workspace/projet-tlog-chatgpt/refonte/monolithe-officiel/tests/work/../../Universal_Log_V8_39_1_Monolith.py", line 24028, in <module>
+    _rc = main()
+          ^^^^^^
+  File "/home/hatch/workspace/projet-tlog-chatgpt/refonte/monolithe-officiel/tests/work/../../Universal_Log_V8_39_1_Monolith.py", line 24015, in _main_v839
+    return _main_v824(args)
+           ^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/projet-tlog-chatgpt/refonte/monolithe-officiel/tests/work/../../Universal_Log_V8_39_1_Monolith.py", line 22823, in _main_v824
+    return _run_synthetic_cli(args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/projet-tlog-chatgpt/refonte/monolithe-officiel/tests/work/../../Universal_Log_V8_39_1_Monolith.py", line 22769, in _run_synthetic_cli
+    _v824_write_json(out / "v824_synthetic_falsification.json", result)
+  File "/home/hatch/workspace/projet-tlog-chatgpt/refonte/monolithe-officiel/tests/work/../../Universal_Log_V8_39_1_Monolith.py", line 22761, in _v824_write_json
+    path.write_text(json.dumps(obj, indent=2, ensure_ascii=False, allow_nan=False), encoding="utf-8")
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/usr/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.12/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/usr/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.12/json/encoder.py", line 317, in _iterencode_list
+    yield buf + _floatstr(value)
+                ^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 240, in floatstr
+    raise ValueError(
+ValueError: Out of range float values are not JSON compliant: nan

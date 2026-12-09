@@ -1,0 +1,113 @@
+{
+  "version": "v8.18.0-dual-tension-holographic-engine",
+  "all_passed": true,
+  "n_tests": 21,
+  "passed": 21,
+  "checks": [
+    {
+      "name": "geometric T_log changes with n",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "geometric T_log changes with d_ref",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "geometric T_log matches literal formula",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "null-calibrated z is invariant to n when nulls share n",
+      "passed": true,
+      "detail": "max_abs=6.484e-14"
+    },
+    {
+      "name": "null-calibrated z is invariant to d_ref under common shift",
+      "passed": true,
+      "detail": "max_abs=4.508e-14"
+    },
+    {
+      "name": "affine-invariance audit is explicitly reported",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "non-dimensional Hurst does not receive geometric T_log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "non-dimensional SampleEn does not receive geometric T_log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "dimension null values and transformed T_log nulls are preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "signature nulls remain in native units",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "bootstrap values remain in raw and geometric channels",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "geometric and calibration channels are explicitly distinct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "estimands are not pooled in geometric spectrum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "activation triangulation succeeds separately from geometric T_log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "V8.18 does not mislabel activation vector as geometric T_log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "geometric resultant is explicitly pending",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "same-estimand geometric cross-anchor comparison is available",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no n policy means no geometric T_log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no n still permits raw dimension-versus-null robustness calibration",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown estimator remains unassigned",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "missing calibration family blocks cross-anchor triangulation",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

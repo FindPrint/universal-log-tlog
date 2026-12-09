@@ -1,0 +1,1085 @@
+=== V8.24 property tests (18 tests) ===
+{
+  "version": "v8.24.0-confirmatory-falsification-anchor-dependence",
+  "all_passed": true,
+  "passed": 18,
+  "n_tests": 18,
+  "tests": [
+    {
+      "name": "synthetic signal generator is deterministic",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "benchmark preserves explicit truth labels",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "lag-1 dependence statistic is finite",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "nonlinear predictive diagnostic is finite",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "logistic-map truth class is explicitly nonlinear",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MFDFA delta-alpha diagnostic is finite",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Holm adjustment never decreases p-values",
+      "passed": true,
+      "detail": [
+        0.04,
+        0.09,
+        0.09,
+        0.5
+      ]
+    },
+    {
+      "name": "Holm adjustment is bounded by one",
+      "passed": true,
+      "detail": [
+        0.04,
+        0.09,
+        0.09,
+        0.5
+      ]
+    },
+    {
+      "name": "Higuchi is invariant to positive affine amplitude changes",
+      "passed": true,
+      "detail": [
+        1.6564076642521441,
+        1.6564076642521455
+      ]
+    },
+    {
+      "name": "spectral exponent is invariant to positive affine amplitude changes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MFDFA Delta-alpha is invariant to positive affine amplitude changes",
+      "passed": true,
+      "detail": [
+        0.10383929094374689,
+        0.10383929094374744
+      ]
+    },
+    {
+      "name": "Katz range audit does not clip values above the source-declared 1-2 interval",
+      "passed": true,
+      "detail": 3190.902029362625
+    },
+    {
+      "name": "permutation null preserves the exact empirical marginal",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "phase-randomized null preserves Fourier amplitudes",
+      "passed": true,
+      "detail": 2.2772852426252675e-16
+    },
+    {
+      "name": "IAAFT null preserves the exact empirical marginal",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "anchor dependence retains each observable separately",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "anchor dependency audit keeps cross-family relations explicit",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "spectral reference is not declared a dimension",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "scope": "Algorithmic property tests only; not a substitute for the synthetic size/power run or independent domain validation."
+}
+=== inherited --self-test-v823 ===
+{
+  "version": "v8.23.0-uncertainty-null-calibration-cross-scale",
+  "all_passed": true,
+  "passed": 15,
+  "n_tests": 15,
+  "checks": [
+    {
+      "name": "stationary bootstrap returns fixed sample length",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "stationary bootstrap block labels are contiguous and ordered",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "segmented embedding never crosses block boundaries",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "permutation surrogate preserves exact marginal",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "phase surrogate preserves Fourier amplitudes",
+      "passed": true,
+      "detail": 2.865388357586514e-16
+    },
+    {
+      "name": "IAAFT surrogate preserves exact marginal",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "IAAFT has finite spectral approximation error",
+      "passed": true,
+      "detail": 0.010912964597407308
+    },
+    {
+      "name": "surrogate calibration reports finite empirical p-value",
+      "passed": true,
+      "detail": "calibrated_empirical_surrogate_test"
+    },
+    {
+      "name": "D2 maxT calibration retains both embeddings",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "maxT-adjusted p is not smaller than raw p",
+      "passed": true,
+      "detail": {
+        "embedding_dim": 2,
+        "observed_D2": 1.8741599926387817,
+        "null_median": 1.921049705367,
+        "null_q025": 1.8829074414837617,
+        "null_q975": 1.9620689971754735,
+        "p_raw_two_sided": 0.05,
+        "n_valid_surrogates": 19,
+        "status": "raw_and_fwer_calibrated",
+        "z_observed_abs": 1.499650122144943,
+        "p_maxT_fwer": 0.3
+      }
+    },
+    {
+      "name": "maxT-adjusted p is not smaller than raw p",
+      "passed": true,
+      "detail": {
+        "embedding_dim": 3,
+        "observed_D2": 2.7524234080815444,
+        "null_median": 2.7504574373391923,
+        "null_q025": 2.6890648833109507,
+        "null_q975": 2.8118915755563063,
+        "p_raw_two_sided": 0.95,
+        "n_valid_surrogates": 19,
+        "status": "raw_and_fwer_calibrated",
+        "z_observed_abs": 0.05767658542982101,
+        "p_maxT_fwer": 1.0
+      }
+    },
+    {
+      "name": "bootstrap reports every requested block length",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "bootstrap acceptance fraction is explicit",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cross-scale grid enumerates all settings",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cross-scale sensitivity is explicitly not a CI",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "scope": "Algorithmic property tests only; do not establish estimator validity or null adequacy in every domain."
+}
+=== inherited --self-test-v822 ===
+{
+  "version": "v8.22.0-estimand-repair-mathematical-validation",
+  "all_passed": true,
+  "passed": 27,
+  "n_tests": 27,
+  "checks": [
+    {
+      "name": "D2 uniform 1D cloud",
+      "passed": true,
+      "observed": 0.9950324134035362,
+      "expected": 1,
+      "detail": "status=stable_scaling_window r2=0.9999648336335261"
+    },
+    {
+      "name": "D2 uniform 2D cloud",
+      "passed": true,
+      "observed": 1.9158631290136965,
+      "expected": 2,
+      "detail": "status=stable_scaling_window r2=0.9997923700856828"
+    },
+    {
+      "name": "D2 uniform 3D cloud",
+      "passed": true,
+      "observed": 2.7670895787418996,
+      "expected": 3,
+      "detail": "status=stable_scaling_window r2=0.9995094480906308"
+    },
+    {
+      "name": "Theiler window reduces eligible pair count",
+      "passed": true,
+      "observed": [
+        1124250,
+        1114356
+      ],
+      "expected": "strictly decreasing",
+      "detail": "time-adjacent pairs are excluded"
+    },
+    {
+      "name": "TwoNN recovers a uniform 2D cloud",
+      "passed": true,
+      "observed": 1.9837885362746486,
+      "expected": 2.0,
+      "detail": ""
+    },
+    {
+      "name": "Levina-Bickel MLE recovers a uniform 2D cloud",
+      "passed": true,
+      "observed": 2.2080384092580427,
+      "expected": 2.0,
+      "detail": ""
+    },
+    {
+      "name": "D1 uniform 1D cloud",
+      "passed": true,
+      "observed": 0.9992452497558779,
+      "expected": 1,
+      "detail": "status=multi_resolution_scaling_candidate r2=0.9999999292661147 fit_bins=[2, 3, 4, 6, 8, 12, 16]"
+    },
+    {
+      "name": "D1 uniform 2D cloud",
+      "passed": true,
+      "observed": 1.990149106290024,
+      "expected": 2,
+      "detail": "status=multi_resolution_scaling_candidate r2=0.9999926401736412 fit_bins=[2, 3, 4, 6, 8, 12, 16]"
+    },
+    {
+      "name": "D1 uniform 3D cloud",
+      "passed": true,
+      "observed": 2.9659504659406566,
+      "expected": 3,
+      "detail": "status=multi_resolution_scaling_candidate r2=0.99996220609181 fit_bins=[2, 3, 4, 6, 8]"
+    },
+    {
+      "name": "PCA rank95 recovers clean 2D linear subspace",
+      "passed": true,
+      "observed": 2,
+      "expected": 2,
+      "detail": ""
+    },
+    {
+      "name": "PCA participation ratio remains a distinct output",
+      "passed": true,
+      "observed": 1.9997996881781157,
+      "expected": "separate estimand",
+      "detail": ""
+    },
+    {
+      "name": "Local PCA returns a distribution of local ranks",
+      "passed": true,
+      "observed": 500,
+      "expected": ">=10 valid centers",
+      "detail": ""
+    },
+    {
+      "name": "Graph growth dimension 1D torus",
+      "passed": true,
+      "observed": 0.9318396898051974,
+      "expected": 1,
+      "detail": "r2=0.9993777667384123 radii=[2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]"
+    },
+    {
+      "name": "Graph growth dimension 2D torus",
+      "passed": true,
+      "observed": 1.8697652614824751,
+      "expected": 2,
+      "detail": "r2=0.9999247329921993 radii=[5, 6, 7, 8, 9, 10, 11, 12]"
+    },
+    {
+      "name": "Graph growth dimension 3D torus",
+      "passed": true,
+      "observed": 2.823182940881448,
+      "expected": 3,
+      "detail": "r2=0.9999900052580324 radii=[8, 9, 10, 11]"
+    },
+    {
+      "name": "Natural visibility graph builder returns a sparse undirected graph",
+      "passed": true,
+      "observed": {
+        "nodes": 128,
+        "edges": 127
+      },
+      "expected": "128 nodes, symmetric adjacency",
+      "detail": ""
+    },
+    {
+      "name": "Disconnected graph is not assigned one pooled growth dimension",
+      "passed": true,
+      "observed": "disconnected_graph",
+      "expected": "disconnected_graph",
+      "detail": ""
+    },
+    {
+      "name": "Fisher-Rao identity distance is zero",
+      "passed": true,
+      "observed": 0.0,
+      "expected": 0.0,
+      "detail": ""
+    },
+    {
+      "name": "Fisher-Rao disjoint supports are pi apart",
+      "passed": true,
+      "observed": 3.141592653589793,
+      "expected": 3.141592653589793,
+      "detail": ""
+    },
+    {
+      "name": "Fisher-Rao two-point quarter-circle identity",
+      "passed": true,
+      "observed": 1.5707963267948966,
+      "expected": 1.5707963267948966,
+      "detail": ""
+    },
+    {
+      "name": "Fisher-Rao window matrix is symmetric with zero diagonal",
+      "passed": true,
+      "observed": {
+        "shape": [
+          19,
+          19
+        ],
+        "max": 0.562110805144071
+      },
+      "expected": "symmetric/zero diagonal",
+      "detail": ""
+    },
+    {
+      "name": "Fisher-Rao is a native signature, not T_log dimension",
+      "passed": true,
+      "observed": "Fisher_Rao_distance_matrix",
+      "expected": "native metric signature",
+      "detail": ""
+    },
+    {
+      "name": "MFDFA produces full declared curves",
+      "passed": true,
+      "observed": {
+        "Hq": 5,
+        "tau_q": 5,
+        "alpha_q": 5,
+        "f_alpha": 5,
+        "delta_alpha": 0.1452062964224426
+      },
+      "expected": "separate H(q),tau(q),alpha(q),f(alpha),Delta-alpha",
+      "detail": ""
+    },
+    {
+      "name": "MFDFA signature is not treated as a dimension",
+      "passed": true,
+      "observed": "multifractal_scaling_spectrum",
+      "expected": "native multifractal signature",
+      "detail": ""
+    },
+    {
+      "name": "MFDFA white-noise H(q) is near 0.5 on the declared scale grid",
+      "passed": true,
+      "observed": 0.49305699276082865,
+      "expected": 0.5,
+      "detail": "finite-sample monofractal sanity check only"
+    },
+    {
+      "name": "T_log candidate preserves negative sign for d<4",
+      "passed": true,
+      "observed": [
+        -5.545177444479562,
+        -5.991464547107982
+      ],
+      "expected": "both negative",
+      "detail": ""
+    },
+    {
+      "name": "T_log candidate is explicitly not scientifically validated",
+      "passed": true,
+      "observed": "candidate_arithmetic_only",
+      "expected": "candidate_arithmetic_only",
+      "detail": ""
+    }
+  ],
+  "scope": "Synthetic truth checks for selected mathematical objects only; not proof of universal d_ref=4 or domain transfer."
+}
+=== inherited --self-test-v8211 ===
+{
+  "version": "v8.21.1-scientific-contract-enforcement",
+  "all_passed": true,
+  "n_tests": 25,
+  "passed": 25,
+  "checks": [
+    {
+      "name": "exactly 29 registered methods",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "14 dimension outputs and 15 native signatures",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "typing remains consistent with executable agent registry",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "C4 outputs remain native signatures",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "all native signatures excluded from T_log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "InformationD1 is contractually provisional-only",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Danco hybrid is no longer declared canonical intrinsic dimension",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "PCA dual role is surfaced without silent reassignment",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "all 406 pairwise relations are explicit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "only two pairs share an explicitly comparable dimension estimand",
+      "passed": true,
+      "detail": "[['CorrelationD2', 'GrassbergerProcaccia'], ['TwoNN', 'LevinaBickel']]"
+    },
+    {
+      "name": "Danco is excluded from direct TwoNN/Levina-Bickel pairing",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no averaging is introduced by compatibility analysis",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "T_log sign is invariant over n>1 for fixed d",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "T_log is exactly zero at d=d_ref",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "T_log magnitude grows with n away from criticality",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "n=1 is rejected because the sign rule is degenerate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unpooled API retains all 29 methods",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unpooled API retains 14 dimensions and 15 signatures",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "InformationD1 has no normative T_log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "InformationD1 provisional values use only separate diagnostic fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "native signatures never receive T_log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "conditional candidates are explicitly marked unvalidated",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unpooled spectrum introduces no median or mean",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "global geometric resultant remains undefined",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "inherited expected metamorphic invariances pass on AR(1) fixture",
+      "passed": true,
+      "detail": "34/34 expected checks passed"
+    }
+  ],
+  "scope": "Software contract enforcement, algebraic T_log identities and synthetic metamorphic behavior. Not a proof of dimensional validity, d_ref=4 universality, or transfer across domains."
+}
+=== inherited --self-test-v820 ===
+{
+  "version": "v8.20.0-multiscale-falsification-reproducibility-engine",
+  "all_passed": true,
+  "n_tests": 16,
+  "passed": 16,
+  "checks": [
+    {
+      "name": "permutation null preserves exact empirical values",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "phase randomization preserves Fourier amplitudes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "IA​AFT null preserves empirical marginal",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "both n conventions are simultaneously present",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "system-size convention is unchanged under observation attrition",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "sample-size convention uses actual retained observations",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "difference between n conventions follows exact log ratio",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "non-dimensional spectral signatures receive no T_log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "class-4 spectral reference remains distinct from statistical nulls",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "z identity is audited for both n conventions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "drop-row stress actually reduces sample count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "stress generation is reproducible for a fixed seed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "response-angle utility returns right angle for orthogonal vectors",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "zero response does not receive a fabricated direction",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "reference scan never selects a preferred d_ref",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "V8.20 does not equate d_null to statistical null families",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "scope": "software contracts and synthetic null-generator checks; not physical validation of d_ref=4"
+}
+=== inherited --self-test-v819 ===
+{
+  "version": "v8.19.0-geometric-tension-falsification-engine",
+  "all_passed": true,
+  "n_tests": 18,
+  "passed": 18,
+  "checks": [
+    {
+      "name": "Model A refuses to invent a spectral-to-dimension map",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Model B preserves the common estimand as a 3-coordinate set",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Model B retains the spectral reference separately",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "No Minkowski force sum is claimed without a metric",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "explicit phi input is marked provisional, never validated",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Model B retains three heterogeneous axes without shared-estimand pooling",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "heterogeneous Model B does not invent cross-axis distances",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "d_ref scan returns all five candidate reference values",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "d_ref sign crossing follows d-d_ref",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "low-dimensional method remains below every tested reference",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "positive affine transformation preserves scalar ranks",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "strictly monotone asinh transformation preserves scalar ranks",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "row permutation changes sequence order",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "perturbation generation is deterministic under a fixed seed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "method-specific perturbation response is produced",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "perturbation response direction is explicitly not an anchor-space force",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "geometric T_log is exactly (d-d_ref)*ln(n)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "n changes magnitude but not sign for fixed d and d_ref",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "scope": "synthetic architecture/falsification tests; not physical validation of d_ref=4 or of Ising criticality"
+}
+=== inherited --self-test-v818 ===
+{
+  "version": "v8.18.0-dual-tension-holographic-engine",
+  "all_passed": true,
+  "n_tests": 21,
+  "passed": 21,
+  "checks": [
+    {
+      "name": "geometric T_log changes with n",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "geometric T_log changes with d_ref",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "geometric T_log matches literal formula",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "null-calibrated z is invariant to n when nulls share n",
+      "passed": true,
+      "detail": "max_abs=6.484e-14"
+    },
+    {
+      "name": "null-calibrated z is invariant to d_ref under common shift",
+      "passed": true,
+      "detail": "max_abs=4.508e-14"
+    },
+    {
+      "name": "affine-invariance audit is explicitly reported",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "non-dimensional Hurst does not receive geometric T_log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "non-dimensional SampleEn does not receive geometric T_log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "dimension null values and transformed T_log nulls are preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "signature nulls remain in native units",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "bootstrap values remain in raw and geometric channels",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "geometric and calibration channels are explicitly distinct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "estimands are not pooled in geometric spectrum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "activation triangulation succeeds separately from geometric T_log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "V8.18 does not mislabel activation vector as geometric T_log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "geometric resultant is explicitly pending",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "same-estimand geometric cross-anchor comparison is available",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no n policy means no geometric T_log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no n still permits raw dimension-versus-null robustness calibration",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown estimator remains unassigned",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "missing calibration family blocks cross-anchor triangulation",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}
+=== inherited --self-test-v817 ===
+{
+  "version": "v8.17.0-voie2-holographic-triangulation",
+  "all_passed": true,
+  "n_tests": 20,
+  "passed": 20,
+  "checks": [
+    {
+      "name": "all 29 inherited agents are registered",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "four anchors are explicit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "PCA role conflict is surfaced",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "non-dimensional graph signatures are not promoted to dimensions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "n policy is explicitly selected and reported",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "n dimensions are not conflated with four anchors",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "non-dimensional Hurst signature has no geometric T_log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "dimension method gets individual geometric T_log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "all four anchors have calibrated method profiles",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "complete four-anchor hologram triangulates",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "triangulation retains a 3-component regime vector",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "triangulation retains the 4x4 matrix and six unique undirected pairs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "provisional final T_log is a vector resultant with secondary magnitude",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "paired bootstrap uncertainty is emitted",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "derived Hurst projection dependency is explicitly reported across anchors",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no null calibration means no triangulation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unmapped estimands remain explicitly unassigned",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "system size and observation count remain distinct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "theory's d=2-H is available as an explicitly dependent projection",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "d=2-H bundle transforms null and bootstrap arrays and marks dependence",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}
+=== inherited --self-test-v815 ===
+{
+  "all_passed": true,
+  "n_tests": 10,
+  "checks": [
+    {
+      "name": "point-cloud estimators recover a broad 3D neighbourhood scale",
+      "passed": true,
+      "detail": "dimension estimates=[3.1064077712826403, 3.0399387225816934]"
+    },
+    {
+      "name": "matrix bank detects a rank-two linear structure",
+      "passed": true,
+      "detail": "{'PCA_participation_ratio': 1.5726784247555474, 'spectral_effective_rank': 1.733860695044488, 'numerical_matrix_rank': 2.0, 'normalized_spectral_entropy': 0.7939879916152253, 'covariance_condition_number': 3.177664858858197, 'mean_absolute_pairwise_correlation': 0.5312907085637877}"
+    },
+    {
+      "name": "distribution bank returns finite entropy and shape estimators",
+      "passed": true,
+      "detail": "n_estimators=5"
+    },
+    {
+      "name": "censoring bank estimates the all-event KM median",
+      "passed": true,
+      "detail": "KM median=7.773976659656537; sample median=7.760"
+    },
+    {
+      "name": "right-censored input preserves event and censor counts",
+      "passed": true,
+      "detail": "events=160; censored=240"
+    },
+    {
+      "name": "point-cloud missing rows are reported rather than imputed",
+      "passed": true,
+      "detail": "used=699; dropped=1"
+    },
+    {
+      "name": "T_log is not fabricated when the structure has no dimension estimand",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "all non-sequence structures use the same supervisory envelope",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "distribution entropy estimators are compared only within their shared estimand",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "supervisor does not pool unlike estimands",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}
+=== inherited --self-test-v813 ===
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "name": "explicit flux list excludes non_control axis",
+      "passed": true,
+      "detail": "fluxes=['target', 'context', 'context_missing']"
+    },
+    {
+      "name": "auxiliary missingness preserved and audited",
+      "passed": true,
+      "detail": "{'n_total': 120, 'n_finite': 116, 'n_missing': 4, 'finite_fraction': 0.9666666666666667, 'longest_contiguous_finite_run': 50, 'missingness_policy': 'preserved; no imputation; temporal agents use longest contiguous finite run'}"
+    },
+    {
+      "name": "masked ridge residual preserves row positions",
+      "passed": true,
+      "detail": "finite=116"
+    },
+    {
+      "name": "unified supervisor executes one result per selected observable",
+      "passed": true,
+      "detail": "status=ok analyzed=2 cells=58"
+    },
+    {
+      "name": "T_log meanings remain explicitly separated",
+      "passed": true,
+      "detail": "{'agent_geometry': '(d_class - 4) * ln(n_contiguous), reported separately for saturation/criticality/divergence', 'estimator_median_null': 'compute_tlog(): (d_median - d_null_median) * ln(n), using a distinct dimension-estimator bank and permutation null', 'relationship': 'Related diagnostics, not the same statistic; never silently merged.'}"
+    },
+    {
+      "name": "automatic row index is not silently declared verified time",
+      "passed": true,
+      "detail": "{'axis_semantics': 'row_order_unverified', 'temporal_order_verified': False, 'temporal_validity': 'not_established'}"
+    }
+  ]
+}
+=== EXPECTED TOTAL: 18 + 158 = 176 tests ===

@@ -1,0 +1,131 @@
+{
+  "version": "v8.29.0",
+  "passed": 21,
+  "n_checks": 21,
+  "all_passed": true,
+  "checks": [
+    {
+      "check": "Inherited V8.22 suite is 27/27",
+      "passed": true,
+      "detail": 27
+    },
+    {
+      "check": "V8.29 experiment assertions pass",
+      "passed": true,
+      "detail": 16
+    },
+    {
+      "check": "48 clean IID manifold clouds included",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "192 clean intrinsic estimates included",
+      "passed": true,
+      "detail": 192
+    },
+    {
+      "check": "All clean intrinsic estimates finite and status-valid",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "TwoNN and all three LB k settings retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "48 same-target TwoNN/LB-k10 paired comparisons retained",
+      "passed": true,
+      "detail": 48
+    },
+    {
+      "check": "Noisy intrinsic rows are not scored against latent d",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Noise stress includes clean and three positive-noise levels",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "D2 panel has 141 records with legacy, repaired and noise cases",
+      "passed": true,
+      "detail": 141
+    },
+    {
+      "check": "D2 legacy pair has 12 paired method comparisons",
+      "passed": true,
+      "detail": 12
+    },
+    {
+      "check": "108 clean repaired D2 results all pass the scaling gate",
+      "passed": true,
+      "detail": {
+        "stable_scaling_window": 108
+      }
+    },
+    {
+      "check": "D2 repaired values are non-degenerate and positive",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "D2 repaired summaries retain all embedding and Theiler settings",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "D2 noise estimates do not claim noiseless target scoring",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Only two direct pairs are retained by V8.22 runtime audit",
+      "passed": true,
+      "detail": [
+        [
+          "CorrelationD2",
+          "GrassbergerProcaccia"
+        ],
+        [
+          "TwoNN",
+          "LevinaBickel"
+        ]
+      ]
+    },
+    {
+      "check": "Danco legacy is not relabelled as canonical DANCo",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Optional canonical DANCo status is explicit and no proxy substitution occurred",
+      "passed": true,
+      "detail": {
+        "status": "dependency_missing",
+        "canonical_DANCo_computed": false,
+        "dependency": "scikit-dimension",
+        "install_hint": "pip install scikit-dimension>=0.3.3",
+        "reason": "No module named 'skdim'"
+      }
+    },
+    {
+      "check": "Market data are not claimed by V8.29",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Primary V8.29 deliverables exist",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "TLog.txt is byte-identical to the supplied source",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "scope": "Package integrity and known-truth benchmark structure. Does not validate universal estimator correctness or real-market data."
+}

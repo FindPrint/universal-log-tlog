@@ -1,0 +1,706 @@
+{
+  "version": "8.35.0",
+  "scope": "Spectral power-law qualification and multifractal DeltaAlpha calibration; no d_null/T_log/triangulation selected.",
+  "counts": {
+    "spectral_records": 400,
+    "multifractal_records": 300,
+    "surrogate_series": 1568,
+    "surrogate_base_tests": 32,
+    "paired_family_tests": 4,
+    "multifractal_affine_stress": 90,
+    "multifractal_noise_stress": 90
+  },
+  "spectral": {
+    "pre_registered_thresholds": {
+      "multitaper": "DPSS NW=3, K=5",
+      "log_bins": 16,
+      "frequency_band": [
+        0.000244140625,
+        0.05
+      ],
+      "minimum_span_decades": 1.25,
+      "minimum_log_bins": 12,
+      "minimum_R2_nonzero": 0.7,
+      "maximum_fixed_subband_slope_range": 0.9,
+      "maximum_nested_length_beta_drift": 0.25,
+      "flat_beta_abs": 0.1
+    },
+    "fGn_sensitivity_nonzero_powerlaw": {
+      "accepted": 63,
+      "total": 80,
+      "rate": 0.7875,
+      "wilson95": [
+        0.6857784426940364,
+        0.8628761328230369
+      ]
+    },
+    "non_powerlaw_controls_false_positive_nonzero_beta": {
+      "accepted": 6,
+      "total": 280,
+      "rate": 0.02142857142857143,
+      "wilson95": [
+        0.009857032458149867,
+        0.04595390822159472
+      ]
+    },
+    "AR1_only_false_positive": {
+      "accepted": 5,
+      "total": 160
+    },
+    "summary": [
+      {
+        "family": "AR1",
+        "H": NaN,
+        "phi": 0.5,
+        "theta": NaN,
+        "n": 40,
+        "source_beta_median": 0.6712890795795239,
+        "multitaper_beta_median": -0.0155774955013973,
+        "r2_median": 0.15258219767027315,
+        "slope_range_median": 0.520825231657755,
+        "nested_drift_median": 0.04740687883226995,
+        "nonzero_powerlaw_rate": 0.0,
+        "flat_baseline_rate": 0.575
+      },
+      {
+        "family": "AR1",
+        "H": NaN,
+        "phi": 0.8,
+        "theta": NaN,
+        "n": 40,
+        "source_beta_median": 1.2179931248657612,
+        "multitaper_beta_median": 0.0821996739735619,
+        "r2_median": 0.12875092143870304,
+        "slope_range_median": 0.8861831252853738,
+        "nested_drift_median": 0.07824413616098866,
+        "nonzero_powerlaw_rate": 0.075,
+        "flat_baseline_rate": 0.225
+      },
+      {
+        "family": "AR1",
+        "H": NaN,
+        "phi": 0.95,
+        "theta": NaN,
+        "n": 40,
+        "source_beta_median": 1.6019847160469016,
+        "multitaper_beta_median": 0.5544753386987761,
+        "r2_median": 0.6572125443632681,
+        "slope_range_median": 1.977904313597464,
+        "nested_drift_median": 0.11804348227488265,
+        "nonzero_powerlaw_rate": 0.025,
+        "flat_baseline_rate": 0.0
+      },
+      {
+        "family": "AR1",
+        "H": NaN,
+        "phi": 0.98,
+        "theta": NaN,
+        "n": 40,
+        "source_beta_median": 1.7093225832225087,
+        "multitaper_beta_median": 0.9964728385915689,
+        "r2_median": 0.8174688281910747,
+        "slope_range_median": 2.1242817787112775,
+        "nested_drift_median": 0.18666416857317997,
+        "nonzero_powerlaw_rate": 0.025,
+        "flat_baseline_rate": 0.0
+      },
+      {
+        "family": "MA1",
+        "H": NaN,
+        "phi": NaN,
+        "theta": 0.8,
+        "n": 40,
+        "source_beta_median": 0.8540799062585215,
+        "multitaper_beta_median": -0.0285169346122104,
+        "r2_median": 0.13178442663562978,
+        "slope_range_median": 0.554328276798042,
+        "nested_drift_median": 0.041779168645986,
+        "nonzero_powerlaw_rate": 0.0,
+        "flat_baseline_rate": 0.575
+      },
+      {
+        "family": "fGn",
+        "H": 0.3,
+        "phi": NaN,
+        "theta": NaN,
+        "n": 40,
+        "source_beta_median": -0.47349337239374467,
+        "multitaper_beta_median": -0.4249659323271745,
+        "r2_median": 0.8602513762067776,
+        "slope_range_median": 0.5473258731565087,
+        "nested_drift_median": 0.05536233302361275,
+        "nonzero_powerlaw_rate": 0.85,
+        "flat_baseline_rate": 0.0
+      },
+      {
+        "family": "fGn",
+        "H": 0.5,
+        "phi": NaN,
+        "theta": NaN,
+        "n": 40,
+        "source_beta_median": -0.0012814135159700999,
+        "multitaper_beta_median": -0.01580858428919,
+        "r2_median": 0.06250786840594474,
+        "slope_range_median": 0.5314881648605974,
+        "nested_drift_median": 0.09316918367351659,
+        "nonzero_powerlaw_rate": 0.025,
+        "flat_baseline_rate": 0.725
+      },
+      {
+        "family": "fGn",
+        "H": 0.7,
+        "phi": NaN,
+        "theta": NaN,
+        "n": 40,
+        "source_beta_median": 0.44030350519381867,
+        "multitaper_beta_median": 0.39901984000134616,
+        "r2_median": 0.8390155556465786,
+        "slope_range_median": 0.5984671779090722,
+        "nested_drift_median": 0.07401161473638576,
+        "nonzero_powerlaw_rate": 0.725,
+        "flat_baseline_rate": 0.0
+      },
+      {
+        "family": "sinusoid_noise",
+        "H": NaN,
+        "phi": NaN,
+        "theta": NaN,
+        "n": 40,
+        "source_beta_median": 0.01016536489019515,
+        "multitaper_beta_median": -0.06574306547380135,
+        "r2_median": 0.11988000591294054,
+        "slope_range_median": 0.4465668337722011,
+        "nested_drift_median": 0.05582798127798115,
+        "nonzero_powerlaw_rate": 0.0,
+        "flat_baseline_rate": 0.425
+      },
+      {
+        "family": "white_noise",
+        "H": 0.5,
+        "phi": NaN,
+        "theta": NaN,
+        "n": 40,
+        "source_beta_median": -0.0012733158881215,
+        "multitaper_beta_median": -0.026185031980134353,
+        "r2_median": 0.14725773764143996,
+        "slope_range_median": 0.48764594365098396,
+        "nested_drift_median": 0.05531137919435475,
+        "nonzero_powerlaw_rate": 0.025,
+        "flat_baseline_rate": 0.725
+      }
+    ]
+  },
+  "multifractal": {
+    "q_grid": [
+      -4,
+      4,
+      17
+    ],
+    "binomial_truth": "tau(q)=-log2(p^q+(1-p)^q), alpha=d tau/dq, f=q alpha-tau; DeltaAlpha restricted to q in [-4,4].",
+    "summary": [
+      {
+        "family": "binomial_measure",
+        "p": 0.5,
+        "H": NaN,
+        "n": 1024,
+        "n_replicates": 20,
+        "theory_delta_alpha": 0.0,
+        "partition_delta_alpha": 2.664535259100376e-15,
+        "partition_abs_error": 2.664535259100376e-15,
+        "mfdfa_delta_alpha": NaN,
+        "mfdfa_delta_alpha_q90": NaN,
+        "mfdfa_valid": 0,
+        "source_MFA_hq_width": NaN,
+        "source_tau_width": NaN,
+        "mfdfa_fit_r2": NaN
+      },
+      {
+        "family": "binomial_measure",
+        "p": 0.5,
+        "H": NaN,
+        "n": 4096,
+        "n_replicates": 20,
+        "theory_delta_alpha": 0.0,
+        "partition_delta_alpha": 2.664535259100376e-15,
+        "partition_abs_error": 2.664535259100376e-15,
+        "mfdfa_delta_alpha": NaN,
+        "mfdfa_delta_alpha_q90": NaN,
+        "mfdfa_valid": 0,
+        "source_MFA_hq_width": NaN,
+        "source_tau_width": NaN,
+        "mfdfa_fit_r2": NaN
+      },
+      {
+        "family": "binomial_measure",
+        "p": 0.5,
+        "H": NaN,
+        "n": 16384,
+        "n_replicates": 20,
+        "theory_delta_alpha": 0.0,
+        "partition_delta_alpha": 8.881784197001252e-16,
+        "partition_abs_error": 8.881784197001252e-16,
+        "mfdfa_delta_alpha": NaN,
+        "mfdfa_delta_alpha_q90": NaN,
+        "mfdfa_valid": 0,
+        "source_MFA_hq_width": NaN,
+        "source_tau_width": NaN,
+        "mfdfa_fit_r2": NaN
+      },
+      {
+        "family": "binomial_measure",
+        "p": 0.65,
+        "H": NaN,
+        "n": 1024,
+        "n_replicates": 20,
+        "theory_delta_alpha": 0.7545732919560766,
+        "partition_delta_alpha": 0.7329848793552589,
+        "partition_abs_error": 0.0215884126008176,
+        "mfdfa_delta_alpha": 0.7748729164867103,
+        "mfdfa_delta_alpha_q90": 0.9695555998663727,
+        "mfdfa_valid": 20,
+        "source_MFA_hq_width": 0.4774389386876453,
+        "source_tau_width": 10.577262955075899,
+        "mfdfa_fit_r2": 0.9660699725528457
+      },
+      {
+        "family": "binomial_measure",
+        "p": 0.65,
+        "H": NaN,
+        "n": 4096,
+        "n_replicates": 20,
+        "theory_delta_alpha": 0.7545732919560766,
+        "partition_delta_alpha": 0.7329848793552554,
+        "partition_abs_error": 0.0215884126008212,
+        "mfdfa_delta_alpha": 0.7291600197685986,
+        "mfdfa_delta_alpha_q90": 0.8371869511421162,
+        "mfdfa_valid": 20,
+        "source_MFA_hq_width": 0.5167142885727132,
+        "source_tau_width": 10.968235147049256,
+        "mfdfa_fit_r2": 0.9871509374348995
+      },
+      {
+        "family": "binomial_measure",
+        "p": 0.65,
+        "H": NaN,
+        "n": 16384,
+        "n_replicates": 20,
+        "theory_delta_alpha": 0.7545732919560766,
+        "partition_delta_alpha": 0.732984879355258,
+        "partition_abs_error": 0.0215884126008185,
+        "mfdfa_delta_alpha": 0.747941134998356,
+        "mfdfa_delta_alpha_q90": 0.8484290161878277,
+        "mfdfa_valid": 20,
+        "source_MFA_hq_width": 0.46356703368607055,
+        "source_tau_width": 10.659321730061267,
+        "mfdfa_fit_r2": 0.9934076060040982
+      },
+      {
+        "family": "binomial_measure",
+        "p": 0.8,
+        "H": NaN,
+        "n": 1024,
+        "n_replicates": 20,
+        "theory_delta_alpha": 1.98443579766537,
+        "partition_delta_alpha": 1.9775891750824963,
+        "partition_abs_error": 0.0068466225828736,
+        "mfdfa_delta_alpha": 1.9227725429938785,
+        "mfdfa_delta_alpha_q90": 2.0945907246372664,
+        "mfdfa_valid": 20,
+        "source_MFA_hq_width": 1.5081180339515232,
+        "source_tau_width": 13.509555375411859,
+        "mfdfa_fit_r2": 0.9249043557968673
+      },
+      {
+        "family": "binomial_measure",
+        "p": 0.8,
+        "H": NaN,
+        "n": 4096,
+        "n_replicates": 20,
+        "theory_delta_alpha": 1.98443579766537,
+        "partition_delta_alpha": 1.9775891750824972,
+        "partition_abs_error": 0.0068466225828727,
+        "mfdfa_delta_alpha": 1.9605345963630465,
+        "mfdfa_delta_alpha_q90": 2.173243020921675,
+        "mfdfa_valid": 20,
+        "source_MFA_hq_width": 1.5040706008070543,
+        "source_tau_width": 13.398354767975185,
+        "mfdfa_fit_r2": 0.9704192402621916
+      },
+      {
+        "family": "binomial_measure",
+        "p": 0.8,
+        "H": NaN,
+        "n": 16384,
+        "n_replicates": 20,
+        "theory_delta_alpha": 1.98443579766537,
+        "partition_delta_alpha": 1.977589175082501,
+        "partition_abs_error": 0.0068466225828691,
+        "mfdfa_delta_alpha": 1.986436276861683,
+        "mfdfa_delta_alpha_q90": 2.1160702485173384,
+        "mfdfa_valid": 20,
+        "source_MFA_hq_width": 1.5650569791077305,
+        "source_tau_width": 13.344322888252002,
+        "mfdfa_fit_r2": 0.9851173302001934
+      },
+      {
+        "family": "fGn_monofractal",
+        "p": NaN,
+        "H": 0.5,
+        "n": 1024,
+        "n_replicates": 20,
+        "theory_delta_alpha": 0.0,
+        "partition_delta_alpha": NaN,
+        "partition_abs_error": NaN,
+        "mfdfa_delta_alpha": 0.09730352986174184,
+        "mfdfa_delta_alpha_q90": 0.14143789753202515,
+        "mfdfa_valid": 20,
+        "source_MFA_hq_width": 0.0594530448376942,
+        "source_tau_width": 4.982810750084558,
+        "mfdfa_fit_r2": 0.9837788760485342
+      },
+      {
+        "family": "fGn_monofractal",
+        "p": NaN,
+        "H": 0.5,
+        "n": 4096,
+        "n_replicates": 20,
+        "theory_delta_alpha": 0.0,
+        "partition_delta_alpha": NaN,
+        "partition_abs_error": NaN,
+        "mfdfa_delta_alpha": 0.05982199126434,
+        "mfdfa_delta_alpha_q90": 0.10425422491316337,
+        "mfdfa_valid": 20,
+        "source_MFA_hq_width": 0.06101734271917915,
+        "source_tau_width": 5.060165814648478,
+        "mfdfa_fit_r2": 0.9959503018963713
+      },
+      {
+        "family": "fGn_monofractal",
+        "p": NaN,
+        "H": 0.5,
+        "n": 16384,
+        "n_replicates": 20,
+        "theory_delta_alpha": 0.0,
+        "partition_delta_alpha": NaN,
+        "partition_abs_error": NaN,
+        "mfdfa_delta_alpha": 0.0337123586212678,
+        "mfdfa_delta_alpha_q90": 0.056211159715881816,
+        "mfdfa_valid": 20,
+        "source_MFA_hq_width": 0.08094652722087464,
+        "source_tau_width": 4.980195585749301,
+        "mfdfa_fit_r2": 0.9961696679883194
+      },
+      {
+        "family": "fGn_monofractal",
+        "p": NaN,
+        "H": 0.7,
+        "n": 1024,
+        "n_replicates": 20,
+        "theory_delta_alpha": 0.0,
+        "partition_delta_alpha": NaN,
+        "partition_abs_error": NaN,
+        "mfdfa_delta_alpha": 0.10107176904622706,
+        "mfdfa_delta_alpha_q90": 0.17356453682113604,
+        "mfdfa_valid": 20,
+        "source_MFA_hq_width": 0.082845375865263,
+        "source_tau_width": 7.017004177020169,
+        "mfdfa_fit_r2": 0.9866418490808264
+      },
+      {
+        "family": "fGn_monofractal",
+        "p": NaN,
+        "H": 0.7,
+        "n": 4096,
+        "n_replicates": 20,
+        "theory_delta_alpha": 0.0,
+        "partition_delta_alpha": NaN,
+        "partition_abs_error": NaN,
+        "mfdfa_delta_alpha": 0.0703120999195178,
+        "mfdfa_delta_alpha_q90": 0.15336126455811216,
+        "mfdfa_valid": 20,
+        "source_MFA_hq_width": 0.12247728740349409,
+        "source_tau_width": 7.127687876280934,
+        "mfdfa_fit_r2": 0.9957393460751188
+      },
+      {
+        "family": "fGn_monofractal",
+        "p": NaN,
+        "H": 0.7,
+        "n": 16384,
+        "n_replicates": 20,
+        "theory_delta_alpha": 0.0,
+        "partition_delta_alpha": NaN,
+        "partition_abs_error": NaN,
+        "mfdfa_delta_alpha": 0.042698169455281904,
+        "mfdfa_delta_alpha_q90": 0.08309616151189637,
+        "mfdfa_valid": 20,
+        "source_MFA_hq_width": 0.08102692806941861,
+        "source_tau_width": 6.865015535284723,
+        "mfdfa_fit_r2": 0.9973126816645828
+      }
+    ],
+    "replicate_error_summary": [
+      {
+        "p": 0.5,
+        "n": 1024,
+        "n_replicates": 20,
+        "median_estimate": NaN,
+        "analytical_truth": 0.0,
+        "abs_bias_of_median": NaN,
+        "median_absolute_error": NaN,
+        "q90_absolute_error": NaN,
+        "estimate_sd": NaN
+      },
+      {
+        "p": 0.5,
+        "n": 4096,
+        "n_replicates": 20,
+        "median_estimate": NaN,
+        "analytical_truth": 0.0,
+        "abs_bias_of_median": NaN,
+        "median_absolute_error": NaN,
+        "q90_absolute_error": NaN,
+        "estimate_sd": NaN
+      },
+      {
+        "p": 0.5,
+        "n": 16384,
+        "n_replicates": 20,
+        "median_estimate": NaN,
+        "analytical_truth": 0.0,
+        "abs_bias_of_median": NaN,
+        "median_absolute_error": NaN,
+        "q90_absolute_error": NaN,
+        "estimate_sd": NaN
+      },
+      {
+        "p": 0.65,
+        "n": 1024,
+        "n_replicates": 20,
+        "median_estimate": 0.7748729164867103,
+        "analytical_truth": 0.7545732919560766,
+        "abs_bias_of_median": 0.02029962453063372,
+        "median_absolute_error": 0.09557731601694996,
+        "q90_absolute_error": 0.292678563988435,
+        "estimate_sd": 0.1906404156948753
+      },
+      {
+        "p": 0.65,
+        "n": 4096,
+        "n_replicates": 20,
+        "median_estimate": 0.7291600197685986,
+        "analytical_truth": 0.7545732919560766,
+        "abs_bias_of_median": 0.02541327218747802,
+        "median_absolute_error": 0.06628599885665887,
+        "q90_absolute_error": 0.1393728674350199,
+        "estimate_sd": 0.088866218276255
+      },
+      {
+        "p": 0.65,
+        "n": 16384,
+        "n_replicates": 20,
+        "median_estimate": 0.747941134998356,
+        "analytical_truth": 0.7545732919560766,
+        "abs_bias_of_median": 0.00663215695772057,
+        "median_absolute_error": 0.04425152231906804,
+        "q90_absolute_error": 0.12753839243575635,
+        "estimate_sd": 0.07785575704766919
+      },
+      {
+        "p": 0.8,
+        "n": 1024,
+        "n_replicates": 20,
+        "median_estimate": 1.9227725429938785,
+        "analytical_truth": 1.98443579766537,
+        "abs_bias_of_median": 0.061663254671491474,
+        "median_absolute_error": 0.11533960059166781,
+        "q90_absolute_error": 0.3816164297796667,
+        "estimate_sd": 0.1902700659030376
+      },
+      {
+        "p": 0.8,
+        "n": 4096,
+        "n_replicates": 20,
+        "median_estimate": 1.9605345963630465,
+        "analytical_truth": 1.98443579766537,
+        "abs_bias_of_median": 0.023901201302323427,
+        "median_absolute_error": 0.08577656043134252,
+        "q90_absolute_error": 0.27565905835830384,
+        "estimate_sd": 0.16166484622153604
+      },
+      {
+        "p": 0.8,
+        "n": 16384,
+        "n_replicates": 20,
+        "median_estimate": 1.986436276861683,
+        "analytical_truth": 1.98443579766537,
+        "abs_bias_of_median": 0.0020004791963130764,
+        "median_absolute_error": 0.09229860350248342,
+        "q90_absolute_error": 0.23342177605050554,
+        "estimate_sd": 0.13818279448286042
+      }
+    ],
+    "noise_summary": [
+      {
+        "family": "cascade_p65",
+        "SNR_dB": 10,
+        "n": 10,
+        "median_abs_delta": 0.42358050676091924,
+        "q90_abs_delta": 0.5154154820230546
+      },
+      {
+        "family": "cascade_p65",
+        "SNR_dB": 20,
+        "n": 10,
+        "median_abs_delta": 0.13965162571946038,
+        "q90_abs_delta": 0.27456828971452285
+      },
+      {
+        "family": "cascade_p65",
+        "SNR_dB": 40,
+        "n": 10,
+        "median_abs_delta": 0.02049456562953275,
+        "q90_abs_delta": 0.04610337599827359
+      },
+      {
+        "family": "cascade_p80",
+        "SNR_dB": 10,
+        "n": 10,
+        "median_abs_delta": 1.5392464513109607,
+        "q90_abs_delta": 1.6570836891921827
+      },
+      {
+        "family": "cascade_p80",
+        "SNR_dB": 20,
+        "n": 10,
+        "median_abs_delta": 1.415134768293229,
+        "q90_abs_delta": 1.5587920305887901
+      },
+      {
+        "family": "cascade_p80",
+        "SNR_dB": 40,
+        "n": 10,
+        "median_abs_delta": 0.9988546230542026,
+        "q90_abs_delta": 1.1731202632109663
+      },
+      {
+        "family": "fGn_H07",
+        "SNR_dB": 10,
+        "n": 10,
+        "median_abs_delta": 0.00794709229311635,
+        "q90_abs_delta": 0.014095439369044718
+      },
+      {
+        "family": "fGn_H07",
+        "SNR_dB": 20,
+        "n": 10,
+        "median_abs_delta": 0.00533337087358195,
+        "q90_abs_delta": 0.016932320848469958
+      },
+      {
+        "family": "fGn_H07",
+        "SNR_dB": 40,
+        "n": 10,
+        "median_abs_delta": 0.00041342618038305,
+        "q90_abs_delta": 0.00088562518151316
+      }
+    ],
+    "affine_summary": [
+      {
+        "family": "cascade_p65",
+        "n": 30,
+        "median_drift": 2.6201263381153698e-14,
+        "max_drift": 9.207035134295438e-11
+      },
+      {
+        "family": "cascade_p80",
+        "n": 30,
+        "median_drift": 3.841371665203042e-12,
+        "max_drift": 1.3025430511959256e-08
+      },
+      {
+        "family": "fGn_H07",
+        "n": 30,
+        "median_drift": 8.881784197001252e-16,
+        "max_drift": 3.996802888650564e-15
+      }
+    ]
+  },
+  "surrogates": {
+    "families": [
+      "shuffle",
+      "phase_randomized"
+    ],
+    "B_per_base": 49,
+    "base_replicates_per_signal": 8,
+    "base_by_null_tests": 32,
+    "paired_family_tests": [
+      {
+        "base_family": "cascade_p80",
+        "null": "phase_randomized",
+        "n_base_replicates": 8,
+        "n_non_tied": 8,
+        "observed_above_null_median": 8,
+        "observed_below_null_median": 0,
+        "ties": 0,
+        "median_paired_difference": 1.9007786793760555,
+        "exact_sign_test_p": 0.0078125,
+        "interpretation": "Paired across independent base series; surrogate draws are nested within each base replicate.",
+        "holm_p_four_family_tests": 0.03125
+      },
+      {
+        "base_family": "cascade_p80",
+        "null": "shuffle",
+        "n_base_replicates": 8,
+        "n_non_tied": 8,
+        "observed_above_null_median": 8,
+        "observed_below_null_median": 0,
+        "ties": 0,
+        "median_paired_difference": 0.4965369636789902,
+        "exact_sign_test_p": 0.0078125,
+        "interpretation": "Paired across independent base series; surrogate draws are nested within each base replicate.",
+        "holm_p_four_family_tests": 0.03125
+      },
+      {
+        "base_family": "fGn_H05",
+        "null": "phase_randomized",
+        "n_base_replicates": 8,
+        "n_non_tied": 8,
+        "observed_above_null_median": 4,
+        "observed_below_null_median": 4,
+        "ties": 0,
+        "median_paired_difference": -0.0013447660137545,
+        "exact_sign_test_p": 1.0,
+        "interpretation": "Paired across independent base series; surrogate draws are nested within each base replicate.",
+        "holm_p_four_family_tests": 1.0
+      },
+      {
+        "base_family": "fGn_H05",
+        "null": "shuffle",
+        "n_base_replicates": 8,
+        "n_non_tied": 8,
+        "observed_above_null_median": 4,
+        "observed_below_null_median": 4,
+        "ties": 0,
+        "median_paired_difference": -0.0004509016346607,
+        "exact_sign_test_p": 1.0,
+        "interpretation": "Paired across independent base series; surrogate draws are nested within each base replicate.",
+        "holm_p_four_family_tests": 1.0
+      }
+    ]
+  },
+  "source_audit": {
+    "V8.12_est_spectral_beta": "negative regression slope of full FFT periodogram across all nonzero frequencies, with no band or goodness-of-fit qualification.",
+    "V8.12_tg_spectral_slope": "raw signed log-log slope, opposite sign convention from est_spectral_beta.",
+    "V8.12_est_mfdfa_spectrum": "range of tau(q)=q*h(q)-1, not DeltaAlpha.",
+    "V8.12_est_mfa": "range of h(q); also not DeltaAlpha."
+  },
+  "decisions": {
+    "d_null_selected": false,
+    "T_log_calculated": false,
+    "triangulation_executed": false,
+    "spectral_verdict": "A fixed-band multitaper criterion identifies most fGn H=.3/.7 instances while rejecting nearly all non-power-law controls; a few false positives remain, so this is a qualified signal diagnostic, not a universal d_null.",
+    "multifractal_verdict": "MFDFA DeltaAlpha tracks analytical binomial-cascade DeltaAlpha across p and N, and paired shuffle/phase surrogate tests separate p=.8 cascades from monofractal fGn. Additive noise, particularly on the stronger cascade, produces large finite-resolution shifts.",
+    "interpretation": "The V8.35 MFDFA DeltaAlpha candidate is calibrated on this binomial cascade benchmark but is not yet a universal NULL dimension. Noise qualification and domain transport remain mandatory."
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "version": "8.38.1-complete-archive",
+  "n_checks": 24,
+  "n_passed": 24,
+  "n_failed": 0,
+  "all_passed": true,
+  "historical_zip_count": 26,
+  "legacy_source_count": 9,
+  "direct_source_count": 4,
+  "checks": [
+    {
+      "check": "TLog.txt byte-identical to supplied original",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "V8.12 original monolith byte-identical to supplied original",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Python source compiles: UNIVERSAL_LOG_COMPLETE_ARCHIVE_MONOLITH_V8_38_1.py",
+      "passed": true,
+      "detail": "UNIVERSAL_LOG_COMPLETE_ARCHIVE_MONOLITH_V8_38_1.py: compiled"
+    },
+    {
+      "check": "Python source compiles: UNIVERSAL_LOG_V8_38_MASTER_MONOLITH.py",
+      "passed": true,
+      "detail": "UNIVERSAL_LOG_V8_38_MASTER_MONOLITH.py: compiled"
+    },
+    {
+      "check": "Python source compiles: UNIVERSAL_LOG_ARCHIVE_MONOLITH.py",
+      "passed": true,
+      "detail": "UNIVERSAL_LOG_ARCHIVE_MONOLITH.py: compiled"
+    },
+    {
+      "check": "Single-file complete monolith validates embedded and master payloads",
+      "passed": true,
+      "detail": "{'version': '8.38.1-complete-archive-monolith', 'payload_sha256': 'd0e7ccc7594ada03bd6e0e195bda6e96cdcd277250ff41d9db3729ba7be8e669', 'embedded_python_compiled': 3, 'master_validation_exit': 0, 'master_stdout': \"{'version': '8.38.0-master-monolith', 'payload_sha256': 'a5be403fb8f7c0d45cbf8886e92617d90996cea4619e8ac6fae0ec5fb52164ad', 'python_files_compiled': 17, 'failures': []}\", 'failures': []}"
+    },
+    {
+      "check": "Seven engine entry points dispatch",
+      "passed": true,
+      "detail": "UNIVERSAL_LOG 8.38.0-master-monolith\nv812   engines/v812/UNIVERSAL_LOG_V8_12_MONOLITH.py\nv822   engines/v822/UNIVERSAL_LOG_v8_22.py\nv826   engines/v826/UNIVERSAL_LOG_v8_26.py\nv835   engines/v835/package/scripts/v835/run_v835_spectral_multifractal.py\nv836   engines/v836/package/scripts/v836/run_v836_domain_transfer.py\nv837   engines/v837/UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/scripts/audit_v837_design.py\nv8371  engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/scripts/run_v8371_monte_carlo.py\nHistorical snapshots V8.31–V8.37.1 are in the companion archive."
+    },
+    {
+      "check": "v822 self-test 27/27",
+      "passed": true,
+      "detail": "{'exit': 0, 'summary': {'version': 'v8.22.0-estimand-repair-mathematical-validation', 'passed': 27, 'n_tests': 27, 'all_passed': True}}"
+    },
+    {
+      "check": "v826 self-test 27/27",
+      "passed": true,
+      "detail": "{'exit': 0, 'summary': {'version': 'v8.26.0-metric-harmonization-cross-domain-invariance', 'passed': 27, 'n_tests': 27, 'all_passed': True}}"
+    },
+    {
+      "check": "V8.37 plan reports 33 strata / 3702 trajectories",
+      "passed": true,
+      "detail": "{'exit': 0, 'planned_strata': 33, 'planned_independent_trajectories': 3702}"
+    },
+    {
+      "check": "V8.37.1 16-cell Monte-Carlo smoke test",
+      "passed": true,
+      "detail": "{'exit': 0, 'cells': 16, 'reps': 200}"
+    },
+    {
+      "check": "v812 CLI help dispatch",
+      "passed": true,
+      "detail": "usage: UNIVERSAL_LOG_V8_38_MASTER_MONOLITH.py [-h] [--list-engines]\n                                              [--validate-source]\n                                              [--refresh-payload]\n                                              [--engine {v812,v822,v826,v835,v836,v837,v8371}]\n\nUNIVERSAL_LOG V8.38 self-contained master monolith\n\noptions:\n  -h, --help            show this help message and exit\n  --list-engines\n  --validate-source\n  --refresh-payload\n  --engine {v812,v822,v826,v835,v836,v837,v8371}"
+    },
+    {
+      "check": "v835 CLI help dispatch",
+      "passed": true,
+      "detail": "usage: UNIVERSAL_LOG_V8_38_MASTER_MONOLITH.py [-h] [--list-engines]\n                                              [--validate-source]\n                                              [--refresh-payload]\n                                              [--engine {v812,v822,v826,v835,v836,v837,v8371}]\n\nUNIVERSAL_LOG V8.38 self-contained master monolith\n\noptions:\n  -h, --help            show this help message and exit\n  --list-engines\n  --validate-source\n  --refresh-payload\n  --engine {v812,v822,v826,v835,v836,v837,v8371}"
+    },
+    {
+      "check": "v836 CLI help dispatch",
+      "passed": true,
+      "detail": "usage: UNIVERSAL_LOG_V8_38_MASTER_MONOLITH.py [-h] [--list-engines]\n                                              [--validate-source]\n                                              [--refresh-payload]\n                                              [--engine {v812,v822,v826,v835,v836,v837,v8371}]\n\nUNIVERSAL_LOG V8.38 self-contained master monolith\n\noptions:\n  -h, --help            show this help message and exit\n  --list-engines\n  --validate-source\n  --refresh-payload\n  --engine {v812,v822,v826,v835,v836,v837,v8371}"
+    },
+    {
+      "check": "All retrieved historical ZIP packages pass CRC",
+      "passed": true,
+      "detail": "{'packages': 26, 'details': [{'file': 'UNIVERSAL_LOG_V8_15_validation_package.zip', 'ok': True, 'members': 13, 'bad_member': None}, {'file': 'UNIVERSAL_LOG_V8_16_1_FAMILYWISE_PACKAGE.zip', 'ok': True, 'members': 95, 'bad_member': None}, {'file': 'UNIVERSAL_LOG_V8_17_0_VOIE2_PACKAGE.zip', 'ok': True, 'members': 27, 'bad_member': None}, {'file': 'UNIVERSAL_LOG_V8_17_ISING_VOIE2_VALIDATION_PACKAGE.zip', 'ok': True, 'members': 138, 'bad_member': None}, {'file': 'UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE.zip', 'ok': True, 'members': 221, 'bad_member': None}, {'file': 'UNIVERSAL_LOG_V8_19_GEOMETRIC_TENSION_PACKAGE.zip', 'ok': True, 'members': 31, 'bad_member': None}, {'file': 'UNIVERSAL_LOG_V8_20_MULTISCALE_FALSIFICATION_PACKAGE.zip', 'ok': True, 'members': 383, 'bad_member': None}, {'file': 'UNIVERSAL_LOG_V8_21_1_package.zip', 'ok': True, 'members': 9, 'bad_member': None}, {'file': 'UNIVERSAL_LOG_V8_21_ESTIMAND_METHOD_CONTRACT_PACKAGE.zip', 'ok': True, 'members': 44, 'bad_member': None}, {'file': 'UNIVERSAL_LOG_V8_22_ESTIMAND_REPAIR_VALIDATION_PACKAGE.zip', 'ok': True, 'members': 117, 'bad_member': None}, {'file': 'UNIVERSAL_LOG_V8_23_UNCERTAINTY_NULL_CROSS_SCALE_PACKAGE.zip', 'ok': True, 'members': 116, 'bad_member': None}, {'file': 'UNIVERSAL_LOG_V8_24_CONFIRMATORY_FALSIFICATION_PACKAGE.zip', 'ok': True, 'members': 145, 'bad_member': None}, {'file': 'UNIVERSAL_LOG_V8_25_KATZ_GEOMETRY_REPAIR_PACKAGE.zip', 'ok': True, 'members': 173, 'bad_member': None}, {'file': 'UNIVERSAL_LOG_V8_26_METRIC_HARMONIZATION_PACKAGE.zip', 'ok': True, 'members': 130, 'bad_member': None}, {'file': 'UNIVERSAL_LOG_V8_27_MATCHED_STABILITY_VALIDATION_PACKAGE.zip', 'ok': True, 'members': 185, 'bad_member': None}, {'file': 'UNIVERSAL_LOG_V8_28_ANCHOR_PROJECTION_CALIBRATION_PACKAGE.zip', 'ok': True, 'members': 220, 'bad_member': None}, {'file': 'UNIVERSAL_LOG_V8_29_SAME_ESTIMAND_CONVERGENCE_PACKAGE.zip', 'ok': True, 'members': 68, 'bad_member': None}, {'file': 'UNIVERSAL_LOG_V8_30_INTRINSIC_DYNAMICAL_GEOMETRY_BRIDGE_PACKAGE.zip', 'ok': True, 'members': 64, 'bad_member': None}, {'file': 'UNIVERSAL_LOG_V8_31_MULTISCALE_TENSION_SPECTRUM_PACKAGE.zip', 'ok': True, 'members': 69, 'bad_member': None}, {'file': 'UNIVERSAL_LOG_V8_32_CROSS_SYSTEM_REPLICATION_PACKAGE.zip', 'ok': True, 'members': 168, 'bad_member': None}, {'file': 'UNIVERSAL_LOG_V8_33_POWER_IDENTIFIABILITY_PACKAGE.zip', 'ok': True, 'members': 183, 'bad_member': None}, {'file': 'UNIVERSAL_LOG_V8_34_NULL_ANCHOR_CALIBRATION_PACKAGE.zip', 'ok': True, 'members': 60, 'bad_member': None}, {'file': 'UNIVERSAL_LOG_V8_35_SPECTRAL_MULTIFRACTAL_VALIDATION_PACKAGE.zip', 'ok': True, 'members': 63, 'bad_member': None}, {'file': 'UNIVERSAL_LOG_V8_36_DOMAIN_TRANSFER_CONDITIONAL_INDEPENDENCE_PACKAGE.zip', 'ok': True, 'members': 70, 'bad_member': None}, {'file': 'UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION.zip', 'ok': True, 'members': 12, 'bad_member': None}, {'file': 'UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION.zip', 'ok': True, 'members': 15, 'bad_member': None}]}"
+    },
+    {
+      "check": "Legacy and direct snapshots are syntactically parseable",
+      "passed": true,
+      "detail": "{'legacy_sources': 9, 'direct_sources': 4, 'failures': []}"
+    },
+    {
+      "check": "V8.13–V8.23 legacy source snapshot set present",
+      "passed": true,
+      "detail": "['UNIVERSAL_LOG_v8_13_0_unified_observation_monolith.py', 'UNIVERSAL_LOG_v8_15_0_domain_agnostic_structural_observation_engine.py', 'UNIVERSAL_LOG_v8_17_0_voie2_holographic_triangulation.py', 'UNIVERSAL_LOG_v8_18_0_dual_tension_holographic_engine.py', 'UNIVERSAL_LOG_v8_19_0_geometric_tension_falsification_engine.py', 'UNIVERSAL_LOG_v8_20_0_multiscale_falsification_reproducibility_engine.py', 'UNIVERSAL_LOG_v8_21_0_estimand_method_contract_audit.py', 'UNIVERSAL_LOG_v8_21_1_scientific_contract_enforcement.py', 'UNIVERSAL_LOG_v8_23_0_uncertainty_null_calibration_cross_scale.py']"
+    },
+    {
+      "check": "V8.14 and V8.24–V8.26 direct source files present",
+      "passed": true,
+      "detail": "['UNIVERSAL_LOG_v8_14_0_domain_agnostic_structural_engine.py', 'UNIVERSAL_LOG_v8_24_confirmatory_falsification.py', 'UNIVERSAL_LOG_v8_25_katz_geometry_contract_repair.py', 'UNIVERSAL_LOG_v8_26_metric_harmonization.py']"
+    },
+    {
+      "check": "Runtime source exists: runtime/engines/v812/UNIVERSAL_LOG_V8_12_MONOLITH.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Runtime source exists: runtime/engines/v822/UNIVERSAL_LOG_v8_22.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Runtime source exists: runtime/engines/v826/UNIVERSAL_LOG_v8_26.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Runtime source exists: runtime/engines/v835/package/scripts/v835/run_v835_spectral_multifractal.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Runtime source exists: runtime/engines/v836/package/scripts/v836/run_v836_domain_transfer.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Base V8.38 manifest and embedded payload hash present",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

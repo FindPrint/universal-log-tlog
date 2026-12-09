@@ -1,0 +1,22 @@
+{
+  "version": "v8.26.0",
+  "status": "not_executed_no_raw_data_and_runtime_dns_failure",
+  "symbol": "BTCUSDT",
+  "interval": "1h",
+  "months_required": [
+    "2022-05", "2022-11", "2022-12", "2023-01", "2023-05", "2023-07", "2023-08",
+    "2023-09", "2023-10", "2024-02", "2024-03", "2024-04", "2024-06", "2024-08"
+  ],
+  "months_loaded": 0,
+  "metric_windows_computed": 0,
+  "accessible_library_contains_raw_btc_klines": false,
+  "accessible_library_contains_matrices_estimateurs_pickle": false,
+  "network_probe": {
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2023-01.zip",
+    "status": "failed",
+    "error": "URLError: Temporary failure in name resolution"
+  },
+  "bulk_attempt": "An initial bulk attempt failed on successive monthly archive DNS resolutions and was stopped by the execution time limit; no partial metric output was kept as a completed BTC run.",
+  "adapter": "scripts/run_v826_btc_adapter.py",
+  "interpretation": "No BTC metric values or cross-domain numerical conclusions are claimed in V8.26. The ready adapter will write raw windows and explicit source manifests when files can be obtained."
+}

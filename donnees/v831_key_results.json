@@ -1,0 +1,628 @@
+{
+  "version": "8.31.0",
+  "total_series": 894,
+  "original_series": 3,
+  "surrogate_series": 891,
+  "surrogates_per_family_per_base": 99,
+  "empirical_one_sided_p_floor": 0.01,
+  "empirical_two_sided_p_floor": 0.02,
+  "primary_signature_medians": [
+    {
+      "source_type": "iaaft",
+      "method": "correlation_d2",
+      "n": 297,
+      "median": 3.766510374269739,
+      "q025": 3.65808039992779,
+      "q975": 3.857739414950334
+    },
+    {
+      "source_type": "iaaft",
+      "method": "twonn",
+      "n": 297,
+      "median": 4.475428829703606,
+      "q025": 4.06516061400108,
+      "q975": 5.0985593202695085
+    },
+    {
+      "source_type": "iaaft",
+      "method": "levina_bickel_k10",
+      "n": 297,
+      "median": 4.845209630732773,
+      "q025": 4.664130599222475,
+      "q975": 5.071811575784029
+    },
+    {
+      "source_type": "iaaft",
+      "method": "levina_bickel_k20",
+      "n": 297,
+      "median": 4.381296196495658,
+      "q025": 4.270816704863189,
+      "q975": 4.5220577443593974
+    },
+    {
+      "source_type": "original",
+      "method": "correlation_d2",
+      "n": 3,
+      "median": 1.2850898519845937,
+      "q025": 1.2362177481124992,
+      "q975": 1.3753931379208266
+    },
+    {
+      "source_type": "original",
+      "method": "twonn",
+      "n": 3,
+      "median": 1.1816927478327517,
+      "q025": 1.1623665040010194,
+      "q975": 1.248273720976609
+    },
+    {
+      "source_type": "original",
+      "method": "levina_bickel_k10",
+      "n": 3,
+      "median": 1.557372375488215,
+      "q025": 1.516734694668068,
+      "q975": 1.5758273698087764
+    },
+    {
+      "source_type": "original",
+      "method": "levina_bickel_k20",
+      "n": 3,
+      "median": 1.4551935219263654,
+      "q025": 1.389171401962968,
+      "q975": 1.5342847952018928
+    },
+    {
+      "source_type": "phase_randomized",
+      "method": "correlation_d2",
+      "n": 297,
+      "median": 4.1316345474457,
+      "q025": 4.016346393701443,
+      "q975": 4.218881727869728
+    },
+    {
+      "source_type": "phase_randomized",
+      "method": "twonn",
+      "n": 297,
+      "median": 4.980813533136836,
+      "q025": 4.476764688699598,
+      "q975": 5.7205504107430185
+    },
+    {
+      "source_type": "phase_randomized",
+      "method": "levina_bickel_k10",
+      "n": 297,
+      "median": 5.467921834237627,
+      "q025": 5.2658891986869385,
+      "q975": 5.722027418465624
+    },
+    {
+      "source_type": "phase_randomized",
+      "method": "levina_bickel_k20",
+      "n": 297,
+      "median": 5.004109698035101,
+      "q025": 4.868491365503025,
+      "q975": 5.128262345371737
+    },
+    {
+      "source_type": "shuffle",
+      "method": "correlation_d2",
+      "n": 297,
+      "median": 3.8799380321238695,
+      "q025": 3.7669454363110955,
+      "q975": 3.9644294911488913
+    },
+    {
+      "source_type": "shuffle",
+      "method": "twonn",
+      "n": 297,
+      "median": 4.534253911722293,
+      "q025": 3.964388062990845,
+      "q975": 5.031587549041571
+    },
+    {
+      "source_type": "shuffle",
+      "method": "levina_bickel_k10",
+      "n": 297,
+      "median": 4.902668539553518,
+      "q025": 4.692988176900884,
+      "q975": 5.101283244357901
+    },
+    {
+      "source_type": "shuffle",
+      "method": "levina_bickel_k20",
+      "n": 297,
+      "median": 4.465057392603362,
+      "q025": 4.344343105090083,
+      "q975": 4.576763804491159
+    }
+  ],
+  "d2_radius_spectrum_medians": [
+    {
+      "source_type": "iaaft",
+      "scale_band": "d2_radius_band_1",
+      "median": 4.200032375103114,
+      "q10": 3.9178541847763237,
+      "q90": 4.520539068989268
+    },
+    {
+      "source_type": "iaaft",
+      "scale_band": "d2_radius_band_2",
+      "median": 4.076140076547237,
+      "q10": 3.906159142685877,
+      "q90": 4.253819575755438
+    },
+    {
+      "source_type": "iaaft",
+      "scale_band": "d2_radius_band_3",
+      "median": 3.8185033601690943,
+      "q10": 3.6944856804941675,
+      "q90": 3.9183354352263096
+    },
+    {
+      "source_type": "iaaft",
+      "scale_band": "d2_radius_band_4",
+      "median": 3.453381972798768,
+      "q10": 3.3737241783593586,
+      "q90": 3.5344821455178943
+    },
+    {
+      "source_type": "iaaft",
+      "scale_band": "d2_radius_band_5",
+      "median": 3.12153483177213,
+      "q10": 3.0569998698321497,
+      "q90": 3.1818946228987697
+    },
+    {
+      "source_type": "original",
+      "scale_band": "d2_radius_band_1",
+      "median": 1.2134211558216643,
+      "q10": 1.0310772670207415,
+      "q90": 1.2885423983477424
+    },
+    {
+      "source_type": "original",
+      "scale_band": "d2_radius_band_2",
+      "median": 1.1731085597688533,
+      "q10": 1.0663991148234626,
+      "q90": 1.324934612968154
+    },
+    {
+      "source_type": "original",
+      "scale_band": "d2_radius_band_3",
+      "median": 1.228287799714813,
+      "q10": 1.1737655165344185,
+      "q90": 1.320079949660952
+    },
+    {
+      "source_type": "original",
+      "scale_band": "d2_radius_band_4",
+      "median": 1.321564171147765,
+      "q10": 1.3048644034670214,
+      "q90": 1.3802401919401748
+    },
+    {
+      "source_type": "original",
+      "scale_band": "d2_radius_band_5",
+      "median": 1.57728642217009,
+      "q10": 1.5659872520608404,
+      "q90": 1.6429813809712397
+    },
+    {
+      "source_type": "phase_randomized",
+      "scale_band": "d2_radius_band_1",
+      "median": 4.607085038372258,
+      "q10": 4.33098940637895,
+      "q90": 4.897065240722708
+    },
+    {
+      "source_type": "phase_randomized",
+      "scale_band": "d2_radius_band_2",
+      "median": 4.450044931659158,
+      "q10": 4.24884627958662,
+      "q90": 4.639318536217907
+    },
+    {
+      "source_type": "phase_randomized",
+      "scale_band": "d2_radius_band_3",
+      "median": 4.187896464119735,
+      "q10": 4.0575225864255025,
+      "q90": 4.318319847180853
+    },
+    {
+      "source_type": "phase_randomized",
+      "scale_band": "d2_radius_band_4",
+      "median": 3.828867932005436,
+      "q10": 3.7420270617059006,
+      "q90": 3.9154151264563373
+    },
+    {
+      "source_type": "phase_randomized",
+      "scale_band": "d2_radius_band_5",
+      "median": 3.348040780351686,
+      "q10": 3.283795096789605,
+      "q90": 3.407344117390317
+    },
+    {
+      "source_type": "shuffle",
+      "scale_band": "d2_radius_band_1",
+      "median": 4.336830294354688,
+      "q10": 4.056262786943641,
+      "q90": 4.60311593703452
+    },
+    {
+      "source_type": "shuffle",
+      "scale_band": "d2_radius_band_2",
+      "median": 4.180757289819852,
+      "q10": 3.9862021574681457,
+      "q90": 4.347470799117977
+    },
+    {
+      "source_type": "shuffle",
+      "scale_band": "d2_radius_band_3",
+      "median": 3.932742962850789,
+      "q10": 3.810100472844142,
+      "q90": 4.050242572320817
+    },
+    {
+      "source_type": "shuffle",
+      "scale_band": "d2_radius_band_4",
+      "median": 3.5674341632454327,
+      "q10": 3.4618749916443754,
+      "q90": 3.6627770039170167
+    },
+    {
+      "source_type": "shuffle",
+      "scale_band": "d2_radius_band_5",
+      "median": 3.2761547934234634,
+      "q10": 3.2083468950530634,
+      "q90": 3.339728026502874
+    }
+  ],
+  "neighbourhood_spectrum_medians": [
+    {
+      "source_type": "iaaft",
+      "k": 2,
+      "median": 4.475428829703606,
+      "q10": 4.15649676446681,
+      "q90": 4.844155392291059
+    },
+    {
+      "source_type": "iaaft",
+      "k": 5,
+      "median": 5.854098926063638,
+      "q10": 5.5936342248318605,
+      "q90": 6.157003921369054
+    },
+    {
+      "source_type": "iaaft",
+      "k": 10,
+      "median": 4.845209630732773,
+      "q10": 4.7284056060733795,
+      "q90": 4.984592505260863
+    },
+    {
+      "source_type": "iaaft",
+      "k": 20,
+      "median": 4.381296196495658,
+      "q10": 4.305915574526424,
+      "q90": 4.476571366745504
+    },
+    {
+      "source_type": "iaaft",
+      "k": 40,
+      "median": 4.026625266621241,
+      "q10": 3.9594041292923583,
+      "q90": 4.086294278226512
+    },
+    {
+      "source_type": "original",
+      "k": 2,
+      "median": 1.1816927478327517,
+      "q10": 1.165418016184977,
+      "q90": 1.2377609357433685
+    },
+    {
+      "source_type": "original",
+      "k": 5,
+      "median": 1.8187282740455684,
+      "q10": 1.7701595577841742,
+      "q90": 1.8410809197159257
+    },
+    {
+      "source_type": "original",
+      "k": 10,
+      "median": 1.557372375488215,
+      "q10": 1.5231511705870386,
+      "q90": 1.572913423337109
+    },
+    {
+      "source_type": "original",
+      "k": 20,
+      "median": 1.4551935219263654,
+      "q10": 1.3995959472203465,
+      "q90": 1.5217966994215464
+    },
+    {
+      "source_type": "original",
+      "k": 40,
+      "median": 1.4250861287782757,
+      "q10": 1.4160155546894813,
+      "q90": 1.500514200330848
+    },
+    {
+      "source_type": "phase_randomized",
+      "k": 2,
+      "median": 4.980813533136836,
+      "q10": 4.666279806348949,
+      "q90": 5.445513780159879
+    },
+    {
+      "source_type": "phase_randomized",
+      "k": 5,
+      "median": 6.577779338823958,
+      "q10": 6.272796597381995,
+      "q90": 6.942616975885196
+    },
+    {
+      "source_type": "phase_randomized",
+      "k": 10,
+      "median": 5.467921834237627,
+      "q10": 5.333140924829946,
+      "q90": 5.636962945722832
+    },
+    {
+      "source_type": "phase_randomized",
+      "k": 20,
+      "median": 5.004109698035101,
+      "q10": 4.907274282140017,
+      "q90": 5.089364098507813
+    },
+    {
+      "source_type": "phase_randomized",
+      "k": 40,
+      "median": 4.644192586959009,
+      "q10": 4.579844810392801,
+      "q90": 4.707410000398392
+    },
+    {
+      "source_type": "shuffle",
+      "k": 2,
+      "median": 4.534253911722293,
+      "q10": 4.1621417874715245,
+      "q90": 4.873414700455476
+    },
+    {
+      "source_type": "shuffle",
+      "k": 5,
+      "median": 5.918065863974011,
+      "q10": 5.628745212946935,
+      "q90": 6.216370077537652
+    },
+    {
+      "source_type": "shuffle",
+      "k": 10,
+      "median": 4.902668539553518,
+      "q10": 4.767259698631665,
+      "q90": 5.04534683653092
+    },
+    {
+      "source_type": "shuffle",
+      "k": 20,
+      "median": 4.465057392603362,
+      "q10": 4.390243769427978,
+      "q90": 4.554666367114626
+    },
+    {
+      "source_type": "shuffle",
+      "k": 40,
+      "median": 4.1744626110065495,
+      "q10": 4.1158320880367745,
+      "q90": 4.235672435064524
+    }
+  ],
+  "surrogate_fidelity": [
+    {
+      "source_type": "iaaft",
+      "n": 297,
+      "median_marginal_KS": 0.0,
+      "q95_marginal_KS": 0.0,
+      "exact_multiset_fraction": 1.0,
+      "median_relative_spectrum_error": 0.0033414985574539,
+      "q95_relative_spectrum_error": 0.00371170601476908,
+      "median_IAAFT_best_iteration": 59.0,
+      "median_IAAFT_fft_residual": 0.0033414985574539
+    },
+    {
+      "source_type": "phase_randomized",
+      "n": 297,
+      "median_marginal_KS": 0.100625,
+      "q95_marginal_KS": 0.113125,
+      "exact_multiset_fraction": 0.0,
+      "median_relative_spectrum_error": 2.76126367573995e-16,
+      "q95_relative_spectrum_error": 2.9092254730015273e-16,
+      "median_IAAFT_best_iteration": NaN,
+      "median_IAAFT_fft_residual": NaN
+    },
+    {
+      "source_type": "shuffle",
+      "n": 297,
+      "median_marginal_KS": 0.0,
+      "q95_marginal_KS": 0.0,
+      "exact_multiset_fraction": 1.0,
+      "median_relative_spectrum_error": 0.7443280189001654,
+      "q95_relative_spectrum_error": 0.7683508672120128,
+      "median_IAAFT_best_iteration": NaN,
+      "median_IAAFT_fft_residual": NaN
+    }
+  ],
+  "primary_calibration": [
+    {
+      "null_type": "iaaft",
+      "method": "correlation_d2",
+      "n_independent_base_replicates": 3,
+      "fisher_p_unadjusted": 0.0006528298159502,
+      "median_base_replicate_p": 0.02,
+      "n_surrogates_per_base": 99,
+      "holm_p_across_12_primary_tests": 0.0078339577914029
+    },
+    {
+      "null_type": "iaaft",
+      "method": "levina_bickel_k10",
+      "n_independent_base_replicates": 3,
+      "fisher_p_unadjusted": 0.0006528298159502,
+      "median_base_replicate_p": 0.02,
+      "n_surrogates_per_base": 99,
+      "holm_p_across_12_primary_tests": 0.0078339577914029
+    },
+    {
+      "null_type": "iaaft",
+      "method": "levina_bickel_k20",
+      "n_independent_base_replicates": 3,
+      "fisher_p_unadjusted": 0.0006528298159502,
+      "median_base_replicate_p": 0.02,
+      "n_surrogates_per_base": 99,
+      "holm_p_across_12_primary_tests": 0.0078339577914029
+    },
+    {
+      "null_type": "iaaft",
+      "method": "twonn",
+      "n_independent_base_replicates": 3,
+      "fisher_p_unadjusted": 0.0006528298159502,
+      "median_base_replicate_p": 0.02,
+      "n_surrogates_per_base": 99,
+      "holm_p_across_12_primary_tests": 0.0078339577914029
+    },
+    {
+      "null_type": "phase_randomized",
+      "method": "correlation_d2",
+      "n_independent_base_replicates": 3,
+      "fisher_p_unadjusted": 0.0006528298159502,
+      "median_base_replicate_p": 0.02,
+      "n_surrogates_per_base": 99,
+      "holm_p_across_12_primary_tests": 0.0078339577914029
+    },
+    {
+      "null_type": "phase_randomized",
+      "method": "levina_bickel_k10",
+      "n_independent_base_replicates": 3,
+      "fisher_p_unadjusted": 0.0006528298159502,
+      "median_base_replicate_p": 0.02,
+      "n_surrogates_per_base": 99,
+      "holm_p_across_12_primary_tests": 0.0078339577914029
+    },
+    {
+      "null_type": "phase_randomized",
+      "method": "levina_bickel_k20",
+      "n_independent_base_replicates": 3,
+      "fisher_p_unadjusted": 0.0006528298159502,
+      "median_base_replicate_p": 0.02,
+      "n_surrogates_per_base": 99,
+      "holm_p_across_12_primary_tests": 0.0078339577914029
+    },
+    {
+      "null_type": "phase_randomized",
+      "method": "twonn",
+      "n_independent_base_replicates": 3,
+      "fisher_p_unadjusted": 0.0006528298159502,
+      "median_base_replicate_p": 0.02,
+      "n_surrogates_per_base": 99,
+      "holm_p_across_12_primary_tests": 0.0078339577914029
+    },
+    {
+      "null_type": "shuffle",
+      "method": "correlation_d2",
+      "n_independent_base_replicates": 3,
+      "fisher_p_unadjusted": 0.0006528298159502,
+      "median_base_replicate_p": 0.02,
+      "n_surrogates_per_base": 99,
+      "holm_p_across_12_primary_tests": 0.0078339577914029
+    },
+    {
+      "null_type": "shuffle",
+      "method": "levina_bickel_k10",
+      "n_independent_base_replicates": 3,
+      "fisher_p_unadjusted": 0.0006528298159502,
+      "median_base_replicate_p": 0.02,
+      "n_surrogates_per_base": 99,
+      "holm_p_across_12_primary_tests": 0.0078339577914029
+    },
+    {
+      "null_type": "shuffle",
+      "method": "levina_bickel_k20",
+      "n_independent_base_replicates": 3,
+      "fisher_p_unadjusted": 0.0006528298159502,
+      "median_base_replicate_p": 0.02,
+      "n_surrogates_per_base": 99,
+      "holm_p_across_12_primary_tests": 0.0078339577914029
+    },
+    {
+      "null_type": "shuffle",
+      "method": "twonn",
+      "n_independent_base_replicates": 3,
+      "fisher_p_unadjusted": 0.0006528298159502,
+      "median_base_replicate_p": 0.02,
+      "n_surrogates_per_base": 99,
+      "holm_p_across_12_primary_tests": 0.0078339577914029
+    }
+  ],
+  "profile_maxT_calibration": [
+    {
+      "null_type": "iaaft",
+      "profile_family": "D2_radius_spectrum",
+      "n_base_replicates": 3,
+      "fisher_p_unadjusted": 0.0001102496765465,
+      "median_base_replicate_p_maxT": 0.01,
+      "holm_p_across_6_profile_tests": 0.0006614980592794
+    },
+    {
+      "null_type": "iaaft",
+      "profile_family": "intrinsic_neighborhood_spectrum",
+      "n_base_replicates": 3,
+      "fisher_p_unadjusted": 0.0001102496765465,
+      "median_base_replicate_p_maxT": 0.01,
+      "holm_p_across_6_profile_tests": 0.0006614980592794
+    },
+    {
+      "null_type": "phase_randomized",
+      "profile_family": "D2_radius_spectrum",
+      "n_base_replicates": 3,
+      "fisher_p_unadjusted": 0.0001102496765465,
+      "median_base_replicate_p_maxT": 0.01,
+      "holm_p_across_6_profile_tests": 0.0006614980592794
+    },
+    {
+      "null_type": "phase_randomized",
+      "profile_family": "intrinsic_neighborhood_spectrum",
+      "n_base_replicates": 3,
+      "fisher_p_unadjusted": 0.0001102496765465,
+      "median_base_replicate_p_maxT": 0.01,
+      "holm_p_across_6_profile_tests": 0.0006614980592794
+    },
+    {
+      "null_type": "shuffle",
+      "profile_family": "D2_radius_spectrum",
+      "n_base_replicates": 3,
+      "fisher_p_unadjusted": 0.0001102496765465,
+      "median_base_replicate_p_maxT": 0.01,
+      "holm_p_across_6_profile_tests": 0.0006614980592794
+    },
+    {
+      "null_type": "shuffle",
+      "profile_family": "intrinsic_neighborhood_spectrum",
+      "n_base_replicates": 3,
+      "fisher_p_unadjusted": 0.0001102496765465,
+      "median_base_replicate_p_maxT": 0.01,
+      "holm_p_across_6_profile_tests": 0.0006614980592794
+    }
+  ],
+  "reading": "For each base trajectory and null family, every primary estimator is below all 99 surrogates; two-sided empirical p-values hit their 0.02 Monte-Carlo floor. The multi-scale D2 and neighbourhood profiles also hit their 0.01 maxT floor. These are conditional to the tested Hénon setup and are not exact p=0 claims.",
+  "limitations": [
+    "The Henon attractor dimension is not asserted as exact truth; this is surrogate-conditional structure testing.",
+    "Shuffle, phase randomization and IAAFT represent distinct null hypotheses and are not interchangeable.",
+    "A surrogate family is valid only for the method/estimand whose null assumptions it represents; no universal null is claimed.",
+    "Surrogate rows within one base trajectory are Monte Carlo replicates, not independent system replications; Fisher combines only the three base-seed level tests.",
+    "D2 radius-band slopes are descriptive finite-scale local slopes; they are not separately renamed as asymptotic dimensions.",
+    "Theiler exclusion of 60 samples is held fixed to reproduce V8.30; residual temporal dependence beyond 60 remains a caveat.",
+    "No cross-method averaging, no cross-estimand subtraction, no d_null projection, no d_ref=4 validation, no final T_log and no real-market results."
+  ]
+}

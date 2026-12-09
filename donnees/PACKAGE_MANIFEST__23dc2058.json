@@ -1,0 +1,1035 @@
+{
+  "package": "UNIVERSAL_LOG V8.18.0 — Dual Tension / Holographic Engine",
+  "version": "8.18.0",
+  "baseline": "V8.17.0 Voie 2 monolith, built on V8.15 engine; inherited code preserved with V8.18 dual-channel extension.",
+  "theory_source": "TLog.txt supplied in the conversation; copied unchanged to package root.",
+  "validation": {
+    "v818_tests": "21/21 passed",
+    "v817_regression": "20/20 passed",
+    "v815_regression": "10/10 passed",
+    "v813_regression": "6/6 passed",
+    "ising_holograms": "40 total: 24 magnetization + 16 controls; all triangulated",
+    "v817_to_v818_non_regression": "max absolute difference 0 for geometric T_log, calibrated z and activation vector over 24 magnetization chains",
+    "geometric_dimension_outputs_per_hologram": 14,
+    "signature_outputs_per_hologram": 15,
+    "methods_per_hologram": 29,
+    "null_surrogates_per_calibrated_method": 99,
+    "paired_bootstrap_replicates": 30,
+    "spectralbeta": "kept as native signature; not calibrated with IAAFT by contract"
+  },
+  "scientific_limit": "V8.18 validates the dual-channel implementation and preserves the prior Ising outputs. The global geometric resultant remains not_defined pending a justified direction/metric; this is not proof of universality of d_ref=4 or of criticality detection.",
+  "file_count": 202,
+  "total_bytes": 27385287,
+  "files": [
+    {
+      "path": "README.md",
+      "size_bytes": 2521,
+      "sha256": "6328004ad0792ad2b2e820fc15c1411f40f9ca2d8507d329bde074f35036327d"
+    },
+    {
+      "path": "TLog.txt",
+      "size_bytes": 18050,
+      "sha256": "a9cf6880aa0a51697b21fdc49af921af845c13ba4728e68028251e4b82657df5"
+    },
+    {
+      "path": "UNIVERSAL_LOG_v8_18_0_dual_tension_holographic_engine.py",
+      "size_bytes": 835635,
+      "sha256": "0d64e175b577fe2426ed6b62bf9355b344585d27cba380080560c25de70de39c"
+    },
+    {
+      "path": "V818_CHANGELOG.md",
+      "size_bytes": 1798,
+      "sha256": "b617f1f906efef1f41fdee644d4757ec8e120a7af804f3f46891acc634d352e8"
+    },
+    {
+      "path": "docs/V818_FORMALISATION_DUAL_TENSION_FR.md",
+      "size_bytes": 6483,
+      "sha256": "ed12c0aca91696dab7f9ddbb5db6da9652eee37fc4c8bdba22258eafba2e4c04"
+    },
+    {
+      "path": "docs/V818_RAPPORT_ISING_DUAL_TENSION_FR.md",
+      "size_bytes": 6482,
+      "sha256": "600ac5dd07e71337e76109f6a8f7039f53726ccf24113231eaf2cdfc231bea10"
+    },
+    {
+      "path": "reference/v8_17/README.md",
+      "size_bytes": 5298,
+      "sha256": "e60162127f7590812b59fb9a77bae520f10318dd3d68ae6d3e44053005f7e54a"
+    },
+    {
+      "path": "reference/v8_17/data/raw/ising2d_L12_T2p100000_rep0.csv",
+      "size_bytes": 30668,
+      "sha256": "7ebf0f94c7b0318931dbb57c9b4389e5ced1132bd0196a666580979eb89f7da2"
+    },
+    {
+      "path": "reference/v8_17/data/raw/ising2d_L12_T2p100000_rep1.csv",
+      "size_bytes": 31032,
+      "sha256": "44c771062771863ec72a0a603c985ff074a03a2ef6cfe8687e0870ae2252c216"
+    },
+    {
+      "path": "reference/v8_17/data/raw/ising2d_L12_T2p450000_rep0.csv",
+      "size_bytes": 30422,
+      "sha256": "b46f11a3f424d1dd7a039dd7611cce3550f43756042f84b7c369f440615d5f79"
+    },
+    {
+      "path": "reference/v8_17/data/raw/ising2d_L12_T2p450000_rep1.csv",
+      "size_bytes": 30516,
+      "sha256": "e184bb10e3850f21c59328218e3d99910aa67921f8be1c887e983632ba79cde2"
+    },
+    {
+      "path": "reference/v8_17/data/raw/ising2d_L12_Tc_rep0.csv",
+      "size_bytes": 32172,
+      "sha256": "a56e77d8c9f0a56aa73cebe4766a77990e8acd82d62c2b86e68e14b2972bf77d"
+    },
+    {
+      "path": "reference/v8_17/data/raw/ising2d_L12_Tc_rep1.csv",
+      "size_bytes": 31896,
+      "sha256": "8575226f217e3ffcd94f0b332ca4ab06db0260f94a18627b4b70badc62195754"
+    },
+    {
+      "path": "reference/v8_17/data/raw/ising2d_L16_T2p100000_rep0.csv",
+      "size_bytes": 17480,
+      "sha256": "30575926db6696ef312af15f44b65d675e430941c36a5ac712f869e891373b78"
+    },
+    {
+      "path": "reference/v8_17/data/raw/ising2d_L16_T2p100000_rep1.csv",
+      "size_bytes": 17672,
+      "sha256": "698d2eff45f1e59713d79ba078a215819ca9e044f69c5e60fded8535540d7d48"
+    },
+    {
+      "path": "reference/v8_17/data/raw/ising2d_L16_T2p450000_rep0.csv",
+      "size_bytes": 17444,
+      "sha256": "da12c30c8cd94ab88ff7e84b5053250cf70088753f34d9904dab4a924146c259"
+    },
+    {
+      "path": "reference/v8_17/data/raw/ising2d_L16_T2p450000_rep1.csv",
+      "size_bytes": 17451,
+      "sha256": "83308f9c17fe15c0da43ea5afe82add701f130259e501339a4eb49289b0d21e4"
+    },
+    {
+      "path": "reference/v8_17/data/raw/ising2d_L16_Tc_rep0.csv",
+      "size_bytes": 18544,
+      "sha256": "e63bb0f64bc82039230cf84e4606fba15f4ddab06dd3d1b5f3446fb32b9a589d"
+    },
+    {
+      "path": "reference/v8_17/data/raw/ising2d_L16_Tc_rep1.csv",
+      "size_bytes": 18763,
+      "sha256": "5c4293c08ed15db448999dcabea135ed87ff60a09a627474c22f5a3d0db8c253"
+    },
+    {
+      "path": "reference/v8_17/data/raw/ising2d_L24_T2p100000_rep0.csv",
+      "size_bytes": 30630,
+      "sha256": "64a3d399460dc15c09e6ef8daeedf9ad25c325c775a7397d8616047c94f5b72e"
+    },
+    {
+      "path": "reference/v8_17/data/raw/ising2d_L24_T2p100000_rep1.csv",
+      "size_bytes": 30564,
+      "sha256": "f3624cf83b626ffe4c0808101d85402eb4a009f610d6f106c4630e2fea4006c6"
+    },
+    {
+      "path": "reference/v8_17/data/raw/ising2d_L24_T2p450000_rep0.csv",
+      "size_bytes": 31077,
+      "sha256": "912e8581f76b0359a274ec5843df3dc83f1999225cc552a089d293069c246d04"
+    },
+    {
+      "path": "reference/v8_17/data/raw/ising2d_L24_T2p450000_rep1.csv",
+      "size_bytes": 30754,
+      "sha256": "d61b02c424e66ceae7c23475085974ebaa982b44f927d4de84a9a808fb9d5ff7"
+    },
+    {
+      "path": "reference/v8_17/data/raw/ising2d_L24_Tc_rep0.csv",
+      "size_bytes": 32423,
+      "sha256": "df9cf17243a9995087e50775933960c4ccefeae734cbf338a3b95bd65351db7b"
+    },
+    {
+      "path": "reference/v8_17/data/raw/ising2d_L24_Tc_rep1.csv",
+      "size_bytes": 32689,
+      "sha256": "b8ee99b28cb019a646c06e81f534fcbf377e30a7dcfd42d970464d50c8f03fbc"
+    },
+    {
+      "path": "reference/v8_17/data/raw/ising2d_L8_T2p100000_rep0.csv",
+      "size_bytes": 13852,
+      "sha256": "5154f3ebc797a07e7362f84717931b5662ac266169bc436da96a3b47a68b0500"
+    },
+    {
+      "path": "reference/v8_17/data/raw/ising2d_L8_T2p100000_rep1.csv",
+      "size_bytes": 13782,
+      "sha256": "bb7760f5cfdf546cf4902257628faa086cefedda03a0394eb17753ce3721996d"
+    },
+    {
+      "path": "reference/v8_17/data/raw/ising2d_L8_T2p450000_rep0.csv",
+      "size_bytes": 14191,
+      "sha256": "4762f866dc8b7d1e054eb71affbe97dec604bfa6729edae104c006fe81ac87e5"
+    },
+    {
+      "path": "reference/v8_17/data/raw/ising2d_L8_T2p450000_rep1.csv",
+      "size_bytes": 14254,
+      "sha256": "5f883a03b0cdacedd53f1fe738ac0ff1171fb86848e638f5481c84e0c7cdacd0"
+    },
+    {
+      "path": "reference/v8_17/data/raw/ising2d_L8_Tc_rep0.csv",
+      "size_bytes": 15450,
+      "sha256": "82e441c6053775a544fdb5ba296a9a2da3505bf6b15e003197202f1df0cdb95c"
+    },
+    {
+      "path": "reference/v8_17/data/raw/ising2d_L8_Tc_rep1.csv",
+      "size_bytes": 15354,
+      "sha256": "3a5f6ee55818b8618866f02df4c667207940530d0a6584787f8d852ed367f98b"
+    },
+    {
+      "path": "reference/v8_17/data/raw/manifest.json",
+      "size_bytes": 6579,
+      "sha256": "496c0c7e4f8911b3265fe15ca69c76273f4c33ae9322a45a84ca891bd120752e"
+    },
+    {
+      "path": "reference/v8_17/docs/TLog_source_original.txt",
+      "size_bytes": 18050,
+      "sha256": "a9cf6880aa0a51697b21fdc49af921af845c13ba4728e68028251e4b82657df5"
+    },
+    {
+      "path": "reference/v8_17/docs/V817_RAPPORT_ISING_VOIE2_FR.md",
+      "size_bytes": 9396,
+      "sha256": "0f1c2ca127894401e4a3a63c179ba8a55daee75f0f194c904f721b350a464804"
+    },
+    {
+      "path": "reference/v8_17/engine/UNIVERSAL_LOG_v8_17_0_voie2_holographic_triangulation.py",
+      "size_bytes": 802453,
+      "sha256": "836855b93a42d7720c41014be4b041397d6d041528b7ca7c8433e2423991dd37"
+    },
+    {
+      "path": "reference/v8_17/reproduce_all.py",
+      "size_bytes": 871,
+      "sha256": "29da8931556ada8d675cb42430602ef25edb738aeb14e5d84d9e9610036b4fbd"
+    },
+    {
+      "path": "reference/v8_17/requirements.txt",
+      "size_bytes": 104,
+      "sha256": "64f7375d96ba35320e1d9b52dcd9ed1565535af6f67c794e69e7d303d9662342"
+    },
+    {
+      "path": "reference/v8_17/results/V817_RAPPORT_ISING_VOIE2_FR.md",
+      "size_bytes": 9396,
+      "sha256": "0f1c2ca127894401e4a3a63c179ba8a55daee75f0f194c904f721b350a464804"
+    },
+    {
+      "path": "reference/v8_17/results/ising2d_L12_T2p100000_rep0_v817.json",
+      "size_bytes": 134490,
+      "sha256": "69c5433f1995602b055211e1a332871b0d1f2949681c287cd55f4e272c0554f3"
+    },
+    {
+      "path": "reference/v8_17/results/ising2d_L12_T2p100000_rep1_v817.json",
+      "size_bytes": 134442,
+      "sha256": "de6e4fb9d89994cd0366ff9f81b69dd33f00d97a53e326857437e7414081d070"
+    },
+    {
+      "path": "reference/v8_17/results/ising2d_L12_T2p450000_rep0_v817.json",
+      "size_bytes": 134436,
+      "sha256": "3f97ac65ed107ff4348d68f995fc93a6a94a4a72a988c5ad3681c58f7632a15a"
+    },
+    {
+      "path": "reference/v8_17/results/ising2d_L12_T2p450000_rep1_v817.json",
+      "size_bytes": 134519,
+      "sha256": "6be55515dcf230cd14161bfdfa479212629c9d370da2e50235fd84a2f85a27f6"
+    },
+    {
+      "path": "reference/v8_17/results/ising2d_L12_Tc_rep0_energy_per_spin_v817.json",
+      "size_bytes": 132706,
+      "sha256": "5880a92a84464b168e9bb0e4694a5a8049c4641bc123987dc32dfd1023d7ab0a"
+    },
+    {
+      "path": "reference/v8_17/results/ising2d_L12_Tc_rep0_flip_fraction_v817.json",
+      "size_bytes": 132872,
+      "sha256": "1c4391bdaa1721709b38ecdf979c567b8658333881b2d038c64d472826364b94"
+    },
+    {
+      "path": "reference/v8_17/results/ising2d_L12_Tc_rep0_v817.json",
+      "size_bytes": 134388,
+      "sha256": "6bf21e0c2d2f0aeb2cbb2be35ee7f89b00cffc7a1f7dce29118c7a716d4c0f7e"
+    },
+    {
+      "path": "reference/v8_17/results/ising2d_L12_Tc_rep1_energy_per_spin_v817.json",
+      "size_bytes": 133018,
+      "sha256": "477678018a7f7f6e091b36600b69f6b653b31d06f789c65a4822d994d744d218"
+    },
+    {
+      "path": "reference/v8_17/results/ising2d_L12_Tc_rep1_flip_fraction_v817.json",
+      "size_bytes": 132638,
+      "sha256": "a73ed4879aa807f66726337f04e6331bb770ccf686a723b2b3bf53812cc9faa4"
+    },
+    {
+      "path": "reference/v8_17/results/ising2d_L12_Tc_rep1_v817.json",
+      "size_bytes": 134398,
+      "sha256": "96fd5ee63a4c184adce7841d1ccdf9204a3b0f43c0c51984b88b863ab71f8297"
+    },
+    {
+      "path": "reference/v8_17/results/ising2d_L16_T2p100000_rep0_v817.json",
+      "size_bytes": 134517,
+      "sha256": "1c7116559422ec2430820c49b2d1af75602a57113ae4b46bd5a8fc5388d1d5b0"
+    },
+    {
+      "path": "reference/v8_17/results/ising2d_L16_T2p100000_rep1_v817.json",
+      "size_bytes": 134528,
+      "sha256": "07a7e011a91e968ba7cd362f5975511bc41dae932474e9386b3ae8e4e4c28380"
+    },
+    {
+      "path": "reference/v8_17/results/ising2d_L16_T2p450000_rep0_v817.json",
+      "size_bytes": 134636,
+      "sha256": "8d3a83a6b0ac75d445a736ea205e35393f1cd2f3f1dc3479ce449f86e710b96d"
+    },
+    {
+      "path": "reference/v8_17/results/ising2d_L16_T2p450000_rep1_v817.json",
+      "size_bytes": 134410,
+      "sha256": "c0beb049456c0341819141b8242a8d81bc328ce369c1096c39530b7bb497b93c"
+    },
+    {
+      "path": "reference/v8_17/results/ising2d_L16_Tc_rep0_energy_per_spin_v817.json",
+      "size_bytes": 132880,
+      "sha256": "eae38562fbe4842bfac34205ae7fe13174b0edbff72d3c9831292c7a4e9384c3"
+    },
+    {
+      "path": "reference/v8_17/results/ising2d_L16_Tc_rep0_flip_fraction_v817.json",
+      "size_bytes": 132907,
+      "sha256": "5e561697108eaf6010fd0d6755329bc61c1972a83f9fdeaf3de46f35f63d17d9"
+    },
+    {
+      "path": "reference/v8_17/results/ising2d_L16_Tc_rep0_v817.json",
+      "size_bytes": 134420,
+      "sha256": "12583c664398666143e8639a13d816ddef1403ad353dbb91d5dae377fd99f4a8"
+    },
+    {
+      "path": "reference/v8_17/results/ising2d_L16_Tc_rep1_energy_per_spin_v817.json",
+      "size_bytes": 132903,
+      "sha256": "88f3ec027096a728545e33f542123e62e20fa203b5aab17118a9ed0c30aef3c2"
+    },
+    {
+      "path": "reference/v8_17/results/ising2d_L16_Tc_rep1_flip_fraction_v817.json",
+      "size_bytes": 132798,
+      "sha256": "4642561ceba51137caa73ad14f51b5104377578b44e5d3412c242dfa1d020c16"
+    },
+    {
+      "path": "reference/v8_17/results/ising2d_L16_Tc_rep1_v817.json",
+      "size_bytes": 134451,
+      "sha256": "4afaf709e51d0be2f7249fb7d3260724e4b8bf629a3058da12642657a2a3ea2e"
+    },
+    {
+      "path": "reference/v8_17/results/ising2d_L24_T2p100000_rep0_v817.json",
+      "size_bytes": 134479,
+      "sha256": "62e18c4e0c67b832f8dd6b0a96b241db0320d0c891b63c26d8186d86b907a79b"
+    },
+    {
+      "path": "reference/v8_17/results/ising2d_L24_T2p100000_rep1_v817.json",
+      "size_bytes": 134822,
+      "sha256": "cad3973efd391e1f04279f9e4e9168c282b79d5001cb9531fb587d2baa7f8c6d"
+    },
+    {
+      "path": "reference/v8_17/results/ising2d_L24_T2p450000_rep0_v817.json",
+      "size_bytes": 134630,
+      "sha256": "ce7b6ab322b1970fc94963d18aec68cae030ca7808452467a0976e21f0fe7706"
+    },
+    {
+      "path": "reference/v8_17/results/ising2d_L24_T2p450000_rep1_v817.json",
+      "size_bytes": 134602,
+      "sha256": "968cd847ffd3e9d392a259660cf1bc24ff102fef94b1904bc48aae2e260dd56a"
+    },
+    {
+      "path": "reference/v8_17/results/ising2d_L24_Tc_rep0_energy_per_spin_v817.json",
+      "size_bytes": 132916,
+      "sha256": "66f38b246d5c2cb08fe3f70a9ad8d175c4a6cbd675189809adfcfed1fe0639ae"
+    },
+    {
+      "path": "reference/v8_17/results/ising2d_L24_Tc_rep0_flip_fraction_v817.json",
+      "size_bytes": 132837,
+      "sha256": "e6ba0376caaabd8e9f6e5998f12e97f9f825acdc9ff1a44e4b5417635d43f94f"
+    },
+    {
+      "path": "reference/v8_17/results/ising2d_L24_Tc_rep0_v817.json",
+      "size_bytes": 134555,
+      "sha256": "0f61fc19a7be2f8e6b0535a7db2c1fa15d10350185b21f5cbf64a80875b8b7e2"
+    },
+    {
+      "path": "reference/v8_17/results/ising2d_L24_Tc_rep1_energy_per_spin_v817.json",
+      "size_bytes": 133068,
+      "sha256": "35866bebdde29b229760842de8fa2992400ce14e44d69761c2d9db9da1da47f3"
+    },
+    {
+      "path": "reference/v8_17/results/ising2d_L24_Tc_rep1_flip_fraction_v817.json",
+      "size_bytes": 132792,
+      "sha256": "ba5f253d78ecee2115b6e46ab00d817ef1ca7dd7f277b4ee946304425bb98f51"
+    },
+    {
+      "path": "reference/v8_17/results/ising2d_L24_Tc_rep1_v817.json",
+      "size_bytes": 134502,
+      "sha256": "d377b87eb37dd641764b1ff8d565ada4286a80594c9390b5737bca4f0779cf30"
+    },
+    {
+      "path": "reference/v8_17/results/ising2d_L8_T2p100000_rep0_v817.json",
+      "size_bytes": 134631,
+      "sha256": "ab704698fa3fd362c73471b2773d6e2bd7b3715d2b5daf6180a42b867be8e8a4"
+    },
+    {
+      "path": "reference/v8_17/results/ising2d_L8_T2p100000_rep1_v817.json",
+      "size_bytes": 134341,
+      "sha256": "a4815ce6e2a6c2b70791512d785d420960108d79e92f4912815066275fa63fa0"
+    },
+    {
+      "path": "reference/v8_17/results/ising2d_L8_T2p450000_rep0_v817.json",
+      "size_bytes": 134379,
+      "sha256": "22ed7a86ffb71c20cb9e8f2da9fff50b770b1a413ecfb077677169e9dd5dfd9d"
+    },
+    {
+      "path": "reference/v8_17/results/ising2d_L8_T2p450000_rep1_v817.json",
+      "size_bytes": 134411,
+      "sha256": "a25102bbcdd0007a215f6189b615d0648a9907d09594a22a13b391272968c4b8"
+    },
+    {
+      "path": "reference/v8_17/results/ising2d_L8_Tc_rep0_energy_per_spin_v817.json",
+      "size_bytes": 132850,
+      "sha256": "2ca36836cf49628426545b1f4c1f1fa72f036972eeb426400994d279ef67ad5b"
+    },
+    {
+      "path": "reference/v8_17/results/ising2d_L8_Tc_rep0_flip_fraction_v817.json",
+      "size_bytes": 133020,
+      "sha256": "f9017bed56e15ea8123fd4b4b334e1f5775ba8298ddcecd0b0e80f8f1617e892"
+    },
+    {
+      "path": "reference/v8_17/results/ising2d_L8_Tc_rep0_v817.json",
+      "size_bytes": 134417,
+      "sha256": "109a6753c9ba4fdc7fb84f36d6773b08eeda1dd047c2c75a9dbd32ffdb285a08"
+    },
+    {
+      "path": "reference/v8_17/results/ising2d_L8_Tc_rep1_energy_per_spin_v817.json",
+      "size_bytes": 133017,
+      "sha256": "f75daafab0c6fb2696a8e18a86ada27aefe9e879964771cccda90dfdbbb36319"
+    },
+    {
+      "path": "reference/v8_17/results/ising2d_L8_Tc_rep1_flip_fraction_v817.json",
+      "size_bytes": 132940,
+      "sha256": "f67b1027c74751b0863f8e5754f9caaf0fd3ff06f55e94740232105d4430e0c3"
+    },
+    {
+      "path": "reference/v8_17/results/ising2d_L8_Tc_rep1_v817.json",
+      "size_bytes": 134418,
+      "sha256": "5d8d2ade13f917319095148889e7a101d8bcdb4bd83f7b158cfb9f7bfeb0c78a"
+    },
+    {
+      "path": "reference/v8_17/results/joint_null/ising2d_L12_T2p100000_rep0_joint_null.json",
+      "size_bytes": 2418,
+      "sha256": "f6efe7066394c81d829cf93348bc75af5a3c090d55fc96e807707b870b1fbcbe"
+    },
+    {
+      "path": "reference/v8_17/results/joint_null/ising2d_L12_T2p100000_rep1_joint_null.json",
+      "size_bytes": 2418,
+      "sha256": "44b4377f31284c85fa04a96f92cc54369c7f0012b7c666a4e30c5eb9752629f7"
+    },
+    {
+      "path": "reference/v8_17/results/joint_null/ising2d_L12_T2p450000_rep0_joint_null.json",
+      "size_bytes": 2426,
+      "sha256": "3a528c97a788049cc8e6ff2de5d242a937fd7432cab0c044bef5378b6d0f6fe2"
+    },
+    {
+      "path": "reference/v8_17/results/joint_null/ising2d_L12_T2p450000_rep1_joint_null.json",
+      "size_bytes": 2421,
+      "sha256": "cd3ea59b65837b4eb9a92d38701187d6e5d1eb8179b65f741686181e1fdc89d2"
+    },
+    {
+      "path": "reference/v8_17/results/joint_null/ising2d_L12_Tc_rep0_joint_null.json",
+      "size_bytes": 2411,
+      "sha256": "0cba9d922585e2c78cc2f7920994d63d3d5da874923b4ddeeb80302045f460bf"
+    },
+    {
+      "path": "reference/v8_17/results/joint_null/ising2d_L12_Tc_rep1_joint_null.json",
+      "size_bytes": 2422,
+      "sha256": "ec7ed8cfbfd564f33a0701f0a8e1a5b66ba53cce555d1d5d7dd87f45850114da"
+    },
+    {
+      "path": "reference/v8_17/results/joint_null/ising2d_L16_T2p100000_rep0_joint_null.json",
+      "size_bytes": 2419,
+      "sha256": "51feb5d4f8e48b83598969e9cddd9973a591f81452617673788eb36867b5558a"
+    },
+    {
+      "path": "reference/v8_17/results/joint_null/ising2d_L16_T2p100000_rep1_joint_null.json",
+      "size_bytes": 2420,
+      "sha256": "ec9fb9df48ffd8974a2b256802e46f116d6a0e7e4143cf6fbd6950b6bf82c7e5"
+    },
+    {
+      "path": "reference/v8_17/results/joint_null/ising2d_L16_T2p450000_rep0_joint_null.json",
+      "size_bytes": 2428,
+      "sha256": "7557a66a4a54baf3fbdc245e90b18a85a0423efaa0999999cb755200f4b06c9b"
+    },
+    {
+      "path": "reference/v8_17/results/joint_null/ising2d_L16_T2p450000_rep1_joint_null.json",
+      "size_bytes": 2422,
+      "sha256": "adb95d6591477489f01ed2c0632d643b778113557ef12af867e701e52cd41eca"
+    },
+    {
+      "path": "reference/v8_17/results/joint_null/ising2d_L16_Tc_rep0_joint_null.json",
+      "size_bytes": 2417,
+      "sha256": "b28d5386331a759a5977eff17e09287f008998cd824e5bf52545ed88edf0e681"
+    },
+    {
+      "path": "reference/v8_17/results/joint_null/ising2d_L16_Tc_rep1_joint_null.json",
+      "size_bytes": 2422,
+      "sha256": "93b1725a4650b1158f59712a3c2ddd2a700e74b766bbaa51847d0c1ad1f25b35"
+    },
+    {
+      "path": "reference/v8_17/results/joint_null/ising2d_L24_T2p100000_rep0_joint_null.json",
+      "size_bytes": 2384,
+      "sha256": "b5236ba00fd0aa1ad0002fdc6997c5ee907477b6706410d39c6b8a7ea9915d8c"
+    },
+    {
+      "path": "reference/v8_17/results/joint_null/ising2d_L24_T2p100000_rep1_joint_null.json",
+      "size_bytes": 2422,
+      "sha256": "59ecaad57bb7ccedf4c71e0330dc3a5ff59eafb16630bd156371ed97f3aeaa1f"
+    },
+    {
+      "path": "reference/v8_17/results/joint_null/ising2d_L24_T2p450000_rep0_joint_null.json",
+      "size_bytes": 2417,
+      "sha256": "02ce5ca4f36c04eab9f1a592b3b2973f767b5e7e55d50b0be51ba4e7dc910ff3"
+    },
+    {
+      "path": "reference/v8_17/results/joint_null/ising2d_L24_T2p450000_rep1_joint_null.json",
+      "size_bytes": 2419,
+      "sha256": "709b87bcbfbd638e819d5070603d34de856298269ea1ce52f95b43ec304d510d"
+    },
+    {
+      "path": "reference/v8_17/results/joint_null/ising2d_L24_Tc_rep0_joint_null.json",
+      "size_bytes": 2430,
+      "sha256": "00861da7dd8e70d7319e2a1c0e8cb059efc3c2792f0e04262a219ce18a13b09f"
+    },
+    {
+      "path": "reference/v8_17/results/joint_null/ising2d_L24_Tc_rep1_joint_null.json",
+      "size_bytes": 2425,
+      "sha256": "1461e77867bd09610b0da503a1416e438866dacff5f69dbe7d39c474d82e7f27"
+    },
+    {
+      "path": "reference/v8_17/results/joint_null/ising2d_L8_T2p100000_rep0_joint_null.json",
+      "size_bytes": 2419,
+      "sha256": "c5890f35d91e8a0bd3f4d568cbe14756bf38575f65d24ddaaf34952a975dba01"
+    },
+    {
+      "path": "reference/v8_17/results/joint_null/ising2d_L8_T2p100000_rep1_joint_null.json",
+      "size_bytes": 2407,
+      "sha256": "f8c642b71873cbfcd3e0dd654c5741f0dd69a625abeb626a65d2b5d84c655f52"
+    },
+    {
+      "path": "reference/v8_17/results/joint_null/ising2d_L8_T2p450000_rep0_joint_null.json",
+      "size_bytes": 2424,
+      "sha256": "160be25138923093090fc2fae84d5c6f737621de419b557e1d40b290f9d0067a"
+    },
+    {
+      "path": "reference/v8_17/results/joint_null/ising2d_L8_T2p450000_rep1_joint_null.json",
+      "size_bytes": 2418,
+      "sha256": "1f7620e1e72005f249f327b43e40037f13234f11c6bb226343d2e1298385edae"
+    },
+    {
+      "path": "reference/v8_17/results/joint_null/ising2d_L8_Tc_rep0_joint_null.json",
+      "size_bytes": 2421,
+      "sha256": "40d92f77223ccaa409b000c823b906f79cf534e64d8e026a192975ab344ae24f"
+    },
+    {
+      "path": "reference/v8_17/results/joint_null/ising2d_L8_Tc_rep1_joint_null.json",
+      "size_bytes": 2421,
+      "sha256": "4e992432678aba82f0dc61b63d3a4ae8e5eac7db2d17f6a941117c9288c16eb0"
+    },
+    {
+      "path": "reference/v8_17/results/joint_null_controls/ising2d_L12_Tc_rep0_energy_per_spin_joint_null.json",
+      "size_bytes": 810,
+      "sha256": "42a6eb9b9aa97de9128cd9cdde11f7bab91815e0325d69b2a8d70ea03ae759c5"
+    },
+    {
+      "path": "reference/v8_17/results/joint_null_controls/ising2d_L12_Tc_rep0_flip_fraction_joint_null.json",
+      "size_bytes": 815,
+      "sha256": "84be29de51dcbc8eab0bae125ceed8e2132e6a8616545b13d538b5bf357f4ae3"
+    },
+    {
+      "path": "reference/v8_17/results/joint_null_controls/ising2d_L12_Tc_rep1_energy_per_spin_joint_null.json",
+      "size_bytes": 812,
+      "sha256": "84bc4c3015e18715716ab67c7a32b2a003afa24b084827ed782fb8d00a1d132e"
+    },
+    {
+      "path": "reference/v8_17/results/joint_null_controls/ising2d_L12_Tc_rep1_flip_fraction_joint_null.json",
+      "size_bytes": 811,
+      "sha256": "06ac3f22fba17c5222f1c09e2f3814e7104c1ffc778a73ff6b6810941178b744"
+    },
+    {
+      "path": "reference/v8_17/results/joint_null_controls/ising2d_L16_Tc_rep0_energy_per_spin_joint_null.json",
+      "size_bytes": 810,
+      "sha256": "24790ca33541139f31b8d1c034eca1b65b1b9c35f6a47ce0180d8e51e7e268b6"
+    },
+    {
+      "path": "reference/v8_17/results/joint_null_controls/ising2d_L16_Tc_rep0_flip_fraction_joint_null.json",
+      "size_bytes": 808,
+      "sha256": "7b0c10d33ddc849866359aa1693c61ca3e5f82ff85acec801c0d922fda29d70b"
+    },
+    {
+      "path": "reference/v8_17/results/joint_null_controls/ising2d_L16_Tc_rep1_energy_per_spin_joint_null.json",
+      "size_bytes": 813,
+      "sha256": "51a8f959a1f10f464b1f5a84b96da15232785aa70f929a5a05061496fe222ca9"
+    },
+    {
+      "path": "reference/v8_17/results/joint_null_controls/ising2d_L16_Tc_rep1_flip_fraction_joint_null.json",
+      "size_bytes": 809,
+      "sha256": "eb4ab51f936c1957f9cace5ef3d840b68edca94df358b303bb12c58499df487d"
+    },
+    {
+      "path": "reference/v8_17/results/joint_null_controls/ising2d_L24_Tc_rep0_energy_per_spin_joint_null.json",
+      "size_bytes": 817,
+      "sha256": "c7c5e1926655a2e565326ae66fa378219c260c91130c166a0fcdc5029e89d3d4"
+    },
+    {
+      "path": "reference/v8_17/results/joint_null_controls/ising2d_L24_Tc_rep0_flip_fraction_joint_null.json",
+      "size_bytes": 812,
+      "sha256": "4df26545097eeee5b1b3d93d5196cb852c33a5b0d4c819932a9deef1625a392d"
+    },
+    {
+      "path": "reference/v8_17/results/joint_null_controls/ising2d_L24_Tc_rep1_energy_per_spin_joint_null.json",
+      "size_bytes": 813,
+      "sha256": "fe589ddef5b7280d6449765d59f9e0de2d333d289592abcc5d2b191a8626ea2a"
+    },
+    {
+      "path": "reference/v8_17/results/joint_null_controls/ising2d_L24_Tc_rep1_flip_fraction_joint_null.json",
+      "size_bytes": 810,
+      "sha256": "234c7921319ef5f5b5be4b7fe635023af729194fa95f4f66ce0500f0847ac6bf"
+    },
+    {
+      "path": "reference/v8_17/results/joint_null_controls/ising2d_L8_Tc_rep0_energy_per_spin_joint_null.json",
+      "size_bytes": 812,
+      "sha256": "f93b669b0bbe1b00b7b818e0fb4213f290fbb725a272cb737fcec107544e41f0"
+    },
+    {
+      "path": "reference/v8_17/results/joint_null_controls/ising2d_L8_Tc_rep0_flip_fraction_joint_null.json",
+      "size_bytes": 811,
+      "sha256": "51fade4a50d5de18114fdff6a2c13e6e111778831ba131703b0a3d2a02201081"
+    },
+    {
+      "path": "reference/v8_17/results/joint_null_controls/ising2d_L8_Tc_rep1_energy_per_spin_joint_null.json",
+      "size_bytes": 809,
+      "sha256": "fb3f612cd305e5987ee8438f5ba9863f729ae953775198e78ccb8590d7af3be5"
+    },
+    {
+      "path": "reference/v8_17/results/joint_null_controls/ising2d_L8_Tc_rep1_flip_fraction_joint_null.json",
+      "size_bytes": 808,
+      "sha256": "de1e1fb051cd0c186eba69466d6123f2d5f764c8026d5601b00e7f3b65916868"
+    },
+    {
+      "path": "reference/v8_17/results/joint_null_manifest.json",
+      "size_bytes": 1345,
+      "sha256": "b2a6432aa20b9877e427ec5c7753c303c4f01e4142a350f7bd52e6681e0f3bc0"
+    },
+    {
+      "path": "reference/v8_17/results/manifest.json",
+      "size_bytes": 1610,
+      "sha256": "d0c20041680509c77b41e3c5927010eb9b7c8b0046fcc19fcae5b55a0a425a65"
+    },
+    {
+      "path": "reference/v8_17/results/manifest_final.json",
+      "size_bytes": 1025,
+      "sha256": "5436e7e8cb2ef17a1bf5beb152137a58dc6b0a6b0a015c58d1c3eca8c952c233"
+    },
+    {
+      "path": "reference/v8_17/results/v817_critical_cross_observable_vectors.png",
+      "size_bytes": 150804,
+      "sha256": "1019b12f52256543641c303f3dfd2977e3899670ce86b945d6b9abf69226d471"
+    },
+    {
+      "path": "reference/v8_17/results/v817_ising_anchor_calibration_summary.csv",
+      "size_bytes": 235,
+      "sha256": "2330e74226d777f83a1ff1b9df9178c7b006a937a1020bd0e1151e954e283d05"
+    },
+    {
+      "path": "reference/v8_17/results/v817_ising_anchor_profiles.csv",
+      "size_bytes": 8459,
+      "sha256": "30b74231ca0f02d0f1035db36267f6223bb6c2f0c38519f694097d347b96b964"
+    },
+    {
+      "path": "reference/v8_17/results/v817_ising_control_joint_tests.csv",
+      "size_bytes": 1054,
+      "sha256": "bc5d9a15f745465692e46c226a2ea0f70c21ab63b90f658be2143de87a30da9d"
+    },
+    {
+      "path": "reference/v8_17/results/v817_ising_control_observables_aggregate.csv",
+      "size_bytes": 1494,
+      "sha256": "06bdcc5505beb4021c0a0576164686e9a4c47bf22230ce180689659af75e0b41"
+    },
+    {
+      "path": "reference/v8_17/results/v817_ising_control_observables_summary.csv",
+      "size_bytes": 3009,
+      "sha256": "bfd4fe34a5139a0ed4a6d47dc68d414d2b816ea1f0f864a20332ab14159d3895"
+    },
+    {
+      "path": "reference/v8_17/results/v817_ising_final_manifest.json",
+      "size_bytes": 760,
+      "sha256": "7ce1073007021e768d6d85f5dd8ec033ac0253d5c71d6205248303e9211ed6aa"
+    },
+    {
+      "path": "reference/v8_17/results/v817_ising_joint_vector_temperature_aggregate.csv",
+      "size_bytes": 1811,
+      "sha256": "56547b53b7dc9af2bf9951c99bdd31b76db8965d03f5fb4119f980ef8db5c69a"
+    },
+    {
+      "path": "reference/v8_17/results/v817_ising_joint_vector_tests.csv",
+      "size_bytes": 5049,
+      "sha256": "fec6da8ea6ff339bcfa30d9f9213e6fd8c6c6e8fcb02213d02e90b673c6942db"
+    },
+    {
+      "path": "reference/v8_17/results/v817_ising_magnetization_methods.csv",
+      "size_bytes": 93715,
+      "sha256": "d5fb5c44686dee0d430751494ebb7e76aa40fdae83be2a190ce09031e7ad90c8"
+    },
+    {
+      "path": "reference/v8_17/results/v817_ising_magnetization_summary.csv",
+      "size_bytes": 16220,
+      "sha256": "7cf17be33aba422be71d63b83a56f5450c24f385dd33b4ff0abacd649bf0dbdc"
+    },
+    {
+      "path": "reference/v8_17/results/v817_ising_temperature_size_aggregate.csv",
+      "size_bytes": 3666,
+      "sha256": "a99c9951994d8d95323526dd29695ccf19d12e28d07ec22733632a678cac059b"
+    },
+    {
+      "path": "reference/v8_17/results/v817_joint_vector_p_heatmap.png",
+      "size_bytes": 62910,
+      "sha256": "2fb6f69119cb2d09b88298b27c336c34a85f882774e2729cf74af48c34fe69ea"
+    },
+    {
+      "path": "reference/v8_17/results/v817_magnetization_vector_components.png",
+      "size_bytes": 216871,
+      "sha256": "56250319c952c418d06c431c2e81916eeb2f190be6c9aeb8c82f5f22cc3b5604"
+    },
+    {
+      "path": "reference/v8_17/results/v817_magnetization_vector_magnitude.png",
+      "size_bytes": 101531,
+      "sha256": "2cccfe240cb16cb00966d24fe0b45245e6cb7b10059acbf35d996af8ecbfb1df"
+    },
+    {
+      "path": "reference/v8_17/scripts/finalize_joint_null.py",
+      "size_bytes": 4658,
+      "sha256": "81a9718e99dfc29227f8d96282dff449fc6f1969cdf5b47e766d506af51389e4"
+    },
+    {
+      "path": "reference/v8_17/scripts/finalize_v817_ising.py",
+      "size_bytes": 6918,
+      "sha256": "2be55bde8ff44ac1655b0fc734359e0b43a651343eab6670fcd2387a18596fa0"
+    },
+    {
+      "path": "reference/v8_17/scripts/make_report_and_figures.py",
+      "size_bytes": 17963,
+      "sha256": "44a217998093f3baa2fe2a0b093d5907bf29713a2d61228496e4bbf624dee786"
+    },
+    {
+      "path": "reference/v8_17/scripts/run_joint_control_null.py",
+      "size_bytes": 3879,
+      "sha256": "5f5f517eff2eb5229291c1e07db7a81e39cc9eca5590e678a36f8224ae267b01"
+    },
+    {
+      "path": "reference/v8_17/scripts/run_joint_vector_null.py",
+      "size_bytes": 4785,
+      "sha256": "feefb973a445a47ab725cb6f755b09aeea5359f1af8a9450a98a49b92fa6f171"
+    },
+    {
+      "path": "reference/v8_17/scripts/run_v817_ising.py",
+      "size_bytes": 10806,
+      "sha256": "cba74a990654f7a0e7118d3813cf87946e3b315a5dc0c7e1c13ff539c249fb29"
+    },
+    {
+      "path": "reference/v8_17/scripts/run_v817_ising_control_observables.py",
+      "size_bytes": 4472,
+      "sha256": "6053ad672fa6cef92940e6cbe37143b15802f9bc0e30faf95cbb022404fecc12"
+    },
+    {
+      "path": "reproduce_all.py",
+      "size_bytes": 1058,
+      "sha256": "41e0a8bd4c1ac123436af2587be313e45b27909f616f664453869c10483fe580"
+    },
+    {
+      "path": "requirements.txt",
+      "size_bytes": 116,
+      "sha256": "cbdb9b0a20735029539423be8df13d76489a49dbbdad51523f2dcd64e6b362ba"
+    },
+    {
+      "path": "results/chain_json/ising2d_L12_T2p100000_rep0_v818.json",
+      "size_bytes": 460018,
+      "sha256": "1c372952b70d9158cd895ce6c8b9e858fed1c24130aec97a53bf44249b62de06"
+    },
+    {
+      "path": "results/chain_json/ising2d_L12_T2p100000_rep1_v818.json",
+      "size_bytes": 458356,
+      "sha256": "a88a058316cf6544f21a700a12c471e0cb6b5e2b68ac423a756dfebae79e76bf"
+    },
+    {
+      "path": "results/chain_json/ising2d_L12_T2p450000_rep0_v818.json",
+      "size_bytes": 459993,
+      "sha256": "34abcc2071a67b837bf831ea721f79a350d6c099818df517f93dc77964347f34"
+    },
+    {
+      "path": "results/chain_json/ising2d_L12_T2p450000_rep1_v818.json",
+      "size_bytes": 460599,
+      "sha256": "a868d7054cdabb1ab8b17101a5c6dbf6256d48f41df518a6522bca0cd79b9c00"
+    },
+    {
+      "path": "results/chain_json/ising2d_L12_Tc_rep0_energy_per_spin_v818.json",
+      "size_bytes": 456345,
+      "sha256": "e4a65914ef4612499fe0664019c905fa4f8845cb33cd0237df23d6c68e079ab5"
+    },
+    {
+      "path": "results/chain_json/ising2d_L12_Tc_rep0_flip_fraction_v818.json",
+      "size_bytes": 456712,
+      "sha256": "4dbd8f7a3e6941e5fcff15d5e64ed241f8e581c9f31a26297efef0de80bce48b"
+    },
+    {
+      "path": "results/chain_json/ising2d_L12_Tc_rep0_v818.json",
+      "size_bytes": 459984,
+      "sha256": "2368290ba21d3120b2db60c005f698bf4ce48d1e8c668289c86c4f085f969754"
+    },
+    {
+      "path": "results/chain_json/ising2d_L12_Tc_rep1_energy_per_spin_v818.json",
+      "size_bytes": 457065,
+      "sha256": "685af5bd64c6e872fdf05e28d4afad7139f2da26c58109693f01ed1c06c48ee1"
+    },
+    {
+      "path": "results/chain_json/ising2d_L12_Tc_rep1_flip_fraction_v818.json",
+      "size_bytes": 456685,
+      "sha256": "6439ff925ce58d37a9b6953865bf03795c308049b2d83d4359a59a78cf29bcdb"
+    },
+    {
+      "path": "results/chain_json/ising2d_L12_Tc_rep1_v818.json",
+      "size_bytes": 459360,
+      "sha256": "a1f308a7bd961df92e1fbb60eba9a169a8b906ac419b90137621f4a18c56dcc6"
+    },
+    {
+      "path": "results/chain_json/ising2d_L16_T2p100000_rep0_v818.json",
+      "size_bytes": 460476,
+      "sha256": "28232d4d7970e6436d0d707ea3db61a6445fb7556014040fdcaec8290dce73dd"
+    },
+    {
+      "path": "results/chain_json/ising2d_L16_T2p100000_rep1_v818.json",
+      "size_bytes": 458938,
+      "sha256": "257a201f650641f4372f3318036a216af53044332797970adaab9dec2275554f"
+    },
+    {
+      "path": "results/chain_json/ising2d_L16_T2p450000_rep0_v818.json",
+      "size_bytes": 461117,
+      "sha256": "d1b2f704a924550180841f87e140be76fed5b800f9e4dae1df17848ad7149b20"
+    },
+    {
+      "path": "results/chain_json/ising2d_L16_T2p450000_rep1_v818.json",
+      "size_bytes": 460459,
+      "sha256": "843c7e7c14f286f341cbf37abd2f4ef58800d79d48c4f32076a3e9c0217541a0"
+    },
+    {
+      "path": "results/chain_json/ising2d_L16_Tc_rep0_energy_per_spin_v818.json",
+      "size_bytes": 457009,
+      "sha256": "d593c318c2a07f9d1e3b6604356be8d5a508e20525cbe398cfb33e18d7358097"
+    },
+    {
+      "path": "results/chain_json/ising2d_L16_Tc_rep0_flip_fraction_v818.json",
+      "size_bytes": 457067,
+      "sha256": "3f80346065dc769c97fb3023804c41e25f7154e6e71907ce214b53cfd663f037"
+    },
+    {
+      "path": "results/chain_json/ising2d_L16_Tc_rep0_v818.json",
+      "size_bytes": 460077,
+      "sha256": "4cb1d4e880354a0e0e478b8d6b396e29956967c783749dafcabd78538f5f360f"
+    },
+    {
+      "path": "results/chain_json/ising2d_L16_Tc_rep1_energy_per_spin_v818.json",
+      "size_bytes": 457114,
+      "sha256": "621b19f617dfeeaa815a6a8c9bafde805e5c5c5de7d5c4056da842f959133a94"
+    },
+    {
+      "path": "results/chain_json/ising2d_L16_Tc_rep1_flip_fraction_v818.json",
+      "size_bytes": 457799,
+      "sha256": "8ed200934fb22e85af3c908408907977a852cd3d29eb53a087e1b644c9feab24"
+    },
+    {
+      "path": "results/chain_json/ising2d_L16_Tc_rep1_v818.json",
+      "size_bytes": 460121,
+      "sha256": "50b5a7bac509fad953e36521321b285a921dfd7be8e8297bd93abcc0394d15c0"
+    },
+    {
+      "path": "results/chain_json/ising2d_L24_T2p100000_rep0_v818.json",
+      "size_bytes": 458602,
+      "sha256": "d2c9aba46f52c314f9370c75d59482d01d414d183c355355028ef2bc20829bc3"
+    },
+    {
+      "path": "results/chain_json/ising2d_L24_T2p100000_rep1_v818.json",
+      "size_bytes": 459795,
+      "sha256": "2600ca19a757edc278741539020b5c4ce0618ca514da2108f6af9ca7afa295ea"
+    },
+    {
+      "path": "results/chain_json/ising2d_L24_T2p450000_rep0_v818.json",
+      "size_bytes": 461027,
+      "sha256": "99d9dfb87186082506c3df83db25c227f497a72f39c5c44fa2e4e199c3956456"
+    },
+    {
+      "path": "results/chain_json/ising2d_L24_T2p450000_rep1_v818.json",
+      "size_bytes": 460764,
+      "sha256": "e13d2ee080f35fcf475910dbdf376863332983f76c18cb47443666a9ac4b99d1"
+    },
+    {
+      "path": "results/chain_json/ising2d_L24_Tc_rep0_energy_per_spin_v818.json",
+      "size_bytes": 457913,
+      "sha256": "28b1b69a95f3be564088f21f50fe71f9294b22224172feaf41f18c3c04359d0e"
+    },
+    {
+      "path": "results/chain_json/ising2d_L24_Tc_rep0_flip_fraction_v818.json",
+      "size_bytes": 458144,
+      "sha256": "bde6b3b44db642a7c3593f7231827929177dc2f886fc7ae2884ee732c40ecd99"
+    },
+    {
+      "path": "results/chain_json/ising2d_L24_Tc_rep0_v818.json",
+      "size_bytes": 459700,
+      "sha256": "275e9b60c7d2e88c3a7b911715793c8dc20c2fb73027e6c42b14e88c71e511d0"
+    },
+    {
+      "path": "results/chain_json/ising2d_L24_Tc_rep1_energy_per_spin_v818.json",
+      "size_bytes": 457939,
+      "sha256": "cfe3d93647f215d62fdb2e071fea4f1ff34162e55b8839bf40d68b8c5fbd1fda"
+    },
+    {
+      "path": "results/chain_json/ising2d_L24_Tc_rep1_flip_fraction_v818.json",
+      "size_bytes": 457513,
+      "sha256": "660094d77f58366e91c0073494ffa3727e7d2e22c0f4ba2839bf6d9568c99547"
+    },
+    {
+      "path": "results/chain_json/ising2d_L24_Tc_rep1_v818.json",
+      "size_bytes": 460041,
+      "sha256": "807026e831d848c5d7be202bbc35bd9e49a459e58d0d01a9adbdce44628630a4"
+    },
+    {
+      "path": "results/chain_json/ising2d_L8_T2p100000_rep0_v818.json",
+      "size_bytes": 458902,
+      "sha256": "f17a4d6424d1b926ea16e2d0897e2335fb4466b3c96591dde7cdee468f256dc2"
+    },
+    {
+      "path": "results/chain_json/ising2d_L8_T2p100000_rep1_v818.json",
+      "size_bytes": 459965,
+      "sha256": "23920b30e730677e5ce4ea24b2dcdeaebfc96567d8d90e546db24cdb08117ef6"
+    },
+    {
+      "path": "results/chain_json/ising2d_L8_T2p450000_rep0_v818.json",
+      "size_bytes": 460176,
+      "sha256": "6696bc4a44d4ca2b8dac47b76deed76a62d8205004af17644abb0153122d8b32"
+    },
+    {
+      "path": "results/chain_json/ising2d_L8_T2p450000_rep1_v818.json",
+      "size_bytes": 460344,
+      "sha256": "73e1ff255bf9c684791db2a4abe6c0d02841296683c8f34a1f16aa19665267bd"
+    },
+    {
+      "path": "results/chain_json/ising2d_L8_Tc_rep0_energy_per_spin_v818.json",
+      "size_bytes": 456545,
+      "sha256": "7f1203305e932b89e76ab719624eb2a3ab985b115f31a864463fd283fbb080c5"
+    },
+    {
+      "path": "results/chain_json/ising2d_L8_Tc_rep0_flip_fraction_v818.json",
+      "size_bytes": 456653,
+      "sha256": "97d0fa962a68cd0975cf866c3c0a84c3bddbfbd3e9ac3cfba55faa0922564c25"
+    },
+    {
+      "path": "results/chain_json/ising2d_L8_Tc_rep0_v818.json",
+      "size_bytes": 460040,
+      "sha256": "1b1fe594aa3ab8ab8a2c8bf116f4db66de3726237f74519459086c6c52c79e8b"
+    },
+    {
+      "path": "results/chain_json/ising2d_L8_Tc_rep1_energy_per_spin_v818.json",
+      "size_bytes": 456377,
+      "sha256": "8effe99ec90707af8dcc175c13b49b97874e7aa2365eaa3994182e67c5d1c654"
+    },
+    {
+      "path": "results/chain_json/ising2d_L8_Tc_rep1_flip_fraction_v818.json",
+      "size_bytes": 456156,
+      "sha256": "3c0f84e2c4220dc6955b50efc2f109197424ffad308a3990182835a6bf2f5622"
+    },
+    {
+      "path": "results/chain_json/ising2d_L8_Tc_rep1_v818.json",
+      "size_bytes": 460281,
+      "sha256": "b0771c8b30ee57bdd59b7c9305c7527db0400bb33f171363870b1502aceebd6e"
+    },
+    {
+      "path": "results/manifest_final.json",
+      "size_bytes": 2153,
+      "sha256": "7f6adb7bb476e84a0d022ead4a9ee23a0d978d54256d2102dd2b092094a0d51e"
+    },
+    {
+      "path": "results/v818_dual_channels_higuchi_Tc.png",
+      "size_bytes": 94026,
+      "sha256": "38be88f542814cc450c49c1435cf6fc2ed5cec959f547a0acddf6970be654cf9"
+    },
+    {
+      "path": "results/v818_geometric_tlog_method_spectra.png",
+      "size_bytes": 182490,
+      "sha256": "77eae169105de471286831e9848f11ed8bb2531d4fa1f39ea8c231c2b9320063"
+    },
+    {
+      "path": "results/v818_ising_control_observables_summary.csv",
+      "size_bytes": 2373,
+      "sha256": "67b8ee094326625fcacecaa3e5b0ff4a74ac4277c71086ffd7b2e66975535ffc"
+    },
+    {
+      "path": "results/v818_ising_magnetization_summary.csv",
+      "size_bytes": 5374,
+      "sha256": "604e4571d263b5830c9650b4800449aee2ac12ea8eb215094707a424ccf92527"
+    },
+    {
+      "path": "results/v818_ising_method_level_dual_channels.csv",
+      "size_bytes": 257705,
+      "sha256": "aef8037e8cb7552ef15504456bc9c14321eeeadeb69a33acc7e3ba3a78ae3625"
+    },
+    {
+      "path": "scripts/README_REPRODUCTION.md",
+      "size_bytes": 1217,
+      "sha256": "ce9f56975893a47d5637fbdb3950813302e5bd17e76f483b7a2e944bbe219cec"
+    },
+    {
+      "path": "scripts/augment_v818_spectralbeta.py",
+      "size_bytes": 2883,
+      "sha256": "d1e9def21becfa688b4fa60bbf1ddd4e5dd4faf4fae43a1cb5db383536a3d331"
+    },
+    {
+      "path": "scripts/finalize_v818_ising_reprocess.py",
+      "size_bytes": 7609,
+      "sha256": "7fac50ec8fcda7ba288a343793bab4c7d862bab87743caf36f45a4a9124f8ddf"
+    },
+    {
+      "path": "scripts/make_v818_figures.py",
+      "size_bytes": 2641,
+      "sha256": "e115cbff23681e278802cc315b8a33b59de2ecfd51acd3cff2343fee3ab192a1"
+    },
+    {
+      "path": "scripts/run_v818_ising_reprocess.py",
+      "size_bytes": 13585,
+      "sha256": "fa1829d5f220e9bec715c9ce4a991f9b1fdb2d285f3c047486bed8d8363abbf5"
+    },
+    {
+      "path": "tests/engine_regression_run.txt",
+      "size_bytes": 8659,
+      "sha256": "99a58d912b4b5268137cdbc0f9683e45cb52dd513471ca42203f5ac2639d7c54"
+    },
+    {
+      "path": "tests/run_engine_regression.sh",
+      "size_bytes": 308,
+      "sha256": "e87899bfd52c1bf27deb64222ff2cf746953b2c279be020363fed56bbf97e0b5"
+    },
+    {
+      "path": "tests/v818_selftest_v813.json",
+      "size_bytes": 1540,
+      "sha256": "ed5e4ae2528f85812ca76c5bcb6b619dcab24a9e7b6797b2edb03a3aeb26f656"
+    },
+    {
+      "path": "tests/v818_selftest_v815.json",
+      "size_bytes": 1803,
+      "sha256": "fb7b7d0021eabe0bb583b6620a9e7a59e39530233ca5d841f26abfb68a385401"
+    },
+    {
+      "path": "tests/v818_selftest_v817.json",
+      "size_bytes": 2583,
+      "sha256": "1d0556ec0320a26a20c0a2a06d0ffe70f4328b33b3993fe2f01b45d6a79ba4e3"
+    },
+    {
+      "path": "tests/v818_selftest_v818.json",
+      "size_bytes": 2733,
+      "sha256": "6682c14654e6846245f54121a7bd1a17a81eaf5e94309333f932fee936575d2d"
+    }
+  ]
+}

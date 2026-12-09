@@ -1,0 +1,30 @@
+{
+  "V8.19": {
+    "all_passed": true,
+    "passed": 18,
+    "n_tests": 18
+  },
+  "V8.18": {
+    "all_passed": true,
+    "passed": 21,
+    "n_tests": 21
+  },
+  "V8.17": {
+    "all_passed": true,
+    "passed": 20,
+    "n_tests": 20
+  },
+  "V8.15": {
+    "all_passed": true,
+    "passed": 10,
+    "n_tests": 10
+  },
+  "V8.13": {
+    "all_passed": true,
+    "passed": 6,
+    "n_tests": 6
+  },
+  "total_passed": 75,
+  "total_tests": 75,
+  "interpretation": "Tests logiciels et propriétés de transformations; aucun résultat ne constitue une validation physique de d_ref=4 ou une validation indépendante de la criticité Ising."
+}

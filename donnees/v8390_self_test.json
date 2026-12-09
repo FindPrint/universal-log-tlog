@@ -1,0 +1,70 @@
+{
+  "version": "8.39.0-reference-scope-audit",
+  "n_tests": 12,
+  "passed": 12,
+  "failed": 0,
+  "all_passed": true,
+  "checks": [
+    {
+      "name": "exactly 29 methods registered",
+      "passed": true,
+      "detail": "29"
+    },
+    {
+      "name": "14 dimension outputs and 15 signatures",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "four historical anchor roles retained",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "C4 outputs are signatures",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "same family does not imply same strict estimand",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "D1 and D2 are separate estimands",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Hurst and DFA-derived dimension are separate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "MFDFA tau spectrum not relabelled delta alpha",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no default family reference selected",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "algebraic audit passes",
+      "passed": true,
+      "detail": "10/10"
+    },
+    {
+      "name": "reference spec rejects estimand mismatch",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "reference spec requires independent replication",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "scope": "registry/algebraic contracts only; not empirical validation of d_ref=4"
+}

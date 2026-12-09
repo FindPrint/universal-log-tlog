@@ -1,0 +1,199 @@
+{
+  "version": "8.33.0",
+  "n_checks": 38,
+  "n_passed": 38,
+  "n_failed": 0,
+  "all_passed": true,
+  "checks": [
+    {
+      "name": "v833_python_compile",
+      "passed": true,
+      "detail": "All three V8.33 scripts compile"
+    },
+    {
+      "name": "v822_parent_suite",
+      "passed": true,
+      "detail": "27/27 passed"
+    },
+    {
+      "name": "ising_24_unique_chains",
+      "passed": true,
+      "detail": "24 unique L/T/replicate cells"
+    },
+    {
+      "name": "ising_96_observable_rows",
+      "passed": true,
+      "detail": "96 rows"
+    },
+    {
+      "name": "ising_four_observables",
+      "passed": true,
+      "detail": "['energy_per_spin', 'flip_fraction', 'magnetization_abs', 'magnetization_signed']"
+    },
+    {
+      "name": "ising_2500_observations",
+      "passed": true,
+      "detail": "min=2500 max=2500"
+    },
+    {
+      "name": "ising_unique_seeds",
+      "passed": true,
+      "detail": "One deterministic seed per chain"
+    },
+    {
+      "name": "ising_finite_dependence",
+      "passed": true,
+      "detail": "All observable chains have finite tau_int and ESS"
+    },
+    {
+      "name": "ising_96_signatures",
+      "passed": true,
+      "detail": "96 signature records"
+    },
+    {
+      "name": "ising_d2_scaling_diagnostics",
+      "passed": true,
+      "detail": "D2 value/R2/span all retained"
+    },
+    {
+      "name": "ising_ess_bounded",
+      "passed": true,
+      "detail": "ESS within (0,n]"
+    },
+    {
+      "name": "ising_iaaft_source_series",
+      "passed": true,
+      "detail": "5000 raw values across two selected series"
+    },
+    {
+      "name": "fbm_4320_metric_rows",
+      "passed": true,
+      "detail": "4320 records = 180 paths x 3 resolutions x 8 metrics"
+    },
+    {
+      "name": "fbm_60_replicates_per_H_resolution",
+      "passed": true,
+      "detail": "60 generated paths per H and resolution"
+    },
+    {
+      "name": "fbm_graph_truth_consistent",
+      "passed": true,
+      "detail": "Truth is 2-H for graph-eligible estimands"
+    },
+    {
+      "name": "fbm_amplitude_occupancy_excluded",
+      "passed": true,
+      "detail": "1D amplitude occupancy is not scored against 2D graph truth"
+    },
+    {
+      "name": "fbm_noise_2160_rows",
+      "passed": true,
+      "detail": "2160 noise stress records = 3 H x 60 seeds x 3 SNR x 4 methods"
+    },
+    {
+      "name": "fbm_noise_snr_levels",
+      "passed": true,
+      "detail": "[np.int64(10), np.int64(20), np.int64(40)]"
+    },
+    {
+      "name": "fbm_noise_delta_finite",
+      "passed": true,
+      "detail": "All clean/noisy estimate shifts finite"
+    },
+    {
+      "name": "power_60_rows",
+      "passed": true,
+      "detail": "60 method x resolution x sample-size rows"
+    },
+    {
+      "name": "power_2000_trials",
+      "passed": true,
+      "detail": "2,000 Monte Carlo bootstrap trials per row"
+    },
+    {
+      "name": "power_typeI_near_nominal",
+      "passed": true,
+      "detail": "range 0.0345–0.0595"
+    },
+    {
+      "name": "power_alternative_detectable",
+      "passed": true,
+      "detail": "range 0.9910–1.0000"
+    },
+    {
+      "name": "normalized_affine_invariance",
+      "passed": true,
+      "detail": "max drift 1.55e-13"
+    },
+    {
+      "name": "native_katz_unit_contract_recorded",
+      "passed": true,
+      "detail": "max drift 0.9898; native units remain explicit"
+    },
+    {
+      "name": "iaaft_398_surrogates",
+      "passed": true,
+      "detail": "398 = 2 base series x 199"
+    },
+    {
+      "name": "iaaft_199_each_base",
+      "passed": true,
+      "detail": "199 surrogates per selected series"
+    },
+    {
+      "name": "iaaft_six_primary_tests",
+      "passed": true,
+      "detail": "6 primary-statistic rows"
+    },
+    {
+      "name": "iaaft_match_sensitivity_24_rows",
+      "passed": true,
+      "detail": "24 threshold sensitivity rows"
+    },
+    {
+      "name": "iaaft_pvalues_finite",
+      "passed": true,
+      "detail": "Raw and Holm p-values finite"
+    },
+    {
+      "name": "iaaft_holm_not_below_raw",
+      "passed": true,
+      "detail": "Holm adjustment never reduces p"
+    },
+    {
+      "name": "iaaft_fit_quality_distinguished",
+      "passed": true,
+      "detail": "Energy and absolute magnetization have different IAAFT convergence rates"
+    },
+    {
+      "name": "TLog_byte_identical",
+      "passed": true,
+      "detail": "source sha256=a9cf6880aa0a51697b21fdc49af921af845c13ba4728e68028251e4b82657df5; packaged sha256=a9cf6880aa0a51697b21fdc49af921af845c13ba4728e68028251e4b82657df5"
+    },
+    {
+      "name": "V812 monolith_byte_identical",
+      "passed": true,
+      "detail": "source sha256=c058c74535966f421195f41fbc4bb5a0f358091b2ac3104d8cde4256701fe5ae; packaged sha256=c058c74535966f421195f41fbc4bb5a0f358091b2ac3104d8cde4256701fe5ae"
+    },
+    {
+      "name": "TLog source copy_byte_identical",
+      "passed": true,
+      "detail": "source sha256=a9cf6880aa0a51697b21fdc49af921af845c13ba4728e68028251e4b82657df5; packaged sha256=a9cf6880aa0a51697b21fdc49af921af845c13ba4728e68028251e4b82657df5"
+    },
+    {
+      "name": "v822 inherited_preserved",
+      "passed": true,
+      "detail": "expected 27, reported 27"
+    },
+    {
+      "name": "v832 assertions_preserved",
+      "passed": true,
+      "detail": "expected 14, reported 14"
+    },
+    {
+      "name": "v832 integrity_preserved",
+      "passed": true,
+      "detail": "expected 33, reported 33"
+    }
+  ]
+}

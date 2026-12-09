@@ -1,0 +1,274 @@
+{
+  "package": "UNIVERSAL_LOG V8.21 — Estimand & Method Contract Audit",
+  "version": "8.21.0",
+  "file_count": 36,
+  "validation": {
+    "v821": {
+      "passed": 20,
+      "tests": 20,
+      "all_passed": true
+    },
+    "v820": {
+      "passed": 16,
+      "tests": 16,
+      "all_passed": true
+    },
+    "v819": {
+      "passed": 18,
+      "tests": 18,
+      "all_passed": true
+    },
+    "v818": {
+      "passed": 21,
+      "tests": 21,
+      "all_passed": true
+    },
+    "v817": {
+      "passed": 20,
+      "tests": 20,
+      "all_passed": true
+    },
+    "v815": {
+      "passed": 10,
+      "tests": 10,
+      "all_passed": true
+    },
+    "v813": {
+      "passed": 6,
+      "tests": 6,
+      "all_passed": true
+    }
+  },
+  "total_tests_passed": 111,
+  "total_tests": 111,
+  "method_registry": {
+    "methods": 29,
+    "software_dimension_outputs": 14,
+    "native_signatures": 15,
+    "class_counts": {
+      "C1_Saturation": 7,
+      "C2_Criticality": 7,
+      "C3_Divergence": 7,
+      "C4_Null": 8
+    }
+  },
+  "theory_crosswalk": {
+    "rows": 30,
+    "theoretical_items": 27,
+    "software_auxiliary_signatures": 3
+  },
+  "pairwise_compatibility": {
+    "total_pairs": 406,
+    "same_declared_estimand": 4,
+    "same_broad_family_only": 13,
+    "no_shared_estimand_contract": 389,
+    "direct_pairwise_csv": "results/v821_direct_same_estimand_pairs.csv"
+  },
+  "metamorphic_audit": {
+    "fixtures": 5,
+    "transformations": 3,
+    "method_fixture_rows": 435,
+    "expected_invariance_checks": 170,
+    "passed": 170,
+    "failed": 0
+  },
+  "lossless_voie2_api": {
+    "method_results_retained": 29,
+    "dimensions": 14,
+    "native_signatures": 15,
+    "within_anchor_mean": false,
+    "within_anchor_median": false,
+    "cross_estimand_pooling": false,
+    "global_resultant": "not_defined"
+  },
+  "legacy_aggregation_finding": {
+    "d_sat_d_crit_d_div": "Inherited MultiAgentOrchestrator.analyze computes within-class medians of dimension outputs.",
+    "d_null_score": "Inherited legacy scalar summary is median absolute magnitude of C4 signatures.",
+    "raw_agent_results_retained": true,
+    "treatment": "Retained for backward reproducibility but explicitly labelled diagnostic-only, not the lossless Voie 2 result."
+  },
+  "scientific_limit": "This is a code-to-theory contract audit and synthetic metamorphic verification, not external peer review, not an empirical validation of each estimator, and not proof that d_ref=4 is universal.",
+  "uncompressed_payload_bytes": 2949118,
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "size_bytes": 1457,
+      "sha256": "9248fad3bac9911a7353d9324420f753be1f7b5e450c8a10362393f9c1d070b2"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 4743,
+      "sha256": "cecb62e08b569c5be120737c34a3bac86ea0e911a886badb0939189089701725"
+    },
+    {
+      "path": "TLog.txt",
+      "size_bytes": 18050,
+      "sha256": "a9cf6880aa0a51697b21fdc49af921af845c13ba4728e68028251e4b82657df5"
+    },
+    {
+      "path": "UNIVERSAL_LOG_v8_21_0_estimand_method_contract_audit.py",
+      "size_bytes": 977258,
+      "sha256": "ac096485c3b2ad7b662ac8cd1edf0ae259f47eb913d50b5f60885284a4bc4e78"
+    },
+    {
+      "path": "docs/V821_FORMALISATION_CONTRATS_FR.md",
+      "size_bytes": 4150,
+      "sha256": "e96bb6e8208498041dce1cfe1f040d7fca7203e5bb1a8c526e6ed4256ef21029"
+    },
+    {
+      "path": "docs/V821_RAPPORT_AUDIT_METHODES_FR.md",
+      "size_bytes": 20456,
+      "sha256": "9c7054dd568288b45a2d3c783fd0dc7df6023afe86dddd4b58e4177cea27ccd2"
+    },
+    {
+      "path": "reference/UNIVERSAL_LOG_v8_20_0_multiscale_falsification_reproducibility_engine.py",
+      "size_bytes": 899837,
+      "sha256": "89e08ef725a708da75a8e865cb991941a91f3351d6a01e24e428fb08f7eff49b"
+    },
+    {
+      "path": "reference/V820_FORMALISATION_FR.md",
+      "size_bytes": 4502,
+      "sha256": "d2a40c6ed780b6e8929052c97b1a6c62b741e8f36b6def45ffc735225ad60d8b"
+    },
+    {
+      "path": "reference/V820_RAPPORT_VALIDATION_FR.md",
+      "size_bytes": 20414,
+      "sha256": "41a47195fd98d28bfb1e6ae609446b0904b08a8b1ce7a091e49d0879e555556a"
+    },
+    {
+      "path": "reference/v820_method_contract_theory_alignment.csv",
+      "size_bytes": 5073,
+      "sha256": "e1a1d360b012c35f9710d0237eaf5bed958fcaf018d2e9344efef5558eb94622"
+    },
+    {
+      "path": "requirements.txt",
+      "size_bytes": 116,
+      "sha256": "cbdb9b0a20735029539423be8df13d76489a49dbbdad51523f2dcd64e6b362ba"
+    },
+    {
+      "path": "results/demo_unpooled_cli.json",
+      "size_bytes": 49695,
+      "sha256": "6b048df90c5c52366e13e8aa0d7edd034a7cc5823f55c3dce0df5a9e8e6c6a9d"
+    },
+    {
+      "path": "results/manifest_v821_final.json",
+      "size_bytes": 4607,
+      "sha256": "38dc100a607f167ba71e8dbad4eadd152f2ae9107a14b017b2bda4f900e7ec8e"
+    },
+    {
+      "path": "results/v821_direct_same_estimand_pairs.csv",
+      "size_bytes": 1343,
+      "sha256": "7945d212e537d03e97682b71bee423efde1a7868b4b8ab866cf95b08878b379e"
+    },
+    {
+      "path": "results/v821_metamorphic_audit.json",
+      "size_bytes": 258831,
+      "sha256": "53213f2c46d39c18ef7d9f2a4e4819790a1d38fe6f08eee32e9e12c94299565d"
+    },
+    {
+      "path": "results/v821_metamorphic_method_results.csv",
+      "size_bytes": 100707,
+      "sha256": "ade2e4e2cc427500b558b5c862249fc36370075ceeba64d79443fbc973572551"
+    },
+    {
+      "path": "results/v821_metamorphic_summary.csv",
+      "size_bytes": 315,
+      "sha256": "a152ba8707a3b87f6ed5e90c002c928dcde77b35e3293f646a830043e78b30cb"
+    },
+    {
+      "path": "results/v821_method_contract_audit.json",
+      "size_bytes": 80914,
+      "sha256": "41be8826443e33b66c800bed868d7987b8acc1461757abc96ed4ab19b74cd347"
+    },
+    {
+      "path": "results/v821_method_contracts.csv",
+      "size_bytes": 41905,
+      "sha256": "23767fb19eceecd17dc6e171f0bea72d872b92168502c70d14c5b4fe13236491"
+    },
+    {
+      "path": "results/v821_method_null_eligibility.csv",
+      "size_bytes": 10969,
+      "sha256": "c210bcde953e93b71e8f26217330d7d8e150d9192c84f14dc54426a3244e0634"
+    },
+    {
+      "path": "results/v821_pairwise_estimand_compatibility.csv",
+      "size_bytes": 121558,
+      "sha256": "10f946763a258798cbbc0c6551ae9d7c5378e9a1e7af0d28520b2812c527d73f"
+    },
+    {
+      "path": "results/v821_pairwise_estimand_compatibility.json",
+      "size_bytes": 223231,
+      "sha256": "666613b2c76128d7ce7388c84ea86b6f3a4d527ba5023e589d7d322c67faf4a6"
+    },
+    {
+      "path": "results/v821_theory_code_crosswalk.csv",
+      "size_bytes": 2624,
+      "sha256": "4923ff5f5c0913fa25324f0d239b5d564591378c04234f822316210a869a8a3f"
+    },
+    {
+      "path": "results/v821_unpooled_demo.json",
+      "size_bytes": 49707,
+      "sha256": "271fce768931407cadc2b1896b2ce9c3e4b193d6d4089fb6bf0952b65ec02fb5"
+    },
+    {
+      "path": "results/v821_unpooled_demo_class_spectrum_summary.csv",
+      "size_bytes": 362,
+      "sha256": "b7ed5d7897da4ca32bb7f3239e0bf09c9c9f085bbfc86904ccae43550fea4e7a"
+    },
+    {
+      "path": "results/v821_unpooled_demo_method_spectrum.csv",
+      "size_bytes": 6028,
+      "sha256": "76151d26da3891f6c9b64851d740b31a883ab1fd0a4a09f30d74fb67246bd813"
+    },
+    {
+      "path": "scripts/build_v821_audit_outputs.py",
+      "size_bytes": 7337,
+      "sha256": "cba395825d72977a6801e6be9e96ff65a3da4f40161648617d7425f7b37e6eac"
+    },
+    {
+      "path": "scripts/run_regression_tests.sh",
+      "size_bytes": 346,
+      "sha256": "70906a5cc8ad411f30422de392ffdc8e6994f864a826c472921ca456c54d1a07"
+    },
+    {
+      "path": "tests/regression_console.txt",
+      "size_bytes": 16379,
+      "sha256": "409788084938f1725352427f1004f2f512f3903957b05edef85c66eeba8d86dc"
+    },
+    {
+      "path": "tests/self-test-v813.json",
+      "size_bytes": 1540,
+      "sha256": "ed5e4ae2528f85812ca76c5bcb6b619dcab24a9e7b6797b2edb03a3aeb26f656"
+    },
+    {
+      "path": "tests/self-test-v815.json",
+      "size_bytes": 1803,
+      "sha256": "fb7b7d0021eabe0bb583b6620a9e7a59e39530233ca5d841f26abfb68a385401"
+    },
+    {
+      "path": "tests/self-test-v817.json",
+      "size_bytes": 2583,
+      "sha256": "1d0556ec0320a26a20c0a2a06d0ffe70f4328b33b3993fe2f01b45d6a79ba4e3"
+    },
+    {
+      "path": "tests/self-test-v818.json",
+      "size_bytes": 2733,
+      "sha256": "6682c14654e6846245f54121a7bd1a17a81eaf5e94309333f932fee936575d2d"
+    },
+    {
+      "path": "tests/self-test-v819.json",
+      "size_bytes": 2525,
+      "sha256": "c7bf6f7ec0932bf33cf51cbcf380fee0019200c42a29dafc50dfdd72cafa314c"
+    },
+    {
+      "path": "tests/self-test-v820.json",
+      "size_bytes": 2242,
+      "sha256": "c884afb4dcfe3cab3d671a25340c307e8173c4e094b1e3b2d9659edab05a17f6"
+    },
+    {
+      "path": "tests/self-test-v821.json",
+      "size_bytes": 2778,
+      "sha256": "8fe109cf04112f0f879c183352fd34e96f635840ec3964cbb6873ba27bb30897"
+    }
+  ]
+}

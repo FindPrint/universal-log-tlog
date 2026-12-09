@@ -1,0 +1,291 @@
+{
+  "version": "v8.28.0",
+  "passed": 19,
+  "n_checks": 19,
+  "all_passed": true,
+  "checks": [
+    {
+      "check": "V8.26 core test suite remains 27/27",
+      "passed": true,
+      "detail": {
+        "version": "v8.26.0-metric-harmonization-cross-domain-invariance",
+        "passed": 27,
+        "n_tests": 27,
+        "all_passed": true,
+        "tests": [
+          {
+            "name": "Higuchi_kmax10 invariant under positive affine amplitude change",
+            "passed": true,
+            "detail": [
+              1.4766627847268847,
+              1.4766627847268856
+            ]
+          },
+          {
+            "name": "Sevcik_unit_square invariant under positive affine amplitude change",
+            "passed": true,
+            "detail": [
+              1.3735684623085802,
+              1.3735684623085802
+            ]
+          },
+          {
+            "name": "BoxCount_legacy_scales invariant under positive affine amplitude change",
+            "passed": true,
+            "detail": [
+              1.486375676482745,
+              1.486375676482745
+            ]
+          },
+          {
+            "name": "BoxCount_extended_scales invariant under positive affine amplitude change",
+            "passed": true,
+            "detail": [
+              1.3937244242136537,
+              1.3937244242136537
+            ]
+          },
+          {
+            "name": "Katz_planar_unit_square invariant under positive affine amplitude change",
+            "passed": true,
+            "detail": [
+              1.6830383273777902,
+              1.6830383273777902
+            ]
+          },
+          {
+            "name": "Katz_amplitude_only invariant under positive affine amplitude change",
+            "passed": true,
+            "detail": [
+              1.9563647595861426,
+              1.9563647595861426
+            ]
+          },
+          {
+            "name": "native planar Katz exposes one-axis coordinate scaling",
+            "passed": true,
+            "detail": [
+              1.0517017987085326,
+              1.4120463592720944
+            ]
+          },
+          {
+            "name": "planar Katz invariant under common isotropic axis scaling",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Higuchi matches supplied V8.12 implementation",
+            "passed": true,
+            "detail": [
+              1.4766627847268847,
+              1.4766627847268847
+            ]
+          },
+          {
+            "name": "Sevcik matches supplied V8.12 implementation",
+            "passed": true,
+            "detail": [
+              1.3735684623085802,
+              1.3735684623085802
+            ]
+          },
+          {
+            "name": "BoxCount matches supplied V8.12 implementation",
+            "passed": true,
+            "detail": [
+              1.486375676482745,
+              1.486375676482745
+            ]
+          },
+          {
+            "name": "Katz_amplitude_only matches supplied V8.12 implementation",
+            "passed": true,
+            "detail": [
+              1.9563647595861426,
+              1.9563647595861426
+            ]
+          },
+          {
+            "name": "planar Katz matches inherited active _fn_katz formula",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Sevcik is near 1 for a finite-resolution straight line",
+            "passed": true,
+            "detail": 1.050014106574098
+          },
+          {
+            "name": "BoxCount shows finite-scale bias but remains near 1 for a line",
+            "passed": true,
+            "detail": 1.1207237102548073
+          },
+          {
+            "name": "fBm generator reproducible",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "fBm theoretical graph dimension is 2-H",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "missing values rejected rather than compacted",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "quantile clipping transform reports its bounds and clipped count",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Katz sensitivity grid keeps 25 axis conventions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "generic time-axis inspector accepts regular sampling",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "generic time-axis inspector detects irregular sampling",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "irregular data resampling is explicit and yields a regular grid",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "time-aware Katz accepts actual monotone coordinates",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "1D amplitude occupancy remains distinct from 2D graph box-counting",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "negative amplitude-occupancy slope reproduces the declared formula on a monotone line",
+            "passed": true,
+            "detail": -1.0000000000000002
+          },
+          {
+            "name": "metric bank preserves all eight signatures",
+            "passed": true,
+            "detail": null
+          }
+        ],
+        "scope": "Algorithmic invariance and source-fidelity tests; not universal estimator validation."
+      }
+    },
+    {
+      "check": "BTC adapter local synthetic suite remains 5/5",
+      "passed": true,
+      "detail": {
+        "tests": 5,
+        "passed": 5,
+        "all_passed": true,
+        "notes": [
+          "five source fluxes reproduced",
+          "regular hour axis retained",
+          "legacy OI scalar fallback is opt-in",
+          "strict mode rejects absent OI instead of fabricating values",
+          "14 selected months match the source configuration"
+        ]
+      }
+    },
+    {
+      "check": "V8.27 inherited package audit remains 31/31",
+      "passed": true,
+      "detail": 31
+    },
+    {
+      "check": "V8.28 projection experiment assertions pass",
+      "passed": true,
+      "detail": 11
+    },
+    {
+      "check": "66 synthetic curves are present",
+      "passed": true,
+      "detail": 66
+    },
+    {
+      "check": "Two fractal families each have 30 records",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Six smooth nominal-D=1 controls are present",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Both cross-family directions exist for all eight signatures",
+      "passed": true,
+      "detail": 16
+    },
+    {
+      "check": "All 80 held-D folds exist",
+      "passed": true,
+      "detail": 80
+    },
+    {
+      "check": "All eight smooth-boundary results exist",
+      "passed": true,
+      "detail": 8
+    },
+    {
+      "check": "No estimator is certified for T_log",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Exactly one limited-range lead is retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "The limited lead fails smooth D=1 boundary control",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Four direct same-estimand pairs retained",
+      "passed": true,
+      "detail": 4
+    },
+    {
+      "check": "Comparison route registry includes all four direct pairs",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "TASG explicitly has no validated scalar metric",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "No T_log or d_null was emitted",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "TLog.txt remains byte-identical to current supplied source",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "All principal V8.28 artifacts exist",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "scope": "Integrity, parent-suite continuity, estimand routing and synthetic projection-scope checks; not proof of universal estimator validity."
+}

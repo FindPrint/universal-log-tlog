@@ -1,0 +1,151 @@
+{
+  "version": "v8.29.0-same-estimand-convergence-intrinsic-geometry",
+  "purpose": "Validate the two remaining V8.22 direct same-estimand method pairs with known-truth synthetic data; keep intrinsic dimension and correlation dimension experiments separate.",
+  "parent_control": {
+    "version": "v8.22.0-estimand-repair-mathematical-validation",
+    "passed": 27,
+    "n_checks": 27,
+    "all_passed": true
+  },
+  "direct_pair_policy": {
+    "V8_21_direct_pairs_csv": [
+      {
+        "method_a": "CorrelationD2",
+        "method_b": "GrassbergerProcaccia",
+        "estimand_a": "correlation_dimension_D2",
+        "relation": "same_declared_estimand_different_estimator",
+        "direct_Tlog_difference_is_comparable": true
+      },
+      {
+        "method_a": "TwoNN",
+        "method_b": "Danco",
+        "estimand_a": "intrinsic_manifold_dimension",
+        "relation": "same_declared_estimand_different_estimator",
+        "direct_Tlog_difference_is_comparable": true
+      },
+      {
+        "method_a": "TwoNN",
+        "method_b": "LevinaBickel",
+        "estimand_a": "intrinsic_manifold_dimension",
+        "relation": "same_declared_estimand_different_estimator",
+        "direct_Tlog_difference_is_comparable": true
+      },
+      {
+        "method_a": "Danco",
+        "method_b": "LevinaBickel",
+        "estimand_a": "intrinsic_manifold_dimension",
+        "relation": "same_declared_estimand_different_estimator",
+        "direct_Tlog_difference_is_comparable": true
+      }
+    ],
+    "V8_22_runtime_direct_pairs": [
+      [
+        "CorrelationD2",
+        "GrassbergerProcaccia"
+      ],
+      [
+        "TwoNN",
+        "LevinaBickel"
+      ]
+    ],
+    "resolution": "Use the later V8.22 runtime repair audit: only CorrelationD2↔GrassbergerProcaccia and TwoNN↔LevinaBickel remain direct pairs. The two V8.21 DANCo pairs are superseded for implementation comparison because source DANCo is a hybrid proxy, not canonical DANCo.",
+    "DANCo_status": "Canonical DANCo not reimplemented here; hybrid legacy proxy remains separately labelled. TwoNN and Levina-Bickel now have separate repaired candidate routines.",
+    "runtime_n_pairs": 406,
+    "runtime_version": "v8.21.1-scientific-contract-enforcement"
+  },
+  "intrinsic_panel": {
+    "geometries": [
+      "flat_cube",
+      "unit_sphere"
+    ],
+    "dimensions": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "ambient_dimension": 8,
+    "sample_sizes": [
+      400,
+      700
+    ],
+    "replicates": 3,
+    "methods": [
+      "TwoNN_Repaired",
+      "LevinaBickel_Repaired k=5,10,20"
+    ],
+    "clean_cloud_rows": 192,
+    "clean_clouds": 48,
+    "local_estimate_rows": 79200,
+    "paired_same_estimand_rows": 48,
+    "noise_rows": 144,
+    "noise_panel": {
+      "dimensions": [
+        2,
+        5
+      ],
+      "n": 700,
+      "sigmas": [
+        0.0,
+        0.002,
+        0.01,
+        0.05
+      ],
+      "replicates": 3,
+      "scoring_policy": "clean only scored against latent d; for sigma>0 Gaussian thickening changes asymptotic support to ambient dimension and finite-scale crossover is reported without a latent-d MAE."
+    }
+  },
+  "correlation_dimension_panel": {
+    "signals": [
+      "single-frequency periodic orbit (D2 nominal 1)",
+      "two-frequency incommensurate quasiperiodic torus signal (D2 nominal 2)"
+    ],
+    "sample_sizes": [
+      1200,
+      2000
+    ],
+    "replicates": 3,
+    "legacy_methods": [
+      "CorrelationD2 m=5",
+      "GrassbergerProcaccia median m=3,4,5"
+    ],
+    "repaired_embedding_dimensions": [
+      3,
+      5,
+      7
+    ],
+    "theiler_windows": [
+      0,
+      10,
+      30
+    ],
+    "tau": 1,
+    "max_points": 700,
+    "d2_records": 141,
+    "legacy_same_estimand_pairs": 12,
+    "noise_stress_rows": 9,
+    "repaired_d2_rows": 108,
+    "repaired_d2_noise_rows": 9,
+    "noise_stress_snr_db": [
+      40,
+      30,
+      20
+    ]
+  },
+  "DANCo": {
+    "canonical_DANCo_available": false,
+    "python_package": "scikit-dimension (skdim)",
+    "computed": false,
+    "reason": "V8.22 states that the legacy Danco routine is a compact MLE/angle hybrid, not a canonical DANCo calibration implementation. The optional scikit-dimension dependency is not installed in this runtime; no proxy is relabeled as DANCo.",
+    "legacy_proxy_name": "Danco (V8.21 source implementation; quarantined)",
+    "direct_intrinsic_pair_comparison_allowed": false
+  },
+  "limitations": [
+    "Quasi-periodic D2 is a controlled deterministic surrogate, not proof of chaotic-attractor performance.",
+    "TwoNN/Levina-Bickel use IID manifold point-cloud fixtures; time-series dependence is not passed off as IID.",
+    "Sphere and cube boundaries/geometries are separate strata; summaries never pool them into one score.",
+    "Only the same-estimand direct pairs are compared; no cross-family or cross-estimand averaging.",
+    "No real BTC/ETH/Ising market claim, no d_null projection, no d_ref=4 validation, and no final T_log are produced."
+  ],
+  "elapsed_seconds": 23.34
+}

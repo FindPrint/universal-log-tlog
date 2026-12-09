@@ -1,0 +1,662 @@
+[
+  {
+    "fichier": "UNIVERSAL_LOG_ARCHIVE_MONOLITH.py",
+    "octets": 2676380,
+    "sha256": "96733c3f8ff69625bf6faf1ec10759ad7371839d9d8138de9e58e8745fa8f7cc"
+  },
+  {
+    "fichier": "UNIVERSAL_LOG_COMPLETE_ARCHIVE_MONOLITH_V8_38_1.py",
+    "octets": 4854543,
+    "sha256": "355b055e66c47a6d7930a5ef49ea2dbb59bc95ee1424515bd9c4ac17a2bf7571"
+  },
+  {
+    "fichier": "UNIVERSAL_LOG_COMPLETE_ARCHIVE_MONOLITH_V8_38_2.py",
+    "octets": 4947678,
+    "sha256": "cb85df702f0cc91d479f75cca65841916f1b961f955df168e820a5560ac82128"
+  },
+  {
+    "fichier": "UNIVERSAL_LOG_COMPLETE_ARCHIVE_MONOLITH_V8_39_0.py",
+    "octets": 5697229,
+    "sha256": "f85bf8a48c5a1e4453f51a29b23a82c573558d20b8924fee07da371002db9757"
+  },
+  {
+    "fichier": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_1.zip",
+    "octets": 115194935,
+    "sha256": "7cb1ca84845fb78886074e14d7a7b60715009b1df865edb86873f397394c035c"
+  },
+  {
+    "fichier": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_2.zip",
+    "octets": 130752883,
+    "sha256": "acbc14b8c5c0ad03ac54c124c240f35f93063eaed3b7b2227c7f856d6ac506e8"
+  },
+  {
+    "fichier": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0.zip",
+    "octets": 135827530,
+    "sha256": "a2243789287dfc3acbae638530c07eae982fe0c116db6a927b57ecaa190445b7"
+  },
+  {
+    "fichier": "UNIVERSAL_LOG_V8_15_validation_package.zip",
+    "octets": 236418,
+    "sha256": "81b86f2b8215922ac27e350d29f3004f04aeca1867e93654d564044679be5a1a"
+  },
+  {
+    "fichier": "UNIVERSAL_LOG_V8_16_1_FAMILYWISE_PACKAGE.zip",
+    "octets": 1173275,
+    "sha256": "f0f373c46e3678d2d19e08009e31ed8c673b126a03f25ce465fa40fe67124c7c"
+  },
+  {
+    "fichier": "UNIVERSAL_LOG_V8_17_ISING_VOIE2_VALIDATION_PACKAGE.zip",
+    "octets": 2028488,
+    "sha256": "03d7a715de138f4e89b69f842451d8570d133bc421c6a3744a4ed2ddfbd41a16"
+  },
+  {
+    "fichier": "UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE.zip",
+    "octets": 6349741,
+    "sha256": "8c9089ad0eccf56634c71c4dab741d46524a3915171c5900a5d7b8692abb7af5"
+  },
+  {
+    "fichier": "UNIVERSAL_LOG_V8_19_GEOMETRIC_TENSION_PACKAGE.zip",
+    "octets": 329646,
+    "sha256": "d9cc1326ff7003ea568c97d35eaf9f89c709e05876048f93b9bad12e3518e61f"
+  },
+  {
+    "fichier": "UNIVERSAL_LOG_V8_20_MULTISCALE_FALSIFICATION_PACKAGE.zip",
+    "octets": 16588111,
+    "sha256": "f9cdc397774d37a5eb6c9ce689005c94d106d37de208ff8dec1322befd79aac9"
+  },
+  {
+    "fichier": "UNIVERSAL_LOG_V8_21_1_package.zip",
+    "octets": 292547,
+    "sha256": "9a96d2bd89f4afd759df575b350ed212e91ea269d9b1c451b34ad48896480414"
+  },
+  {
+    "fichier": "UNIVERSAL_LOG_V8_21_ESTIMAND_METHOD_CONTRACT_PACKAGE.zip",
+    "octets": 612421,
+    "sha256": "98218df15f98034f9c4b87b04d39882274a3de34c7c612c5154bc7a0fdb3871a"
+  },
+  {
+    "fichier": "UNIVERSAL_LOG_V8_22_ESTIMAND_REPAIR_VALIDATION_PACKAGE.zip",
+    "octets": 2561914,
+    "sha256": "f70e3798263b9c8192d2fd75ae8b0ab25ccdf011df431e0733a124839f62932f"
+  },
+  {
+    "fichier": "UNIVERSAL_LOG_V8_23_UNCERTAINTY_NULL_CROSS_SCALE_PACKAGE.zip",
+    "octets": 2408124,
+    "sha256": "a526a6c89e403c7ae0c775433ea6857ed6b0a3ecc077222b4bb151a1ade8937b"
+  },
+  {
+    "fichier": "UNIVERSAL_LOG_V8_24_CONFIRMATORY_FALSIFICATION_PACKAGE.zip",
+    "octets": 2546310,
+    "sha256": "ef68857691035be8f9784f710ee38df6c149a3450fc17d6d7a22c0f7c8ca968b"
+  },
+  {
+    "fichier": "UNIVERSAL_LOG_V8_25_KATZ_GEOMETRY_REPAIR_PACKAGE.zip",
+    "octets": 3032672,
+    "sha256": "f0cf517ef11ed38a37b96dba6059c6081eab940610b1c4cd89fa4f50a5ee436e"
+  },
+  {
+    "fichier": "UNIVERSAL_LOG_V8_26_METRIC_HARMONIZATION_PACKAGE.zip",
+    "octets": 3985864,
+    "sha256": "3ae5c4ac01a75a52f62842d48d5990191d72b57dacaedf893e53b8c4d565ec9c"
+  },
+  {
+    "fichier": "UNIVERSAL_LOG_V8_27_MATCHED_STABILITY_VALIDATION_PACKAGE.zip",
+    "octets": 7025891,
+    "sha256": "78e39c936576e50737f10c2af5365e7a32bc607ccc04df745a7f893e6ae32376"
+  },
+  {
+    "fichier": "UNIVERSAL_LOG_V8_28_ANCHOR_PROJECTION_CALIBRATION_PACKAGE.zip",
+    "octets": 7729042,
+    "sha256": "628daa619b40abe72ba320e05362a75247a246545d22646e1f0cf26140282b0a"
+  },
+  {
+    "fichier": "UNIVERSAL_LOG_V8_29_SAME_ESTIMAND_CONVERGENCE_PACKAGE.zip",
+    "octets": 2029412,
+    "sha256": "acd67a7a0c7155e1d1702fb9a9a2d1843affd2fa90910d4e45fa38a89850fb54"
+  },
+  {
+    "fichier": "UNIVERSAL_LOG_V8_30_INTRINSIC_DYNAMICAL_GEOMETRY_BRIDGE_PACKAGE.zip",
+    "octets": 1010893,
+    "sha256": "0575c56c0cbda77644df5b1ea9ccab07c9da0eeaf6dfb36fb0ee2acda8279d1c"
+  },
+  {
+    "fichier": "UNIVERSAL_LOG_V8_31_MULTISCALE_TENSION_SPECTRUM_PACKAGE.zip",
+    "octets": 2083763,
+    "sha256": "386420e675df4f64cf2f42c3763bbf89a6fd63c0692d5fb176aa42cb0aac6e4a"
+  },
+  {
+    "fichier": "UNIVERSAL_LOG_V8_32_CROSS_SYSTEM_REPLICATION_PACKAGE.zip",
+    "octets": 3435308,
+    "sha256": "565c45a2e091f356d51753d5a691ba61f03da1d44ce7d290417e82bc41e4e0f0"
+  },
+  {
+    "fichier": "UNIVERSAL_LOG_V8_33_POWER_IDENTIFIABILITY_PACKAGE.zip",
+    "octets": 4247012,
+    "sha256": "19ce09f91a1d5285c8ef6bf1b3f2d2de97ff607c380a553a4d6980a67cfcbb57"
+  },
+  {
+    "fichier": "UNIVERSAL_LOG_V8_34_NULL_ANCHOR_CALIBRATION_PACKAGE.zip",
+    "octets": 1007954,
+    "sha256": "bb7bab38a1549be669e6302a85de9e64bee0d5a423f3d050300a712ce6c5c9fe"
+  },
+  {
+    "fichier": "UNIVERSAL_LOG_V8_35_SPECTRAL_MULTIFRACTAL_VALIDATION_PACKAGE.zip",
+    "octets": 704133,
+    "sha256": "8e27ee93ab863c2c96d22e098a0f1a1cce072fac66ff245ad2c40e7c9427738f"
+  },
+  {
+    "fichier": "UNIVERSAL_LOG_V8_36_DOMAIN_TRANSFER_CONDITIONAL_INDEPENDENCE_PACKAGE.zip",
+    "octets": 22763210,
+    "sha256": "32872d9da9ac0354833ed1ecff44465df2a8ce6d95d96e1bd909c0c3c1cb3f05"
+  },
+  {
+    "fichier": "UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION.zip",
+    "octets": 11400,
+    "sha256": "1f8a981b6bf9206448fcc9665bbb9b69132644f96ff9d66f936206df2811b4e7"
+  },
+  {
+    "fichier": "UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION.zip",
+    "octets": 15596,
+    "sha256": "dd958d8540913a1bd11b296c1d3757ac613f130cacdf3898d463afedab329006"
+  },
+  {
+    "fichier": "UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE.zip",
+    "octets": 37959805,
+    "sha256": "f13c15ac47e99316e50e6b4fb8a72e80da81f1fda7464031c688381b02c5a249"
+  },
+  {
+    "fichier": "tlog_familywise_calibration_499.csv",
+    "octets": 12893,
+    "sha256": "d5d9c75af0ca532ef04d887954dc863aa6181c6c16b0e552f11d4594ffdc1892"
+  },
+  {
+    "fichier": "tlog_familywise_permutation_499.png",
+    "octets": 99009,
+    "sha256": "10a6cb0ee9b444dd86291d94aac07a0defeb101a22ee4e959076140f1e228059"
+  },
+  {
+    "fichier": "v815_estimator_metrics.csv",
+    "octets": 21901,
+    "sha256": "70726912ea3f8b13779f92e2b774693972aa105dec35ce7a2ae82a50e4a398b5"
+  },
+  {
+    "fichier": "v817_critical_cross_observable_vectors.png",
+    "octets": 150804,
+    "sha256": "1019b12f52256543641c303f3dfd2977e3899670ce86b945d6b9abf69226d471"
+  },
+  {
+    "fichier": "v817_ising_magnetization_summary.csv",
+    "octets": 16220,
+    "sha256": "7cf17be33aba422be71d63b83a56f5450c24f385dd33b4ff0abacd649bf0dbdc"
+  },
+  {
+    "fichier": "v817_joint_vector_p_heatmap.png",
+    "octets": 62910,
+    "sha256": "2fb6f69119cb2d09b88298b27c336c34a85f882774e2729cf74af48c34fe69ea"
+  },
+  {
+    "fichier": "v817_magnetization_vector_components.png",
+    "octets": 216871,
+    "sha256": "56250319c952c418d06c431c2e81916eeb2f190be6c9aeb8c82f5f22cc3b5604"
+  },
+  {
+    "fichier": "v818_dual_channels_higuchi_Tc.png",
+    "octets": 94026,
+    "sha256": "38be88f542814cc450c49c1435cf6fc2ed5cec959f547a0acddf6970be654cf9"
+  },
+  {
+    "fichier": "v818_geometric_tlog_method_spectra.png",
+    "octets": 182490,
+    "sha256": "77eae169105de471286831e9848f11ed8bb2531d4fa1f39ea8c231c2b9320063"
+  },
+  {
+    "fichier": "v819_ising_method_perturbation_deltas.csv",
+    "octets": 19606,
+    "sha256": "a0eed8c83878460ac1e3a30f998efae164cd0f35eea70b88933d6cfc9dd14dea"
+  },
+  {
+    "fichier": "v820_binder_by_temperature.png",
+    "octets": 120447,
+    "sha256": "1dd1676dacc297cd6803e53ddb3312e4a448d459cc6fcf494d048df529a80438"
+  },
+  {
+    "fichier": "v820_confirmation_method_spectra.csv",
+    "octets": 335792,
+    "sha256": "cc3c7ef6031dcba553e39ff03887cb3b1525a16fc55f24c22152b06f0ef72233"
+  },
+  {
+    "fichier": "v820_dual_n_convention_difference.png",
+    "octets": 53083,
+    "sha256": "76ac4905ef7616a87a78c2d26a19d5272c94a6b1911a150af04c4ac846e8b389"
+  },
+  {
+    "fichier": "v820_effective_sample_size_by_temperature.png",
+    "octets": 110759,
+    "sha256": "20c184845efe9a3b59f5de15fb8a7b8f904267b759b9dcf7c22866cc20ab03d5"
+  },
+  {
+    "fichier": "v820_magnetization_response_reproducibility.png",
+    "octets": 86546,
+    "sha256": "80d45a3d02e0e71e82167a5ec5db793fca6f83ca42eb7bee5cc97909405a4456"
+  },
+  {
+    "fichier": "v820_magnetization_same_vs_different_estimand.png",
+    "octets": 92691,
+    "sha256": "59ea52e5eead069099827c5f637746dc803f9292c4c99f4062ae5f97e4246153"
+  },
+  {
+    "fichier": "v820_matched_null_family_summary.csv",
+    "octets": 5638,
+    "sha256": "573fb88265290dd2e7b4941a82b39559a85ffbabf11884f305c1e6ad8d90e721"
+  },
+  {
+    "fichier": "v820_method_contract_theory_alignment.csv",
+    "octets": 5073,
+    "sha256": "e1a1d360b012c35f9710d0237eaf5bed958fcaf018d2e9344efef5558eb94622"
+  },
+  {
+    "fichier": "v820_stress_method_deltas.csv",
+    "octets": 1326251,
+    "sha256": "1aa45f579fbc564c645ea913b967b573bc5f6358faf2bb282665891ca0db1f16"
+  },
+  {
+    "fichier": "v821_direct_same_estimand_pairs.csv",
+    "octets": 1343,
+    "sha256": "7945d212e537d03e97682b71bee423efde1a7868b4b8ab866cf95b08878b379e"
+  },
+  {
+    "fichier": "v821_metamorphic_method_results.csv",
+    "octets": 100707,
+    "sha256": "ade2e4e2cc427500b558b5c862249fc36370075ceeba64d79443fbc973572551"
+  },
+  {
+    "fichier": "v821_method_contracts.csv",
+    "octets": 41905,
+    "sha256": "23767fb19eceecd17dc6e171f0bea72d872b92168502c70d14c5b4fe13236491"
+  },
+  {
+    "fichier": "v821_method_null_eligibility.csv",
+    "octets": 10969,
+    "sha256": "c210bcde953e93b71e8f26217330d7d8e150d9192c84f14dc54426a3244e0634"
+  },
+  {
+    "fichier": "v821_pairwise_estimand_compatibility.csv",
+    "octets": 121558,
+    "sha256": "10f946763a258798cbbc0c6551ae9d7c5378e9a1e7af0d28520b2812c527d73f"
+  },
+  {
+    "fichier": "v821_theory_code_crosswalk.csv",
+    "octets": 2624,
+    "sha256": "4923ff5f5c0913fa25324f0d239b5d564591378c04234f822316210a869a8a3f"
+  },
+  {
+    "fichier": "v821_unpooled_demo_method_spectrum.csv",
+    "octets": 6028,
+    "sha256": "76151d26da3891f6c9b64851d740b31a883ab1fd0a4a09f30d74fb67246bd813"
+  },
+  {
+    "fichier": "v822_ising_d2_method_results.csv",
+    "octets": 41979,
+    "sha256": "13e7427b8fcfcf1f87c025839edd9ba129689512f86eb410ea5046f8b3762f5e"
+  },
+  {
+    "fichier": "v822_ising_d2_threshold_summary.csv",
+    "octets": 785,
+    "sha256": "2009bc444a13bcc72a9d5d4978cd32159ff618cd07171f5b7189a9b6d9a74dcd"
+  },
+  {
+    "fichier": "v822_ising_d2_vs_embedding.png",
+    "octets": 79487,
+    "sha256": "2eefd8f2515acbc43930f499e4ae4c7ed148bf72d04f04a52019bbc84615a003"
+  },
+  {
+    "fichier": "v822_ising_other_repaired_methods.csv",
+    "octets": 27291,
+    "sha256": "91dd8b848e5dca5bb7bbf8cbda001969e733a9ee227e1f841ba48e794c90aba7"
+  },
+  {
+    "fichier": "v822_repair_registry.csv",
+    "octets": 1700,
+    "sha256": "fa0ac68926879a89a1cad1c166763e04665382aa3d497be7f4a47bed78fae5b5"
+  },
+  {
+    "fichier": "v822_synthetic_known_dimension_results.csv",
+    "octets": 970,
+    "sha256": "8321a01e6565f5449b822dada45b622f11821c61bea1e867e1cb961d190fbd2a"
+  },
+  {
+    "fichier": "v822_synthetic_known_dimensions.png",
+    "octets": 78752,
+    "sha256": "23e0e6fec23f344195aef5764bc3512e0402757c99633ecb754816a6cfaea531"
+  },
+  {
+    "fichier": "v823_ising_between_seed_d2_dispersion.csv",
+    "octets": 9978,
+    "sha256": "de7c2fd13da7634ce148a4acc7728d3d410162617b068d67533aec3136f4d646"
+  },
+  {
+    "fichier": "v823_ising_block_bootstrap_uncertainty.csv",
+    "octets": 41745,
+    "sha256": "3507af6defa147505308af15bb3dc4e01837c378f502a566d94b906353b5b7a6"
+  },
+  {
+    "fichier": "v823_ising_cross_scale_grid.csv",
+    "octets": 915060,
+    "sha256": "5d856e08d13b331eb27b61a90f45c4c405481984a4bdc008f349f83f975a1445"
+  },
+  {
+    "fichier": "v823_ising_d2_surrogate_maxT.csv",
+    "octets": 59478,
+    "sha256": "380ba7f1cfb72bcd8568a18b4896c7b77fb7ce2db5552f336f73bb0620ba7095"
+  },
+  {
+    "fichier": "v823_ising_surrogate_quality_diagnostics.csv",
+    "octets": 29840,
+    "sha256": "b921d28f2b75134499bd8f2aeb04642309dde8bd1ddd3cdfadd3ae09bf4b42a4"
+  },
+  {
+    "fichier": "v824_ising_anchor_dependency.csv",
+    "octets": 81164,
+    "sha256": "7d70e720ea5c0d76d5ad35420dbef4dab12c2210216d954d08d1e247a5097d9d"
+  },
+  {
+    "fichier": "v824_ising_anchor_signatures.csv",
+    "octets": 94247,
+    "sha256": "7573be3ae5c11982aedf74dc9a5ab06dcf554d423aeaf2562d279846e3733fc2"
+  },
+  {
+    "fichier": "v824_synthetic_power_summary.csv",
+    "octets": 1264,
+    "sha256": "b4476882263d5930a41a51047c465ef0c72118098d571991d9d9052c93c92bf3"
+  },
+  {
+    "fichier": "v825_ising_anchor_dependency_corrected_katz.csv",
+    "octets": 81171,
+    "sha256": "6ed1f6e651df9a9e1fc449423046e4349e91b8b625bfbf1f61800912f3d8435a"
+  },
+  {
+    "fichier": "v825_ising_katz_signatures.csv",
+    "octets": 124830,
+    "sha256": "ec9e04c313054a9fc94bae05325c1261de965f82d25d231d07cfca3730d54e0b"
+  },
+  {
+    "fichier": "v825_katz_coordinate_sensitivity.csv",
+    "octets": 602655,
+    "sha256": "467d0fbe5206e7f0e829b795bade5c79a8bd64b484fccdcf44c834e395ee0c9d"
+  },
+  {
+    "fichier": "v825_katz_coordinate_sensitivity_heatmap.png",
+    "octets": 70655,
+    "sha256": "84f71cca89c6f1eb0bf41e96ae8cd57c44a11b2f6b80ab91aa42721af4c51950"
+  },
+  {
+    "fichier": "v825_katz_dependency_delta.csv",
+    "octets": 3077,
+    "sha256": "0267538ae360d29ec87d2667d54925a50227186c64e5092e2e0df66e3ad83a18"
+  },
+  {
+    "fichier": "v825_katz_variant_comparison.csv",
+    "octets": 1322,
+    "sha256": "c8daaf04cb082c69122fab7e9fa762325983a1e5de4b51c11a2a8f55cb3ca445"
+  },
+  {
+    "fichier": "v826_fbm_known_dimension_records.csv",
+    "octets": 128831,
+    "sha256": "784fc7b069f3e41198bfe004de38ad61bcb99ede1f282f4620616b96a66a5df7"
+  },
+  {
+    "fichier": "v826_fbm_median_absolute_error_raw.csv",
+    "octets": 836,
+    "sha256": "a41acce641880303c3718ee0f10766bcfd47ff8ce6feb33768319541a57df77e"
+  },
+  {
+    "fichier": "v826_ising_preprocessing_delta.csv",
+    "octets": 2725,
+    "sha256": "bb34873327b1b3bc166f3d89946b2924227e69d899ff63bca69de82d1c7f94bb"
+  },
+  {
+    "fichier": "v826_ising_window_metrics.csv",
+    "octets": 35007820,
+    "sha256": "256379bca11c104b0e8b0401598a45fdcc7eaa5c64bfe3b66c1ec42474d06a44"
+  },
+  {
+    "fichier": "v827_ising_matched_window_metrics.csv",
+    "octets": 2182076,
+    "sha256": "bc5cd7394bf78aec395ca2393d8ca1a42c82bf5a96ff61af3df337ea1a10e923"
+  },
+  {
+    "fichier": "v827_ising_perturbation_summary.csv",
+    "octets": 1184166,
+    "sha256": "dab8967b48f042e4345c186d8116b5b53fc536fbd2396065056fd8d74ffef200"
+  },
+  {
+    "fichier": "v827_ising_resolution_paired_delta.csv",
+    "octets": 319758,
+    "sha256": "79a96960f98bfa2a013e9528a88df31fbffd00a4e61ed4be1647a6ef2c366066"
+  },
+  {
+    "fichier": "v827_selected_pairwise_compatibility.csv",
+    "octets": 3690,
+    "sha256": "6df4a5daa548353f40edff57ca2027250b082b1c4bbeb3fd995528afac8c3664"
+  },
+  {
+    "fichier": "v828_cross_family_transfer_mae.png",
+    "octets": 130976,
+    "sha256": "ccec818be3fb5e65bbabc3b033e0a0efa98a762dc82cfd5cc34346a15b2ad05e"
+  },
+  {
+    "fichier": "v828_projection_screen_summary.csv",
+    "octets": 2135,
+    "sha256": "64d9ed85f398987fd276a5f6a65ba604210a2cec54c9c26f64afe57f8aa40302"
+  },
+  {
+    "fichier": "v829_correlation_dimension_time_series_records.csv",
+    "octets": 43069,
+    "sha256": "eb1f7050f12c000327b5e11a475118aad558d02a72c50d90fa17ad98918071db"
+  },
+  {
+    "fichier": "v829_intrinsic_dimension_clean_records.csv",
+    "octets": 44409,
+    "sha256": "b5b5dfe22605bc7c391780573fc9fc9b91e4d5f2e39676f23b3d954b14997e82"
+  },
+  {
+    "fichier": "v829_intrinsic_same_estimand_paired_differences.csv",
+    "octets": 14518,
+    "sha256": "d844832e6e479c6cf88487cd2b18468cd08b25d8dd6feeb70922a91b2c9961be"
+  },
+  {
+    "fichier": "v830_henon_original_surrogate_same_embedded_records.csv",
+    "octets": 80182,
+    "sha256": "a0245a38e5045f5b2fdc7db49af5bdb4328bd4df1ea599d00c7755953a8925b8"
+  },
+  {
+    "fichier": "v830_same_embedded_smooth_records.csv",
+    "octets": 49379,
+    "sha256": "64d8ac5332fb558745531ce4f15af4cc85cd6add63ed319c1ab49fa1a6728a71"
+  },
+  {
+    "fichier": "v830_weighted_cantor_same_embedded_records.csv",
+    "octets": 34837,
+    "sha256": "5aa395910b161eb6d970f0b56b899434f84d8030971bb629a8f1a363ad5d46e6"
+  },
+  {
+    "fichier": "v831_henon_surrogate_multiscale_records.csv",
+    "octets": 877145,
+    "sha256": "2f4745293cb8763fb1fd44d8cf2780888158b7405074c3bb5698fe82ddf563e2"
+  },
+  {
+    "fichier": "v831_multiscale_tension_spectrum_long.csv",
+    "octets": 1149684,
+    "sha256": "39d3409544dd2378a2ef4be2f09e5a19772d15ca431e8a75cd129e6edb3cdd21"
+  },
+  {
+    "fichier": "v831_primary_fisher_holm_summary.csv",
+    "octets": 1051,
+    "sha256": "80bb2847fa2e3973b0e4716ed68101352ec9d68f3ebc79a46aa0a985ce68058c"
+  },
+  {
+    "fichier": "v831_profile_maxT_fisher_holm_summary.csv",
+    "octets": 643,
+    "sha256": "e86710fbe628bd5c07c066c56d5e03eda760ae07219578cf142229dbfd28771c"
+  },
+  {
+    "fichier": "v832_fbm_graph_known_dimension_records.csv",
+    "octets": 28790,
+    "sha256": "afbba51a46b13c3a9bb1c825fe3ff5e6d5eec93cef166d7ec0a7d4e89071099f"
+  },
+  {
+    "fichier": "v832_ising_60chain_cross_system_signatures.csv",
+    "octets": 505020,
+    "sha256": "66ae746af1cc4de033146cddddd5d6462d496c828e1d1c48cb202037c13d93f8"
+  },
+  {
+    "fichier": "v832_lorenz_rossler_periodic_signatures.csv",
+    "octets": 65229,
+    "sha256": "13cf869aa243f9b3ae649ff47784027f3fdb678bf10335e95ed0af29228335b9"
+  },
+  {
+    "fichier": "v832_surrogate_empirical_tests.csv",
+    "octets": 54371,
+    "sha256": "93b4b64707bc2d0ce81ae49bbe079fd956ad782c1c7feb38c8416c8eda99a393"
+  },
+  {
+    "fichier": "v833_fbm_empirical_power.csv",
+    "octets": 26503,
+    "sha256": "1dc5c785eb8c45f6a57b592cd2f59c14afe66081096eae8e85426a09820bd3ab"
+  },
+  {
+    "fichier": "v833_fbm_known_graph_dimension.csv",
+    "octets": 764521,
+    "sha256": "b1f2ac1f978945b11c57414acdc37e69119c0fe4dbacdb191748f7b73d0ffefa"
+  },
+  {
+    "fichier": "v833_fbm_noise_stress.csv",
+    "octets": 496747,
+    "sha256": "faa41c2d6196dbe188776f5979e1d48081200cf6b26a6885811bd176836524ca"
+  },
+  {
+    "fichier": "v833_iaaft_primary_tests.csv",
+    "octets": 3156,
+    "sha256": "59b04c1cfb761878eaf520b24992606c3f0377780531cc741e98004ac3bae783"
+  },
+  {
+    "fichier": "v833_ising_anchor_signatures.csv",
+    "octets": 75621,
+    "sha256": "b264aacb3ffec48442b542d654414f5f9e9b8884173408c06d099a77e13496ff"
+  },
+  {
+    "fichier": "v833_ising_chain_dependence.csv",
+    "octets": 26381,
+    "sha256": "9ce98433ef1691198078802807b050c714786232fce107735cdb6802f12d352f"
+  },
+  {
+    "fichier": "v834_measurement_noise_sensitivity.csv",
+    "octets": 168982,
+    "sha256": "dd0bad9c24f6ca048b415eddaf29656709b9311937e376575118c273047f66ed"
+  },
+  {
+    "fichier": "v834_null_candidate_control_records.csv",
+    "octets": 705778,
+    "sha256": "ab4e5ce7967bf0d99ad5b18e4aa17095ef8d0b34fd47f453dddc8d42a1e398a8"
+  },
+  {
+    "fichier": "v834_null_candidate_surrogate_tests.csv",
+    "octets": 14441,
+    "sha256": "3f13f488fd77bc372a75abdf9c2ea4c09174a676147c63b02948c254bd3f9e54"
+  },
+  {
+    "fichier": "v835_mfdfa_replicate_error_distribution.png",
+    "octets": 50191,
+    "sha256": "67178132c89103d83b4e176f9adf35c942270bb038d552429ec8dd7d564ebcd4"
+  },
+  {
+    "fichier": "v835_mfdfa_replicate_error_summary.csv",
+    "octets": 959,
+    "sha256": "8ff3ee272298c63585697a8f875167fbc56e73567ee4c87600af5519d3a7bff9"
+  },
+  {
+    "fichier": "v835_multifractal_calibration_records.csv",
+    "octets": 59768,
+    "sha256": "354541c7fc376a53e4d8d4f078eca218b5994120c93834298baf817246f77337"
+  },
+  {
+    "fichier": "v835_multifractal_delta_alpha_calibration.png",
+    "octets": 74423,
+    "sha256": "8da19209668138ced89d075220aa916a3c0d5fbff7ddea0a73d3de80c0d0452e"
+  },
+  {
+    "fichier": "v835_multifractal_noise_sensitivity.png",
+    "octets": 88334,
+    "sha256": "7da9daba3b9ae6bf8dcc8e309a0b14871c849421f12728892330b7d8eda9b489"
+  },
+  {
+    "fichier": "v835_multifractal_surrogate_family_tests.csv",
+    "octets": 831,
+    "sha256": "e4c953c0591a54c8c0aa91084a00d728739f0894bbd727af2f709bf82fff876e"
+  },
+  {
+    "fichier": "v835_multifractal_surrogate_records.csv",
+    "octets": 116665,
+    "sha256": "c275a0569fe17c8703729aaa52edf2d0f932b0f253174597513c182a1f753f7a"
+  },
+  {
+    "fichier": "v835_spectral_qualification_rates.png",
+    "octets": 85153,
+    "sha256": "98a884eb60b3f6f1f1e304575fa417f41ab41596c52df78f835bb1eb6d6606a9"
+  },
+  {
+    "fichier": "v835_spectral_qualification_records.csv",
+    "octets": 129774,
+    "sha256": "cad6f915cacda0913721399098d150dffb67cb641103b64c2419cd418ecb593b"
+  },
+  {
+    "fichier": "v836_conditional_dependence_map.csv",
+    "octets": 12388,
+    "sha256": "22be09de84476563b68a00868d48aa32c8f22833205e93708fa3968d53c04ca8"
+  },
+  {
+    "fichier": "v836_cross_domain_noise_stress.csv",
+    "octets": 28583,
+    "sha256": "7af053c4caeeda31ef69d12248611ff721804574a9afc0bb154bd06c9e2bbf62"
+  },
+  {
+    "fichier": "v836_domain_identifiability_summary.csv",
+    "octets": 1632,
+    "sha256": "488e36c3f0bd95a7ff248604342828183f720ee3f89e741e17a16d2cd2d48d5e"
+  },
+  {
+    "fichier": "v836_domain_series.npz",
+    "octets": 15395555,
+    "sha256": "4190bb5fc8eecc0ae0bc50503cc468c429f3739574ec8f99c09356d827037ff3"
+  },
+  {
+    "fichier": "v836_domain_transfer_signatures.csv",
+    "octets": 319810,
+    "sha256": "e54c16189b288112b3822f97fc4487a5817208a1ce2627256e73ea1938c5552f"
+  },
+  {
+    "fichier": "v837_replication_matrix.csv",
+    "octets": 408,
+    "sha256": "c5b0616c67242ca9502f73cee51157c65584562c370568bd83926dd8b8ceca93"
+  },
+  {
+    "fichier": "v8382_29_agent_noncollapsing_spectrum.csv",
+    "octets": 652146,
+    "sha256": "15b919f86126897942cac603c5a87919a671bc29c6c8acdeb65e5fb3c5bf5fa7"
+  },
+  {
+    "fichier": "v8382_beta_truth_calibration.png",
+    "octets": 100946,
+    "sha256": "4ae6936334927678795a01400b498b1059298fa9eca961232e1d4b259602500f"
+  },
+  {
+    "fichier": "v8382_fbm_graph_estimator_truth.png",
+    "octets": 109289,
+    "sha256": "5afd1596662383a161ed062edd4d8cc98591c2fd542bbe204427d5750c8e1b72"
+  },
+  {
+    "fichier": "v8382_truth_matched_calibration.csv",
+    "octets": 5277,
+    "sha256": "336770adc198041b926704ea661ece768da258ce68418eec6f21b384e40f8ae7"
+  }
+]

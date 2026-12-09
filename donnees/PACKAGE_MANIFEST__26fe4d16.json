@@ -1,0 +1,465 @@
+{
+  "package": "UNIVERSAL_LOG V8.38 MASTER MONOLITH ARCHIVE",
+  "version": "8.38.0",
+  "date": "2026-12-08",
+  "description": "Self-contained single-file master launcher; versioned engines execute in isolated processes; original sources and historical packages preserved.",
+  "file_count_excluding_manifest_checksum_and_mutable_self_audit_outputs": 79,
+  "uncompressed_payload_bytes": 44172796,
+  "single_file_monolith": {
+    "path": "UNIVERSAL_LOG_V8_38_MASTER_MONOLITH.py",
+    "bytes": 1882460,
+    "sha256": "fddf2a488f79051973a59accc85cfb0ee254e2f81fae7a47d7a413c65918cfee"
+  },
+  "embedded_runtime_payload": {
+    "path": "runtime_payload.zip",
+    "bytes": 1315181,
+    "sha256": "a5be403fb8f7c0d45cbf8886e92617d90996cea4619e8ac6fae0ec5fb52164ad",
+    "python_sources": 17
+  },
+  "original_user_sources": {
+    "TLog.txt": {
+      "byte_identical_to_uploaded": true,
+      "sha256": "a9cf6880aa0a51697b21fdc49af921af845c13ba4728e68028251e4b82657df5"
+    },
+    "V8.12_monolith": {
+      "byte_identical_to_uploaded": true,
+      "sha256": "c058c74535966f421195f41fbc4bb5a0f358091b2ac3104d8cde4256701fe5ae"
+    }
+  },
+  "engines": [
+    "V8.12",
+    "V8.22",
+    "V8.26",
+    "V8.35",
+    "V8.36",
+    "V8.37",
+    "V8.37.1"
+  ],
+  "historical_packages": [
+    "UNIVERSAL_LOG_V8_31_MULTISCALE_TENSION_SPECTRUM_PACKAGE.zip",
+    "UNIVERSAL_LOG_V8_32_CROSS_SYSTEM_REPLICATION_PACKAGE.zip",
+    "UNIVERSAL_LOG_V8_33_POWER_IDENTIFIABILITY_PACKAGE.zip",
+    "UNIVERSAL_LOG_V8_35_SPECTRAL_MULTIFRACTAL_VALIDATION_PACKAGE.zip",
+    "UNIVERSAL_LOG_V8_36_DOMAIN_TRANSFER_CONDITIONAL_INDEPENDENCE_PACKAGE.zip",
+    "UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION.zip",
+    "UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION.zip"
+  ],
+  "regression_evidence": {
+    "V8.22": "27/27",
+    "V8.26": "27/27",
+    "V8.35": "CLI import/help",
+    "V8.36": "CLI import/help",
+    "V8.37": "33 strata / 3702 trajectories",
+    "V8.37.1": "16-cell smoke test; 4000-repetition result preserved in snapshot",
+    "embedded_compile": "17 Python files"
+  },
+  "mutable_outputs_policy": {
+    "self_audit_outputs_excluded_from_file_hash_manifest": [
+      "tests/v838_archive_integrity.json",
+      "tests/v838_archive_integrity_stdout.json"
+    ]
+  },
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 565,
+      "sha256": "18b9d5428bd7c814e8d4f50f7b0723884d8106aff261a5eb1f586a725c57a029"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4929,
+      "sha256": "ff01f186a6510a37ba3074d6edc211da4b27defa54659b5d428e720c4a491fa3"
+    },
+    {
+      "path": "SOURCE_PROVENANCE.json",
+      "bytes": 1187,
+      "sha256": "c42faf9c4e35dad395842676e36bc41ef12c2d4714f03f81c220ab6d4eb9c2a9"
+    },
+    {
+      "path": "TLog.txt",
+      "bytes": 18050,
+      "sha256": "a9cf6880aa0a51697b21fdc49af921af845c13ba4728e68028251e4b82657df5"
+    },
+    {
+      "path": "UNIVERSAL_LOG_V8_12_ORIGINAL.py",
+      "bytes": 683520,
+      "sha256": "c058c74535966f421195f41fbc4bb5a0f358091b2ac3104d8cde4256701fe5ae"
+    },
+    {
+      "path": "UNIVERSAL_LOG_V8_38_MASTER_MONOLITH.py",
+      "bytes": 1882460,
+      "sha256": "fddf2a488f79051973a59accc85cfb0ee254e2f81fae7a47d7a413c65918cfee"
+    },
+    {
+      "path": "docs/V838_ARCHITECTURE_FR.md",
+      "bytes": 2128,
+      "sha256": "abc22cd3ab4facc000e3c49b619ab70c9adb05cd1ce5ec0fa50747476f9b6d03"
+    },
+    {
+      "path": "docs/V838_INDEX_SOURCES_ET_PROVENANCE_FR.md",
+      "bytes": 2382,
+      "sha256": "609a2e764b6fcc54d8f1eaf818c072b960ca6dbaf1875427ef59cb1a69d67b69"
+    },
+    {
+      "path": "historical_packages/UNIVERSAL_LOG_V8_31_MULTISCALE_TENSION_SPECTRUM_PACKAGE.zip",
+      "bytes": 2083763,
+      "sha256": "386420e675df4f64cf2f42c3763bbf89a6fd63c0692d5fb176aa42cb0aac6e4a"
+    },
+    {
+      "path": "historical_packages/UNIVERSAL_LOG_V8_32_CROSS_SYSTEM_REPLICATION_PACKAGE.zip",
+      "bytes": 3435308,
+      "sha256": "565c45a2e091f356d51753d5a691ba61f03da1d44ce7d290417e82bc41e4e0f0"
+    },
+    {
+      "path": "historical_packages/UNIVERSAL_LOG_V8_33_POWER_IDENTIFIABILITY_PACKAGE.zip",
+      "bytes": 4247012,
+      "sha256": "19ce09f91a1d5285c8ef6bf1b3f2d2de97ff607c380a553a4d6980a67cfcbb57"
+    },
+    {
+      "path": "historical_packages/UNIVERSAL_LOG_V8_35_SPECTRAL_MULTIFRACTAL_VALIDATION_PACKAGE.zip",
+      "bytes": 704133,
+      "sha256": "8e27ee93ab863c2c96d22e098a0f1a1cce072fac66ff245ad2c40e7c9427738f"
+    },
+    {
+      "path": "historical_packages/UNIVERSAL_LOG_V8_36_DOMAIN_TRANSFER_CONDITIONAL_INDEPENDENCE_PACKAGE.zip",
+      "bytes": 22763210,
+      "sha256": "32872d9da9ac0354833ed1ecff44465df2a8ce6d95d96e1bd909c0c3c1cb3f05"
+    },
+    {
+      "path": "historical_packages/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION.zip",
+      "bytes": 11400,
+      "sha256": "1f8a981b6bf9206448fcc9665bbb9b69132644f96ff9d66f936206df2811b4e7"
+    },
+    {
+      "path": "historical_packages/UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION.zip",
+      "bytes": 15596,
+      "sha256": "dd958d8540913a1bd11b296c1d3757ac613f130cacdf3898d463afedab329006"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 108,
+      "sha256": "af1eb9689bfb193ff4a9200c3c7c75dc74b7646d7562c4ad596d76683ab5e7dc"
+    },
+    {
+      "path": "results/monolith_dispatch_v826/tests/self-test-v826.json",
+      "bytes": 4458,
+      "sha256": "13b42b64a01d95df468fc5bb2286988d162c1515bc1661f81701393a20292ef8"
+    },
+    {
+      "path": "results/v826/tests/self-test-v826.json",
+      "bytes": 4458,
+      "sha256": "13b42b64a01d95df468fc5bb2286988d162c1515bc1661f81701393a20292ef8"
+    },
+    {
+      "path": "runtime/engines/v812/UNIVERSAL_LOG_V8_12_MONOLITH.py",
+      "bytes": 683520,
+      "sha256": "c058c74535966f421195f41fbc4bb5a0f358091b2ac3104d8cde4256701fe5ae"
+    },
+    {
+      "path": "runtime/engines/v822/UNIVERSAL_LOG_v8_22.py",
+      "bytes": 1057569,
+      "sha256": "24fbe419ca877400c93e6266712aca4a2b5925194abf903109ea97ff0f1b6736"
+    },
+    {
+      "path": "runtime/engines/v826/UNIVERSAL_LOG_v8_26.py",
+      "bytes": 26949,
+      "sha256": "6d1f6d78e803b3ffa03e5248ba93120ab2b5d26d2fa3dee3df4ebf340b035043"
+    },
+    {
+      "path": "runtime/engines/v826/reference/Universal Log V8 12 0 Agents Monolith Dual Axis.py",
+      "bytes": 683520,
+      "sha256": "c058c74535966f421195f41fbc4bb5a0f358091b2ac3104d8cde4256701fe5ae"
+    },
+    {
+      "path": "runtime/engines/v835/package/TLog.txt",
+      "bytes": 18050,
+      "sha256": "a9cf6880aa0a51697b21fdc49af921af845c13ba4728e68028251e4b82657df5"
+    },
+    {
+      "path": "runtime/engines/v835/package/reference/user_sources/TLog.txt",
+      "bytes": 18050,
+      "sha256": "a9cf6880aa0a51697b21fdc49af921af845c13ba4728e68028251e4b82657df5"
+    },
+    {
+      "path": "runtime/engines/v835/package/reference/user_sources/Universal Log V8 12 0 Agents Monolith Dual Axis.py",
+      "bytes": 683520,
+      "sha256": "c058c74535966f421195f41fbc4bb5a0f358091b2ac3104d8cde4256701fe5ae"
+    },
+    {
+      "path": "runtime/engines/v835/package/scripts/v835/build_v835_reports.py",
+      "bytes": 13482,
+      "sha256": "f38fcb6ea55c1f0ba1131187cd8e488fc9a44963eb45accb4883e8a52cd5e704"
+    },
+    {
+      "path": "runtime/engines/v835/package/scripts/v835/run_v835_spectral_multifractal.py",
+      "bytes": 25958,
+      "sha256": "6e929ef997c831825578f76c95846658095a486afdc9da054f1a854422219aee"
+    },
+    {
+      "path": "runtime/engines/v835/package/scripts/v835/verify_v835_package.py",
+      "bytes": 10165,
+      "sha256": "beee67c1ee8ffa0a452b8e15562d434d3c6a8a86b7ead2a29bf91584dfcad969"
+    },
+    {
+      "path": "runtime/engines/v836/package/TLog.txt",
+      "bytes": 18050,
+      "sha256": "a9cf6880aa0a51697b21fdc49af921af845c13ba4728e68028251e4b82657df5"
+    },
+    {
+      "path": "runtime/engines/v836/package/reference/user_sources/TLog.txt",
+      "bytes": 18050,
+      "sha256": "a9cf6880aa0a51697b21fdc49af921af845c13ba4728e68028251e4b82657df5"
+    },
+    {
+      "path": "runtime/engines/v836/package/reference/user_sources/UNIVERSAL_LOG_v8_22_0_estimand_repair_mathematical_validation.py",
+      "bytes": 1057569,
+      "sha256": "24fbe419ca877400c93e6266712aca4a2b5925194abf903109ea97ff0f1b6736"
+    },
+    {
+      "path": "runtime/engines/v836/package/reference/user_sources/UNIVERSAL_LOG_v8_26_metric_harmonization.py",
+      "bytes": 26949,
+      "sha256": "6d1f6d78e803b3ffa03e5248ba93120ab2b5d26d2fa3dee3df4ebf340b035043"
+    },
+    {
+      "path": "runtime/engines/v836/package/reference/user_sources/Universal Log V8 12 0 Agents Monolith Dual Axis.py",
+      "bytes": 683520,
+      "sha256": "c058c74535966f421195f41fbc4bb5a0f358091b2ac3104d8cde4256701fe5ae"
+    },
+    {
+      "path": "runtime/engines/v836/package/reference/user_sources/run_v835_spectral_multifractal.py",
+      "bytes": 25958,
+      "sha256": "6e929ef997c831825578f76c95846658095a486afdc9da054f1a854422219aee"
+    },
+    {
+      "path": "runtime/engines/v836/package/scripts/v836/build_v836_reports.py",
+      "bytes": 11049,
+      "sha256": "b0a75624f535ef709f13a66d2054076774a376c13a405a53244e3d992973fa33"
+    },
+    {
+      "path": "runtime/engines/v836/package/scripts/v836/run_v836_domain_transfer.py",
+      "bytes": 31268,
+      "sha256": "cccc8af88db456d06bbd0ff8f3a35f36f32f7b5bfbfc32b56693a6645d43c304"
+    },
+    {
+      "path": "runtime/engines/v836/package/scripts/v836/verify_v836_package.py",
+      "bytes": 8941,
+      "sha256": "ae1acbc7ea960f0f837a218cf643e4e1e8ad96bd48a2b3b6eae9451035db7e07"
+    },
+    {
+      "path": "runtime/engines/v837/UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/CHANGELOG.md",
+      "bytes": 489,
+      "sha256": "7422978c30a67807773d10dd55718cf1242f1e69824855480fe527ca7a56c2a2"
+    },
+    {
+      "path": "runtime/engines/v837/UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/README.md",
+      "bytes": 1545,
+      "sha256": "f7c894d1b1e0bf1c563e391d175747ad8fc5a01639645b61d79f5471927ffb72"
+    },
+    {
+      "path": "runtime/engines/v837/UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/docs/V837_CONTRAT_PREENREGISTREMENT_FR.md",
+      "bytes": 8342,
+      "sha256": "b4423f6e52f8405cf037905263c66ac6b168ef5b9bdc76c7b5f7448078c4dbc3"
+    },
+    {
+      "path": "runtime/engines/v837/UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/results/audit_stdout.json",
+      "bytes": 2241,
+      "sha256": "c6591ebe09b65a1b2ac092d463b6e3340d6147c509aa7ba111ddec6d6cad3d71"
+    },
+    {
+      "path": "runtime/engines/v837/UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/results/v837_design_audit.json",
+      "bytes": 2241,
+      "sha256": "c6591ebe09b65a1b2ac092d463b6e3340d6147c509aa7ba111ddec6d6cad3d71"
+    },
+    {
+      "path": "runtime/engines/v837/UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/results/v837_replication_matrix.csv",
+      "bytes": 408,
+      "sha256": "c5b0616c67242ca9502f73cee51157c65584562c370568bd83926dd8b8ceca93"
+    },
+    {
+      "path": "runtime/engines/v837/UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/scripts/audit_v837_design.py",
+      "bytes": 3525,
+      "sha256": "5e48491c6e92318c4ff768ae369e34bc30f07d52903228ed7b2fe9d8d9fc03a0"
+    },
+    {
+      "path": "runtime/engines/v837/UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/tests/v837_design_audit.txt",
+      "bytes": 319,
+      "sha256": "34a2d77271814d128d7db642c13c6e896159a4a3f44d402cdd735ca8803c6a7a"
+    },
+    {
+      "path": "runtime/engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/CHANGELOG.md",
+      "bytes": 294,
+      "sha256": "d3ea4d8649b87c3d9fd38f92746d6494c4966018795a7ed99dca01e3664655d7"
+    },
+    {
+      "path": "runtime/engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/MANIFEST.json",
+      "bytes": 1657,
+      "sha256": "d32c7542d75c73950edd1e8e20449ac5b581d4a18021edfde8aa88431c8e6d7d"
+    },
+    {
+      "path": "runtime/engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/README.md",
+      "bytes": 521,
+      "sha256": "a1aaf5b309da27b655ae8cb9d0b8d5b6e64c2ba35a31bd1f1e095cd1523e18d5"
+    },
+    {
+      "path": "runtime/engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/docs/ERRATUM_V837.md",
+      "bytes": 297,
+      "sha256": "34ba4a847cb2e6aadd7487c3897cd4b06c612ad92be2222deb2cb3f47c1678fc"
+    },
+    {
+      "path": "runtime/engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/docs/V8371_RAPPORT_FR.md",
+      "bytes": 1314,
+      "sha256": "fd1b8b7a86743f0e8a217637e2edf95174befd1ee9251e68bd1aee71b87bbc5d"
+    },
+    {
+      "path": "runtime/engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/docs/V8371_RESULTATS_MONTE_CARLO_FR.md",
+      "bytes": 1970,
+      "sha256": "21f5b35ee7bc331e97e135b627f9ccbce7145c757696680eb782bbc9226379b7"
+    },
+    {
+      "path": "runtime/engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/results/run_stdout.json",
+      "bytes": 6000,
+      "sha256": "0a798da55c925f0191a54c8bd39aa2dcd7afede53bfccfd681399ba2b0906efe"
+    },
+    {
+      "path": "runtime/engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/results/v8371_monte_carlo_results.json",
+      "bytes": 5913,
+      "sha256": "8cb52ec50d9bab0f2db30e28c389f8fa46b047a293ab8e08548142332618a631"
+    },
+    {
+      "path": "runtime/engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/results/v8371_monte_carlo_summary.csv",
+      "bytes": 995,
+      "sha256": "c104ff7e21c459749b68dcbf4492d954fdb87d5d73a83bb6da1c2702391c5689"
+    },
+    {
+      "path": "runtime/engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/scripts/run_v8371_monte_carlo.py",
+      "bytes": 4309,
+      "sha256": "761cc9bd349b3e1d0f74662bc621558aab3a5ca6d781730247afdc2d23e61a29"
+    },
+    {
+      "path": "runtime/engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/tests/validation.txt",
+      "bytes": 261,
+      "sha256": "3cc1bb49eb44e821a7d5d18f6feeac7c8eac299d80a5978d3365b19a79bbe9f4"
+    },
+    {
+      "path": "runtime_payload.zip",
+      "bytes": 1315181,
+      "sha256": "a5be403fb8f7c0d45cbf8886e92617d90996cea4619e8ac6fae0ec5fb52164ad"
+    },
+    {
+      "path": "scripts/verify_v838_archive.py",
+      "bytes": 5125,
+      "sha256": "ef20b54333040fc7482f5f01482c3403abee57ec1ecee3f608215be2898ebbb0"
+    },
+    {
+      "path": "source_originals/TLog.txt",
+      "bytes": 18050,
+      "sha256": "a9cf6880aa0a51697b21fdc49af921af845c13ba4728e68028251e4b82657df5"
+    },
+    {
+      "path": "source_originals/UNIVERSAL_LOG_v8_22_0_estimand_repair_mathematical_validation.py",
+      "bytes": 1057569,
+      "sha256": "24fbe419ca877400c93e6266712aca4a2b5925194abf903109ea97ff0f1b6736"
+    },
+    {
+      "path": "source_originals/UNIVERSAL_LOG_v8_26_metric_harmonization.py",
+      "bytes": 26949,
+      "sha256": "6d1f6d78e803b3ffa03e5248ba93120ab2b5d26d2fa3dee3df4ebf340b035043"
+    },
+    {
+      "path": "source_originals/Universal Log V8 12 0 Agents Monolith Dual Axis.py",
+      "bytes": 683520,
+      "sha256": "c058c74535966f421195f41fbc4bb5a0f358091b2ac3104d8cde4256701fe5ae"
+    },
+    {
+      "path": "tests/independent_archive_validation.json",
+      "bytes": 361,
+      "sha256": "6b5c7a4ad1d72454bcef58d9ab8c8beb1f7d2f26c34a5314903ec139ac23dda7"
+    },
+    {
+      "path": "tests/independent_extracted_dispatch_v822.json",
+      "bytes": 6189,
+      "sha256": "18f571fdff26ad2d1a57237eedee35332053ad4cf33d7942c766435a3aa2b263"
+    },
+    {
+      "path": "tests/independent_extracted_dispatch_v826.json",
+      "bytes": 4459,
+      "sha256": "caf7557940d47aec2c3d7f34ff1a786b434f7d8f65d75ca617b6595b1686484d"
+    },
+    {
+      "path": "tests/independent_list_engines.txt",
+      "bytes": 598,
+      "sha256": "78cb11fd1f35813df6f34c9f8d5ebceb5ac078e58b71a6ec2df4542250f02bd2"
+    },
+    {
+      "path": "tests/monolith_dispatch_v812_help.txt",
+      "bytes": 6686,
+      "sha256": "b07068ccc40b59831a4135a823f770bae40d34566dbcfc06abc066c3b400c02f"
+    },
+    {
+      "path": "tests/monolith_dispatch_v822.json",
+      "bytes": 6189,
+      "sha256": "18f571fdff26ad2d1a57237eedee35332053ad4cf33d7942c766435a3aa2b263"
+    },
+    {
+      "path": "tests/monolith_dispatch_v826.json",
+      "bytes": 4459,
+      "sha256": "caf7557940d47aec2c3d7f34ff1a786b434f7d8f65d75ca617b6595b1686484d"
+    },
+    {
+      "path": "tests/monolith_dispatch_v835_help.txt",
+      "bytes": 283,
+      "sha256": "d54f63579dc4b2fc84df1344379d43b6711fe7e5f599873c9f8aadbcd554e80b"
+    },
+    {
+      "path": "tests/monolith_dispatch_v836_help.txt",
+      "bytes": 247,
+      "sha256": "1f6b27f1a20ee64d23d83e216c1a75a73003dbc065939b6cbb4b7d0c2f2051eb"
+    },
+    {
+      "path": "tests/monolith_dispatch_v837.json",
+      "bytes": 2241,
+      "sha256": "c6591ebe09b65a1b2ac092d463b6e3340d6147c509aa7ba111ddec6d6cad3d71"
+    },
+    {
+      "path": "tests/monolith_dispatch_v8371_smoke.json",
+      "bytes": 5913,
+      "sha256": "8cb52ec50d9bab0f2db30e28c389f8fa46b047a293ab8e08548142332618a631"
+    },
+    {
+      "path": "tests/v822_selftest_stdout.json",
+      "bytes": 6189,
+      "sha256": "18f571fdff26ad2d1a57237eedee35332053ad4cf33d7942c766435a3aa2b263"
+    },
+    {
+      "path": "tests/v826_selftest_stdout.json",
+      "bytes": 4459,
+      "sha256": "caf7557940d47aec2c3d7f34ff1a786b434f7d8f65d75ca617b6595b1686484d"
+    },
+    {
+      "path": "tests/v835_help.txt",
+      "bytes": 283,
+      "sha256": "d54f63579dc4b2fc84df1344379d43b6711fe7e5f599873c9f8aadbcd554e80b"
+    },
+    {
+      "path": "tests/v836_help.txt",
+      "bytes": 247,
+      "sha256": "1f6b27f1a20ee64d23d83e216c1a75a73003dbc065939b6cbb4b7d0c2f2051eb"
+    },
+    {
+      "path": "tests/v8371_smoke.json",
+      "bytes": 5913,
+      "sha256": "8cb52ec50d9bab0f2db30e28c389f8fa46b047a293ab8e08548142332618a631"
+    },
+    {
+      "path": "tests/v837_design_rerun.json",
+      "bytes": 2241,
+      "sha256": "c6591ebe09b65a1b2ac092d463b6e3340d6147c509aa7ba111ddec6d6cad3d71"
+    }
+  ],
+  "integrity_audit": {
+    "passed": 18,
+    "total": 18,
+    "all_passed": true,
+    "note": "tests/v838_archive_integrity.json and tests/v838_archive_integrity_stdout.json are excluded from checksums to avoid recursive self-hashing."
+  }
+}

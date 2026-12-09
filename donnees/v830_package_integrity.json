@@ -1,0 +1,161 @@
+{
+  "version": "v8.30.0",
+  "passed": 28,
+  "n_checks": 28,
+  "all_passed": true,
+  "scope": "Package, source fidelity, shared-embedding design and prespecified synthetic-construct checks. Not a proof of universal validity or a confirmatory surrogate test.",
+  "checks": [
+    {
+      "check": "Inherited V8.22 repair suite passes 27/27",
+      "passed": true,
+      "detail": 27
+    },
+    {
+      "check": "V8.30 experiment assertions pass 15/15",
+      "passed": true,
+      "detail": 15
+    },
+    {
+      "check": "Smooth panel has 192 records",
+      "passed": true,
+      "detail": 192
+    },
+    {
+      "check": "Smooth panel contains 48 unique embedded-cloud configurations",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Each smooth cloud receives all four signatures",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "All smooth methods use identical embedded cloud flag",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Smooth panel covers circle and torus",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Theiler sensitivity sweep retains 10, 30, 60 and 100",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Theiler is never below the delay-vector overlap in the main panel",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Circle D2 stays near nominal dimension one in tested sweep",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Torus D2 exhibits embedding/lag sensitivity rather than a universal plateau",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Cantor panel has 96 same-cloud method records",
+      "passed": true,
+      "detail": 96
+    },
+    {
+      "check": "Each Cantor embedded cloud receives four distinct signatures",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Cantor theoretical dimensions agree at uniform weight p=0.5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Cantor theoretical dimensions separate at nonuniform weight p=0.8",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Cantor p=.8 CorrD2 tracks product D2 within MAE 0.08",
+      "passed": true,
+      "detail": 0.03493977244867872
+    },
+    {
+      "check": "Cantor p=.8 TwoNN tracks product D1 within MAE 0.15",
+      "passed": true,
+      "detail": 0.10838821525625782
+    },
+    {
+      "check": "Hénon original and all three surrogate families present",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Hénon panel contains 3 originals and 18 surrogates per null",
+      "passed": true,
+      "detail": {
+        "rows_by_type": {
+          "iaaft": 72,
+          "original": 12,
+          "phase_randomized": 72,
+          "shuffle": 72
+        }
+      }
+    },
+    {
+      "check": "Shuffle preserves exact amplitude multisets",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Phase randomization preserves Fourier amplitudes to numerical tolerance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "IAAFT preserves marginal and approximates Fourier amplitudes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Empirical surrogate rank p-values acknowledge six surrogates per base sequence",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Hénon D2 original median is below all three surrogate-family medians",
+      "passed": true,
+      "detail": {
+        "iaaft": 3.8276546693937874,
+        "original": 1.2784797402632175,
+        "phase_randomized": 4.187637859591828,
+        "shuffle": 3.967107672204869
+      }
+    },
+    {
+      "check": "No T_log, d_null, d_ref=4 validation or global resultant is asserted",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "TLog.txt remains byte-identical to provided source",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "User monolith is included byte-identical",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "All principal V8.30 documents, scripts and figures exist",
+      "passed": true,
+      "detail": []
+    }
+  ]
+}

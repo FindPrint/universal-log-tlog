@@ -1,0 +1,194 @@
+{
+  "version": "8.31.0",
+  "passed": 37,
+  "n_checks": 37,
+  "all_passed": true,
+  "scope": "Package integrity, source fidelity, surrogate-fidelity contracts and conditional multiscale calibration checks. This is not proof of a universal Hénon signature or a final T_log.",
+  "checks": [
+    {
+      "check": "Inherited V8.22 synthetic suite passes 27/27",
+      "passed": true,
+      "detail": 27
+    },
+    {
+      "check": "V8.31 benchmark assertions pass 15/15",
+      "passed": true,
+      "detail": 15
+    },
+    {
+      "check": "Manifest marks all three base replicates complete",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Total record count is 894",
+      "passed": true,
+      "detail": 894
+    },
+    {
+      "check": "Record composition is 3 originals and 891 surrogates",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Each null family has exactly 99 surrogates per base replicate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Each of the three null families has 297 rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Each base seed has one original sequence",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "All series use embedding m=5, tau=1, Theiler=60 and n=1600",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "All rows flag the common embedded cloud",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "All shuffle surrogates preserve the exact empirical marginal",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "All phase surrogates preserve Fourier amplitude spectrum to tolerance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "All IAAFT surrogates preserve exact marginal and record spectral residual",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Fidelity summary contains exactly three distinct null families",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "IAAFT median best iteration is recorded, not a count of non-missing rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Each sequence has ten profile coordinates",
+      "passed": true,
+      "detail": 8940
+    },
+    {
+      "check": "D2 profile contains five radius bands",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Neighbourhood profile contains five k values",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Both profile families remain separately named",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Primary estimates retain separate estimand labels",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "No method-averaged scalar or cross-estimand gap is created",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Primary empirical calibration has 36 rows (12 per base)",
+      "passed": true,
+      "detail": 36
+    },
+    {
+      "check": "Every primary lower-tail p-value reaches the B=99 floor 0.01",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Every primary two-sided p-value reaches the symmetric floor 0.02",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Every primary comparison has complete directional separation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Fisher-Holm primary table covers all 12 method/null hypotheses",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Primary Holm-adjusted p-value is approximately 0.007834",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Profile maxT tests cover 18 base/null/profile combinations",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Every profile maxT p-value is at the 0.01 floor",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "MaxT results include both five-coordinate profile families",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Fisher-Holm profile table covers six hypotheses",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Profile Holm-adjusted p-value is approximately 0.0006615",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "No final T_log, d_null, d_ref=4 validation or global resultant is claimed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "No real market data are claimed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "TLog.txt is byte-identical to the source provided",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "User monolith is byte-identical to the source provided",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "All principal V8.31 reports, scripts, figures and calibration files exist",
+      "passed": true,
+      "detail": []
+    }
+  ]
+}

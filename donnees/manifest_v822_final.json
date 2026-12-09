@@ -1,0 +1,330 @@
+{
+  "version": "8.22.0",
+  "source_study": "UNIVERSAL_LOG V8.20 Ising 2D Monte Carlo confirmation cohort",
+  "reanalysis_design": {
+    "sizes": [
+      8,
+      12,
+      16,
+      24
+    ],
+    "temperatures": [
+      2.1,
+      2.269185314213022,
+      2.45
+    ],
+    "replicates_per_cell": 3,
+    "chains": 36,
+    "observables": [
+      "magnetization_signed",
+      "energy_per_spin"
+    ],
+    "series": 72,
+    "observations_per_series": 400,
+    "new_simulations": false
+  },
+  "repairs": {
+    "registry_methods": 10,
+    "synthetic_checks": 27,
+    "synthetic_passed": 27,
+    "ising_d2_rows": 288,
+    "d1_series": 72,
+    "candidate_acceptance_rows": 14
+  },
+  "D2_embedding_summary": [
+    {
+      "observable": "energy",
+      "embedding_dim": 2,
+      "n_values": 33,
+      "median_D2": 1.9758755476518066,
+      "q10_D2": 1.9350549010622182,
+      "q90_D2": 2.013481343324819,
+      "min_D2": 1.8796202598173972,
+      "max_D2": 2.1134926201532687,
+      "median_R2": 0.9885546896899609,
+      "accepted": 33
+    },
+    {
+      "observable": "energy",
+      "embedding_dim": 3,
+      "n_values": 36,
+      "median_D2": 2.7216270195537557,
+      "q10_D2": 2.677773121200805,
+      "q90_D2": 2.7670611204083846,
+      "min_D2": 2.6410494671781444,
+      "max_D2": 2.8261399514333783,
+      "median_R2": 0.997843078560622,
+      "accepted": 36
+    },
+    {
+      "observable": "energy",
+      "embedding_dim": 4,
+      "n_values": 36,
+      "median_D2": 3.3878447438608887,
+      "q10_D2": 3.3130165376093874,
+      "q90_D2": 3.4425636459356066,
+      "min_D2": 3.268836113574091,
+      "max_D2": 3.490798557168388,
+      "median_R2": 0.9975902617093941,
+      "accepted": 36
+    },
+    {
+      "observable": "energy",
+      "embedding_dim": 5,
+      "n_values": 36,
+      "median_D2": 3.9481935108840065,
+      "q10_D2": 3.8404234172516296,
+      "q90_D2": 4.078156318139682,
+      "min_D2": 3.780578510222209,
+      "max_D2": 4.191460345149747,
+      "median_R2": 0.9966595505513682,
+      "accepted": 36
+    },
+    {
+      "observable": "magnetization",
+      "embedding_dim": 2,
+      "n_values": 35,
+      "median_D2": 1.7406628701173108,
+      "q10_D2": 1.4271656504210708,
+      "q90_D2": 1.950613011900179,
+      "min_D2": 0.9134771866330146,
+      "max_D2": 2.037461162607506,
+      "median_R2": 0.9850909271949841,
+      "accepted": 35
+    },
+    {
+      "observable": "magnetization",
+      "embedding_dim": 3,
+      "n_values": 36,
+      "median_D2": 2.213386142550938,
+      "q10_D2": 1.8516959751184205,
+      "q90_D2": 2.6309694899210383,
+      "min_D2": 1.4588388474192189,
+      "max_D2": 2.714763024398884,
+      "median_R2": 0.9879141154950744,
+      "accepted": 36
+    },
+    {
+      "observable": "magnetization",
+      "embedding_dim": 4,
+      "n_values": 36,
+      "median_D2": 2.516560276514597,
+      "q10_D2": 2.096318064749972,
+      "q90_D2": 3.261051409692489,
+      "min_D2": 1.718341274344628,
+      "max_D2": 3.3553544823698043,
+      "median_R2": 0.9857422323682402,
+      "accepted": 36
+    },
+    {
+      "observable": "magnetization",
+      "embedding_dim": 5,
+      "n_values": 36,
+      "median_D2": 2.75119684503237,
+      "q10_D2": 2.24557194859786,
+      "q90_D2": 3.7381260949287403,
+      "min_D2": 1.840267125020538,
+      "max_D2": 3.9114348291697953,
+      "median_R2": 0.98519116434883,
+      "accepted": 36
+    }
+  ],
+  "D2_strict_vs_relaxed": [
+    {
+      "observable": "energy",
+      "embedding_dim": 2,
+      "criterion": "relaxed",
+      "n_valid": 33,
+      "median_D2": 1.9758755476518064,
+      "q10_D2": 1.9350549010622182,
+      "q90_D2": 2.013481343324819,
+      "median_R2": 0.9885546896899609
+    },
+    {
+      "observable": "energy",
+      "embedding_dim": 2,
+      "criterion": "strict",
+      "n_valid": 24,
+      "median_D2": 1.9696847760434146,
+      "q10_D2": 1.936112358230982,
+      "q90_D2": 1.99398818374203,
+      "median_R2": 0.9885546896899609
+    },
+    {
+      "observable": "energy",
+      "embedding_dim": 5,
+      "criterion": "relaxed",
+      "n_valid": 36,
+      "median_D2": 3.9481935108840065,
+      "q10_D2": 3.840423417251629,
+      "q90_D2": 4.078156318139682,
+      "median_R2": 0.9966595505513682
+    },
+    {
+      "observable": "energy",
+      "embedding_dim": 5,
+      "criterion": "strict",
+      "n_valid": 0,
+      "median_D2": NaN,
+      "q10_D2": NaN,
+      "q90_D2": NaN,
+      "median_R2": NaN
+    },
+    {
+      "observable": "magnetization",
+      "embedding_dim": 2,
+      "criterion": "relaxed",
+      "n_valid": 35,
+      "median_D2": 1.7406628701173108,
+      "q10_D2": 1.4271656504210708,
+      "q90_D2": 1.950613011900179,
+      "median_R2": 0.9850909271949841
+    },
+    {
+      "observable": "magnetization",
+      "embedding_dim": 2,
+      "criterion": "strict",
+      "n_valid": 28,
+      "median_D2": 1.7260968335508104,
+      "q10_D2": 1.5292357938665027,
+      "q90_D2": 1.9338467979936527,
+      "median_R2": 0.9887076223868512
+    },
+    {
+      "observable": "magnetization",
+      "embedding_dim": 5,
+      "criterion": "relaxed",
+      "n_valid": 36,
+      "median_D2": 2.75119684503237,
+      "q10_D2": 2.24557194859786,
+      "q90_D2": 3.7381260949287407,
+      "median_R2": 0.9851911643488299
+    },
+    {
+      "observable": "magnetization",
+      "embedding_dim": 5,
+      "criterion": "strict",
+      "n_valid": 13,
+      "median_D2": 2.6463401437501166,
+      "q10_D2": 2.4091949137127493,
+      "q90_D2": 2.9278891367308275,
+      "median_R2": 0.9851223850116688
+    }
+  ],
+  "D1_acceptance": [
+    {
+      "observable": "energy",
+      "method": "D1_multiresolution",
+      "accepted": 36,
+      "total": 36
+    },
+    {
+      "observable": "magnetization",
+      "method": "D1_multiresolution",
+      "accepted": 25,
+      "total": 36
+    }
+  ],
+  "limitations": [
+    "reuses previously generated Monte Carlo trajectories; not an independent simulation replication",
+    "only three of five temperatures included in this balanced subset",
+    "D2 estimates vary strongly with embedding dimension; no stable m-plateau established",
+    "Theiler lag is ACF 1/e heuristic, not an optimally estimated exclusion window",
+    "D1 is a finite-grid candidate, not an established asymptotic limit",
+    "DANCo canonical, MFA factor mixture, exact Kolmogorov dimension and persistent-homology dimension remain unresolved",
+    "no universal d_ref=4 or global geometric resultant is inferred"
+  ],
+  "validation_suites": [
+    {
+      "version": "v822",
+      "passed": 27,
+      "tests": 27,
+      "all_passed": true
+    },
+    {
+      "version": "v8211",
+      "passed": 25,
+      "tests": 25,
+      "all_passed": true
+    },
+    {
+      "version": "v820",
+      "passed": 16,
+      "tests": 16,
+      "all_passed": true
+    },
+    {
+      "version": "v819",
+      "passed": 18,
+      "tests": 18,
+      "all_passed": true
+    },
+    {
+      "version": "v818",
+      "passed": 21,
+      "tests": 21,
+      "all_passed": true
+    },
+    {
+      "version": "v817",
+      "passed": 20,
+      "tests": 20,
+      "all_passed": true
+    },
+    {
+      "version": "v815",
+      "passed": 10,
+      "tests": 10,
+      "all_passed": true
+    },
+    {
+      "version": "v813",
+      "passed": 6,
+      "tests": 6,
+      "all_passed": true
+    }
+  ],
+  "total_unique_tests_passed": 143,
+  "total_unique_tests": 143,
+  "tlog_policy": "candidate_arithmetic_only; no repaired estimator result is scientifically validated by the code alone",
+  "d2_embedding_plateau_audit": {
+    "energy": {
+      "complete_m_sweeps": 33,
+      "monotone_increasing_among_complete": 33,
+      "incomplete_at_m2": 3
+    },
+    "magnetization": {
+      "complete_m_sweeps": 35,
+      "monotone_increasing_among_complete": 33,
+      "complete_nonmonotone": 2,
+      "incomplete_at_m2": 1
+    },
+    "interpretation": "No common plateau across embedding dimensions is established."
+  },
+  "strict_d2_window_finding": {
+    "energy_m5": {
+      "accepted_relaxed": 36,
+      "accepted_strict": 0
+    },
+    "magnetization_m5": {
+      "accepted_relaxed": 36,
+      "accepted_strict": 13
+    }
+  },
+  "deferred_estimands": [
+    "canonical DANCo",
+    "MFA factor mixture",
+    "exact Kolmogorov dimension",
+    "persistent-homology dimension",
+    "universal d_ref=4",
+    "global geometric resultant"
+  ],
+  "integrity_checks": {
+    "ising_csv_count": 60,
+    "rows_per_csv": 400,
+    "d2_series_embedding_rows": 288,
+    "d1_series": 72,
+    "synthetic_checks": 27,
+    "repair_methods": 10
+  }
+}

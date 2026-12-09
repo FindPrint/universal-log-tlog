@@ -1,0 +1,269 @@
+{
+  "version": "8.36.0",
+  "n_checks": 52,
+  "n_passed": 52,
+  "n_failed": 0,
+  "all_passed": true,
+  "checks": [
+    {
+      "check": "All V8.36 scripts compile",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "TLog.txt byte-identical to uploaded source",
+      "passed": true,
+      "detail": "a9cf6880aa0a51697b21fdc49af921af845c13ba4728e68028251e4b82657df5"
+    },
+    {
+      "check": "Reference TLog.txt byte-identical to uploaded source",
+      "passed": true,
+      "detail": "a9cf6880aa0a51697b21fdc49af921af845c13ba4728e68028251e4b82657df5"
+    },
+    {
+      "check": "V8.12 monolith byte-identical to uploaded source",
+      "passed": true,
+      "detail": "c058c74535966f421195f41fbc4bb5a0f358091b2ac3104d8cde4256701fe5ae"
+    },
+    {
+      "check": "360 signatures generated",
+      "passed": true,
+      "detail": "360"
+    },
+    {
+      "check": "All seven domain families match plan",
+      "passed": true,
+      "detail": "{'ising_2d': 96, 'fbm_graph_control': 60, 'fgn_control': 60, 'deterministic_ode': 48, 'binomial_cascade_control': 40, 'synthetic_finance_proxy': 40, 'periodic_control': 16}"
+    },
+    {
+      "check": "Series manifest has 360 rows",
+      "passed": true,
+      "detail": "360"
+    },
+    {
+      "check": "Every series has 8192 observations",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "All signature IDs unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "228 underlying trajectories tracked",
+      "passed": true,
+      "detail": "228"
+    },
+    {
+      "check": "NPZ stores all 360 raw series",
+      "passed": true,
+      "detail": "360"
+    },
+    {
+      "check": "Every raw series length is 8192",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "All raw series values finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "24 independent Ising chains represented",
+      "passed": true,
+      "detail": "24"
+    },
+    {
+      "check": "Each Ising chain exports four observables",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Ising lattice sizes are L=16 and 24",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Ising temperatures are Tc-near 0.95/1/1.05",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Ising flip fraction stays within [0,1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Ising run uses deterministic seed per chain",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fGn beta truth retained as 2H-1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fGn increments are not assigned fBm graph truth",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fBm graph truth retained as 2-H",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fBm path graph truth is not reused as attractor truth",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Binomial cascade p values are .65/.80",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Synthetic finance proxy is GARCH, not real market data",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "All five estimator families are present",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Beta qualification uses only the three documented statuses",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MFDFA failures stay missing rather than being filled",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "D1 m=3 and m=5 reported separately",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Levina-Bickel m=3 and m=5 reported separately",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Theiler and ACF censoring diagnostics retained",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "D1 implementation limitation is documented",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "42 predeclared candidate-anchor-domain comparisons",
+      "passed": true,
+      "detail": "42"
+    },
+    {
+      "check": "All seven domains represented in conditional map",
+      "passed": true,
+      "detail": "7"
+    },
+    {
+      "check": "Only qualified beta estimates enter conditional testing",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Holm correction uses entire 42-test family",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Estimable-subfamily Holm diagnostic retained",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Unidentifiable comparisons are labelled explicitly",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "No nonsignificance is labelled proof of independence",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Partial associations report trajectory bootstrap CIs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "All identifiable permutation p-values are finite in [0,1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Global Holm p-values are finite in [0,1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "112 matched noise-stress rows",
+      "passed": true,
+      "detail": "112"
+    },
+    {
+      "check": "Eight paths per domain at two SNR levels",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Noise SNR values are 40 and 20 dB",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Noise shifts are computed relative to matched clean series",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "No scalar d_null selected",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "No d_ref=4 validation claimed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "No final T_log calculated",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "No triangulation or resultant executed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "No empirical BTC data claimed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "All V8.36 report and figure artifacts exist",
+      "passed": true,
+      "detail": "[]"
+    }
+  ]
+}

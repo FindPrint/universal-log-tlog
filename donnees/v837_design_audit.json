@@ -1,0 +1,71 @@
+{
+  "version": "8.37.0-protocol",
+  "status": "design_audit_only_no_scientific_simulations_run",
+  "confirmatory_hypotheses": 42,
+  "family_alpha": 0.05,
+  "bonferroni_alpha_per_hypothesis": 0.0011904761904761906,
+  "equivalence_margin_abs_rho": 0.2,
+  "fisher_z_approx_required_n_80pct": 457,
+  "fisher_z_approx_required_n_90pct": 537,
+  "planned_independent_trajectories": 3702,
+  "planned_strata": 33,
+  "domains": [
+    {
+      "domain": "ising_2d",
+      "strata": 6,
+      "replicates_per_stratum": 100,
+      "independent_trajectories": 600,
+      "stratification_factor": "L × T/Tc",
+      "meets_80pct_fisherz_target": true
+    },
+    {
+      "domain": "lorenz_rossler",
+      "strata": 6,
+      "replicates_per_stratum": 100,
+      "independent_trajectories": 600,
+      "stratification_factor": "système × régime paramétrique",
+      "meets_80pct_fisherz_target": true
+    },
+    {
+      "domain": "periodic_oscillator",
+      "strata": 5,
+      "replicates_per_stratum": 100,
+      "independent_trajectories": 500,
+      "stratification_factor": "fréquence × perturbation",
+      "meets_80pct_fisherz_target": true
+    },
+    {
+      "domain": "fgn",
+      "strata": 3,
+      "replicates_per_stratum": 167,
+      "independent_trajectories": 501,
+      "stratification_factor": "H",
+      "meets_80pct_fisherz_target": true
+    },
+    {
+      "domain": "fbm",
+      "strata": 3,
+      "replicates_per_stratum": 167,
+      "independent_trajectories": 501,
+      "stratification_factor": "H",
+      "meets_80pct_fisherz_target": true
+    },
+    {
+      "domain": "binomial_cascade",
+      "strata": 5,
+      "replicates_per_stratum": 100,
+      "independent_trajectories": 500,
+      "stratification_factor": "p",
+      "meets_80pct_fisherz_target": true
+    },
+    {
+      "domain": "garch_synthetic",
+      "strata": 5,
+      "replicates_per_stratum": 100,
+      "independent_trajectories": 500,
+      "stratification_factor": "régime paramétrique",
+      "meets_80pct_fisherz_target": true
+    }
+  ],
+  "important_limitation": "Planning approximation only. Final power must be simulated for the exact stratified, trajectory-clustered permutation and TOST procedures, including qualification failures and missingness."
+}

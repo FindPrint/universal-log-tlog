@@ -1,0 +1,99 @@
+{
+  "version": "8.38.0",
+  "n_checks": 18,
+  "n_passed": 18,
+  "n_failed": 0,
+  "all_passed": true,
+  "checks": [
+    {
+      "check": "SHA-256 provenance source_originals/TLog.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "SHA-256 provenance source_originals/Universal Log V8 12 0 Agents Monolith Dual Axis.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "SHA-256 provenance source_originals/UNIVERSAL_LOG_v8_22_0_estimand_repair_mathematical_validation.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "SHA-256 provenance source_originals/UNIVERSAL_LOG_v8_26_metric_harmonization.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Master monolith exists",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Embedded runtime payload exists",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Seven versioned engine entry points are present",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "All seven historical ZIP snapshots open and pass CRC",
+      "passed": true,
+      "detail": "['UNIVERSAL_LOG_V8_31_MULTISCALE_TENSION_SPECTRUM_PACKAGE.zip: OK', 'UNIVERSAL_LOG_V8_32_CROSS_SYSTEM_REPLICATION_PACKAGE.zip: OK', 'UNIVERSAL_LOG_V8_33_POWER_IDENTIFIABILITY_PACKAGE.zip: OK', 'UNIVERSAL_LOG_V8_35_SPECTRAL_MULTIFRACTAL_VALIDATION_PACKAGE.zip: OK', 'UNIVERSAL_LOG_V8_36_DOMAIN_TRANSFER_CONDITIONAL_INDEPENDENCE_PACKAGE.zip: OK', 'UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION.zip: OK', 'UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION.zip: OK']"
+    },
+    {
+      "check": "Embedded runtime extracts and all Python files compile",
+      "passed": true,
+      "detail": "{'version': '8.38.0-master-monolith', 'payload_sha256': 'a5be403fb8f7c0d45cbf8886e92617d90996cea4619e8ac6fae0ec5fb52164ad', 'python_files_compiled': 17, 'failures': []}\n"
+    },
+    {
+      "check": "V8.22 dispatcher test",
+      "passed": true,
+      "detail": "27/27"
+    },
+    {
+      "check": "V8.26 dispatcher test",
+      "passed": true,
+      "detail": "27/27"
+    },
+    {
+      "check": "V8.12 dispatcher help",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "V8.35 dispatcher help",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "V8.36 dispatcher help",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "V8.37 design audit 33 strata / 3702 trajectories",
+      "passed": true,
+      "detail": "{'version': '8.37.0-protocol', 'status': 'design_audit_only_no_scientific_simulations_run', 'confirmatory_hypotheses': 42, 'family_alpha': 0.05, 'bonferroni_alpha_per_hypothesis': 0.0011904761904761906, 'equivalence_margin_abs_rho': 0.2, 'fisher_z_approx_required_n_80pct': 457, 'fisher_z_approx_required_n_90pct': 537, 'planned_independent_trajectories': 3702, 'planned_strata': 33, 'domains': [{'domain': 'ising_2d', 'strata': 6, 'replicates_per_stratum': 100, 'independent_trajectories': 600, 'stratification_factor': 'L × T/Tc', 'meets_80pct_fisherz_target': True}, {'domain': 'lorenz_rossler', 'strata': 6, 'replicates_per_stratum': 100, 'independent_trajectories': 600, 'stratification_factor': 'système × régime paramétrique', 'meets_80pct_fisherz_target': True}, {'domain': 'periodic_oscillator', 'strata': 5, 'replicates_per_stratum': 100, 'independent_trajectories': 500, 'stratification_factor': 'fréquence × perturbation', 'meets_80pct_fisherz_target': True}, {'domain': 'fgn', 'strata': 3, 'replicates_per_stratum': 167, 'independent_trajectories': 501, 'stratification_factor': 'H', 'meets_80pct_fisherz_target': True}, {'domain': 'fbm', 'strata': 3, 'replicates_per_stratum': 167, 'independent_trajectories': 501, 'stratification_factor': 'H', 'meets_80pct_fisherz_target': True}, {'domain': 'binomial_cascade', 'strata': 5, 'replicates_per_stratum': 100, 'independent_trajectories': 500, 'stratification_factor': 'p', 'meets_80pct_fisherz_target': True}, {'domain': 'garch_synthetic', 'strata': 5, 'replicates_per_stratum': 100, 'independent_trajectories': 500, 'stratification_factor': 'régime paramétrique', 'meets_80pct_fisherz_target': True}], 'important_limitation': 'Planning approximation only. Final power must be simulated for the exact stratified, trajectory-clustered permutation and TOST procedures, including qualification failures and missingness.'}"
+    },
+    {
+      "check": "V8.37.1 16-cell dispatcher smoke test",
+      "passed": true,
+      "detail": "{'version': '8.37.1', 'status': 'completed_monte_carlo_statistical_engine_benchmark', 'seed': 837101, 'monte_carlo_replicates_per_cell': 200, 'family_hypotheses': 42, 'family_alpha': 0.05, 'bonferroni_alpha_per_hypothesis': 0.0011904761904761906, 'equivalence_margin_abs_rho': 0.2, 'method': 'within-stratum centering; trajectory-level partial Pearson correlation; Fisher-z approximation; two-sided dependency test; Bonferroni-adjusted TOST confidence criterion', 'conditions': [{'n_planned': 500, 'n_strata': 5, 'rho_true': 0.0, 'missing_fraction': 0.0, 'replicates': 200, 'dependency_detection_rate': 0.0, 'equivalence_decision_rate': 0.83, 'inconclusive_rate': 0.17, 'mean_rho_hat': -0.005927461358717667}, {'n_planned': 500, 'n_strata': 5, 'rho_true': 0.2, 'missing_fraction': 0.0, 'replicates': 200, 'dependency_detection_rate': 0.915, 'equivalence_decision_rate': 0.0, 'inconclusive_rate': 0.085, 'mean_rho_hat': 0.20626521396815012}, {'n_planned': 500, 'n_strata': 5, 'rho_true': 0.3, 'missing_fraction': 0.0, 'replicates': 200, 'dependency_detection_rate': 1.0, 'equivalence_decision_rate': 0.0, 'inconclusive_rate': 0.0, 'mean_rho_hat': 0.3022204813820035}, {'n_planned': 500, 'n_strata': 5, 'rho_true': 0.5, 'missing_fraction': 0.0, 'replicates': 200, 'dependency_detection_rate': 1.0, 'equivalence_decision_rate': 0.0, 'inconclusive_rate': 0.0, 'mean_rho_hat': 0.5006794792863271}, {'n_planned': 500, 'n_strata': 5, 'rho_true': 0.0, 'missing_fraction': 0.15, 'replicates': 200, 'dependency_detection_rate': 0.0, 'equivalence_decision_rate': 0.76, 'inconclusive_rate': 0.24, 'mean_rho_hat': 0.0005199739335463549}, {'n_planned': 500, 'n_strata': 5, 'rho_true': 0.2, 'missing_fraction': 0.15, 'replicates': 200, 'dependency_detection_rate': 0.815, 'equivalence_decision_rate': 0.005, 'inconclusive_rate': 0.18, 'mean_rho_hat': 0.1982305620064142}, {'n_planned': 500, 'n_strata': 5, 'rho_true': 0.3, 'missing_fraction': 0.15, 'replicates': 200, 'dependency_detection_rate': 1.0, 'equivalence_decision_rate': 0.0, 'inconclusive_rate': 0.0, 'mean_rho_hat': 0.3005563220387982}, {'n_planned': 500, 'n_strata': 5, 'rho_true': 0.5, 'missing_fraction': 0.15, 'replicates': 200, 'dependency_detection_rate': 1.0, 'equivalence_decision_rate': 0.0, 'inconclusive_rate': 0.0, 'mean_rho_hat': 0.4977592434782322}, {'n_planned': 600, 'n_strata': 5, 'rho_true': 0.0, 'missing_fraction': 0.0, 'replicates': 200, 'dependency_detection_rate': 0.005, 'equivalence_decision_rate': 0.95, 'inconclusive_rate': 0.045, 'mean_rho_hat': 0.0019811385305084596}, {'n_planned': 600, 'n_strata': 5, 'rho_true': 0.2, 'missing_fraction': 0.0, 'replicates': 200, 'dependency_detection_rate': 0.945, 'equivalence_decision_rate': 0.005, 'inconclusive_rate': 0.05, 'mean_rho_hat': 0.1974137216432218}, {'n_planned': 600, 'n_strata': 5, 'rho_true': 0.3, 'missing_fraction': 0.0, 'replicates': 200, 'dependency_detection_rate': 1.0, 'equivalence_decision_rate': 0.0, 'inconclusive_rate': 0.0, 'mean_rho_hat': 0.30041538630780723}, {'n_planned': 600, 'n_strata': 5, 'rho_true': 0.5, 'missing_fraction': 0.0, 'replicates': 200, 'dependency_detection_rate': 1.0, 'equivalence_decision_rate': 0.0, 'inconclusive_rate': 0.0, 'mean_rho_hat': 0.498775351383275}, {'n_planned': 600, 'n_strata': 5, 'rho_true': 0.0, 'missing_fraction': 0.15, 'replicates': 200, 'dependency_detection_rate': 0.005, 'equivalence_decision_rate': 0.905, 'inconclusive_rate': 0.09, 'mean_rho_hat': -0.005913094998676939}, {'n_planned': 600, 'n_strata': 5, 'rho_true': 0.2, 'missing_fraction': 0.15, 'replicates': 200, 'dependency_detection_rate': 0.88, 'equivalence_decision_rate': 0.005, 'inconclusive_rate': 0.115, 'mean_rho_hat': 0.2013742696758323}, {'n_planned': 600, 'n_strata': 5, 'rho_true': 0.3, 'missing_fraction': 0.15, 'replicates': 200, 'dependency_detection_rate': 1.0, 'equivalence_decision_rate': 0.0, 'inconclusive_rate': 0.0, 'mean_rho_hat': 0.30131004651501897}, {'n_planned': 600, 'n_strata': 5, 'rho_true': 0.5, 'missing_fraction': 0.15, 'replicates': 200, 'dependency_detection_rate': 1.0, 'equivalence_decision_rate': 0.0, 'inconclusive_rate': 0.0, 'mean_rho_hat': 0.5017638093307691}], 'pseudoreplication_control': {'replicates': 200, 'independent_trajectories': 120, 'repeated_views_per_trajectory': 4, 'intraclass_correlation': 0.8, 'nominal_alpha': 0.05, 'naive_pseudoreplicated_type1': 0.235, 'trajectory_level_type1': 0.015}, 'limitations': ['Gaussian benchmark, not the exact V8.36 permutation/cluster-bootstrap implementation.', 'One record per independent trajectory; within-trajectory dependence is only explicitly demonstrated in the pseudoreplication control.', 'No Higuchi, D1, Levina-Bickel, beta, MFDFA, Ising, BTC or other scientific estimator was run.', 'Rates are Monte Carlo estimates with finite simulation uncertainty.']}"
+    },
+    {
+      "check": "All archive checksum entries validate",
+      "passed": true,
+      "detail": "80 entries"
+    },
+    {
+      "check": "Independent extracted archive dispatches and tests",
+      "passed": true,
+      "detail": "{'zip_extracted_to_separate_directory': True, 'sha256_entries_verified': 80, 'embedded_python_sources_compiled': 17, 'v8_22_dispatch_self_test': {'passed': 27, 'total': 27, 'all_passed': True}, 'v8_26_dispatch_self_test': {'passed': 27, 'total': 27, 'all_passed': True}, 'engine_list_command': 'passed', 'embedded_payload_extraction': 'passed'}"
+    }
+  ]
+}

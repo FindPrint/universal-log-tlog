@@ -1,0 +1,185 @@
+{
+  "version": "8.32.0",
+  "passed": 33,
+  "n_checks": 33,
+  "all_passed": true,
+  "scope": "Source provenance, cohort completeness, system panels, null fidelity, multiple-testing outcomes and scope restrictions. Does not prove universal estimator validity or a global T_log.",
+  "checks": [
+    {
+      "check": "Inherited V8.22 synthetic suite passes 27/27",
+      "passed": true,
+      "detail": 27
+    },
+    {
+      "check": "V8.32 benchmark plan assertions pass 14/14",
+      "passed": true,
+      "detail": 14
+    },
+    {
+      "check": "Ising panel contains 360 signatures",
+      "passed": true,
+      "detail": 360
+    },
+    {
+      "check": "Ising panel includes 60 chains, 4 L values and 5 temperatures",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Ising observations per chain are 400",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Ising analysis reuses existing cohort; no new chain simulation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Exact square-lattice critical temperature matches source grid",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Ising D2 quality statuses preserve all failure cases",
+      "passed": true,
+      "detail": {
+        "stable_scaling_window": 345,
+        "error:Theiler window excludes all pairs": 10,
+        "no_validated_scaling_window": 4,
+        "insufficient_pairs": 1
+      }
+    },
+    {
+      "check": "Dynamic panel has 48 records and all three systems",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Lorenz and Rössler use three initial conditions each",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Periodic control D2 median remains near one for both embeddings",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "fBm panel has 72 rows and 63 graph-score-eligible values",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "fBm amplitude-occupancy index is excluded from graph dimension scoring",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "fBm graph dimension target is exactly 2-H",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "All 18 surrogate base series are present",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Surrogate panel has exactly 1,026 nulls and 1,044 total rows",
+      "passed": true,
+      "detail": 1044
+    },
+    {
+      "check": "Null family counts match Ising/dynamic-specific design",
+      "passed": true,
+      "detail": {
+        "shuffle": 342,
+        "iaaft": 342,
+        "block_shuffle": 171,
+        "phase_randomized": 171,
+        "original": 18
+      }
+    },
+    {
+      "check": "Each surrogate base has 19 samples per applicable null family",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Primary tests cover 270 method/base/null combinations",
+      "passed": true,
+      "detail": 270
+    },
+    {
+      "check": "Profile maxT tests cover 108 profile/base/null combinations",
+      "passed": true,
+      "detail": 108
+    },
+    {
+      "check": "Primary empirical p floor is 0.10 two-sided and B=19",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "No primary result survives within-system Holm",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "No primary result survives global Holm",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Profile maxT within-system Holm minimum is 0.30",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "No profile result survives global Holm",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Theiler sensitivity covers two censored critical Ising chains and 13 windows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Conservative Theiler=200 yields no-pair error in both chains",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "No T_log, d_null, d_ref=4 or global resultant is claimed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "No real-market results are claimed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "All 60 reused Ising CSV files match their V8.27 SHA-256 manifest",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "TLog.txt is byte-identical to user source",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "User monolith is byte-identical to supplied source",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "All principal V8.32 reports, scripts and figures exist",
+      "passed": true,
+      "detail": []
+    }
+  ]
+}

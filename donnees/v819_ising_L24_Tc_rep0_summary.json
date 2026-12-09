@@ -1,0 +1,35 @@
+{
+  "status": "completed",
+  "sample_shape": [
+    400
+  ],
+  "n_policy": "n_system",
+  "n_candidates_baseline": {
+    "n_system": 576
+  },
+  "baseline_method_count": 29,
+  "n_conditions_completed": 4,
+  "n_conditions_requested": 4,
+  "failures": [],
+  "complete_method_vectors": 29,
+  "per_anchor": {
+    "saturation": 7,
+    "criticality": 7,
+    "divergence": 7,
+    "null_reference": 8
+  },
+  "model_A_status": "blocked_no_validated_phi_embedding",
+  "model_B_status": "three_primary_anchor_spectra_available",
+  "model_B_n_methods_per_axis": {
+    "saturation": 6,
+    "criticality": 5,
+    "divergence": 3
+  },
+  "model_B_shared_estimands": [],
+  "calibration_note": "z-response is emitted only when a matched null distribution is provided for baseline and each perturbation; no baseline null is reused implicitly.",
+  "geometric_resultant": {
+    "status": "not_defined",
+    "reason": "Perturbation response directions live in perturbation-space, not in a justified anchor-space metric."
+  },
+  "reference_scan_n_methods": 14
+}

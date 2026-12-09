@@ -1,0 +1,289 @@
+{
+  "version": "8.38.2-complete-archive-monolith",
+  "n_checks": 56,
+  "n_passed": 56,
+  "n_failed": 0,
+  "all_passed": true,
+  "checks": [
+    {
+      "check": "TLog.txt byte-identical to preserved source-original snapshot",
+      "passed": true,
+      "detail": "a9cf6880aa0a51697b21fdc49af921af845c13ba4728e68028251e4b82657df5"
+    },
+    {
+      "check": "V8.12 original byte-identical to preserved source-original snapshot",
+      "passed": true,
+      "detail": "c058c74535966f421195f41fbc4bb5a0f358091b2ac3104d8cde4256701fe5ae"
+    },
+    {
+      "check": "source_originals V8.12 and TLog are byte-identical",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "All embedded runtime Python files compile",
+      "passed": true,
+      "detail": "18 compiled; failures=[]"
+    },
+    {
+      "check": "Master, outer archive monolith and verifier compile",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "200 benchmark series exist",
+      "passed": true,
+      "detail": "200"
+    },
+    {
+      "check": "Five generator families match plan",
+      "passed": true,
+      "detail": "{'fGn': 60, 'fBm_graph': 60, 'binomial_cascade': 40, 'AR1_control': 20, 'periodic_control': 20}"
+    },
+    {
+      "check": "Every series has 4096 points",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "200 raw series stored in NPZ",
+      "passed": true,
+      "detail": "200"
+    },
+    {
+      "check": "All NPZ series have length 4096 and finite values",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Series IDs are unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "20 independent seeds per cell",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "29 V8.12 agents present",
+      "passed": true,
+      "detail": "29"
+    },
+    {
+      "check": "5800 agent rows retained",
+      "passed": true,
+      "detail": "5800"
+    },
+    {
+      "check": "Every benchmark series has exactly 29 individual agent results",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "No duplicate agent-series pair",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Every series has all 29 agent names",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Agent class assignment is 7/7/7/8",
+      "passed": true,
+      "detail": "{'C1_Saturation': 7, 'C2_Criticality': 7, 'C3_Divergence': 7, 'C4_Null': 8}"
+    },
+    {
+      "check": "C4 outputs remain signatures rather than dimension coordinates",
+      "passed": true,
+      "detail": "{'C1_Saturation': 6, 'C2_Criticality': 5, 'C3_Divergence': 3, 'C4_Null': 0}"
+    },
+    {
+      "check": "All 5800 agent outputs preserve a status",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Out-of-range statuses are retained, not dropped",
+      "passed": true,
+      "detail": "130"
+    },
+    {
+      "check": "34 truth-matched calibration rows",
+      "passed": true,
+      "detail": "34"
+    },
+    {
+      "check": "Every calibration cell has 20 replicas",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fGn beta truth is exactly 2H-1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fGn calibrations include beta global, beta multitaper, Hurst and DFA dimension",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DFA truth is 2-H, not H",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fBm truth graph dimension is 2-H for all H cells",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fBm graph truth methods are only the five graph estimators",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Cascade DeltaAlpha compared only to analytical DeltaAlpha",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Periodic smooth graph has truth dimension 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MFA / MFDFASpectrum not mislabelled as DeltaAlpha",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Higuchi median absolute error below 0.011 on fBm graph",
+      "passed": true,
+      "detail": "[{'cell': 'fBm_H0.30', 'median_absolute_error': 0.0065288741735783}, {'cell': 'fBm_H0.50', 'median_absolute_error': 0.0085485313279346}, {'cell': 'fBm_H0.70', 'median_absolute_error': 0.0096489684514725}]"
+    },
+    {
+      "check": "Katz underestimation on fBm is retained as a falsifying result",
+      "passed": true,
+      "detail": "[-0.6620593038829858, -0.4619774150153883, -0.2623906539451537]"
+    },
+    {
+      "check": "Petrosian underestimation on fBm is retained as a falsifying result",
+      "passed": true,
+      "detail": "[-0.6744233782743263, -0.4775381040380395, -0.2819150175233733]"
+    },
+    {
+      "check": "AR1 is mostly not qualified as nonzero low-frequency power law",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Periodic control is never qualified as a power law",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "4060 pairwise descriptive agent co-fluctuations",
+      "passed": true,
+      "detail": "4060"
+    },
+    {
+      "check": "Pairwise output contains no inferential p-values",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Pairwise interpretation is explicitly descriptive",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "1350 matched perturbation results",
+      "passed": true,
+      "detail": "1350"
+    },
+    {
+      "check": "Stress sample contains 30 source series",
+      "passed": true,
+      "detail": "30"
+    },
+    {
+      "check": "Each selected series has five perturbation types",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Each series and perturbation has nine methods/signatures",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Affine transformations are included",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Noise and deletion stresses are included",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "No d_null selected",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "No T_log calculated",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "No anchor resultant calculated",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "No class medians used",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Reports, figures, summaries and V8.38.2 historical package exist",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "All historical package ZIPs pass CRC",
+      "passed": true,
+      "detail": "{'count': 27, 'bad': []}"
+    },
+    {
+      "check": "Master engine registry dispatches v8382",
+      "passed": true,
+      "detail": "UNIVERSAL_LOG 8.38.2-master-monolith\nv812   engines/v812/UNIVERSAL_LOG_V8_12_MONOLITH.py\nv822   engines/v822/UNIVERSAL_LOG_v8_22.py\nv826   engines/v826/UNIVERSAL_LOG_v8_26.py\nv835   engines/v835/package/scripts/v835/run_v835_spectral_multifractal.py\nv836   engines/v836/package/scripts/v836/run_v836_domain_transfer.py\nv837   engines/v837/UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/scripts/audit_v837_design.py\nv8371  engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/scripts/run_v8371_monte_carlo.py\nv8382  engines/v8382/UNIVERSAL_LOG_V8_38_2_SCIENTIFIC_ESTIMATOR_BENCHMARK.py\nHistorical snapshots V8.31–V8.37.1 are in the companion archive; V8.38.2 adds the non-collapsing 29-agent truth benchmark.\n"
+    },
+    {
+      "check": "Master payload validates and all runtime code compiles",
+      "passed": true,
+      "detail": "{'version': '8.38.2-master-monolith', 'payload_sha256': '22b809cf96e9325106e344a829eb97d41bc5edd96c7c90ec15b78c430b9f3511', 'python_files_compiled': 18, 'failures': []}"
+    },
+    {
+      "check": "Outer self-extracting monolith lists v8382",
+      "passed": true,
+      "detail": "UNIVERSAL_LOG 8.38.2-complete-archive-monolith\nEngines: v812, v822, v826, v835, v836, v837, v8371, v8382\nEmbedded: V8.38.2 master, legacy archive extractor, TLog.txt, original V8.12 source, provenance index\n"
+    },
+    {
+      "check": "Outer self-extracting monolith validates embedded payload",
+      "passed": true,
+      "detail": "{'version': '8.38.2-complete-archive-monolith', 'payload_sha256': '6ed39bd4a5db8132393639cad311362d1c5f7ae33faea6ce23890393233491e3', 'embedded_python_compiled': 3, 'master_validation_exit': 0, 'master_stdout': \"{'version': '8.38.2-master-monolith', 'payload_sha256': '22b809cf96e9325106e344a829eb97d41bc5edd96c7c90ec15b78c430b9f3511', 'python_files_compiled': 18, 'failures': []}\", 'failures': []}"
+    },
+    {
+      "check": "Outer monolith v8382 dispatch smoke has all 29 agents",
+      "passed": true,
+      "detail": "{'version': '8.38.2-scientific-estimator-power-validation', 'series': 20, 'agents': 29, 'agent_rows': 580, 'truth_calibration_rows': 34, 'pairwise_rows': 0, 'stress_rows': 450, 'T_log_calculated': False}"
+    }
+  ]
+}

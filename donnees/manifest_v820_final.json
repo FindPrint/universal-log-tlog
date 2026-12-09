@@ -1,0 +1,149 @@
+{
+  "version": "v8.20.0-multiscale-falsification-reproducibility-engine",
+  "confirmation_chains": 60,
+  "sizes": [
+    8,
+    12,
+    16,
+    24
+  ],
+  "temperatures": [
+    2.1,
+    2.2,
+    2.269185314213022,
+    2.34,
+    2.45
+  ],
+  "independent_seeds_per_cell": 3,
+  "observations_per_chain": 400,
+  "warmup_sweeps": 2000,
+  "stride_sweeps": 2,
+  "baseline_magnetization_methods": 1740,
+  "baseline_energy_methods": 1740,
+  "stress_magnetization_chains": 36,
+  "stress_energy_chains": 36,
+  "stress_conditions_per_chain": 5,
+  "magnetization_stress_method_rows": 5220,
+  "energy_stress_method_rows": 5220,
+  "magnetization_class4_stress_rows": 1440,
+  "energy_class4_stress_rows": 1440,
+  "parameter_sensitivity_chains_per_observable": 12,
+  "tau_strategies": [
+    "fixed",
+    "acf",
+    "ami"
+  ],
+  "matched_null_studies": 4,
+  "matched_null_condition_family_groups": 33,
+  "matched_null_families": [
+    "permutation",
+    "phase_randomization",
+    "iaaft"
+  ],
+  "null_surrogates_per_condition": {
+    "magnetization_rep0": 19,
+    "magnetization_rep1": {
+      "baseline": 19,
+      "noise_10pct": 9,
+      "drop_rows_10pct": 9
+    },
+    "energy_baseline_replicates": 19
+  },
+  "minimum_p_resolution": 0.05,
+  "class4_spectral_reference_separate_from_statistical_nulls": true,
+  "both_n_conventions_retained": true,
+  "global_geometric_resultant_defined": false,
+  "physical_diagnostics_used_for_validation_only": true,
+  "limitations": [
+    "Only one magnetization seed receives full 19-surrogate matched audits over all five perturbations; a second seed receives baseline plus noise and attrition with 9 surrogates each.",
+    "Energy null audits are baseline-only for two independent seeds.",
+    "Permutation and phase p-values remain exploratory without estimator-specific validity contracts.",
+    "19 surrogates yields coarse p resolution (0.05), so family-wise significance is not established.",
+    "Embedding delay fixed/acf/ami is tested on 12 chains per observable; per-agent parameter grids are not yet exposed.",
+    "The 400 observations per trajectory may be strongly autocorrelated; ESS diagnostics are recorded separately and are not substituted silently for n_observations.",
+    "No physical force metric or global geometric resultant is inferred from response-angle similarities."
+  ],
+  "total_engine_self_tests": {
+    "V8.20": "16/16",
+    "V8.19": "18/18",
+    "V8.18": "21/21",
+    "V8.17": "20/20",
+    "V8.15": "10/10",
+    "V8.13": "6/6",
+    "total": "91/91"
+  },
+  "null_surrogate_resolution_range": {
+    "19_draw_conditions": 0.05,
+    "9_draw_conditions": 0.1
+  },
+  "noise_dose_response": {
+    "observables": [
+      "magnetization_signed",
+      "energy_per_spin"
+    ],
+    "levels": [
+      0.0,
+      0.05,
+      0.1,
+      0.2,
+      0.4
+    ],
+    "independent_noise_replicates_per_level": 3,
+    "magnetization_monotone_increasing_methods": 18,
+    "magnetization_monotone_decreasing_methods": 2,
+    "magnetization_median_abs_kendall_tau": 0.876714,
+    "energy_monotone_increasing_methods": 2,
+    "energy_monotone_decreasing_methods": 0,
+    "energy_median_abs_kendall_tau": 0.257667,
+    "scope": "One L=16,Tc,replicate-0 source trajectory per observable; descriptive noise-dose response, not complexity monotonicity."
+  },
+  "within_anchor_response_angle_estimand_audit": {
+    "file": "v820_within_anchor_response_angle_estimand_relation.csv",
+    "note": "Pairs compare normalized perturbation-response profiles, not physical force angles. Same-estimand pairs are separated from different-estimand pairs."
+  },
+  "software_method_mapping": {
+    "registered_methods": 29,
+    "dimension_outputs": 14,
+    "native_signatures": 15,
+    "per_anchor": {
+      "saturation": {
+        "dimensions": 6,
+        "signatures": 1
+      },
+      "criticality": {
+        "dimensions": 5,
+        "signatures": 2
+      },
+      "divergence": {
+        "dimensions": 3,
+        "signatures": 4
+      },
+      "spectral_reference": {
+        "dimensions": 0,
+        "signatures": 8
+      }
+    },
+    "source_alignment_note": "The TLog source enumerates seven methods in each of the first three classes and six in class 4. The engine registry declares 29 methods with explicit output contracts; several conceptual methods remain native signatures rather than dimensions. Class 4 has eight software signatures including Autocorr1, Kurtosis and Skewness. A method-by-method estimand/unit audit is required before treating every method as d."
+  },
+  "effective_sample_size_summary": {
+    "median_all_chains": 14.185746387271482,
+    "median_by_temperature": {
+      "2.1": 75.47671872448632,
+      "2.2": 17.69499866102399,
+      "2.269185314213022": 6.02610153868819,
+      "2.34": 9.91576711064548,
+      "2.45": 16.9316107868868
+    },
+    "method": "Initial-positive autocorrelation sum truncated at first non-positive lag, maximum lag 120; diagnostic only. Calculé uniquement sur magnetization_signed; pas sur energy_per_spin."
+  },
+  "n_convention_log_ratio_by_L": {
+    "8": 1.8325814637483102,
+    "12": 1.0216512475319812,
+    "16": 0.44628710262841953,
+    "24": -0.3646431135879093
+  },
+  "confirmatory_scope_note": "Sixty new Monte Carlo trajectories, three independent seeds per size-temperature cell. Magnetization and energy are two observables from the same trajectories, not independent simulation cohorts.",
+  "finest_p_resolution": 0.05,
+  "coarsest_p_resolution": 0.1,
+  "temperature_blinding_note": "La température est conservée dans la provenance/noms de fichiers pour la validation a posteriori, mais n’est pas fournie comme variable numérique au moteur d’estimation."
+}

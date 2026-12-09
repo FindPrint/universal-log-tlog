@@ -1,0 +1,189 @@
+{
+  "version": "8.34.0",
+  "n_checks": 36,
+  "n_passed": 36,
+  "n_failed": 0,
+  "all_passed": true,
+  "checks": [
+    {
+      "check": "all V8.34 scripts compile",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "TLog.txt byte-identical",
+      "passed": true,
+      "detail": "a9cf6880aa0a51697b21fdc49af921af845c13ba4728e68028251e4b82657df5"
+    },
+    {
+      "check": "reference TLog.txt byte-identical",
+      "passed": true,
+      "detail": "a9cf6880aa0a51697b21fdc49af921af845c13ba4728e68028251e4b82657df5"
+    },
+    {
+      "check": "V8.12 monolith byte-identical",
+      "passed": true,
+      "detail": "c058c74535966f421195f41fbc4bb5a0f358091b2ac3104d8cde4256701fe5ae"
+    },
+    {
+      "check": "V8.12 est_spectral_beta and legacy _tg_spectral_slope have opposite signs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "TLog lists Hurst in saturation and again in Class 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "120 fGn series present",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fGn design has exactly three H and two N values",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "20 replicates per fGn H/N cell",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "all intended control families present",
+      "passed": true,
+      "detail": "['AR1_phi_0.8', 'fGn', 'logistic_map', 'sinusoid_plus_noise', 'white_noise']"
+    },
+    {
+      "check": "control rows are 4,250",
+      "passed": true,
+      "detail": "4250"
+    },
+    {
+      "check": "six Class-4 source estimands present",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "experimental DeltaAlpha Legendre candidate is separately labelled",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "primary anchor diagnostics kept separate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "spectral beta medians move in the expected order across H and n",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Hurst medians move in expected order across H and n",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "monotonicity table contains source beta, Welch beta and Hurst",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "all three scaling candidate monotonicity checks pass",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "AR(1) short-memory control exposes a spurious global beta > 1",
+      "passed": true,
+      "detail": "1.2351268370224018"
+    },
+    {
+      "check": "all Class-4 candidates pass affine-unit invariance within 1e-8",
+      "passed": true,
+      "detail": "6.595657353614115e-11"
+    },
+    {
+      "check": "noise SNR design has 40/20/10 dB",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "noise stress has 1,500 records",
+      "passed": true,
+      "detail": "1500"
+    },
+    {
+      "check": "noise deltas all finite for all finite metric pairs",
+      "passed": true,
+      "detail": "1500"
+    },
+    {
+      "check": "594 surrogate records present",
+      "passed": true,
+      "detail": "594"
+    },
+    {
+      "check": "99 surrogates for each H/null family",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "all phase-randomized spectra preserved at numerical precision",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "all 198 IAAFT runs have plateau status and fail requested eps 1e-3",
+      "passed": true,
+      "detail": "198"
+    },
+    {
+      "check": "surrogate tests contain all 48 candidate/null/H combinations",
+      "passed": true,
+      "detail": "48"
+    },
+    {
+      "check": "Holm family has 48 tests and no adjusted p below 0.05",
+      "passed": true,
+      "detail": "0.48"
+    },
+    {
+      "check": "empirical p-value floor is 0.01 with B=99",
+      "passed": true,
+      "detail": "0.01"
+    },
+    {
+      "check": "phase-preserving spectral beta cannot reject its preserving null",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "manifest keeps d_null unselected",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no final T_log or three-anchor triangulation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "spectral slope convention difference is recorded",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MFDFA tau-width is not mislabelled as DeltaAlpha",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "all principal V8.34 reports and figures exist",
+      "passed": true,
+      "detail": "[]"
+    }
+  ]
+}

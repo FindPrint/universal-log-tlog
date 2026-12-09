@@ -1,0 +1,259 @@
+{
+  "version": "8.35.0",
+  "n_checks": 50,
+  "n_passed": 50,
+  "n_failed": 0,
+  "all_passed": true,
+  "checks": [
+    {
+      "check": "All V8.35 Python scripts compile",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "TLog.txt byte-identical to original",
+      "passed": true,
+      "detail": "a9cf6880aa0a51697b21fdc49af921af845c13ba4728e68028251e4b82657df5"
+    },
+    {
+      "check": "Reference TLog.txt byte-identical to original",
+      "passed": true,
+      "detail": "a9cf6880aa0a51697b21fdc49af921af845c13ba4728e68028251e4b82657df5"
+    },
+    {
+      "check": "V8.12 monolith byte-identical to original",
+      "passed": true,
+      "detail": "c058c74535966f421195f41fbc4bb5a0f358091b2ac3104d8cde4256701fe5ae"
+    },
+    {
+      "check": "400 spectral records",
+      "passed": true,
+      "detail": "400"
+    },
+    {
+      "check": "Spectral family counts match pre-registered panel",
+      "passed": true,
+      "detail": "{'AR1': 160, 'MA1': 40, 'fGn': 120, 'sinusoid_noise': 40, 'white_noise': 40}"
+    },
+    {
+      "check": "40 spectral replicates per H / control configuration",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "All spectral series have length 8192",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Spectral estimates and diagnostics are present",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fGn H=.3/.7 low-frequency power-law sensitivity is 63/80",
+      "passed": true,
+      "detail": "63/80; Wilson95=[0.6857784426940333, 0.8628761328230384]"
+    },
+    {
+      "check": "fGn H=.5 predominantly classified as flat baseline",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Non-power-law control false positives are 6/280",
+      "passed": true,
+      "detail": "6/280; Wilson95=[0.009857032458149666, 0.04595390822159563]"
+    },
+    {
+      "check": "AR(1)-only false positives are 5/160",
+      "passed": true,
+      "detail": "5/160; Wilson95=[0.013420516687644407, 0.07106029128564172]"
+    },
+    {
+      "check": "V8.12 global beta on AR(1) phi=.8 gives apparent slope above 1",
+      "passed": true,
+      "detail": "1.2179931248657612"
+    },
+    {
+      "check": "AR(1) phi=.8 mostly fails qualified nonzero scaling",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "300 multifractal calibration records",
+      "passed": true,
+      "detail": "300"
+    },
+    {
+      "check": "Binomial cascades: 3 p x 3 lengths x 20 replicates",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Monofractal fGn controls: 2 H x 3 lengths x 20 replicates",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Each multifractal cell has 20 replicates",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "q grid and DeltaAlpha metadata explicitly bounded to [-4,4]",
+      "passed": true,
+      "detail": "[-4, 4, 17]"
+    },
+    {
+      "check": "Partition-function DeltaAlpha matches analytical truth for p=.65/.80",
+      "passed": true,
+      "detail": "{0.5: 2.664535259100376e-15, 0.65: 0.0215884126008185, 0.8: 0.0068466225828727}"
+    },
+    {
+      "check": "MFDFA ensemble-median bias <= 0.07 for p=0.65",
+      "passed": true,
+      "detail": "{1024: 0.02029962453063372, 4096: 0.02541327218747802, 16384: 0.00663215695772057}"
+    },
+    {
+      "check": "MFDFA ensemble-median bias <= 0.07 for p=0.8",
+      "passed": true,
+      "detail": "{1024: 0.061663254671491474, 4096: 0.023901201302323427, 16384: 0.0020004791963130764}"
+    },
+    {
+      "check": "Replicate-level MFDFA error dispersion is reported separately",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Replicate q90 error is below 0.40 for p=0.65",
+      "passed": true,
+      "detail": "{3: 0.292678563988435, 4: 0.1393728674350199, 5: 0.1275383924357563}"
+    },
+    {
+      "check": "Replicate q90 error is below 0.40 for p=0.8",
+      "passed": true,
+      "detail": "{6: 0.3816164297796667, 7: 0.2756590583583038, 8: 0.2334217760505055}"
+    },
+    {
+      "check": "Uniform cascade partition DeltaAlpha approximately zero",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Uniform cascade MFDFA is explicitly non-identifiable",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Monofractal finite-sample MFDFA width shrinks with N for H=0.5",
+      "passed": true,
+      "detail": "{1024: 0.09730352986174184, 4096: 0.05982199126434, 16384: 0.0337123586212678}"
+    },
+    {
+      "check": "Monofractal finite-sample MFDFA width shrinks with N for H=0.7",
+      "passed": true,
+      "detail": "{1024: 0.10107176904622706, 4096: 0.0703120999195178, 16384: 0.042698169455281904}"
+    },
+    {
+      "check": "1568 multifractal surrogate series",
+      "passed": true,
+      "detail": "1568"
+    },
+    {
+      "check": "49 surrogates for every base/null pair",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "32 base-by-null empirical tests",
+      "passed": true,
+      "detail": "32"
+    },
+    {
+      "check": "Four paired family-level sign tests",
+      "passed": true,
+      "detail": "4"
+    },
+    {
+      "check": "Per-base Holm tests do not survive correction",
+      "passed": true,
+      "detail": "0.64"
+    },
+    {
+      "check": "Cascade p=.80 exceeds both null medians in all 8 bases",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Cascade paired sign tests p=.0078125 and Holm=.03125",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fGn monofractal paired sign tests are null-like",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "90 affine-invariance stress records",
+      "passed": true,
+      "detail": "90"
+    },
+    {
+      "check": "90 measurement-noise stress records",
+      "passed": true,
+      "detail": "90"
+    },
+    {
+      "check": "MFDFA DeltaAlpha affine drift bounded by 2e-8",
+      "passed": true,
+      "detail": "1.3025430511959256e-08"
+    },
+    {
+      "check": "Strong cascade p=.80 remains noise-sensitive even at 40 dB",
+      "passed": true,
+      "detail": "0.9988546230542026"
+    },
+    {
+      "check": "Cascade p=.65 has smaller median 40 dB shift than p=.80",
+      "passed": true,
+      "detail": "p65=0.02049456562953275; p80=0.9988546230542026"
+    },
+    {
+      "check": "fGn H=.7 has much smaller 40 dB shift than cascade p=.80",
+      "passed": true,
+      "detail": "0.00041342618038305"
+    },
+    {
+      "check": "No scalar d_null is selected",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "No final T_log is calculated",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "No anchor triangulation is executed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Source audit distinguishes opposite spectral-slope conventions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Source MF-DFA tau-width is not misnamed DeltaAlpha",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "All reports, scripts and five principal figures exist",
+      "passed": true,
+      "detail": "[]"
+    }
+  ]
+}

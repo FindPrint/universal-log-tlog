@@ -1,0 +1,134 @@
+{
+  "version": "v8.21.1-scientific-contract-enforcement",
+  "all_passed": true,
+  "n_tests": 25,
+  "passed": 25,
+  "checks": [
+    {
+      "name": "exactly 29 registered methods",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "14 dimension outputs and 15 native signatures",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "typing remains consistent with executable agent registry",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "C4 outputs remain native signatures",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "all native signatures excluded from T_log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "InformationD1 is contractually provisional-only",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Danco hybrid is no longer declared canonical intrinsic dimension",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "PCA dual role is surfaced without silent reassignment",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "all 406 pairwise relations are explicit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "only two pairs share an explicitly comparable dimension estimand",
+      "passed": true,
+      "detail": "[['CorrelationD2', 'GrassbergerProcaccia'], ['TwoNN', 'LevinaBickel']]"
+    },
+    {
+      "name": "Danco is excluded from direct TwoNN/Levina-Bickel pairing",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no averaging is introduced by compatibility analysis",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "T_log sign is invariant over n>1 for fixed d",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "T_log is exactly zero at d=d_ref",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "T_log magnitude grows with n away from criticality",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "n=1 is rejected because the sign rule is degenerate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unpooled API retains all 29 methods",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unpooled API retains 14 dimensions and 15 signatures",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "InformationD1 has no normative T_log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "InformationD1 provisional values use only separate diagnostic fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "native signatures never receive T_log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "conditional candidates are explicitly marked unvalidated",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unpooled spectrum introduces no median or mean",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "global geometric resultant remains undefined",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "inherited expected metamorphic invariances pass on AR(1) fixture",
+      "passed": true,
+      "detail": "34/34 expected checks passed"
+    }
+  ],
+  "scope": "Software contract enforcement, algebraic T_log identities and synthetic metamorphic behavior. Not a proof of dimensional validity, d_ref=4 universality, or transfer across domains."
+}

@@ -1,0 +1,7 @@
+test_id,statistic,null_family,n_iid_control_valid,raw_false_rejections,raw_false_rejection_rate,raw_wilson_95,holm_false_rejections,holm_false_rejection_rate,holm_wilson_95,expected_target_false_positive_level
+linear_dependence,acf1,permutation,20,0,0.0,"[0.0, 0.16112515805281938]",0,0.0,"[0.0, 0.16112515805281938]",0.05
+static_marginal_nonlinearity,abs_skew,phase_randomized,20,1,0.05,"[0.008881448800795402, 0.23613119344674205]",0,0.0,"[0.0, 0.16112515805281938]",0.05
+dynamic_nonlinearity,nonlinear_prediction_gain,iaaft,20,1,0.05,"[0.008881448800795402, 0.23613119344674205]",0,0.0,"[0.0, 0.16112515805281938]",0.05
+cascade_vs_permutation,mfdfa_delta_alpha,permutation,20,2,0.1,"[0.027866481213768224, 0.3010336452284873]",0,0.0,"[0.0, 0.16112515805281938]",0.05
+cascade_vs_phase,mfdfa_delta_alpha,phase_randomized,20,1,0.05,"[0.008881448800795402, 0.23613119344674205]",0,0.0,"[0.0, 0.16112515805281938]",0.05
+cascade_vs_iaaft,mfdfa_delta_alpha,iaaft,20,2,0.1,"[0.027866481213768224, 0.3010336452284873]",1,0.05,"[0.008881448800795402, 0.23613119344674205]",0.05

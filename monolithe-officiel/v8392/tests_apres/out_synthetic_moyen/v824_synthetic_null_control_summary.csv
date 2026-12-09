@@ -1,0 +1,7 @@
+test_id,statistic,null_family,n_iid_control_valid,raw_false_rejections,raw_false_rejection_rate,raw_wilson_95,holm_false_rejections,holm_false_rejection_rate,holm_wilson_95,expected_target_false_positive_level
+linear_dependence,acf1,permutation,0,0,,"[None, None]",0,,"[None, None]",0.05
+static_marginal_nonlinearity,abs_skew,phase_randomized,0,0,,"[None, None]",0,,"[None, None]",0.05
+dynamic_nonlinearity,nonlinear_prediction_gain,iaaft,0,0,,"[None, None]",0,,"[None, None]",0.05
+cascade_vs_permutation,mfdfa_delta_alpha,permutation,0,0,,"[None, None]",0,,"[None, None]",0.05
+cascade_vs_phase,mfdfa_delta_alpha,phase_randomized,0,0,,"[None, None]",0,,"[None, None]",0.05
+cascade_vs_iaaft,mfdfa_delta_alpha,iaaft,0,0,,"[None, None]",0,,"[None, None]",0.05

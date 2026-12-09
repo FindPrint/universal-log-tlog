@@ -1,0 +1,99 @@
+{
+  "version": "v8.19.0-geometric-tension-falsification-engine",
+  "all_passed": true,
+  "n_tests": 18,
+  "passed": 18,
+  "checks": [
+    {
+      "name": "Model A refuses to invent a spectral-to-dimension map",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Model B preserves the common estimand as a 3-coordinate set",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Model B retains the spectral reference separately",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "No Minkowski force sum is claimed without a metric",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "explicit phi input is marked provisional, never validated",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Model B retains three heterogeneous axes without shared-estimand pooling",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "heterogeneous Model B does not invent cross-axis distances",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "d_ref scan returns all five candidate reference values",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "d_ref sign crossing follows d-d_ref",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "low-dimensional method remains below every tested reference",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "positive affine transformation preserves scalar ranks",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "strictly monotone asinh transformation preserves scalar ranks",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "row permutation changes sequence order",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "perturbation generation is deterministic under a fixed seed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "method-specific perturbation response is produced",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "perturbation response direction is explicitly not an anchor-space force",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "geometric T_log is exactly (d-d_ref)*ln(n)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "n changes magnitude but not sign for fixed d and d_ref",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "scope": "synthetic architecture/falsification tests; not physical validation of d_ref=4 or of Ising criticality"
+}

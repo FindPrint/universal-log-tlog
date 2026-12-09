@@ -1,0 +1,205 @@
+{
+  "out_dir": "/home/hatch/workspace/projet-tlog-chatgpt/refonte/monolithe-officiel/v8392/tests_apres/out_synthetic_defaut",
+  "null_control_summary": [
+    {
+      "test_id": "linear_dependence",
+      "statistic": "acf1",
+      "null_family": "permutation",
+      "n_iid_control_valid": 20,
+      "raw_false_rejections": 0,
+      "raw_false_rejection_rate": 0.0,
+      "raw_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "holm_false_rejections": 0,
+      "holm_false_rejection_rate": 0.0,
+      "holm_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "expected_target_false_positive_level": 0.05
+    },
+    {
+      "test_id": "static_marginal_nonlinearity",
+      "statistic": "abs_skew",
+      "null_family": "phase_randomized",
+      "n_iid_control_valid": 20,
+      "raw_false_rejections": 1,
+      "raw_false_rejection_rate": 0.05,
+      "raw_wilson_95": [
+        0.008881448800795402,
+        0.23613119344674205
+      ],
+      "holm_false_rejections": 0,
+      "holm_false_rejection_rate": 0.0,
+      "holm_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "expected_target_false_positive_level": 0.05
+    },
+    {
+      "test_id": "dynamic_nonlinearity",
+      "statistic": "nonlinear_prediction_gain",
+      "null_family": "iaaft",
+      "n_iid_control_valid": 20,
+      "raw_false_rejections": 1,
+      "raw_false_rejection_rate": 0.05,
+      "raw_wilson_95": [
+        0.008881448800795402,
+        0.23613119344674205
+      ],
+      "holm_false_rejections": 0,
+      "holm_false_rejection_rate": 0.0,
+      "holm_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "expected_target_false_positive_level": 0.05
+    },
+    {
+      "test_id": "cascade_vs_permutation",
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "permutation",
+      "n_iid_control_valid": 20,
+      "raw_false_rejections": 2,
+      "raw_false_rejection_rate": 0.1,
+      "raw_wilson_95": [
+        0.027866481213768224,
+        0.3010336452284873
+      ],
+      "holm_false_rejections": 0,
+      "holm_false_rejection_rate": 0.0,
+      "holm_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "expected_target_false_positive_level": 0.05
+    },
+    {
+      "test_id": "cascade_vs_phase",
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "phase_randomized",
+      "n_iid_control_valid": 20,
+      "raw_false_rejections": 1,
+      "raw_false_rejection_rate": 0.05,
+      "raw_wilson_95": [
+        0.008881448800795402,
+        0.23613119344674205
+      ],
+      "holm_false_rejections": 0,
+      "holm_false_rejection_rate": 0.0,
+      "holm_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "expected_target_false_positive_level": 0.05
+    },
+    {
+      "test_id": "cascade_vs_iaaft",
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "iaaft",
+      "n_iid_control_valid": 20,
+      "raw_false_rejections": 2,
+      "raw_false_rejection_rate": 0.1,
+      "raw_wilson_95": [
+        0.027866481213768224,
+        0.3010336452284873
+      ],
+      "holm_false_rejections": 1,
+      "holm_false_rejection_rate": 0.05,
+      "holm_wilson_95": [
+        0.008881448800795402,
+        0.23613119344674205
+      ],
+      "expected_target_false_positive_level": 0.05
+    }
+  ],
+  "power_summary": [
+    {
+      "test_id": "linear_dependence",
+      "signal_kind": "ar1_gaussian",
+      "statistic": "acf1",
+      "null_family": "permutation",
+      "n_power_valid": 15,
+      "rejections_p_le_0_05": 15,
+      "empirical_power_at_0_05": 1.0,
+      "wilson_95": [
+        0.7961166989641515,
+        1.0
+      ],
+      "familywise_adjustment": "none; one predeclared target test per positive-scenario replicate"
+    },
+    {
+      "test_id": "static_marginal_nonlinearity",
+      "signal_kind": "static_nonlinear_transform",
+      "statistic": "abs_skew",
+      "null_family": "phase_randomized",
+      "n_power_valid": 15,
+      "rejections_p_le_0_05": 15,
+      "empirical_power_at_0_05": 1.0,
+      "wilson_95": [
+        0.7961166989641515,
+        1.0
+      ],
+      "familywise_adjustment": "none; one predeclared target test per positive-scenario replicate"
+    },
+    {
+      "test_id": "dynamic_nonlinearity",
+      "signal_kind": "logistic_map",
+      "statistic": "nonlinear_prediction_gain",
+      "null_family": "iaaft",
+      "n_power_valid": 15,
+      "rejections_p_le_0_05": 15,
+      "empirical_power_at_0_05": 1.0,
+      "wilson_95": [
+        0.7961166989641515,
+        1.0
+      ],
+      "familywise_adjustment": "none; one predeclared target test per positive-scenario replicate"
+    },
+    {
+      "test_id": "cascade_vs_permutation",
+      "signal_kind": "binomial_cascade",
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "permutation",
+      "n_power_valid": 15,
+      "rejections_p_le_0_05": 0,
+      "empirical_power_at_0_05": 0.0,
+      "wilson_95": [
+        0.0,
+        0.20388330103584862
+      ],
+      "familywise_adjustment": "none; one predeclared target test per positive-scenario replicate"
+    },
+    {
+      "test_id": "cascade_vs_phase",
+      "signal_kind": "binomial_cascade",
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "phase_randomized",
+      "n_power_valid": 15,
+      "rejections_p_le_0_05": 15,
+      "empirical_power_at_0_05": 1.0,
+      "wilson_95": [
+        0.7961166989641515,
+        1.0
+      ],
+      "familywise_adjustment": "none; one predeclared target test per positive-scenario replicate"
+    },
+    {
+      "test_id": "cascade_vs_iaaft",
+      "signal_kind": "binomial_cascade",
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "iaaft",
+      "n_power_valid": 15,
+      "rejections_p_le_0_05": 0,
+      "empirical_power_at_0_05": 0.0,
+      "wilson_95": [
+        0.0,
+        0.20388330103584862
+      ],
+      "familywise_adjustment": "none; one predeclared target test per positive-scenario replicate"
+    }
+  ]
+}

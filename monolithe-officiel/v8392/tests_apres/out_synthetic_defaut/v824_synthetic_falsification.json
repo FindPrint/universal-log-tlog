@@ -1,0 +1,2554 @@
+{
+  "version": "v8.24.0-confirmatory-falsification-anchor-dependence",
+  "seed": 824,
+  "sample_size": 512,
+  "n_surrogates": 499,
+  "p_resolution_nominal": 0.002,
+  "n_null_replicates": 20,
+  "n_power_replicates_per_scenario": 15,
+  "iaaft_max_iter": 60,
+  "predeclared_tests": [
+    {
+      "id": "linear_dependence",
+      "signal": "ar1_gaussian",
+      "statistic": "acf1",
+      "null": "permutation"
+    },
+    {
+      "id": "static_marginal_nonlinearity",
+      "signal": "static_nonlinear_transform",
+      "statistic": "abs_skew",
+      "null": "phase_randomized"
+    },
+    {
+      "id": "dynamic_nonlinearity",
+      "signal": "logistic_map",
+      "statistic": "nonlinear_prediction_gain",
+      "null": "iaaft"
+    },
+    {
+      "id": "cascade_vs_permutation",
+      "signal": "binomial_cascade",
+      "statistic": "mfdfa_delta_alpha",
+      "null": "permutation"
+    },
+    {
+      "id": "cascade_vs_phase",
+      "signal": "binomial_cascade",
+      "statistic": "mfdfa_delta_alpha",
+      "null": "phase_randomized"
+    },
+    {
+      "id": "cascade_vs_iaaft",
+      "signal": "binomial_cascade",
+      "statistic": "mfdfa_delta_alpha",
+      "null": "iaaft"
+    }
+  ],
+  "null_control_summary": [
+    {
+      "test_id": "linear_dependence",
+      "statistic": "acf1",
+      "null_family": "permutation",
+      "n_iid_control_valid": 20,
+      "raw_false_rejections": 0,
+      "raw_false_rejection_rate": 0.0,
+      "raw_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "holm_false_rejections": 0,
+      "holm_false_rejection_rate": 0.0,
+      "holm_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "expected_target_false_positive_level": 0.05
+    },
+    {
+      "test_id": "static_marginal_nonlinearity",
+      "statistic": "abs_skew",
+      "null_family": "phase_randomized",
+      "n_iid_control_valid": 20,
+      "raw_false_rejections": 1,
+      "raw_false_rejection_rate": 0.05,
+      "raw_wilson_95": [
+        0.008881448800795402,
+        0.23613119344674205
+      ],
+      "holm_false_rejections": 0,
+      "holm_false_rejection_rate": 0.0,
+      "holm_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "expected_target_false_positive_level": 0.05
+    },
+    {
+      "test_id": "dynamic_nonlinearity",
+      "statistic": "nonlinear_prediction_gain",
+      "null_family": "iaaft",
+      "n_iid_control_valid": 20,
+      "raw_false_rejections": 1,
+      "raw_false_rejection_rate": 0.05,
+      "raw_wilson_95": [
+        0.008881448800795402,
+        0.23613119344674205
+      ],
+      "holm_false_rejections": 0,
+      "holm_false_rejection_rate": 0.0,
+      "holm_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "expected_target_false_positive_level": 0.05
+    },
+    {
+      "test_id": "cascade_vs_permutation",
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "permutation",
+      "n_iid_control_valid": 20,
+      "raw_false_rejections": 2,
+      "raw_false_rejection_rate": 0.1,
+      "raw_wilson_95": [
+        0.027866481213768224,
+        0.3010336452284873
+      ],
+      "holm_false_rejections": 0,
+      "holm_false_rejection_rate": 0.0,
+      "holm_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "expected_target_false_positive_level": 0.05
+    },
+    {
+      "test_id": "cascade_vs_phase",
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "phase_randomized",
+      "n_iid_control_valid": 20,
+      "raw_false_rejections": 1,
+      "raw_false_rejection_rate": 0.05,
+      "raw_wilson_95": [
+        0.008881448800795402,
+        0.23613119344674205
+      ],
+      "holm_false_rejections": 0,
+      "holm_false_rejection_rate": 0.0,
+      "holm_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "expected_target_false_positive_level": 0.05
+    },
+    {
+      "test_id": "cascade_vs_iaaft",
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "iaaft",
+      "n_iid_control_valid": 20,
+      "raw_false_rejections": 2,
+      "raw_false_rejection_rate": 0.1,
+      "raw_wilson_95": [
+        0.027866481213768224,
+        0.3010336452284873
+      ],
+      "holm_false_rejections": 1,
+      "holm_false_rejection_rate": 0.05,
+      "holm_wilson_95": [
+        0.008881448800795402,
+        0.23613119344674205
+      ],
+      "expected_target_false_positive_level": 0.05
+    }
+  ],
+  "power_summary": [
+    {
+      "test_id": "linear_dependence",
+      "signal_kind": "ar1_gaussian",
+      "statistic": "acf1",
+      "null_family": "permutation",
+      "n_power_valid": 15,
+      "rejections_p_le_0_05": 15,
+      "empirical_power_at_0_05": 1.0,
+      "wilson_95": [
+        0.7961166989641515,
+        1.0
+      ],
+      "familywise_adjustment": "none; one predeclared target test per positive-scenario replicate"
+    },
+    {
+      "test_id": "static_marginal_nonlinearity",
+      "signal_kind": "static_nonlinear_transform",
+      "statistic": "abs_skew",
+      "null_family": "phase_randomized",
+      "n_power_valid": 15,
+      "rejections_p_le_0_05": 15,
+      "empirical_power_at_0_05": 1.0,
+      "wilson_95": [
+        0.7961166989641515,
+        1.0
+      ],
+      "familywise_adjustment": "none; one predeclared target test per positive-scenario replicate"
+    },
+    {
+      "test_id": "dynamic_nonlinearity",
+      "signal_kind": "logistic_map",
+      "statistic": "nonlinear_prediction_gain",
+      "null_family": "iaaft",
+      "n_power_valid": 15,
+      "rejections_p_le_0_05": 15,
+      "empirical_power_at_0_05": 1.0,
+      "wilson_95": [
+        0.7961166989641515,
+        1.0
+      ],
+      "familywise_adjustment": "none; one predeclared target test per positive-scenario replicate"
+    },
+    {
+      "test_id": "cascade_vs_permutation",
+      "signal_kind": "binomial_cascade",
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "permutation",
+      "n_power_valid": 15,
+      "rejections_p_le_0_05": 0,
+      "empirical_power_at_0_05": 0.0,
+      "wilson_95": [
+        0.0,
+        0.20388330103584862
+      ],
+      "familywise_adjustment": "none; one predeclared target test per positive-scenario replicate"
+    },
+    {
+      "test_id": "cascade_vs_phase",
+      "signal_kind": "binomial_cascade",
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "phase_randomized",
+      "n_power_valid": 15,
+      "rejections_p_le_0_05": 15,
+      "empirical_power_at_0_05": 1.0,
+      "wilson_95": [
+        0.7961166989641515,
+        1.0
+      ],
+      "familywise_adjustment": "none; one predeclared target test per positive-scenario replicate"
+    },
+    {
+      "test_id": "cascade_vs_iaaft",
+      "signal_kind": "binomial_cascade",
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "iaaft",
+      "n_power_valid": 15,
+      "rejections_p_le_0_05": 0,
+      "empirical_power_at_0_05": 0.0,
+      "wilson_95": [
+        0.0,
+        0.20388330103584862
+      ],
+      "familywise_adjustment": "none; one predeclared target test per positive-scenario replicate"
+    }
+  ],
+  "null_control_records": [
+    {
+      "replicate": 0,
+      "signal_kind": "iid_gaussian",
+      "tests": [
+        {
+          "test_id": "linear_dependence",
+          "statistic": "acf1",
+          "null_family": "permutation",
+          "p_raw": 1.0,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "static_marginal_nonlinearity",
+          "statistic": "abs_skew",
+          "null_family": "phase_randomized",
+          "p_raw": 0.138,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 0.464
+        },
+        {
+          "test_id": "dynamic_nonlinearity",
+          "statistic": "nonlinear_prediction_gain",
+          "null_family": "iaaft",
+          "p_raw": 0.682,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_permutation",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "permutation",
+          "p_raw": 0.052,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 0.312
+        },
+        {
+          "test_id": "cascade_vs_phase",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "phase_randomized",
+          "p_raw": 0.116,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 0.464
+        },
+        {
+          "test_id": "cascade_vs_iaaft",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "iaaft",
+          "p_raw": 0.08,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 0.4
+        }
+      ],
+      "holm_family_size": 6,
+      "holm_applied": true
+    },
+    {
+      "replicate": 1,
+      "signal_kind": "iid_gaussian",
+      "tests": [
+        {
+          "test_id": "linear_dependence",
+          "statistic": "acf1",
+          "null_family": "permutation",
+          "p_raw": 0.596,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "static_marginal_nonlinearity",
+          "statistic": "abs_skew",
+          "null_family": "phase_randomized",
+          "p_raw": 0.84,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "dynamic_nonlinearity",
+          "statistic": "nonlinear_prediction_gain",
+          "null_family": "iaaft",
+          "p_raw": 0.05,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 0.30000000000000004
+        },
+        {
+          "test_id": "cascade_vs_permutation",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "permutation",
+          "p_raw": 0.564,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_phase",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "phase_randomized",
+          "p_raw": 0.71,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_iaaft",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "iaaft",
+          "p_raw": 0.69,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        }
+      ],
+      "holm_family_size": 6,
+      "holm_applied": true
+    },
+    {
+      "replicate": 2,
+      "signal_kind": "iid_gaussian",
+      "tests": [
+        {
+          "test_id": "linear_dependence",
+          "statistic": "acf1",
+          "null_family": "permutation",
+          "p_raw": 0.696,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "static_marginal_nonlinearity",
+          "statistic": "abs_skew",
+          "null_family": "phase_randomized",
+          "p_raw": 0.822,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "dynamic_nonlinearity",
+          "statistic": "nonlinear_prediction_gain",
+          "null_family": "iaaft",
+          "p_raw": 0.082,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 0.492
+        },
+        {
+          "test_id": "cascade_vs_permutation",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "permutation",
+          "p_raw": 0.184,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 0.66
+        },
+        {
+          "test_id": "cascade_vs_phase",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "phase_randomized",
+          "p_raw": 0.132,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 0.66
+        },
+        {
+          "test_id": "cascade_vs_iaaft",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "iaaft",
+          "p_raw": 0.142,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 0.66
+        }
+      ],
+      "holm_family_size": 6,
+      "holm_applied": true
+    },
+    {
+      "replicate": 3,
+      "signal_kind": "iid_gaussian",
+      "tests": [
+        {
+          "test_id": "linear_dependence",
+          "statistic": "acf1",
+          "null_family": "permutation",
+          "p_raw": 0.95,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "static_marginal_nonlinearity",
+          "statistic": "abs_skew",
+          "null_family": "phase_randomized",
+          "p_raw": 0.212,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "dynamic_nonlinearity",
+          "statistic": "nonlinear_prediction_gain",
+          "null_family": "iaaft",
+          "p_raw": 0.956,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_permutation",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "permutation",
+          "p_raw": 0.21,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_phase",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "phase_randomized",
+          "p_raw": 0.454,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_iaaft",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "iaaft",
+          "p_raw": 0.492,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        }
+      ],
+      "holm_family_size": 6,
+      "holm_applied": true
+    },
+    {
+      "replicate": 4,
+      "signal_kind": "iid_gaussian",
+      "tests": [
+        {
+          "test_id": "linear_dependence",
+          "statistic": "acf1",
+          "null_family": "permutation",
+          "p_raw": 0.66,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "static_marginal_nonlinearity",
+          "statistic": "abs_skew",
+          "null_family": "phase_randomized",
+          "p_raw": 0.958,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "dynamic_nonlinearity",
+          "statistic": "nonlinear_prediction_gain",
+          "null_family": "iaaft",
+          "p_raw": 0.192,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_permutation",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "permutation",
+          "p_raw": 0.832,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_phase",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "phase_randomized",
+          "p_raw": 0.698,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_iaaft",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "iaaft",
+          "p_raw": 0.762,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        }
+      ],
+      "holm_family_size": 6,
+      "holm_applied": true
+    },
+    {
+      "replicate": 5,
+      "signal_kind": "iid_gaussian",
+      "tests": [
+        {
+          "test_id": "linear_dependence",
+          "statistic": "acf1",
+          "null_family": "permutation",
+          "p_raw": 0.618,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "static_marginal_nonlinearity",
+          "statistic": "abs_skew",
+          "null_family": "phase_randomized",
+          "p_raw": 0.662,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "dynamic_nonlinearity",
+          "statistic": "nonlinear_prediction_gain",
+          "null_family": "iaaft",
+          "p_raw": 0.716,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_permutation",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "permutation",
+          "p_raw": 0.02,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 0.1
+        },
+        {
+          "test_id": "cascade_vs_phase",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "phase_randomized",
+          "p_raw": 0.03,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 0.12
+        },
+        {
+          "test_id": "cascade_vs_iaaft",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "iaaft",
+          "p_raw": 0.008,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 0.048
+        }
+      ],
+      "holm_family_size": 6,
+      "holm_applied": true
+    },
+    {
+      "replicate": 6,
+      "signal_kind": "iid_gaussian",
+      "tests": [
+        {
+          "test_id": "linear_dependence",
+          "statistic": "acf1",
+          "null_family": "permutation",
+          "p_raw": 0.37,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "static_marginal_nonlinearity",
+          "statistic": "abs_skew",
+          "null_family": "phase_randomized",
+          "p_raw": 0.568,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "dynamic_nonlinearity",
+          "statistic": "nonlinear_prediction_gain",
+          "null_family": "iaaft",
+          "p_raw": 0.348,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_permutation",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "permutation",
+          "p_raw": 0.496,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_phase",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "phase_randomized",
+          "p_raw": 0.696,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_iaaft",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "iaaft",
+          "p_raw": 0.698,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        }
+      ],
+      "holm_family_size": 6,
+      "holm_applied": true
+    },
+    {
+      "replicate": 7,
+      "signal_kind": "iid_gaussian",
+      "tests": [
+        {
+          "test_id": "linear_dependence",
+          "statistic": "acf1",
+          "null_family": "permutation",
+          "p_raw": 0.668,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "static_marginal_nonlinearity",
+          "statistic": "abs_skew",
+          "null_family": "phase_randomized",
+          "p_raw": 0.96,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "dynamic_nonlinearity",
+          "statistic": "nonlinear_prediction_gain",
+          "null_family": "iaaft",
+          "p_raw": 0.934,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_permutation",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "permutation",
+          "p_raw": 0.386,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_phase",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "phase_randomized",
+          "p_raw": 0.218,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_iaaft",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "iaaft",
+          "p_raw": 0.238,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        }
+      ],
+      "holm_family_size": 6,
+      "holm_applied": true
+    },
+    {
+      "replicate": 8,
+      "signal_kind": "iid_gaussian",
+      "tests": [
+        {
+          "test_id": "linear_dependence",
+          "statistic": "acf1",
+          "null_family": "permutation",
+          "p_raw": 0.672,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "static_marginal_nonlinearity",
+          "statistic": "abs_skew",
+          "null_family": "phase_randomized",
+          "p_raw": 0.94,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "dynamic_nonlinearity",
+          "statistic": "nonlinear_prediction_gain",
+          "null_family": "iaaft",
+          "p_raw": 0.844,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_permutation",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "permutation",
+          "p_raw": 0.266,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_phase",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "phase_randomized",
+          "p_raw": 0.236,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_iaaft",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "iaaft",
+          "p_raw": 0.326,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        }
+      ],
+      "holm_family_size": 6,
+      "holm_applied": true
+    },
+    {
+      "replicate": 9,
+      "signal_kind": "iid_gaussian",
+      "tests": [
+        {
+          "test_id": "linear_dependence",
+          "statistic": "acf1",
+          "null_family": "permutation",
+          "p_raw": 0.084,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 0.504
+        },
+        {
+          "test_id": "static_marginal_nonlinearity",
+          "statistic": "abs_skew",
+          "null_family": "phase_randomized",
+          "p_raw": 0.394,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "dynamic_nonlinearity",
+          "statistic": "nonlinear_prediction_gain",
+          "null_family": "iaaft",
+          "p_raw": 0.976,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_permutation",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "permutation",
+          "p_raw": 0.246,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_phase",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "phase_randomized",
+          "p_raw": 0.434,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_iaaft",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "iaaft",
+          "p_raw": 0.376,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        }
+      ],
+      "holm_family_size": 6,
+      "holm_applied": true
+    },
+    {
+      "replicate": 10,
+      "signal_kind": "iid_gaussian",
+      "tests": [
+        {
+          "test_id": "linear_dependence",
+          "statistic": "acf1",
+          "null_family": "permutation",
+          "p_raw": 0.344,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "static_marginal_nonlinearity",
+          "statistic": "abs_skew",
+          "null_family": "phase_randomized",
+          "p_raw": 0.636,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "dynamic_nonlinearity",
+          "statistic": "nonlinear_prediction_gain",
+          "null_family": "iaaft",
+          "p_raw": 0.454,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_permutation",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "permutation",
+          "p_raw": 0.364,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_phase",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "phase_randomized",
+          "p_raw": 0.554,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_iaaft",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "iaaft",
+          "p_raw": 0.674,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        }
+      ],
+      "holm_family_size": 6,
+      "holm_applied": true
+    },
+    {
+      "replicate": 11,
+      "signal_kind": "iid_gaussian",
+      "tests": [
+        {
+          "test_id": "linear_dependence",
+          "statistic": "acf1",
+          "null_family": "permutation",
+          "p_raw": 0.942,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "static_marginal_nonlinearity",
+          "statistic": "abs_skew",
+          "null_family": "phase_randomized",
+          "p_raw": 0.788,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "dynamic_nonlinearity",
+          "statistic": "nonlinear_prediction_gain",
+          "null_family": "iaaft",
+          "p_raw": 0.254,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_permutation",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "permutation",
+          "p_raw": 0.326,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_phase",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "phase_randomized",
+          "p_raw": 0.384,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_iaaft",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "iaaft",
+          "p_raw": 0.348,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        }
+      ],
+      "holm_family_size": 6,
+      "holm_applied": true
+    },
+    {
+      "replicate": 12,
+      "signal_kind": "iid_gaussian",
+      "tests": [
+        {
+          "test_id": "linear_dependence",
+          "statistic": "acf1",
+          "null_family": "permutation",
+          "p_raw": 0.352,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "static_marginal_nonlinearity",
+          "statistic": "abs_skew",
+          "null_family": "phase_randomized",
+          "p_raw": 0.168,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "dynamic_nonlinearity",
+          "statistic": "nonlinear_prediction_gain",
+          "null_family": "iaaft",
+          "p_raw": 0.22,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_permutation",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "permutation",
+          "p_raw": 0.758,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_phase",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "phase_randomized",
+          "p_raw": 0.91,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_iaaft",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "iaaft",
+          "p_raw": 0.902,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        }
+      ],
+      "holm_family_size": 6,
+      "holm_applied": true
+    },
+    {
+      "replicate": 13,
+      "signal_kind": "iid_gaussian",
+      "tests": [
+        {
+          "test_id": "linear_dependence",
+          "statistic": "acf1",
+          "null_family": "permutation",
+          "p_raw": 0.984,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 0.984
+        },
+        {
+          "test_id": "static_marginal_nonlinearity",
+          "statistic": "abs_skew",
+          "null_family": "phase_randomized",
+          "p_raw": 0.048,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 0.28800000000000003
+        },
+        {
+          "test_id": "dynamic_nonlinearity",
+          "statistic": "nonlinear_prediction_gain",
+          "null_family": "iaaft",
+          "p_raw": 0.116,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 0.4
+        },
+        {
+          "test_id": "cascade_vs_permutation",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "permutation",
+          "p_raw": 0.12,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 0.4
+        },
+        {
+          "test_id": "cascade_vs_phase",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "phase_randomized",
+          "p_raw": 0.078,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 0.39
+        },
+        {
+          "test_id": "cascade_vs_iaaft",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "iaaft",
+          "p_raw": 0.1,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 0.4
+        }
+      ],
+      "holm_family_size": 6,
+      "holm_applied": true
+    },
+    {
+      "replicate": 14,
+      "signal_kind": "iid_gaussian",
+      "tests": [
+        {
+          "test_id": "linear_dependence",
+          "statistic": "acf1",
+          "null_family": "permutation",
+          "p_raw": 0.962,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "static_marginal_nonlinearity",
+          "statistic": "abs_skew",
+          "null_family": "phase_randomized",
+          "p_raw": 0.318,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "dynamic_nonlinearity",
+          "statistic": "nonlinear_prediction_gain",
+          "null_family": "iaaft",
+          "p_raw": 0.616,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_permutation",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "permutation",
+          "p_raw": 0.87,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_phase",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "phase_randomized",
+          "p_raw": 0.966,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_iaaft",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "iaaft",
+          "p_raw": 0.968,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        }
+      ],
+      "holm_family_size": 6,
+      "holm_applied": true
+    },
+    {
+      "replicate": 15,
+      "signal_kind": "iid_gaussian",
+      "tests": [
+        {
+          "test_id": "linear_dependence",
+          "statistic": "acf1",
+          "null_family": "permutation",
+          "p_raw": 0.444,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "static_marginal_nonlinearity",
+          "statistic": "abs_skew",
+          "null_family": "phase_randomized",
+          "p_raw": 0.952,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "dynamic_nonlinearity",
+          "statistic": "nonlinear_prediction_gain",
+          "null_family": "iaaft",
+          "p_raw": 0.398,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_permutation",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "permutation",
+          "p_raw": 0.688,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_phase",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "phase_randomized",
+          "p_raw": 0.58,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_iaaft",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "iaaft",
+          "p_raw": 0.558,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        }
+      ],
+      "holm_family_size": 6,
+      "holm_applied": true
+    },
+    {
+      "replicate": 16,
+      "signal_kind": "iid_gaussian",
+      "tests": [
+        {
+          "test_id": "linear_dependence",
+          "statistic": "acf1",
+          "null_family": "permutation",
+          "p_raw": 0.808,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "static_marginal_nonlinearity",
+          "statistic": "abs_skew",
+          "null_family": "phase_randomized",
+          "p_raw": 0.642,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "dynamic_nonlinearity",
+          "statistic": "nonlinear_prediction_gain",
+          "null_family": "iaaft",
+          "p_raw": 0.118,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 0.708
+        },
+        {
+          "test_id": "cascade_vs_permutation",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "permutation",
+          "p_raw": 0.198,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 0.752
+        },
+        {
+          "test_id": "cascade_vs_phase",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "phase_randomized",
+          "p_raw": 0.128,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 0.708
+        },
+        {
+          "test_id": "cascade_vs_iaaft",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "iaaft",
+          "p_raw": 0.188,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 0.752
+        }
+      ],
+      "holm_family_size": 6,
+      "holm_applied": true
+    },
+    {
+      "replicate": 17,
+      "signal_kind": "iid_gaussian",
+      "tests": [
+        {
+          "test_id": "linear_dependence",
+          "statistic": "acf1",
+          "null_family": "permutation",
+          "p_raw": 0.808,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "static_marginal_nonlinearity",
+          "statistic": "abs_skew",
+          "null_family": "phase_randomized",
+          "p_raw": 0.788,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "dynamic_nonlinearity",
+          "statistic": "nonlinear_prediction_gain",
+          "null_family": "iaaft",
+          "p_raw": 0.636,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_permutation",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "permutation",
+          "p_raw": 0.306,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_phase",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "phase_randomized",
+          "p_raw": 0.406,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_iaaft",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "iaaft",
+          "p_raw": 0.532,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        }
+      ],
+      "holm_family_size": 6,
+      "holm_applied": true
+    },
+    {
+      "replicate": 18,
+      "signal_kind": "iid_gaussian",
+      "tests": [
+        {
+          "test_id": "linear_dependence",
+          "statistic": "acf1",
+          "null_family": "permutation",
+          "p_raw": 0.38,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "static_marginal_nonlinearity",
+          "statistic": "abs_skew",
+          "null_family": "phase_randomized",
+          "p_raw": 0.258,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "dynamic_nonlinearity",
+          "statistic": "nonlinear_prediction_gain",
+          "null_family": "iaaft",
+          "p_raw": 0.68,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_permutation",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "permutation",
+          "p_raw": 0.782,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_phase",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "phase_randomized",
+          "p_raw": 0.64,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        },
+        {
+          "test_id": "cascade_vs_iaaft",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "iaaft",
+          "p_raw": 0.62,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 1.0
+        }
+      ],
+      "holm_family_size": 6,
+      "holm_applied": true
+    },
+    {
+      "replicate": 19,
+      "signal_kind": "iid_gaussian",
+      "tests": [
+        {
+          "test_id": "linear_dependence",
+          "statistic": "acf1",
+          "null_family": "permutation",
+          "p_raw": 0.236,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 0.6060000000000001
+        },
+        {
+          "test_id": "static_marginal_nonlinearity",
+          "statistic": "abs_skew",
+          "null_family": "phase_randomized",
+          "p_raw": 0.792,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 0.792
+        },
+        {
+          "test_id": "dynamic_nonlinearity",
+          "statistic": "nonlinear_prediction_gain",
+          "null_family": "iaaft",
+          "p_raw": 0.202,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 0.6060000000000001
+        },
+        {
+          "test_id": "cascade_vs_permutation",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "permutation",
+          "p_raw": 0.04,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 0.2
+        },
+        {
+          "test_id": "cascade_vs_phase",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "phase_randomized",
+          "p_raw": 0.082,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 0.328
+        },
+        {
+          "test_id": "cascade_vs_iaaft",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "iaaft",
+          "p_raw": 0.012,
+          "status": "calibrated_upper_tail_test",
+          "p_holm_within_iid_realization": 0.07200000000000001
+        }
+      ],
+      "holm_family_size": 6,
+      "holm_applied": true
+    }
+  ],
+  "power_records": [
+    {
+      "test_id": "linear_dependence",
+      "signal_kind": "ar1_gaussian",
+      "replicate": 0,
+      "statistic": "acf1",
+      "null_family": "permutation",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.7757581785328419,
+      "null_median": 0.027738595184321698,
+      "p_resolution": 0.002,
+      "signal_seed_group": "ar1_gaussian"
+    },
+    {
+      "test_id": "linear_dependence",
+      "signal_kind": "ar1_gaussian",
+      "replicate": 1,
+      "statistic": "acf1",
+      "null_family": "permutation",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8079434357998355,
+      "null_median": 0.028937669276299094,
+      "p_resolution": 0.002,
+      "signal_seed_group": "ar1_gaussian"
+    },
+    {
+      "test_id": "linear_dependence",
+      "signal_kind": "ar1_gaussian",
+      "replicate": 2,
+      "statistic": "acf1",
+      "null_family": "permutation",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.7805353578083652,
+      "null_median": 0.030546451580767253,
+      "p_resolution": 0.002,
+      "signal_seed_group": "ar1_gaussian"
+    },
+    {
+      "test_id": "linear_dependence",
+      "signal_kind": "ar1_gaussian",
+      "replicate": 3,
+      "statistic": "acf1",
+      "null_family": "permutation",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.7377426124937898,
+      "null_median": 0.02903303047371467,
+      "p_resolution": 0.002,
+      "signal_seed_group": "ar1_gaussian"
+    },
+    {
+      "test_id": "linear_dependence",
+      "signal_kind": "ar1_gaussian",
+      "replicate": 4,
+      "statistic": "acf1",
+      "null_family": "permutation",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.752425346744133,
+      "null_median": 0.02866456630318431,
+      "p_resolution": 0.002,
+      "signal_seed_group": "ar1_gaussian"
+    },
+    {
+      "test_id": "linear_dependence",
+      "signal_kind": "ar1_gaussian",
+      "replicate": 5,
+      "statistic": "acf1",
+      "null_family": "permutation",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.816161795618288,
+      "null_median": 0.030642699229804823,
+      "p_resolution": 0.002,
+      "signal_seed_group": "ar1_gaussian"
+    },
+    {
+      "test_id": "linear_dependence",
+      "signal_kind": "ar1_gaussian",
+      "replicate": 6,
+      "statistic": "acf1",
+      "null_family": "permutation",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.7586567282194973,
+      "null_median": 0.030546062351871284,
+      "p_resolution": 0.002,
+      "signal_seed_group": "ar1_gaussian"
+    },
+    {
+      "test_id": "linear_dependence",
+      "signal_kind": "ar1_gaussian",
+      "replicate": 7,
+      "statistic": "acf1",
+      "null_family": "permutation",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.725717200013847,
+      "null_median": 0.02831295607032538,
+      "p_resolution": 0.002,
+      "signal_seed_group": "ar1_gaussian"
+    },
+    {
+      "test_id": "linear_dependence",
+      "signal_kind": "ar1_gaussian",
+      "replicate": 8,
+      "statistic": "acf1",
+      "null_family": "permutation",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.7615772746777216,
+      "null_median": 0.02708490568602232,
+      "p_resolution": 0.002,
+      "signal_seed_group": "ar1_gaussian"
+    },
+    {
+      "test_id": "linear_dependence",
+      "signal_kind": "ar1_gaussian",
+      "replicate": 9,
+      "statistic": "acf1",
+      "null_family": "permutation",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.7164082484533636,
+      "null_median": 0.030350172008071698,
+      "p_resolution": 0.002,
+      "signal_seed_group": "ar1_gaussian"
+    },
+    {
+      "test_id": "linear_dependence",
+      "signal_kind": "ar1_gaussian",
+      "replicate": 10,
+      "statistic": "acf1",
+      "null_family": "permutation",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.7586589661131603,
+      "null_median": 0.027233290357909633,
+      "p_resolution": 0.002,
+      "signal_seed_group": "ar1_gaussian"
+    },
+    {
+      "test_id": "linear_dependence",
+      "signal_kind": "ar1_gaussian",
+      "replicate": 11,
+      "statistic": "acf1",
+      "null_family": "permutation",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.7766667933266437,
+      "null_median": 0.02858515050525177,
+      "p_resolution": 0.002,
+      "signal_seed_group": "ar1_gaussian"
+    },
+    {
+      "test_id": "linear_dependence",
+      "signal_kind": "ar1_gaussian",
+      "replicate": 12,
+      "statistic": "acf1",
+      "null_family": "permutation",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.790782045180198,
+      "null_median": 0.03167404463648298,
+      "p_resolution": 0.002,
+      "signal_seed_group": "ar1_gaussian"
+    },
+    {
+      "test_id": "linear_dependence",
+      "signal_kind": "ar1_gaussian",
+      "replicate": 13,
+      "statistic": "acf1",
+      "null_family": "permutation",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.7686560041626886,
+      "null_median": 0.03044828391558994,
+      "p_resolution": 0.002,
+      "signal_seed_group": "ar1_gaussian"
+    },
+    {
+      "test_id": "linear_dependence",
+      "signal_kind": "ar1_gaussian",
+      "replicate": 14,
+      "statistic": "acf1",
+      "null_family": "permutation",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8033853208041798,
+      "null_median": 0.03366949545173784,
+      "p_resolution": 0.002,
+      "signal_seed_group": "ar1_gaussian"
+    },
+    {
+      "test_id": "static_marginal_nonlinearity",
+      "signal_kind": "static_nonlinear_transform",
+      "replicate": 0,
+      "statistic": "abs_skew",
+      "null_family": "phase_randomized",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 1.675106200721491,
+      "null_median": 0.08392480965888752,
+      "p_resolution": 0.002,
+      "signal_seed_group": "static_nonlinear_transform"
+    },
+    {
+      "test_id": "static_marginal_nonlinearity",
+      "signal_kind": "static_nonlinear_transform",
+      "replicate": 1,
+      "statistic": "abs_skew",
+      "null_family": "phase_randomized",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 1.7908667972831882,
+      "null_median": 0.11081164431269507,
+      "p_resolution": 0.002,
+      "signal_seed_group": "static_nonlinear_transform"
+    },
+    {
+      "test_id": "static_marginal_nonlinearity",
+      "signal_kind": "static_nonlinear_transform",
+      "replicate": 2,
+      "statistic": "abs_skew",
+      "null_family": "phase_randomized",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 1.0004314307635906,
+      "null_median": 0.09127610388330336,
+      "p_resolution": 0.002,
+      "signal_seed_group": "static_nonlinear_transform"
+    },
+    {
+      "test_id": "static_marginal_nonlinearity",
+      "signal_kind": "static_nonlinear_transform",
+      "replicate": 3,
+      "statistic": "abs_skew",
+      "null_family": "phase_randomized",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 1.8870956471651006,
+      "null_median": 0.0905592288904783,
+      "p_resolution": 0.002,
+      "signal_seed_group": "static_nonlinear_transform"
+    },
+    {
+      "test_id": "static_marginal_nonlinearity",
+      "signal_kind": "static_nonlinear_transform",
+      "replicate": 4,
+      "statistic": "abs_skew",
+      "null_family": "phase_randomized",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 2.302708172047207,
+      "null_median": 0.08862579387522482,
+      "p_resolution": 0.002,
+      "signal_seed_group": "static_nonlinear_transform"
+    },
+    {
+      "test_id": "static_marginal_nonlinearity",
+      "signal_kind": "static_nonlinear_transform",
+      "replicate": 5,
+      "statistic": "abs_skew",
+      "null_family": "phase_randomized",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 2.090646620319547,
+      "null_median": 0.09484400987705201,
+      "p_resolution": 0.002,
+      "signal_seed_group": "static_nonlinear_transform"
+    },
+    {
+      "test_id": "static_marginal_nonlinearity",
+      "signal_kind": "static_nonlinear_transform",
+      "replicate": 6,
+      "statistic": "abs_skew",
+      "null_family": "phase_randomized",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 2.595018972754847,
+      "null_median": 0.0954751899251571,
+      "p_resolution": 0.002,
+      "signal_seed_group": "static_nonlinear_transform"
+    },
+    {
+      "test_id": "static_marginal_nonlinearity",
+      "signal_kind": "static_nonlinear_transform",
+      "replicate": 7,
+      "statistic": "abs_skew",
+      "null_family": "phase_randomized",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 1.3063799622747625,
+      "null_median": 0.1102024927954752,
+      "p_resolution": 0.002,
+      "signal_seed_group": "static_nonlinear_transform"
+    },
+    {
+      "test_id": "static_marginal_nonlinearity",
+      "signal_kind": "static_nonlinear_transform",
+      "replicate": 8,
+      "statistic": "abs_skew",
+      "null_family": "phase_randomized",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 1.5588333454310692,
+      "null_median": 0.09482683330424765,
+      "p_resolution": 0.002,
+      "signal_seed_group": "static_nonlinear_transform"
+    },
+    {
+      "test_id": "static_marginal_nonlinearity",
+      "signal_kind": "static_nonlinear_transform",
+      "replicate": 9,
+      "statistic": "abs_skew",
+      "null_family": "phase_randomized",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 2.0933523390903512,
+      "null_median": 0.09231715038204466,
+      "p_resolution": 0.002,
+      "signal_seed_group": "static_nonlinear_transform"
+    },
+    {
+      "test_id": "static_marginal_nonlinearity",
+      "signal_kind": "static_nonlinear_transform",
+      "replicate": 10,
+      "statistic": "abs_skew",
+      "null_family": "phase_randomized",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 1.7110624390817508,
+      "null_median": 0.09006626505150993,
+      "p_resolution": 0.002,
+      "signal_seed_group": "static_nonlinear_transform"
+    },
+    {
+      "test_id": "static_marginal_nonlinearity",
+      "signal_kind": "static_nonlinear_transform",
+      "replicate": 11,
+      "statistic": "abs_skew",
+      "null_family": "phase_randomized",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 1.4665881236252705,
+      "null_median": 0.10706816941755593,
+      "p_resolution": 0.002,
+      "signal_seed_group": "static_nonlinear_transform"
+    },
+    {
+      "test_id": "static_marginal_nonlinearity",
+      "signal_kind": "static_nonlinear_transform",
+      "replicate": 12,
+      "statistic": "abs_skew",
+      "null_family": "phase_randomized",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 1.6005265646402382,
+      "null_median": 0.08983130903362997,
+      "p_resolution": 0.002,
+      "signal_seed_group": "static_nonlinear_transform"
+    },
+    {
+      "test_id": "static_marginal_nonlinearity",
+      "signal_kind": "static_nonlinear_transform",
+      "replicate": 13,
+      "statistic": "abs_skew",
+      "null_family": "phase_randomized",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 1.080054729888408,
+      "null_median": 0.08832985029342659,
+      "p_resolution": 0.002,
+      "signal_seed_group": "static_nonlinear_transform"
+    },
+    {
+      "test_id": "static_marginal_nonlinearity",
+      "signal_kind": "static_nonlinear_transform",
+      "replicate": 14,
+      "statistic": "abs_skew",
+      "null_family": "phase_randomized",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 2.1155983414776895,
+      "null_median": 0.09877961569616035,
+      "p_resolution": 0.002,
+      "signal_seed_group": "static_nonlinear_transform"
+    },
+    {
+      "test_id": "dynamic_nonlinearity",
+      "signal_kind": "logistic_map",
+      "replicate": 0,
+      "statistic": "nonlinear_prediction_gain",
+      "null_family": "iaaft",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 1.0075015803922773,
+      "null_median": -0.0035746106311713138,
+      "p_resolution": 0.002,
+      "signal_seed_group": "logistic_map"
+    },
+    {
+      "test_id": "dynamic_nonlinearity",
+      "signal_kind": "logistic_map",
+      "replicate": 1,
+      "statistic": "nonlinear_prediction_gain",
+      "null_family": "iaaft",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 1.0075015803922773,
+      "null_median": -0.0024348002306981017,
+      "p_resolution": 0.002,
+      "signal_seed_group": "logistic_map"
+    },
+    {
+      "test_id": "dynamic_nonlinearity",
+      "signal_kind": "logistic_map",
+      "replicate": 2,
+      "statistic": "nonlinear_prediction_gain",
+      "null_family": "iaaft",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 1.0075015803922773,
+      "null_median": -0.003041731236133116,
+      "p_resolution": 0.002,
+      "signal_seed_group": "logistic_map"
+    },
+    {
+      "test_id": "dynamic_nonlinearity",
+      "signal_kind": "logistic_map",
+      "replicate": 3,
+      "statistic": "nonlinear_prediction_gain",
+      "null_family": "iaaft",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 1.0075015803922773,
+      "null_median": -0.0036544840541029937,
+      "p_resolution": 0.002,
+      "signal_seed_group": "logistic_map"
+    },
+    {
+      "test_id": "dynamic_nonlinearity",
+      "signal_kind": "logistic_map",
+      "replicate": 4,
+      "statistic": "nonlinear_prediction_gain",
+      "null_family": "iaaft",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 1.0075015803922773,
+      "null_median": -0.0031344219999562316,
+      "p_resolution": 0.002,
+      "signal_seed_group": "logistic_map"
+    },
+    {
+      "test_id": "dynamic_nonlinearity",
+      "signal_kind": "logistic_map",
+      "replicate": 5,
+      "statistic": "nonlinear_prediction_gain",
+      "null_family": "iaaft",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 1.0075015803922773,
+      "null_median": -0.004549375524385776,
+      "p_resolution": 0.002,
+      "signal_seed_group": "logistic_map"
+    },
+    {
+      "test_id": "dynamic_nonlinearity",
+      "signal_kind": "logistic_map",
+      "replicate": 6,
+      "statistic": "nonlinear_prediction_gain",
+      "null_family": "iaaft",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 1.0075015803922773,
+      "null_median": -0.003222272867463878,
+      "p_resolution": 0.002,
+      "signal_seed_group": "logistic_map"
+    },
+    {
+      "test_id": "dynamic_nonlinearity",
+      "signal_kind": "logistic_map",
+      "replicate": 7,
+      "statistic": "nonlinear_prediction_gain",
+      "null_family": "iaaft",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 1.0075015803922773,
+      "null_median": -0.002748472823026684,
+      "p_resolution": 0.002,
+      "signal_seed_group": "logistic_map"
+    },
+    {
+      "test_id": "dynamic_nonlinearity",
+      "signal_kind": "logistic_map",
+      "replicate": 8,
+      "statistic": "nonlinear_prediction_gain",
+      "null_family": "iaaft",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 1.0075015803922773,
+      "null_median": -0.0038077226378374403,
+      "p_resolution": 0.002,
+      "signal_seed_group": "logistic_map"
+    },
+    {
+      "test_id": "dynamic_nonlinearity",
+      "signal_kind": "logistic_map",
+      "replicate": 9,
+      "statistic": "nonlinear_prediction_gain",
+      "null_family": "iaaft",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 1.0075015803922773,
+      "null_median": -0.003951361810908421,
+      "p_resolution": 0.002,
+      "signal_seed_group": "logistic_map"
+    },
+    {
+      "test_id": "dynamic_nonlinearity",
+      "signal_kind": "logistic_map",
+      "replicate": 10,
+      "statistic": "nonlinear_prediction_gain",
+      "null_family": "iaaft",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 1.0075015803922773,
+      "null_median": -0.00374613140989325,
+      "p_resolution": 0.002,
+      "signal_seed_group": "logistic_map"
+    },
+    {
+      "test_id": "dynamic_nonlinearity",
+      "signal_kind": "logistic_map",
+      "replicate": 11,
+      "statistic": "nonlinear_prediction_gain",
+      "null_family": "iaaft",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 1.0075015803922773,
+      "null_median": -0.002251766362685171,
+      "p_resolution": 0.002,
+      "signal_seed_group": "logistic_map"
+    },
+    {
+      "test_id": "dynamic_nonlinearity",
+      "signal_kind": "logistic_map",
+      "replicate": 12,
+      "statistic": "nonlinear_prediction_gain",
+      "null_family": "iaaft",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 1.0075015803922773,
+      "null_median": -0.003045521787850003,
+      "p_resolution": 0.002,
+      "signal_seed_group": "logistic_map"
+    },
+    {
+      "test_id": "dynamic_nonlinearity",
+      "signal_kind": "logistic_map",
+      "replicate": 13,
+      "statistic": "nonlinear_prediction_gain",
+      "null_family": "iaaft",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 1.0075015803922773,
+      "null_median": -0.0033004555132184667,
+      "p_resolution": 0.002,
+      "signal_seed_group": "logistic_map"
+    },
+    {
+      "test_id": "dynamic_nonlinearity",
+      "signal_kind": "logistic_map",
+      "replicate": 14,
+      "statistic": "nonlinear_prediction_gain",
+      "null_family": "iaaft",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 1.0075015803922773,
+      "null_median": -0.0034504871386311195,
+      "p_resolution": 0.002,
+      "signal_seed_group": "logistic_map"
+    },
+    {
+      "test_id": "cascade_vs_permutation",
+      "signal_kind": "binomial_cascade",
+      "replicate": 0,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "permutation",
+      "p_raw": 0.372,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.7936645162069255,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_permutation",
+      "signal_kind": "binomial_cascade",
+      "replicate": 1,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "permutation",
+      "p_raw": 0.388,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.7938712812468713,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_permutation",
+      "signal_kind": "binomial_cascade",
+      "replicate": 2,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "permutation",
+      "p_raw": 0.314,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.7704241274992523,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_permutation",
+      "signal_kind": "binomial_cascade",
+      "replicate": 3,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "permutation",
+      "p_raw": 0.378,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.7957779283701263,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_permutation",
+      "signal_kind": "binomial_cascade",
+      "replicate": 4,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "permutation",
+      "p_raw": 0.368,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.7876873264312378,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_permutation",
+      "signal_kind": "binomial_cascade",
+      "replicate": 5,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "permutation",
+      "p_raw": 0.332,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.7879125796194413,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_permutation",
+      "signal_kind": "binomial_cascade",
+      "replicate": 6,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "permutation",
+      "p_raw": 0.37,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.7921083018967419,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_permutation",
+      "signal_kind": "binomial_cascade",
+      "replicate": 7,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "permutation",
+      "p_raw": 0.386,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.8022301365482398,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_permutation",
+      "signal_kind": "binomial_cascade",
+      "replicate": 8,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "permutation",
+      "p_raw": 0.388,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.7842346335509837,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_permutation",
+      "signal_kind": "binomial_cascade",
+      "replicate": 9,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "permutation",
+      "p_raw": 0.388,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.7950240526443281,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_permutation",
+      "signal_kind": "binomial_cascade",
+      "replicate": 10,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "permutation",
+      "p_raw": 0.37,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.7862251420493691,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_permutation",
+      "signal_kind": "binomial_cascade",
+      "replicate": 11,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "permutation",
+      "p_raw": 0.35,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.7862548940707729,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_permutation",
+      "signal_kind": "binomial_cascade",
+      "replicate": 12,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "permutation",
+      "p_raw": 0.346,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.7803790126971226,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_permutation",
+      "signal_kind": "binomial_cascade",
+      "replicate": 13,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "permutation",
+      "p_raw": 0.404,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.79831074408927,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_permutation",
+      "signal_kind": "binomial_cascade",
+      "replicate": 14,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "permutation",
+      "p_raw": 0.37,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.7951675449728788,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_phase",
+      "signal_kind": "binomial_cascade",
+      "replicate": 0,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "phase_randomized",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.0744431236132097,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_phase",
+      "signal_kind": "binomial_cascade",
+      "replicate": 1,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "phase_randomized",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.07862750821876219,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_phase",
+      "signal_kind": "binomial_cascade",
+      "replicate": 2,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "phase_randomized",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.07161465234940434,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_phase",
+      "signal_kind": "binomial_cascade",
+      "replicate": 3,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "phase_randomized",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.07943397851718537,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_phase",
+      "signal_kind": "binomial_cascade",
+      "replicate": 4,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "phase_randomized",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.0728307046603367,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_phase",
+      "signal_kind": "binomial_cascade",
+      "replicate": 5,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "phase_randomized",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.07985908231000849,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_phase",
+      "signal_kind": "binomial_cascade",
+      "replicate": 6,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "phase_randomized",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.0769579640667929,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_phase",
+      "signal_kind": "binomial_cascade",
+      "replicate": 7,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "phase_randomized",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.07756172791788407,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_phase",
+      "signal_kind": "binomial_cascade",
+      "replicate": 8,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "phase_randomized",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.07745326596073021,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_phase",
+      "signal_kind": "binomial_cascade",
+      "replicate": 9,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "phase_randomized",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.07284206374028912,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_phase",
+      "signal_kind": "binomial_cascade",
+      "replicate": 10,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "phase_randomized",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.07885288585817152,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_phase",
+      "signal_kind": "binomial_cascade",
+      "replicate": 11,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "phase_randomized",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.07112049726016911,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_phase",
+      "signal_kind": "binomial_cascade",
+      "replicate": 12,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "phase_randomized",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.07106936372431216,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_phase",
+      "signal_kind": "binomial_cascade",
+      "replicate": 13,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "phase_randomized",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.07458040603925309,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_phase",
+      "signal_kind": "binomial_cascade",
+      "replicate": 14,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "phase_randomized",
+      "p_raw": 0.002,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.07501870576799607,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_iaaft",
+      "signal_kind": "binomial_cascade",
+      "replicate": 0,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "iaaft",
+      "p_raw": 0.488,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.8397250070633605,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_iaaft",
+      "signal_kind": "binomial_cascade",
+      "replicate": 1,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "iaaft",
+      "p_raw": 0.494,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.8412361826631997,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_iaaft",
+      "signal_kind": "binomial_cascade",
+      "replicate": 2,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "iaaft",
+      "p_raw": 0.474,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.8300293927580271,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_iaaft",
+      "signal_kind": "binomial_cascade",
+      "replicate": 3,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "iaaft",
+      "p_raw": 0.488,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.8363337027734412,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_iaaft",
+      "signal_kind": "binomial_cascade",
+      "replicate": 4,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "iaaft",
+      "p_raw": 0.466,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.815928831996861,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_iaaft",
+      "signal_kind": "binomial_cascade",
+      "replicate": 5,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "iaaft",
+      "p_raw": 0.504,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.8494393356264156,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_iaaft",
+      "signal_kind": "binomial_cascade",
+      "replicate": 6,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "iaaft",
+      "p_raw": 0.488,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.8340323124501892,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_iaaft",
+      "signal_kind": "binomial_cascade",
+      "replicate": 7,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "iaaft",
+      "p_raw": 0.49,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.8343129328844975,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_iaaft",
+      "signal_kind": "binomial_cascade",
+      "replicate": 8,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "iaaft",
+      "p_raw": 0.478,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.8114985651853145,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_iaaft",
+      "signal_kind": "binomial_cascade",
+      "replicate": 9,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "iaaft",
+      "p_raw": 0.502,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.8454524027235113,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_iaaft",
+      "signal_kind": "binomial_cascade",
+      "replicate": 10,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "iaaft",
+      "p_raw": 0.506,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.8520530991858679,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_iaaft",
+      "signal_kind": "binomial_cascade",
+      "replicate": 11,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "iaaft",
+      "p_raw": 0.514,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.8509888552713787,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_iaaft",
+      "signal_kind": "binomial_cascade",
+      "replicate": 12,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "iaaft",
+      "p_raw": 0.508,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.8492977714548116,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_iaaft",
+      "signal_kind": "binomial_cascade",
+      "replicate": 13,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "iaaft",
+      "p_raw": 0.482,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.8311814605193534,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_iaaft",
+      "signal_kind": "binomial_cascade",
+      "replicate": 14,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "iaaft",
+      "p_raw": 0.49,
+      "status": "calibrated_upper_tail_test",
+      "observed": 0.8453701892896256,
+      "null_median": 0.8405541554417226,
+      "p_resolution": 0.002,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    }
+  ],
+  "interpretation_limits": [
+    "Synthetic size and power are conditional on the chosen generators, statistics and null hypotheses.",
+    "The iid control is used as the calibration control for all four tests; it is not a universal null.",
+    "The static nonlinear case changes the marginal by construction; skewness rejection does not identify nonlinear dynamics.",
+    "The cubic AR test is a targeted predictive diagnostic, not a universal nonlinear-dependence test.",
+    "The binomial cascade is a spatial multiplicative measure profile, not a stationary temporal process; MFDFA here is a transfer diagnostic rather than a proof of temporal multifractality.",
+    "The three cascade p-values deliberately compare exchangeability, linear-Gaussian phase randomization and IAAFT; their disagreement is a null-sensitivity result, not a single universal verdict.",
+    "Power estimates use only 15 positive replicates by default; Wilson intervals are intentionally shown and are wide.",
+    "No result in this battery validates d_ref=4, a universal d_null, or T_log as a physical law."
+  ]
+}

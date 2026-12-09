@@ -1,0 +1,2 @@
+[VOIE 2] sine_pure: d_sat=1.01 d_crit=1.18 d_div=1.04 gap=0.03 -> UNDERPOWERED_SURROGATES
+[VOIE 2] white_noise: d_sat=1.54 d_crit=2.84 d_div=6.84 gap=5.31 -> UNDERPOWERED_SURROGATES

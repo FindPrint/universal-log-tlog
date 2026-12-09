@@ -1,0 +1,115 @@
+{
+  "version": "v8.24.0-confirmatory-falsification-anchor-dependence",
+  "all_passed": true,
+  "passed": 18,
+  "n_tests": 18,
+  "tests": [
+    {
+      "name": "synthetic signal generator is deterministic",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "benchmark preserves explicit truth labels",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "lag-1 dependence statistic is finite",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "nonlinear predictive diagnostic is finite",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "logistic-map truth class is explicitly nonlinear",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MFDFA delta-alpha diagnostic is finite",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Holm adjustment never decreases p-values",
+      "passed": true,
+      "detail": [
+        0.04,
+        0.09,
+        0.09,
+        0.5
+      ]
+    },
+    {
+      "name": "Holm adjustment is bounded by one",
+      "passed": true,
+      "detail": [
+        0.04,
+        0.09,
+        0.09,
+        0.5
+      ]
+    },
+    {
+      "name": "Higuchi is invariant to positive affine amplitude changes",
+      "passed": true,
+      "detail": [
+        1.6564076642521417,
+        1.6564076642521435
+      ]
+    },
+    {
+      "name": "spectral exponent is invariant to positive affine amplitude changes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MFDFA Delta-alpha is invariant to positive affine amplitude changes",
+      "passed": true,
+      "detail": [
+        0.10383929094374711,
+        0.10383929094374711
+      ]
+    },
+    {
+      "name": "Katz range audit does not clip values above the source-declared 1-2 interval",
+      "passed": true,
+      "detail": 3190.902029362625
+    },
+    {
+      "name": "permutation null preserves the exact empirical marginal",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "phase-randomized null preserves Fourier amplitudes",
+      "passed": true,
+      "detail": 2.081206167182737e-16
+    },
+    {
+      "name": "IAAFT null preserves the exact empirical marginal",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "anchor dependence retains each observable separately",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "anchor dependency audit keeps cross-family relations explicit",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "spectral reference is not declared a dimension",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "scope": "Algorithmic property tests only; not a substitute for the synthetic size/power run or independent domain validation."
+}

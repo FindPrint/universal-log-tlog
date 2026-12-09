@@ -1,0 +1,7 @@
+signal,planar_katz,planar_status,unit_square_variant,v824_amplitude_only_quarantined,planar_inside_typical_1_2
+constant,1.0,ok,1.0,,True
+linear_ramp,1.0,ok,1.0,1.0,True
+sine_low,1.0000542010786746,ok,1.3939701234970634,1.6606569095146126,True
+sine_high,1.0183460878556936,ok,3.9388593201918196,7.965742161883083,True
+alternating_unit,1.1481520474137559,ok,17.994458381171867,3190.902029362625,True
+alternating_high_amplitude,6.178882125064597,ok,17.994458381171867,3190.902029362625,False

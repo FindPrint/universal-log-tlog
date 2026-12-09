@@ -1,0 +1,56 @@
+{
+  "all_passed": true,
+  "n_tests": 10,
+  "checks": [
+    {
+      "name": "point-cloud estimators recover a broad 3D neighbourhood scale",
+      "passed": true,
+      "detail": "dimension estimates=[3.1064077712826403, 3.039938722581694]"
+    },
+    {
+      "name": "matrix bank detects a rank-two linear structure",
+      "passed": true,
+      "detail": "{'PCA_participation_ratio': 1.5726784247555474, 'spectral_effective_rank': 1.7338606950444881, 'numerical_matrix_rank': 2.0, 'normalized_spectral_entropy': 0.7939879916152254, 'covariance_condition_number': 3.177664858858195, 'mean_absolute_pairwise_correlation': 0.5312907085637877}"
+    },
+    {
+      "name": "distribution bank returns finite entropy and shape estimators",
+      "passed": true,
+      "detail": "n_estimators=5"
+    },
+    {
+      "name": "censoring bank estimates the all-event KM median",
+      "passed": true,
+      "detail": "KM median=7.773976659656537; sample median=7.760"
+    },
+    {
+      "name": "right-censored input preserves event and censor counts",
+      "passed": true,
+      "detail": "events=160; censored=240"
+    },
+    {
+      "name": "point-cloud missing rows are reported rather than imputed",
+      "passed": true,
+      "detail": "used=699; dropped=1"
+    },
+    {
+      "name": "T_log is not fabricated when the structure has no dimension estimand",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "all non-sequence structures use the same supervisory envelope",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "distribution entropy estimators are compared only within their shared estimand",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "supervisor does not pool unlike estimands",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

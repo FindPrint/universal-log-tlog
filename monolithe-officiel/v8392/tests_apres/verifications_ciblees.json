@@ -1,0 +1,107 @@
+{
+  "monolithe": "/home/hatch/workspace/projet-tlog-chatgpt/refonte/monolithe-officiel/v8392/Universal_Log_V8_39_2_Monolith.py",
+  "version": "8.39.2-unified-monolith-inherited-defects-repaired",
+  "passed": 14,
+  "n_checks": 14,
+  "all_passed": true,
+  "checks": [
+    {
+      "check": "a_array_contract",
+      "passed": true,
+      "detail": [
+        1.0,
+        2.0,
+        3.0
+      ]
+    },
+    {
+      "check": "a_tuple_contract",
+      "passed": true,
+      "detail": [
+        [
+          1.0,
+          2.0,
+          3.0
+        ],
+        1,
+        4,
+        4
+      ]
+    },
+    {
+      "check": "a_empty_array",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "b_wilson_0_0_none",
+      "passed": true,
+      "detail": [
+        null,
+        null
+      ]
+    },
+    {
+      "check": "b_wilson_finite",
+      "passed": true,
+      "detail": [
+        0.008881448800795402,
+        0.23613119344674205
+      ]
+    },
+    {
+      "check": "b_wilson_json_strict",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "c_amplitude_eq_v824_katz",
+      "passed": true,
+      "detail": [
+        1.891390018563442,
+        1.891390018563442
+      ]
+    },
+    {
+      "check": "c_amplitude_differs_planar",
+      "passed": true,
+      "detail": [
+        1.891390018563442,
+        1.0488868385995833
+      ]
+    },
+    {
+      "check": "c_alias_dormant",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "c_amplitude_alt_above_2_not_clipped",
+      "passed": true,
+      "detail": 3190.902029362625
+    },
+    {
+      "check": "c_active_katz_is_planar",
+      "passed": true,
+      "detail": [
+        1.0488868385995833,
+        1.0488868385995833
+      ]
+    },
+    {
+      "check": "c_registry_callable_quarantined",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "refus_d_ref_4_not_approved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "refus_pooled_resultant_not_computed",
+      "passed": true,
+      "detail": null
+    }
+  ]
+}

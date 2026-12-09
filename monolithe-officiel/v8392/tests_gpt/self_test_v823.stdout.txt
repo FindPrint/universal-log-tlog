@@ -1,0 +1,106 @@
+{
+  "version": "v8.23.0-uncertainty-null-calibration-cross-scale",
+  "all_passed": true,
+  "passed": 15,
+  "n_tests": 15,
+  "checks": [
+    {
+      "name": "stationary bootstrap returns fixed sample length",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "stationary bootstrap block labels are contiguous and ordered",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "segmented embedding never crosses block boundaries",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "permutation surrogate preserves exact marginal",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "phase surrogate preserves Fourier amplitudes",
+      "passed": true,
+      "detail": 3.1119481242434844e-16
+    },
+    {
+      "name": "IAAFT surrogate preserves exact marginal",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "IAAFT has finite spectral approximation error",
+      "passed": true,
+      "detail": 0.010912964597407317
+    },
+    {
+      "name": "surrogate calibration reports finite empirical p-value",
+      "passed": true,
+      "detail": "calibrated_empirical_surrogate_test"
+    },
+    {
+      "name": "D2 maxT calibration retains both embeddings",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "maxT-adjusted p is not smaller than raw p",
+      "passed": true,
+      "detail": {
+        "embedding_dim": 2,
+        "observed_D2": 1.8741599926387795,
+        "null_median": 1.9210497053669988,
+        "null_q025": 1.8829074414837632,
+        "null_q975": 1.9620689971754728,
+        "p_raw_two_sided": 0.05,
+        "n_valid_surrogates": 19,
+        "status": "raw_and_fwer_calibrated",
+        "z_observed_abs": 1.499650122144789,
+        "p_maxT_fwer": 0.3
+      }
+    },
+    {
+      "name": "maxT-adjusted p is not smaller than raw p",
+      "passed": true,
+      "detail": {
+        "embedding_dim": 3,
+        "observed_D2": 2.7524234080815453,
+        "null_median": 2.750457437339192,
+        "null_q025": 2.6890648833109503,
+        "null_q975": 2.8118915755563116,
+        "p_raw_two_sided": 0.95,
+        "n_valid_surrogates": 19,
+        "status": "raw_and_fwer_calibrated",
+        "z_observed_abs": 0.057676585429860094,
+        "p_maxT_fwer": 1.0
+      }
+    },
+    {
+      "name": "bootstrap reports every requested block length",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "bootstrap acceptance fraction is explicit",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cross-scale grid enumerates all settings",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cross-scale sensitivity is explicitly not a CI",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "scope": "Algorithmic property tests only; do not establish estimator validity or null adequacy in every domain."
+}

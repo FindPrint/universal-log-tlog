@@ -1,0 +1,54 @@
+/usr/lib/python3/dist-packages/numpy/lib/function_base.py:2897: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/usr/lib/python3/dist-packages/numpy/lib/function_base.py:2898: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+Traceback (most recent call last):
+  File "/home/hatch/workspace/projet-tlog-chatgpt/refonte/monolithe-officiel/Universal_Log_V8_39_1_Monolith.py", line 24028, in <module>
+    _rc = main()
+          ^^^^^^
+  File "/home/hatch/workspace/projet-tlog-chatgpt/refonte/monolithe-officiel/Universal_Log_V8_39_1_Monolith.py", line 24019, in _main_v839
+    return _main_v823(args)
+           ^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/projet-tlog-chatgpt/refonte/monolithe-officiel/Universal_Log_V8_39_1_Monolith.py", line 21984, in _main_v823
+    return _main_v822(args)
+           ^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/projet-tlog-chatgpt/refonte/monolithe-officiel/Universal_Log_V8_39_1_Monolith.py", line 21423, in _main_v822
+    return _main_v8211(args)
+           ^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/projet-tlog-chatgpt/refonte/monolithe-officiel/Universal_Log_V8_39_1_Monolith.py", line 20456, in _main_v8211
+    return _main_v821(args)
+           ^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/projet-tlog-chatgpt/refonte/monolithe-officiel/Universal_Log_V8_39_1_Monolith.py", line 20038, in _main_v821
+    return _main_v820(args)
+           ^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/projet-tlog-chatgpt/refonte/monolithe-officiel/Universal_Log_V8_39_1_Monolith.py", line 19157, in _main_v820
+    return _main_v819(args)
+           ^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/projet-tlog-chatgpt/refonte/monolithe-officiel/Universal_Log_V8_39_1_Monolith.py", line 18644, in _main_v819
+    return _main_v818(args)
+           ^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/projet-tlog-chatgpt/refonte/monolithe-officiel/Universal_Log_V8_39_1_Monolith.py", line 18066, in _main_v818
+    return _main_v817(args)
+           ^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/projet-tlog-chatgpt/refonte/monolithe-officiel/Universal_Log_V8_39_1_Monolith.py", line 17562, in _main_v817
+    return _main_v815(args)
+           ^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/projet-tlog-chatgpt/refonte/monolithe-officiel/Universal_Log_V8_39_1_Monolith.py", line 16831, in _main_v815
+    return _MAIN_V813_ORIGINAL(args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/projet-tlog-chatgpt/refonte/monolithe-officiel/Universal_Log_V8_39_1_Monolith.py", line 10556, in main
+    res = run_regression_tests()
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/projet-tlog-chatgpt/refonte/monolithe-officiel/Universal_Log_V8_39_1_Monolith.py", line 16008, in run_regression_tests
+    base = _RUN_REGRESSION_TESTS_V812()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/projet-tlog-chatgpt/refonte/monolithe-officiel/Universal_Log_V8_39_1_Monolith.py", line 9486, in run_regression_tests
+    ht_full_p2, ex_full_p2 = build_holographic_tensor_for_series(
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/projet-tlog-chatgpt/refonte/monolithe-officiel/Universal_Log_V8_39_1_Monolith.py", line 15194, in build_holographic_tensor_for_series
+    nt_res = apply_four_noise_tests_per_estimator(x, window=max(30, min(80, n // 3)), step=max(2, n // 30), seed=seed)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/projet-tlog-chatgpt/refonte/monolithe-officiel/Universal_Log_V8_39_1_Monolith.py", line 12996, in apply_four_noise_tests_per_estimator
+    if run.size >= 8:
+       ^^^^^^^^
+AttributeError: 'tuple' object has no attribute 'size'

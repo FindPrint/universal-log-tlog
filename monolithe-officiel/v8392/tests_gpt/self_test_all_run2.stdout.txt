@@ -1,0 +1,30 @@
+{
+  "version": "8.39.2-unified-monolith-v824-v825-reintegrated-strict-json-fix",
+  "suites": {
+    "v823": {
+      "passed": 15,
+      "n_tests": 15,
+      "all_passed": true
+    },
+    "v824": {
+      "passed": 18,
+      "n_tests": 18,
+      "all_passed": true
+    },
+    "v825": {
+      "passed": 11,
+      "n_tests": 11,
+      "all_passed": true
+    },
+    "v839_greffe": {
+      "passed": 9,
+      "n_tests": 9,
+      "all_passed": true
+    }
+  },
+  "all_passed": true,
+  "scientific_boundary": {
+    "d_ref_4_approved": false,
+    "pooled_resultant_computed": false
+  }
+}

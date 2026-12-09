@@ -1,0 +1,89 @@
+{
+  "version": "v8.20.0-multiscale-falsification-reproducibility-engine",
+  "all_passed": true,
+  "n_tests": 16,
+  "passed": 16,
+  "checks": [
+    {
+      "name": "permutation null preserves exact empirical values",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "phase randomization preserves Fourier amplitudes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "IA​AFT null preserves empirical marginal",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "both n conventions are simultaneously present",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "system-size convention is unchanged under observation attrition",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "sample-size convention uses actual retained observations",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "difference between n conventions follows exact log ratio",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "non-dimensional spectral signatures receive no T_log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "class-4 spectral reference remains distinct from statistical nulls",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "z identity is audited for both n conventions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "drop-row stress actually reduces sample count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "stress generation is reproducible for a fixed seed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "response-angle utility returns right angle for orthogonal vectors",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "zero response does not receive a fabricated direction",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "reference scan never selects a preferred d_ref",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "V8.20 does not equate d_null to statistical null families",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "scope": "software contracts and synthetic null-generator checks; not physical validation of d_ref=4"
+}

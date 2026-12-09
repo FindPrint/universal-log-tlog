@@ -1,0 +1,76 @@
+{
+  "v8391": {
+    "sha256": "771dd249938d208a0bbc584ea0453008188ab1fd0d79546b3d3875e4b597f805",
+    "bytes": 1205095,
+    "lines": 24029,
+    "top_level_functions": 408,
+    "unique_top_names": 400,
+    "total_functions": 502,
+    "classes": 17,
+    "redefinitions_top": {
+      "analyze": 2,
+      "run_regression_tests": 2,
+      "_longest_finite_run": 2,
+      "analyze_structural_dataset": 2,
+      "get_v821_contract_audit": 2,
+      "build_v821_unpooled_spectrum": 2,
+      "build_v821_pairwise_compatibility": 2,
+      "run_v821_contract_tests": 2
+    }
+  },
+  "v8392": {
+    "sha256": "c8fc8be70ed422612994416d6dfa1349f665ba5b86714674de187fe269c06f4b",
+    "bytes": 1207643,
+    "lines": 24068,
+    "top_level_functions": 408,
+    "unique_top_names": 401,
+    "total_functions": 502,
+    "classes": 17,
+    "redefinitions_top": {
+      "analyze": 2,
+      "run_regression_tests": 2,
+      "analyze_structural_dataset": 2,
+      "get_v821_contract_audit": 2,
+      "build_v821_unpooled_spectrum": 2,
+      "build_v821_pairwise_compatibility": 2,
+      "run_v821_contract_tests": 2
+    }
+  },
+  "corps_perdus_v8391_vers_v8392": [
+    {
+      "name": "apply_four_noise_tests_per_estimator",
+      "line": 12952,
+      "hash": "a27a511b47dc4fb171a38f8507a989b5a77a0d29923cbc09adaeb2f078467aa5"
+    },
+    {
+      "name": "_v824_wilson",
+      "line": 22318,
+      "hash": "a4b8eae5cb0aab3dc38c8de2f4a5d655376e983d93335179a15714f2e77ee9ef"
+    }
+  ],
+  "corps_nouveaux_v8392": [
+    {
+      "name": "apply_four_noise_tests_per_estimator",
+      "line": 12989,
+      "hash": "3571555c4fa892134df7ec2011ed1a1d4a3bba4146d6973f29772ee8dd61fa90"
+    },
+    {
+      "name": "_v824_wilson",
+      "line": 22355,
+      "hash": "c071a69a0d39d9f6401df76d0669cec1d82dea14f7515d2b79823b11458ac5ba"
+    }
+  ],
+  "corps_identiques": 500,
+  "noms_top_perdus": [
+    "est_katz"
+  ],
+  "noms_top_ajoutes": [
+    "_longest_finite_run_array",
+    "est_katz_amplitude_only_legacy_quarantine"
+  ],
+  "memes_noms_corps_changes": [
+    "_longest_finite_run",
+    "_v824_wilson",
+    "apply_four_noise_tests_per_estimator"
+  ]
+}

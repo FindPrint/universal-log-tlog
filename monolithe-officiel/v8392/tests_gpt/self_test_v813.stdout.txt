@@ -1,0 +1,35 @@
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "name": "explicit flux list excludes non_control axis",
+      "passed": true,
+      "detail": "fluxes=['target', 'context', 'context_missing']"
+    },
+    {
+      "name": "auxiliary missingness preserved and audited",
+      "passed": true,
+      "detail": "{'n_total': 120, 'n_finite': 116, 'n_missing': 4, 'finite_fraction': 0.9666666666666667, 'longest_contiguous_finite_run': 50, 'missingness_policy': 'preserved; no imputation; temporal agents use longest contiguous finite run'}"
+    },
+    {
+      "name": "masked ridge residual preserves row positions",
+      "passed": true,
+      "detail": "finite=116"
+    },
+    {
+      "name": "unified supervisor executes one result per selected observable",
+      "passed": true,
+      "detail": "status=ok analyzed=2 cells=58"
+    },
+    {
+      "name": "T_log meanings remain explicitly separated",
+      "passed": true,
+      "detail": "{'agent_geometry': '(d_class - 4) * ln(n_contiguous), reported separately for saturation/criticality/divergence', 'estimator_median_null': 'compute_tlog(): (d_median - d_null_median) * ln(n), using a distinct dimension-estimator bank and permutation null', 'relationship': 'Related diagnostics, not the same statistic; never silently merged.'}"
+    },
+    {
+      "name": "automatic row index is not silently declared verified time",
+      "passed": true,
+      "detail": "{'axis_semantics': 'row_order_unverified', 'temporal_order_verified': False, 'temporal_validity': 'not_established'}"
+    }
+  ]
+}

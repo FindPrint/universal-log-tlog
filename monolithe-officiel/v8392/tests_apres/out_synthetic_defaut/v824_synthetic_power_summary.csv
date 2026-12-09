@@ -1,0 +1,7 @@
+test_id,signal_kind,statistic,null_family,n_power_valid,rejections_p_le_0_05,empirical_power_at_0_05,wilson_95,familywise_adjustment
+linear_dependence,ar1_gaussian,acf1,permutation,15,15,1.0,"[0.7961166989641515, 1.0]",none; one predeclared target test per positive-scenario replicate
+static_marginal_nonlinearity,static_nonlinear_transform,abs_skew,phase_randomized,15,15,1.0,"[0.7961166989641515, 1.0]",none; one predeclared target test per positive-scenario replicate
+dynamic_nonlinearity,logistic_map,nonlinear_prediction_gain,iaaft,15,15,1.0,"[0.7961166989641515, 1.0]",none; one predeclared target test per positive-scenario replicate
+cascade_vs_permutation,binomial_cascade,mfdfa_delta_alpha,permutation,15,0,0.0,"[0.0, 0.20388330103584862]",none; one predeclared target test per positive-scenario replicate
+cascade_vs_phase,binomial_cascade,mfdfa_delta_alpha,phase_randomized,15,15,1.0,"[0.7961166989641515, 1.0]",none; one predeclared target test per positive-scenario replicate
+cascade_vs_iaaft,binomial_cascade,mfdfa_delta_alpha,iaaft,15,0,0.0,"[0.0, 0.20388330103584862]",none; one predeclared target test per positive-scenario replicate

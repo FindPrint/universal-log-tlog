@@ -1,0 +1,57 @@
+{
+  "version": "8.39.1-unified-monolith-v824-v825-reintegrated",
+  "all_passed": true,
+  "passed": 9,
+  "n_tests": 9,
+  "checks": [
+    {
+      "name": "v839_algebraic_audit_all_passed",
+      "passed": true,
+      "detail": "10/10"
+    },
+    {
+      "name": "v839_roster_matches_29_agents",
+      "passed": true,
+      "detail": 29
+    },
+    {
+      "name": "v826_metric_bank_ok",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "v826_time_axis_regular_vs_irregular",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "v835_spectral_beta_finite",
+      "passed": true,
+      "detail": 0.1777061141550386
+    },
+    {
+      "name": "v835_mfdfa_ok",
+      "passed": true,
+      "detail": 0.42623133828289195
+    },
+    {
+      "name": "v836_acf_tau_positive",
+      "passed": true,
+      "detail": 1
+    },
+    {
+      "name": "v836_holm_monotone",
+      "passed": true,
+      "detail": [
+        0.03,
+        0.08,
+        0.2
+      ]
+    },
+    {
+      "name": "v839_live_reference_scope_29_agents",
+      "passed": true,
+      "detail": "dim=14, sig=15"
+    }
+  ]
+}

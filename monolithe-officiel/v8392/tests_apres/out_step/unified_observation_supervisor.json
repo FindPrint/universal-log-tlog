@@ -1,0 +1,317 @@
+{
+  "status": "ok",
+  "version": "8.39.2-unified-monolith-inherited-defects-repaired",
+  "architecture": "unified_observation_supervisor_v1",
+  "n_observables_requested": 3,
+  "n_observables_selected": 3,
+  "n_observables_analyzed": 3,
+  "n_observables_omitted_by_cap": 0,
+  "omitted_observables": [],
+  "selected_observables": [
+    "observable",
+    "observable_noisy",
+    "pure_noise"
+  ],
+  "control": "axis",
+  "target_question_anchor": "observable",
+  "non_control": null,
+  "non_control_kind": "none",
+  "axis_nature": "longitudinal_ordered",
+  "axis_semantics": "geometrically_ordered_but_temporal_meaning_unverified",
+  "temporal_order_verified": false,
+  "temporal_validity": "not_established",
+  "missingness": {
+    "observable": {
+      "n_total": 300,
+      "n_finite": 300,
+      "n_missing": 0,
+      "finite_fraction": 1.0,
+      "longest_contiguous_finite_run": 300,
+      "missingness_policy": "preserved; no imputation; temporal agents use longest contiguous finite run"
+    },
+    "observable_noisy": {
+      "n_total": 300,
+      "n_finite": 300,
+      "n_missing": 0,
+      "finite_fraction": 1.0,
+      "longest_contiguous_finite_run": 300,
+      "missingness_policy": "preserved; no imputation; temporal agents use longest contiguous finite run"
+    },
+    "pure_noise": {
+      "n_total": 300,
+      "n_finite": 300,
+      "n_missing": 0,
+      "finite_fraction": 1.0,
+      "longest_contiguous_finite_run": 300,
+      "missingness_policy": "preserved; no imputation; temporal agents use longest contiguous finite run"
+    }
+  },
+  "t_log_semantics": {
+    "agent_geometry": "(d_class - 4) * ln(n_contiguous), reported separately for saturation/criticality/divergence",
+    "estimator_median_null": "compute_tlog(): (d_median - d_null_median) * ln(n), using a distinct dimension-estimator bank and permutation null",
+    "relationship": "Related diagnostics, not the same statistic; never silently merged."
+  },
+  "class_summary": {
+    "saturation": {
+      "n_observables": 3,
+      "median_across_observables": 1.287708843836336,
+      "q25_across_observables": 1.2814313936095911,
+      "q75_across_observables": 1.416097204131515,
+      "warning": "descriptive across-observable summary; not a pooled T_log score"
+    },
+    "criticality": {
+      "n_observables": 3,
+      "median_across_observables": 1.9002199301563691,
+      "q25_across_observables": 1.826045468254399,
+      "q75_across_observables": 2.360806066869719,
+      "warning": "descriptive across-observable summary; not a pooled T_log score"
+    },
+    "divergence": {
+      "n_observables": 3,
+      "median_across_observables": 5.660582770667917,
+      "q25_across_observables": 5.6458456274224655,
+      "q75_across_observables": 6.198604681940834,
+      "warning": "descriptive across-observable summary; not a pooled T_log score"
+    }
+  },
+  "observables": {
+    "observable": {
+      "status": "ok",
+      "observable": "observable",
+      "question_anchor": true,
+      "n_total": 300,
+      "n_finite": 300,
+      "finite_fraction": 1.0,
+      "longest_contiguous_run": 300,
+      "n_rows_not_used": 0,
+      "contiguous_start_index": 0,
+      "contiguous_end_exclusive": 300,
+      "axis_nature": "longitudinal_ordered",
+      "axis_semantics": "geometrically_ordered_but_temporal_meaning_unverified",
+      "temporal_validity": "not_established",
+      "temporal_inference_allowed": false,
+      "seed": 59449,
+      "n_surrogates_requested": 0,
+      "null_calibration_status": "not_requested_descriptive_only",
+      "d_sat": 1.275153943382846,
+      "d_crit": 1.7518710063524288,
+      "d_div": 5.631108484177015,
+      "d_null_score": 0.9062527252578448,
+      "tension_gap": 4.355954540794169,
+      "regime_signature": "TENSION_SPLIT",
+      "p_maxT_global": null,
+      "p_maxT_by_agent": null,
+      "maxT_driver_agent": null,
+      "n_agents_valid": 29,
+      "n_agents_total": 29,
+      "class_details": {
+        "saturation": {
+          "median_dimension": 1.275153943382846,
+          "q25_dimension": 1.0129748998714196,
+          "q75_dimension": 1.6210407553944013,
+          "n_estimators_valid": 6
+        },
+        "criticality": {
+          "median_dimension": 1.7518710063524288,
+          "q25_dimension": 0.8497456287927032,
+          "q75_dimension": 4.60228092935643,
+          "n_estimators_valid": 5
+        },
+        "divergence": {
+          "median_dimension": 5.631108484177015,
+          "q25_dimension": 3.4007402657124963,
+          "q75_dimension": 6.347817387632922,
+          "n_estimators_valid": 3
+        }
+      },
+      "class_directional_agreement_around_d4": 0.3333333333333333,
+      "class_pair_count": 3,
+      "t_log_agent_geometry": {
+        "definition": "(d_class - 4) * ln(n_contiguous)",
+        "reference_dimension": 4.0,
+        "n_used": 300,
+        "saturation": -15.54192918386898,
+        "criticality": -12.822838754733498,
+        "divergence": 9.3034879863119,
+        "status": "descriptive_geometry"
+      },
+      "null_calibration": {
+        "method": "IAAFT + maxT across calibratable agents",
+        "requested": 0,
+        "global_p": null,
+        "driver": null,
+        "minimum_recommended_for_exploratory_alpha_0_03": 99,
+        "inference_claim": "exploratory only; common-support resolution must be inspected before interpreting p-values",
+        "note": "Not interchangeable with compute_tlog()'s estimator-median permutation-null statistic."
+      }
+    },
+    "observable_noisy": {
+      "status": "ok",
+      "observable": "observable_noisy",
+      "question_anchor": false,
+      "n_total": 300,
+      "n_finite": 300,
+      "finite_fraction": 1.0,
+      "longest_contiguous_run": 300,
+      "n_rows_not_used": 0,
+      "contiguous_start_index": 0,
+      "contiguous_end_exclusive": 300,
+      "axis_nature": "longitudinal_ordered",
+      "axis_semantics": "geometrically_ordered_but_temporal_meaning_unverified",
+      "temporal_validity": "not_established",
+      "temporal_inference_allowed": false,
+      "seed": 49402,
+      "n_surrogates_requested": 0,
+      "null_calibration_status": "not_requested_descriptive_only",
+      "d_sat": 1.287708843836336,
+      "d_crit": 1.9002199301563691,
+      "d_div": 5.660582770667917,
+      "d_null_score": 0.8922886704834263,
+      "tension_gap": 4.372873926831581,
+      "regime_signature": "TENSION_SPLIT",
+      "p_maxT_global": null,
+      "p_maxT_by_agent": null,
+      "maxT_driver_agent": null,
+      "n_agents_valid": 29,
+      "n_agents_total": 29,
+      "class_details": {
+        "saturation": {
+          "median_dimension": 1.287708843836336,
+          "q25_dimension": 1.0145646393230972,
+          "q75_dimension": 1.674515329531313,
+          "n_estimators_valid": 6
+        },
+        "criticality": {
+          "median_dimension": 1.9002199301563691,
+          "q25_dimension": 0.9865058063532095,
+          "q75_dimension": 4.948084595554043,
+          "n_estimators_valid": 5
+        },
+        "divergence": {
+          "median_dimension": 5.660582770667917,
+          "q25_dimension": 3.4552030310434674,
+          "q75_dimension": 6.372820858894298,
+          "n_estimators_valid": 3
+        }
+      },
+      "class_directional_agreement_around_d4": 0.3333333333333333,
+      "class_pair_count": 3,
+      "t_log_agent_geometry": {
+        "definition": "(d_class - 4) * ln(n_contiguous)",
+        "reference_dimension": 4.0,
+        "n_used": 300,
+        "saturation": -15.47031876269131,
+        "criticality": -11.976688763006475,
+        "divergence": 9.471602905051702,
+        "status": "descriptive_geometry"
+      },
+      "null_calibration": {
+        "method": "IAAFT + maxT across calibratable agents",
+        "requested": 0,
+        "global_p": null,
+        "driver": null,
+        "minimum_recommended_for_exploratory_alpha_0_03": 99,
+        "inference_claim": "exploratory only; common-support resolution must be inspected before interpreting p-values",
+        "note": "Not interchangeable with compute_tlog()'s estimator-median permutation-null statistic."
+      }
+    },
+    "pure_noise": {
+      "status": "ok",
+      "observable": "pure_noise",
+      "question_anchor": false,
+      "n_total": 300,
+      "n_finite": 300,
+      "finite_fraction": 1.0,
+      "longest_contiguous_run": 300,
+      "n_rows_not_used": 0,
+      "contiguous_start_index": 0,
+      "contiguous_end_exclusive": 300,
+      "axis_nature": "longitudinal_ordered",
+      "axis_semantics": "geometrically_ordered_but_temporal_meaning_unverified",
+      "temporal_validity": "not_established",
+      "temporal_inference_allowed": false,
+      "seed": 13608,
+      "n_surrogates_requested": 0,
+      "null_calibration_status": "not_requested_descriptive_only",
+      "d_sat": 1.544485564426694,
+      "d_crit": 2.821392203583068,
+      "d_div": 6.736626593213751,
+      "d_null_score": 0.0978108361504969,
+      "tension_gap": 5.1921410287870575,
+      "regime_signature": "TENSION_SPLIT",
+      "p_maxT_global": null,
+      "p_maxT_by_agent": null,
+      "maxT_driver_agent": null,
+      "n_agents_valid": 29,
+      "n_agents_total": 29,
+      "class_details": {
+        "saturation": {
+          "median_dimension": 1.544485564426694,
+          "q25_dimension": 1.1803101491021215,
+          "q75_dimension": 1.7780802237362312,
+          "n_estimators_valid": 6
+        },
+        "criticality": {
+          "median_dimension": 2.821392203583068,
+          "q25_dimension": 2.4570627136361973,
+          "q75_dimension": 4.559518384333406,
+          "n_estimators_valid": 5
+        },
+        "divergence": {
+          "median_dimension": 6.736626593213751,
+          "q25_dimension": 6.064485729284078,
+          "q75_dimension": 7.167876266425552,
+          "n_estimators_valid": 3
+        }
+      },
+      "class_directional_agreement_around_d4": 0.3333333333333333,
+      "class_pair_count": 3,
+      "t_log_agent_geometry": {
+        "definition": "(d_class - 4) * ln(n_contiguous)",
+        "reference_dimension": 4.0,
+        "n_used": 300,
+        "saturation": -14.005720203888337,
+        "criticality": -6.72252249369606,
+        "divergence": 15.609122802050699,
+        "status": "descriptive_geometry"
+      },
+      "null_calibration": {
+        "method": "IAAFT + maxT across calibratable agents",
+        "requested": 0,
+        "global_p": null,
+        "driver": null,
+        "minimum_recommended_for_exploratory_alpha_0_03": 99,
+        "inference_claim": "exploratory only; common-support resolution must be inspected before interpreting p-values",
+        "note": "Not interchangeable with compute_tlog()'s estimator-median permutation-null statistic."
+      }
+    }
+  },
+  "skipped": [],
+  "tensor": {
+    "n_dimensions": 11,
+    "dimensions": [
+      "j_agent",
+      "tau",
+      "c_cohort",
+      "a_control",
+      "f_target",
+      "r_realization",
+      "m_null_model",
+      "o_order",
+      "z_norm",
+      "w_window",
+      "b_non_control"
+    ],
+    "n_cells": 87,
+    "sparsity_ratio": 0.0,
+    "note": "Global cells use b_non_control='all'. Stratum-specific dynamics are not inferred by filtering non-contiguous rows."
+  },
+  "limitations": [
+    "The agent bank is a family of numerical estimators, not 29 independent intelligent agents.",
+    "Temporal interpretation is allowed only when the user explicitly asserts a longitudinal axis.",
+    "Cross-sectional ordering may support descriptive geometry but does not establish temporal dynamics.",
+    "No domain-specific clinical, physical, or financial interpretation is inferred by this layer.",
+    "Zero surrogates means descriptive output only; no inferential calibration is claimed.",
+    "The 11th tensor coordinate is currently global ('all') unless a valid domain adapter defines conditional order."
+  ]
+}

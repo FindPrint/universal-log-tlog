@@ -1,0 +1,120 @@
+[REGRESSION] ALL PASSED: 119/119
+  PASS step finds threshold 
+  PASS adjusted scan null p present 
+  PASS L6 disabled in core 
+  PASS L5 single-pass contrast on default path 
+  PASS L4 signal present 
+  PASS relative windows applied 
+  PASS T_log calibrated on step (exploratory opt-in) 
+  PASS L7 interactions ok (exploratory opt-in) 
+  PASS null yields grade D grade=D
+  PASS predict refused on empty 
+  PASS predict refused on mixed/weak 
+  PASS permuted control collapses 
+  PASS walk-forward tracks abstentions 
+  PASS candidate index inside [w, n-w) idx=500 w=100
+  PASS 29 estimators registered unique=29
+  PASS LZ distinguishes noise vs line white=1.223 line=0.115
+  PASS BoxCount distinguishes noise vs line white=1.767 line=1.121
+  PASS config not mutated by analyze() 
+  PASS single window stability is 0.0 
+  PASS 29 estimators across 3 segmented cohorts 
+  PASS multi_regime confirms 2-break boxcar verdict=multi_regime_confirmed n_breaks=2
+  PASS multi_regime rejects pure random walk verdict=no_multi_regime_evidence n_breaks=0
+  PASS multivariate surrogate rejects correlated AR(1) null verdict=rejected_autocorrelated_null p_surr=1.0
+  PASS multivariate confirms synchronized step verdict=multivariate_break_confirmed p_surr=0.004975124378109453
+  PASS v7.9.0 P3 canonical rename invariance grades=A/A
+  PASS v7.9.0 physical-axis rejects cadence-jump constant line grade=C axis=irregular
+  PASS v7.9.1 strictly causal walk-forward (past-only detector & window) 
+  PASS v7.9.1 pre-holdout L7 segment boundaries & candidate motif scope 
+  PASS v7.9.0 predict_universal refuses 5 identical copies 
+  PASS v7.9.2 physical-axis within_regime_ar1 recovers irregular slope break det=slope_break grade=B phi=0.002
+  PASS v7.9.2 noiseless hinge + constant offset preserves exact T0=310 det=slope_break T0=310.0 grade=B phi=0.0
+  PASS v8.9.0 29 estimator agents all ok on sine & white noise sine=29/29 wn=29/29
+  PASS v8.9.0 est_danco is implemented and finite danco=5.000
+  PASS v8.9.0 analyze() embeds holographic_vo2 pre/post & HTML card status=ok
+  PASS v8.9.0 Voie 2 tension_gap separates 1D sine from white noise sine_gap=0.06 wn_gap=5.76
+  PASS v8.9.0 vo2_tension_shift detects constant-mean/var sine->noise switch idx=184 d=7.26 p=0.050
+  PASS v8.9.0 batch_evaluate_windows runs parallel Voie 2 cleanly sigs=['SATURATED', 'TENSION_SPLIT']
+  PASS v8.9.1 vo2_tension_shift rejects stationary AR(1) under IAAFT null status=ok p=0.975
+  PASS v8.9.2 recommend_column_roles identifies control, target, flux & exclude ctrl=time_axis roles={'time_axis': 'control_candidate', 'structural_sig': 'flux_geometric', 'stochastic_flux': 'flux_geometric', 'const_col': 'exclude'}
+  PASS v8.9.2 analyze() populates user_guidance, flux_profiles & HTML 6c card n_flux_profiles=1
+  PASS v8.9.2 scan_all_targets separates signal target from noise flux without collapsing grades={'structural_sig': 'A', 'stochastic_flux': 'D'}
+  PASS v8.9.3 run_ablation_benchmark returns valid AUCs and IAAFT audit auc_gap=0.840
+  PASS v8.9.7 underpowered surrogates (<33) returns UNDERPOWERED_SURROGATES sig=UNDERPOWERED_SURROGATES
+  PASS v8.9.7 out_of_expected_range flags out-of-bounds values without truncation flagged=['Skewness', 'Kurtosis']
+  PASS v8.9.8 audit_against_null retains out_of_expected_range surrogates symmetrically TwoNN_valid=39/39 Box_valid=39/39
+  PASS v8.9.8 analyze() supports tau_strategy='acf' in production status=ok tau_strategy=acf
+  PASS v8.9.9 analyze() propagates tau_strategy to pre/post & exports full 29 agents dict pre=acf agents=29
+  PASS v8.9.9 AgentResult exports symmetric p_vs_null_sym alongside p_vs_null p_hist=0.450 p_sym=0.650
+  PASS v8.10.0 apply_dimension_estimators & apply_estimators share unified engine n_unique_dim=14
+  PASS v8.10.0 four_noise_tests & SpectralBeta non-IAAFT flag active four_tests=['step1_white_noise_q5', 'step2_local_volatility', 'step3_hurst_drift', 'step4_fft_spectral']
+  PASS v8.10.1 MaxT global inference computes symmetric p_maxT_global & excludes SpectralBeta p_maxT=0.700 driver=BoxCounting
+  PASS v8.10.1 audit_iaaft_spectral_leakage measures eps_FFT on RK4 Rossler & AR2 ross_eps=0.0236 ar2_eps=0.0201
+  PASS v8.10.2 MaxT preserves surrogate index alignment across calibratable agents common_indices=39/39 p_maxT=0.700
+  PASS v8.10.2 adaptive IAAFT converges and preserves amplitude & spectrum projections iters=21 stop=plateau eps_fft=0.01716
+  PASS v8.10.3 IAAFT diagnostics include centered, band & rank_spectrum errors centered=0.01647 best=0.01644
+  PASS v8.10.3 four_noise_tests applied per estimator trajectory n_computable=29/29
+  PASS v8.10.3 MC integral preserves seeds, statuses & distinguishes from IAAFT n_paths=20 mc_not_iaaft=True
+  PASS v8.10.3 MaxT exports p_min_effective, common_indices & inference_status p_min=0.025 status=ok
+  PASS v8.10.4 original order preserved with reversible inverse_permutation sort_applied=True
+  PASS v8.10.4 MC integral exports values_matrix, status_matrix, tau_used & q025/q975 shape=[8, 29]
+  PASS v8.10.4 four_noise_tests distinguishes constant/all_zero from insufficient statuses=['all_zero', 'constant', 'insufficient_data', 'non_finite', 'ok']
+  PASS v8.10.4 pre/post calibration exposes 3 protocols including rescanned_split_indices rescanned_n=15
+  PASS v8.10.4 MaxT denominator traces requested vs common & min_surrogates_required_for_alpha req=39 common=39
+  PASS v8.10.4 axis rotation evaluates k(k-1) pairs without self-target pairs=12
+  PASS v8.10.4 raw vs zscore comparison per cohort & Nan policy explicit cohorts=['pre', 'post']
+  PASS v8.10.4 _auto_select_primary_scan vo2_tension_shift branch executes cleanly (no NameError) det=vo2_tension_shift w=40
+  PASS v8.10.5 zscore_by_cohort preserves NaN positions n_nan=20
+  PASS v8.10.5 control==target raises ValueError raised=True
+  PASS v8.10.5 dual monotonicity metadata orig=non_monotone sorted=increasing
+  PASS v8.10.5 IAAFT multi-start returns best start and report best_eps=0.01654
+  PASS v8.10.5 surrogate diversity diagnostics mean_dist=1.433
+  PASS v8.10.5 MaxT calibration & multidimensional deltas run cleanly n_valid=5
+  PASS v8.10.6 _fn_lz_complexity & _fn_boxcount match est_* definitions lz=1.070 box=1.877
+  PASS v8.10.6 MaxT computes per-agent FWER p_maxT_by_agent matching driver driver=BoxCounting p_glob=0.700
+  PASS v8.10.6 calibrate_pre_post_iaaft symmetric volatility_shift & window_used w=40
+  PASS v8.10.6 IAAFT multi-start returned surrogate matches eps_fft_selected exactly actual=0.01099 selected=0.01099
+  PASS v8.10.6 surrogate_diversity_diagnostics exact SHA-256 duplicates & unique pairs exact_dups=1 unique=2
+  PASS v8.10.6 multidimensional delta_o, ordered cache & cache-on==cache-off delta_o_Higuchi=0.0290
+  PASS v8.10.6 MaxT calibration seq==par bit-for-bit, full trial log & checkpoint resume resumed=4/4 p_seq=[1.0, 0.4, 0.8, 0.35]
+  PASS v8.10.6 export_calibration_parquet writes trials, summary, long obs & manifest (pyarrow-safe) status=parquet_engine_unavailable fmt=csv
+  PASS v8.10.7 MaxT seeds & provenance are invariant to system list ordering keys=4
+  PASS v8.10.7 canonical_ordered_hash distinguishes NaN, +Inf and -Inf distinct=3
+  PASS v8.10.7 delta_o separates control_sorted_vs_original from value_sorted_vs_analyzed mode=value_sorted_only
+  PASS v8.10.7 MFDFASpectrum soft bounds (0, 30) & null-conditioned get_calibration_role bounds=(0.0, 30.0)
+  PASS v8.10.7 DeterministicAnalysisCache LRU eviction & disk persistence evict=1 disk_hits=1
+  PASS v8.10.7 calibration trial exports p_vs_null_raw, p_vs_null_sym, tau_used & common_surrogate_indices tau=1 common=19
+  PASS v8.11.0 calibration exports R_conditional, R_global, R_failure & decoupled alpha_admissibility R_cond=0.00 R_glob=0.00 adm=0
+  PASS v8.11.0 checkpoint retry policy retries execution_error & preserves attempt_history retried=1 attempts=2
+  PASS v8.11.0 full_scientific profile stores null distributions & exports surrogate_results profile=full_scientific tables=['status', 'parquet_engine', 'format', 'manifest', 'calibration_trials', 'calibration_agent_observations', 'surrogate_results', 'calibration_summary']
+  PASS v8.11.0 safe JSON cache round-trips HolographicVector & detects disk tampering disk_hits=1 tamper_detected=1
+  PASS v8.11.0 SparseHolographicTensor stores 10D cells sparsely (uncomputed absent, never 0.0) n_cells=551 sparsity=0.939
+  PASS v8.11.0 SparseHolographicTensor export_p2_tables writes manifest, index, results & interactions status=parquet_engine_unavailable fmt=csv
+  PASS v8.11.0 compute_agent_interaction_matrix covers all 406 unordered pairs of 29 agents pairs=406 computable=325
+  PASS v8.11.1 per-cell provenance_hash differs across distinct series with same coordinates h1=737b1a1388 h2=61080277b6
+  PASS v8.11.1 set_cell blocks silent overwrite & archives history when allow_overwrite=True blocked=True hist=1
+  PASS v8.11.1 slice_matrix raises ValueError on ambiguous multi-dimension projection raised=True
+  PASS v8.11.1 406-pair matrix uses weak_monotonic_association, BH/BY & tags IAAFT-invariant agents inv_pairs=81 weak=253
+  PASS v8.11.1 compute_inter_agent_reorganization computes Delta_rho_ij across 406 pairs comp=325/406
+  PASS v8.11.1 build_holographic_tensor_for_series integrates MC, sliding windows & 4 noise tests cells=464 tables=['monte_carlo_paths', 'noise_diagnostics', 'agent_interactions']
+  PASS v8.11.1 validate_maxT_calibration exports R_admissible alongside R_conditional/R_global/R_failure R_adm=nan n_adm=0
+  PASS v8.11.2 Katz flagged iaaft_boundary_sensitive & opt-in exclusion works in MaxT tested_no_katz=27 vs full=28
+  PASS v8.11.2 validate_maxT_calibration exports Wilson 95% CIs on all 4 rates w_glob=[0.0, 0.6576280471103807]
+  PASS v8.11.2 export_p2_tables writes agent_contracts (29) & cell_history when overwrites exist tables=['agent_contracts', 'cell_history']
+  PASS v8.11.2 map_29_agent_sensitivities covers 29x10=290 cells & PermutationEntropy is affine-invariant rows=290 perm_affine_delta=0.00e+00
+  PASS v8.11.2 generate_reorg_benchmark_signals provides H0, H1, H2, H2a and H2b signals keys=5
+  PASS v8.11.2 test_collective_reorganization_s_reorg computes calibrated S_reorg & 406-pair table S_reorg=0.4228 p=0.500 pairs=190
+  PASS v8.11.3 map_29_agent_sensitivities strictly monotone (PermutationEntropy invariant), multi-SNR & repetitions_df perm_mono_delta=0.00e+00 reps=493
+  PASS v8.11.3 H2a & H2b preserve exact identical marginal distributions between pre and post h2a_exact=True h2b_exact=True
+  PASS v8.11.3 S_reorg exports both adaptive and symmetric common pair support adapt=0.4228 common=0.4194 n_common=171
+  PASS v8.11.3 S_reorg flags insufficient_null_resolution when p_min > alpha status=insufficient_null_resolution p_min=0.167
+  PASS v8.11.3 S_reorg attaches 4 original noise tests to pre/post estimator trajectories pre_nt=29/29
+  PASS v8.11.3 build_holographic_tensor_for_series populates MC & sliding windows symmetrically across all tau_strategies mc_taus=['acf', 'fixed'] win_taus=['acf', 'fixed']
+  PASS v8.12.0 axis_nature auto-classifies longitudinal_ordered vs cross_sectional_sorted geometrically long=longitudinal_ordered xsec=cross_sectional_sorted
+  PASS v8.12.0 discrete non_control attrition/composition shift flags confounding and caps grade <= C grade=C V=0.80 cond_rate=0.00
+  PASS v8.12.0 continuous non_control confirms genuine conditional break without false confounding grade=A cond_rate=1.00
+  PASS v8.12.0 P3 rename invariance holds with dual-axis control + non_control d_orig=2.3737 d_ren=2.3737
+  PASS v8.12.0 11D SparseHolographicTensor populates b_non_control strata alongside global 'all' dims=11 b_vals=['all', 'stratum=A', 'stratum=B']
+  PASS v8.12.0 run_contextual_tension_grammar (agents29) separates flux ablation from non_control conditioning targets=3 strata_evals=9
+  PASS v8.12.0 run_contextual_tension_grammar (pillars4) runs with discrete non_control stratification targets=3 strata_evals=6

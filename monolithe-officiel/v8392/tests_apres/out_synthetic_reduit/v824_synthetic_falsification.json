@@ -1,0 +1,532 @@
+{
+  "version": "v8.24.0-confirmatory-falsification-anchor-dependence",
+  "seed": 824,
+  "sample_size": 512,
+  "n_surrogates": 19,
+  "p_resolution_nominal": 0.05,
+  "n_null_replicates": 2,
+  "n_power_replicates_per_scenario": 2,
+  "iaaft_max_iter": 20,
+  "predeclared_tests": [
+    {
+      "id": "linear_dependence",
+      "signal": "ar1_gaussian",
+      "statistic": "acf1",
+      "null": "permutation"
+    },
+    {
+      "id": "static_marginal_nonlinearity",
+      "signal": "static_nonlinear_transform",
+      "statistic": "abs_skew",
+      "null": "phase_randomized"
+    },
+    {
+      "id": "dynamic_nonlinearity",
+      "signal": "logistic_map",
+      "statistic": "nonlinear_prediction_gain",
+      "null": "iaaft"
+    },
+    {
+      "id": "cascade_vs_permutation",
+      "signal": "binomial_cascade",
+      "statistic": "mfdfa_delta_alpha",
+      "null": "permutation"
+    },
+    {
+      "id": "cascade_vs_phase",
+      "signal": "binomial_cascade",
+      "statistic": "mfdfa_delta_alpha",
+      "null": "phase_randomized"
+    },
+    {
+      "id": "cascade_vs_iaaft",
+      "signal": "binomial_cascade",
+      "statistic": "mfdfa_delta_alpha",
+      "null": "iaaft"
+    }
+  ],
+  "null_control_summary": [
+    {
+      "test_id": "linear_dependence",
+      "statistic": "acf1",
+      "null_family": "permutation",
+      "n_iid_control_valid": 0,
+      "raw_false_rejections": 0,
+      "raw_false_rejection_rate": null,
+      "raw_wilson_95": [
+        null,
+        null
+      ],
+      "holm_false_rejections": 0,
+      "holm_false_rejection_rate": null,
+      "holm_wilson_95": [
+        null,
+        null
+      ],
+      "expected_target_false_positive_level": 0.05
+    },
+    {
+      "test_id": "static_marginal_nonlinearity",
+      "statistic": "abs_skew",
+      "null_family": "phase_randomized",
+      "n_iid_control_valid": 0,
+      "raw_false_rejections": 0,
+      "raw_false_rejection_rate": null,
+      "raw_wilson_95": [
+        null,
+        null
+      ],
+      "holm_false_rejections": 0,
+      "holm_false_rejection_rate": null,
+      "holm_wilson_95": [
+        null,
+        null
+      ],
+      "expected_target_false_positive_level": 0.05
+    },
+    {
+      "test_id": "dynamic_nonlinearity",
+      "statistic": "nonlinear_prediction_gain",
+      "null_family": "iaaft",
+      "n_iid_control_valid": 0,
+      "raw_false_rejections": 0,
+      "raw_false_rejection_rate": null,
+      "raw_wilson_95": [
+        null,
+        null
+      ],
+      "holm_false_rejections": 0,
+      "holm_false_rejection_rate": null,
+      "holm_wilson_95": [
+        null,
+        null
+      ],
+      "expected_target_false_positive_level": 0.05
+    },
+    {
+      "test_id": "cascade_vs_permutation",
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "permutation",
+      "n_iid_control_valid": 0,
+      "raw_false_rejections": 0,
+      "raw_false_rejection_rate": null,
+      "raw_wilson_95": [
+        null,
+        null
+      ],
+      "holm_false_rejections": 0,
+      "holm_false_rejection_rate": null,
+      "holm_wilson_95": [
+        null,
+        null
+      ],
+      "expected_target_false_positive_level": 0.05
+    },
+    {
+      "test_id": "cascade_vs_phase",
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "phase_randomized",
+      "n_iid_control_valid": 0,
+      "raw_false_rejections": 0,
+      "raw_false_rejection_rate": null,
+      "raw_wilson_95": [
+        null,
+        null
+      ],
+      "holm_false_rejections": 0,
+      "holm_false_rejection_rate": null,
+      "holm_wilson_95": [
+        null,
+        null
+      ],
+      "expected_target_false_positive_level": 0.05
+    },
+    {
+      "test_id": "cascade_vs_iaaft",
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "iaaft",
+      "n_iid_control_valid": 0,
+      "raw_false_rejections": 0,
+      "raw_false_rejection_rate": null,
+      "raw_wilson_95": [
+        null,
+        null
+      ],
+      "holm_false_rejections": 0,
+      "holm_false_rejection_rate": null,
+      "holm_wilson_95": [
+        null,
+        null
+      ],
+      "expected_target_false_positive_level": 0.05
+    }
+  ],
+  "power_summary": [
+    {
+      "test_id": "linear_dependence",
+      "signal_kind": "ar1_gaussian",
+      "statistic": "acf1",
+      "null_family": "permutation",
+      "n_power_valid": 0,
+      "rejections_p_le_0_05": 0,
+      "empirical_power_at_0_05": null,
+      "wilson_95": [
+        null,
+        null
+      ],
+      "familywise_adjustment": "none; one predeclared target test per positive-scenario replicate"
+    },
+    {
+      "test_id": "static_marginal_nonlinearity",
+      "signal_kind": "static_nonlinear_transform",
+      "statistic": "abs_skew",
+      "null_family": "phase_randomized",
+      "n_power_valid": 0,
+      "rejections_p_le_0_05": 0,
+      "empirical_power_at_0_05": null,
+      "wilson_95": [
+        null,
+        null
+      ],
+      "familywise_adjustment": "none; one predeclared target test per positive-scenario replicate"
+    },
+    {
+      "test_id": "dynamic_nonlinearity",
+      "signal_kind": "logistic_map",
+      "statistic": "nonlinear_prediction_gain",
+      "null_family": "iaaft",
+      "n_power_valid": 0,
+      "rejections_p_le_0_05": 0,
+      "empirical_power_at_0_05": null,
+      "wilson_95": [
+        null,
+        null
+      ],
+      "familywise_adjustment": "none; one predeclared target test per positive-scenario replicate"
+    },
+    {
+      "test_id": "cascade_vs_permutation",
+      "signal_kind": "binomial_cascade",
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "permutation",
+      "n_power_valid": 0,
+      "rejections_p_le_0_05": 0,
+      "empirical_power_at_0_05": null,
+      "wilson_95": [
+        null,
+        null
+      ],
+      "familywise_adjustment": "none; one predeclared target test per positive-scenario replicate"
+    },
+    {
+      "test_id": "cascade_vs_phase",
+      "signal_kind": "binomial_cascade",
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "phase_randomized",
+      "n_power_valid": 0,
+      "rejections_p_le_0_05": 0,
+      "empirical_power_at_0_05": null,
+      "wilson_95": [
+        null,
+        null
+      ],
+      "familywise_adjustment": "none; one predeclared target test per positive-scenario replicate"
+    },
+    {
+      "test_id": "cascade_vs_iaaft",
+      "signal_kind": "binomial_cascade",
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "iaaft",
+      "n_power_valid": 0,
+      "rejections_p_le_0_05": 0,
+      "empirical_power_at_0_05": null,
+      "wilson_95": [
+        null,
+        null
+      ],
+      "familywise_adjustment": "none; one predeclared target test per positive-scenario replicate"
+    }
+  ],
+  "null_control_records": [
+    {
+      "replicate": 0,
+      "signal_kind": "iid_gaussian",
+      "tests": [
+        {
+          "test_id": "linear_dependence",
+          "statistic": "acf1",
+          "null_family": "permutation",
+          "p_raw": null,
+          "status": "insufficient_valid_surrogates",
+          "p_holm_within_iid_realization": null
+        },
+        {
+          "test_id": "static_marginal_nonlinearity",
+          "statistic": "abs_skew",
+          "null_family": "phase_randomized",
+          "p_raw": null,
+          "status": "insufficient_valid_surrogates",
+          "p_holm_within_iid_realization": null
+        },
+        {
+          "test_id": "dynamic_nonlinearity",
+          "statistic": "nonlinear_prediction_gain",
+          "null_family": "iaaft",
+          "p_raw": null,
+          "status": "insufficient_valid_surrogates",
+          "p_holm_within_iid_realization": null
+        },
+        {
+          "test_id": "cascade_vs_permutation",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "permutation",
+          "p_raw": null,
+          "status": "insufficient_valid_surrogates",
+          "p_holm_within_iid_realization": null
+        },
+        {
+          "test_id": "cascade_vs_phase",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "phase_randomized",
+          "p_raw": null,
+          "status": "insufficient_valid_surrogates",
+          "p_holm_within_iid_realization": null
+        },
+        {
+          "test_id": "cascade_vs_iaaft",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "iaaft",
+          "p_raw": null,
+          "status": "insufficient_valid_surrogates",
+          "p_holm_within_iid_realization": null
+        }
+      ],
+      "holm_family_size": 6,
+      "holm_applied": false
+    },
+    {
+      "replicate": 1,
+      "signal_kind": "iid_gaussian",
+      "tests": [
+        {
+          "test_id": "linear_dependence",
+          "statistic": "acf1",
+          "null_family": "permutation",
+          "p_raw": null,
+          "status": "insufficient_valid_surrogates",
+          "p_holm_within_iid_realization": null
+        },
+        {
+          "test_id": "static_marginal_nonlinearity",
+          "statistic": "abs_skew",
+          "null_family": "phase_randomized",
+          "p_raw": null,
+          "status": "insufficient_valid_surrogates",
+          "p_holm_within_iid_realization": null
+        },
+        {
+          "test_id": "dynamic_nonlinearity",
+          "statistic": "nonlinear_prediction_gain",
+          "null_family": "iaaft",
+          "p_raw": null,
+          "status": "insufficient_valid_surrogates",
+          "p_holm_within_iid_realization": null
+        },
+        {
+          "test_id": "cascade_vs_permutation",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "permutation",
+          "p_raw": null,
+          "status": "insufficient_valid_surrogates",
+          "p_holm_within_iid_realization": null
+        },
+        {
+          "test_id": "cascade_vs_phase",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "phase_randomized",
+          "p_raw": null,
+          "status": "insufficient_valid_surrogates",
+          "p_holm_within_iid_realization": null
+        },
+        {
+          "test_id": "cascade_vs_iaaft",
+          "statistic": "mfdfa_delta_alpha",
+          "null_family": "iaaft",
+          "p_raw": null,
+          "status": "insufficient_valid_surrogates",
+          "p_holm_within_iid_realization": null
+        }
+      ],
+      "holm_family_size": 6,
+      "holm_applied": false
+    }
+  ],
+  "power_records": [
+    {
+      "test_id": "linear_dependence",
+      "signal_kind": "ar1_gaussian",
+      "replicate": 0,
+      "statistic": "acf1",
+      "null_family": "permutation",
+      "p_raw": null,
+      "status": "insufficient_valid_surrogates",
+      "observed": 0.7757581785328419,
+      "null_median": null,
+      "p_resolution": null,
+      "signal_seed_group": "ar1_gaussian"
+    },
+    {
+      "test_id": "linear_dependence",
+      "signal_kind": "ar1_gaussian",
+      "replicate": 1,
+      "statistic": "acf1",
+      "null_family": "permutation",
+      "p_raw": null,
+      "status": "insufficient_valid_surrogates",
+      "observed": 0.8079434357998355,
+      "null_median": null,
+      "p_resolution": null,
+      "signal_seed_group": "ar1_gaussian"
+    },
+    {
+      "test_id": "static_marginal_nonlinearity",
+      "signal_kind": "static_nonlinear_transform",
+      "replicate": 0,
+      "statistic": "abs_skew",
+      "null_family": "phase_randomized",
+      "p_raw": null,
+      "status": "insufficient_valid_surrogates",
+      "observed": 1.675106200721491,
+      "null_median": null,
+      "p_resolution": null,
+      "signal_seed_group": "static_nonlinear_transform"
+    },
+    {
+      "test_id": "static_marginal_nonlinearity",
+      "signal_kind": "static_nonlinear_transform",
+      "replicate": 1,
+      "statistic": "abs_skew",
+      "null_family": "phase_randomized",
+      "p_raw": null,
+      "status": "insufficient_valid_surrogates",
+      "observed": 1.7908667972831882,
+      "null_median": null,
+      "p_resolution": null,
+      "signal_seed_group": "static_nonlinear_transform"
+    },
+    {
+      "test_id": "dynamic_nonlinearity",
+      "signal_kind": "logistic_map",
+      "replicate": 0,
+      "statistic": "nonlinear_prediction_gain",
+      "null_family": "iaaft",
+      "p_raw": null,
+      "status": "insufficient_valid_surrogates",
+      "observed": 1.0075015803922773,
+      "null_median": null,
+      "p_resolution": null,
+      "signal_seed_group": "logistic_map"
+    },
+    {
+      "test_id": "dynamic_nonlinearity",
+      "signal_kind": "logistic_map",
+      "replicate": 1,
+      "statistic": "nonlinear_prediction_gain",
+      "null_family": "iaaft",
+      "p_raw": null,
+      "status": "insufficient_valid_surrogates",
+      "observed": 1.0075015803922773,
+      "null_median": null,
+      "p_resolution": null,
+      "signal_seed_group": "logistic_map"
+    },
+    {
+      "test_id": "cascade_vs_permutation",
+      "signal_kind": "binomial_cascade",
+      "replicate": 0,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "permutation",
+      "p_raw": null,
+      "status": "insufficient_valid_surrogates",
+      "observed": 0.8453701892896256,
+      "null_median": null,
+      "p_resolution": null,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_permutation",
+      "signal_kind": "binomial_cascade",
+      "replicate": 1,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "permutation",
+      "p_raw": null,
+      "status": "insufficient_valid_surrogates",
+      "observed": 0.8453701892896256,
+      "null_median": null,
+      "p_resolution": null,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_phase",
+      "signal_kind": "binomial_cascade",
+      "replicate": 0,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "phase_randomized",
+      "p_raw": null,
+      "status": "insufficient_valid_surrogates",
+      "observed": 0.8453701892896256,
+      "null_median": null,
+      "p_resolution": null,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_phase",
+      "signal_kind": "binomial_cascade",
+      "replicate": 1,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "phase_randomized",
+      "p_raw": null,
+      "status": "insufficient_valid_surrogates",
+      "observed": 0.8453701892896256,
+      "null_median": null,
+      "p_resolution": null,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_iaaft",
+      "signal_kind": "binomial_cascade",
+      "replicate": 0,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "iaaft",
+      "p_raw": null,
+      "status": "insufficient_valid_surrogates",
+      "observed": 0.8453701892896256,
+      "null_median": null,
+      "p_resolution": null,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    },
+    {
+      "test_id": "cascade_vs_iaaft",
+      "signal_kind": "binomial_cascade",
+      "replicate": 1,
+      "statistic": "mfdfa_delta_alpha",
+      "null_family": "iaaft",
+      "p_raw": null,
+      "status": "insufficient_valid_surrogates",
+      "observed": 0.8453701892896256,
+      "null_median": null,
+      "p_resolution": null,
+      "signal_seed_group": "shared_binomial_cascade_replication"
+    }
+  ],
+  "interpretation_limits": [
+    "Synthetic size and power are conditional on the chosen generators, statistics and null hypotheses.",
+    "The iid control is used as the calibration control for all four tests; it is not a universal null.",
+    "The static nonlinear case changes the marginal by construction; skewness rejection does not identify nonlinear dynamics.",
+    "The cubic AR test is a targeted predictive diagnostic, not a universal nonlinear-dependence test.",
+    "The binomial cascade is a spatial multiplicative measure profile, not a stationary temporal process; MFDFA here is a transfer diagnostic rather than a proof of temporal multifractality.",
+    "The three cascade p-values deliberately compare exchangeability, linear-Gaussian phase randomization and IAAFT; their disagreement is a null-sensitivity result, not a single universal verdict.",
+    "Power estimates use only 15 positive replicates by default; Wilson intervals are intentionally shown and are wide.",
+    "No result in this battery validates d_ref=4, a universal d_null, or T_log as a physical law."
+  ]
+}

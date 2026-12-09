@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "/home/hatch/workspace/browser_downloads/sess-3986426166/browser-download-20261209T225315.239234020Z-0-Universal_Log_V8_39_2_Monolith.py", line 24030, in <module>
+    _rc = main()
+          ^^^^^^
+  File "/home/hatch/workspace/browser_downloads/sess-3986426166/browser-download-20261209T225315.239234020Z-0-Universal_Log_V8_39_2_Monolith.py", line 24020, in _main_v839
+    return _main_v825(args)
+           ^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/browser_downloads/sess-3986426166/browser-download-20261209T225315.239234020Z-0-Universal_Log_V8_39_2_Monolith.py", line 23166, in _main_v825
+    r = v825_run_ising_katz_audit(data_dir=a.data_dir, n_cluster_bootstrap=a.cluster_bootstrap,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/browser_downloads/sess-3986426166/browser-download-20261209T225315.239234020Z-0-Universal_Log_V8_39_2_Monolith.py", line 23009, in v825_run_ising_katz_audit
+    manifest = json.loads((root / "manifest.json").read_text(encoding="utf-8"))
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1029, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1015, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/browser_downloads/sess-3986426166/data/ising_confirmation/manifest.json'

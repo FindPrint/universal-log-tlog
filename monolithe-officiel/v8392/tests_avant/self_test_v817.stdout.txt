@@ -1,0 +1,108 @@
+{
+  "version": "v8.17.0-voie2-holographic-triangulation",
+  "all_passed": true,
+  "n_tests": 20,
+  "passed": 20,
+  "checks": [
+    {
+      "name": "all 29 inherited agents are registered",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "four anchors are explicit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "PCA role conflict is surfaced",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "non-dimensional graph signatures are not promoted to dimensions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "n policy is explicitly selected and reported",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "n dimensions are not conflated with four anchors",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "non-dimensional Hurst signature has no geometric T_log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "dimension method gets individual geometric T_log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "all four anchors have calibrated method profiles",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "complete four-anchor hologram triangulates",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "triangulation retains a 3-component regime vector",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "triangulation retains the 4x4 matrix and six unique undirected pairs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "provisional final T_log is a vector resultant with secondary magnitude",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "paired bootstrap uncertainty is emitted",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "derived Hurst projection dependency is explicitly reported across anchors",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no null calibration means no triangulation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unmapped estimands remain explicitly unassigned",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "system size and observation count remain distinct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "theory's d=2-H is available as an explicitly dependent projection",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "d=2-H bundle transforms null and bootstrap arrays and marks dependence",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

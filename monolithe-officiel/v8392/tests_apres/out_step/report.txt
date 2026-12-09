@@ -1,0 +1,30 @@
+UNIVERSAL_LOG 8.39.2-unified-monolith-inherited-defects-repaired — Universal Threshold & Falsification Report
+Control: axis | Target: observable | n = 300 | Fluxes: 3
+Grade: A — strong evidence (under this protocol — independent replication required)
+Threshold T0 (level_shift): axis = 50.17 | effect_d = 6.413 CI95% [5.452, 7.907] | p_screen = 0.0050 | p_refined = 0.0005 | p_raw[target_permutation_scan] = 0.0005 | p_holm(m=4) = 0.0020
+Pre/Post (mean): pre_stat = -0.001701 | post_stat = 0.9869
+Direction L1: up | Regime L3: transition | Signal L4: strong | p_channel_adjusted = 0.001999000499750125
+L5 roughness contrast around T0 (150/150 pts, 14 dimension estimators):
+  TwoNN                   : left=4.9429  right=4.2366  delta=-0.7062
+  LocalPCA                : left=5.5465  right=5.6943  delta=+0.1478
+  CorrelationD2           : left=2.8940  right=2.7500  delta=-0.1440
+  GrassbergerProcaccia    : left=2.5700  right=2.4583  delta=-0.1116
+  PCA_Participation       : left=7.3530  right=7.4301  delta=+0.0771
+  LevinaBickel            : left=6.9918  right=7.0596  delta=+0.0678
+  DFA                     : left=0.5472  right=0.5892  delta=+0.0420
+  Higuchi                 : left=1.9635  right=2.0042  delta=+0.0407
+Evaluated channels (m=4): level=50.16722408026756 (d=6.41, p_adj=0.0020) | jump=50.16722408026756 (d=6.18, p_adj=0.0020) | slope=34.11371237458194 (t=15.33, p_adj=0.0050) | vol=55.852842809364546 (d=-0.60, p_adj=0.0020) | deseas=N/A (d=nan, p_adj=nan)
+Multivariate composite: axis = 50.17 | composite_d = 4.692 | p_perm = 0.0050 | p_surr = 0.0050 | verdict = multivariate_break_confirmed
+Multi-regime (v7.7.0+): single_regime_confirmed (1 breaks, 2 regimes): [50.17 (d=+6.94, p_surr=0.0033)]
+Walk-forward persistence (strictly causal, past-only detector/window/refit): 1.0 (voted=2, abstained=2, conservative=0.5) | Multi-window stability: 0.9999999999999997
+Rename invariance: True (P3)
+Axis regularity: regular | Axis nature: longitudinal_ordered (auto_geometric, tie_ratio=0.000) | dt_cv=0.000, dt_ratio=1.00, slope_units=per_unit_axis
+Manifest: sha256=47c4accedf15b215... values_sha256=db8a4f670b41033a... seed=42 mode=fast elapsed=5.68s
+Limits: detection + falsification only. Independent replication required before action.
+
+UNIFIED OBSERVATION SUPERVISOR (V8.13.0)
+Status: ok | analyzed=3 / selected=3
+Axis semantics: geometrically_ordered_but_temporal_meaning_unverified | temporal order verified=False
+T_log agent geometry: (d_class - 4) * ln(n_contiguous); estimator-median permutation-null T_log remains a distinct statistic.
+Per-observable estimates are in unified_agent_results.csv; sparse cells are in unified_holographic_tensor_cells.csv.
+No pooled scalar is emitted: class disagreement is preserved.

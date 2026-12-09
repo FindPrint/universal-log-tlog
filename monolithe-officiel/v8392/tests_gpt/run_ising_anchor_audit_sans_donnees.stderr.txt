@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/home/hatch/workspace/browser_downloads/sess-3986426166/browser-download-20261209T225315.239234020Z-0-Universal_Log_V8_39_2_Monolith.py", line 24030, in <module>
+    _rc = main()
+          ^^^^^^
+  File "/home/hatch/workspace/browser_downloads/sess-3986426166/browser-download-20261209T225315.239234020Z-0-Universal_Log_V8_39_2_Monolith.py", line 24017, in _main_v839
+    return _main_v824(args)
+           ^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/browser_downloads/sess-3986426166/browser-download-20261209T225315.239234020Z-0-Universal_Log_V8_39_2_Monolith.py", line 22827, in _main_v824
+    return _run_ising_cli(args)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/browser_downloads/sess-3986426166/browser-download-20261209T225315.239234020Z-0-Universal_Log_V8_39_2_Monolith.py", line 22782, in _run_ising_cli
+    result = v824_run_ising_anchor_audit(data_dir=args.data_dir,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/browser_downloads/sess-3986426166/browser-download-20261209T225315.239234020Z-0-Universal_Log_V8_39_2_Monolith.py", line 22645, in v824_run_ising_anchor_audit
+    raise FileNotFoundError(f"Ising source manifest not found: {manifest_path}")
+FileNotFoundError: Ising source manifest not found: /home/hatch/workspace/browser_downloads/sess-3986426166/data/ising_confirmation/manifest.json

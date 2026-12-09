@@ -1,0 +1,3287 @@
+{
+  "version": "8.34.0",
+  "source_basis": {
+    "TLog_class4_items": [
+      "spectral beta",
+      "Hurst H",
+      "Sample Entropy",
+      "maximum Lyapunov coefficient",
+      "multifractal index Δα",
+      "singularity spectrum"
+    ],
+    "TLog_requirements": [
+      "conceptual independence from d_sat/d_crit/d_div",
+      "scale invariance",
+      "monotonicity",
+      "physical interpretability",
+      "measurement-noise robustness"
+    ],
+    "TLog_semantics": "Class 4 is a reference signature; the source says it does not directly give a dimension d for T_log. The source does not specify a formula converting these candidates into one d_null."
+  },
+  "design": {
+    "fGn_H": [
+      0.3,
+      0.5,
+      0.7
+    ],
+    "fGn_sizes": [
+      512,
+      2048
+    ],
+    "replicates_per_H_size": 20,
+    "fGn_series": 120,
+    "other_control_series": 50,
+    "control_metric_rows": 4250,
+    "affine_invariance_paths": 72,
+    "measurement_noise_paths": 1500,
+    "noise_SNR_dB": [
+      40,
+      20,
+      10
+    ],
+    "surrogate_series": 594,
+    "base_series": 2,
+    "surrogates_per_null_per_base": 99,
+    "null_families": [
+      "shuffle",
+      "phase_randomized",
+      "IAAFT"
+    ],
+    "candidate_null_tests": 48,
+    "Holm_family_tests": 48
+  },
+  "beta_fGn_accuracy": [
+    {
+      "method": "Hurst_RS_source",
+      "n": 512,
+      "H": 0.3,
+      "target": 0.3,
+      "valid_replicates": 20,
+      "mean": 0.3465202463235791,
+      "median": 0.3487630616970156,
+      "bias_mean_minus_target": 0.0465202463235791,
+      "mae_to_target": 0.0757742012549948,
+      "sd": 0.0809477194535028
+    },
+    {
+      "method": "Hurst_RS_source",
+      "n": 512,
+      "H": 0.5,
+      "target": 0.5,
+      "valid_replicates": 20,
+      "mean": 0.5040115823048721,
+      "median": 0.5087721396099556,
+      "bias_mean_minus_target": 0.004011582304872,
+      "mae_to_target": 0.0684894866579337,
+      "sd": 0.0922594987217348
+    },
+    {
+      "method": "Hurst_RS_source",
+      "n": 512,
+      "H": 0.7,
+      "target": 0.7,
+      "valid_replicates": 20,
+      "mean": 0.6887877004773728,
+      "median": 0.6914750237330429,
+      "bias_mean_minus_target": -0.0112122995226271,
+      "mae_to_target": 0.0751408953792675,
+      "sd": 0.0901085750432679
+    },
+    {
+      "method": "Hurst_RS_source",
+      "n": 2048,
+      "H": 0.3,
+      "target": 0.3,
+      "valid_replicates": 20,
+      "mean": 0.3472119598508584,
+      "median": 0.3206776411416505,
+      "bias_mean_minus_target": 0.0472119598508584,
+      "mae_to_target": 0.0624596253173252,
+      "sd": 0.0844982775306283
+    },
+    {
+      "method": "Hurst_RS_source",
+      "n": 2048,
+      "H": 0.5,
+      "target": 0.5,
+      "valid_replicates": 20,
+      "mean": 0.4807510658391267,
+      "median": 0.5016327831915853,
+      "bias_mean_minus_target": -0.0192489341608732,
+      "mae_to_target": 0.0829000354222967,
+      "sd": 0.0993276380236323
+    },
+    {
+      "method": "Hurst_RS_source",
+      "n": 2048,
+      "H": 0.7,
+      "target": 0.7,
+      "valid_replicates": 20,
+      "mean": 0.7464194461862542,
+      "median": 0.7293610606148028,
+      "bias_mean_minus_target": 0.0464194461862542,
+      "mae_to_target": 0.1080787736676903,
+      "sd": 0.1377744684193995
+    },
+    {
+      "method": "SpectralBeta_Welch_comparison",
+      "n": 512,
+      "H": 0.3,
+      "target": -0.4,
+      "valid_replicates": 20,
+      "mean": -0.3902748903289142,
+      "median": -0.3179849142737557,
+      "bias_mean_minus_target": 0.0097251096710858,
+      "mae_to_target": 0.1759957073854512,
+      "sd": 0.2145982345117337
+    },
+    {
+      "method": "SpectralBeta_Welch_comparison",
+      "n": 512,
+      "H": 0.5,
+      "target": 0.0,
+      "valid_replicates": 20,
+      "mean": -0.0373221516550403,
+      "median": 0.0088785654212144,
+      "bias_mean_minus_target": -0.0373221516550403,
+      "mae_to_target": 0.1316213496496144,
+      "sd": 0.1730861110526899
+    },
+    {
+      "method": "SpectralBeta_Welch_comparison",
+      "n": 512,
+      "H": 0.7,
+      "target": 0.3999999999999999,
+      "valid_replicates": 20,
+      "mean": 0.3742450906054461,
+      "median": 0.4389271367904163,
+      "bias_mean_minus_target": -0.0257549093945537,
+      "mae_to_target": 0.1588190191840634,
+      "sd": 0.1957174826571706
+    },
+    {
+      "method": "SpectralBeta_Welch_comparison",
+      "n": 2048,
+      "H": 0.3,
+      "target": -0.4,
+      "valid_replicates": 20,
+      "mean": -0.4538810952953229,
+      "median": -0.4545932466227259,
+      "bias_mean_minus_target": -0.0538810952953228,
+      "mae_to_target": 0.0766584695698632,
+      "sd": 0.0816513278753656
+    },
+    {
+      "method": "SpectralBeta_Welch_comparison",
+      "n": 2048,
+      "H": 0.5,
+      "target": 0.0,
+      "valid_replicates": 20,
+      "mean": -0.0455085625520901,
+      "median": -0.0102641965366551,
+      "bias_mean_minus_target": -0.0455085625520901,
+      "mae_to_target": 0.0716182415752857,
+      "sd": 0.1025497197551279
+    },
+    {
+      "method": "SpectralBeta_Welch_comparison",
+      "n": 2048,
+      "H": 0.7,
+      "target": 0.3999999999999999,
+      "valid_replicates": 20,
+      "mean": 0.387407729354395,
+      "median": 0.3845548529172379,
+      "bias_mean_minus_target": -0.0125922706456049,
+      "mae_to_target": 0.0588941934585392,
+      "sd": 0.0698838373794238
+    },
+    {
+      "method": "SpectralBeta_source",
+      "n": 512,
+      "H": 0.3,
+      "target": -0.4,
+      "valid_replicates": 20,
+      "mean": -0.5050154089203389,
+      "median": -0.4938882636525672,
+      "bias_mean_minus_target": -0.1050154089203388,
+      "mae_to_target": 0.1316382060103837,
+      "sd": 0.1101669198220778
+    },
+    {
+      "method": "SpectralBeta_source",
+      "n": 512,
+      "H": 0.5,
+      "target": 0.0,
+      "valid_replicates": 20,
+      "mean": 0.0036813815277501,
+      "median": 0.0144557188798492,
+      "bias_mean_minus_target": 0.0036813815277501,
+      "mae_to_target": 0.0708603614850157,
+      "sd": 0.0838609558510523
+    },
+    {
+      "method": "SpectralBeta_source",
+      "n": 512,
+      "H": 0.7,
+      "target": 0.3999999999999999,
+      "valid_replicates": 20,
+      "mean": 0.452454522473332,
+      "median": 0.4522226862742479,
+      "bias_mean_minus_target": 0.0524545224733321,
+      "mae_to_target": 0.0835527584011528,
+      "sd": 0.098172149155282
+    },
+    {
+      "method": "SpectralBeta_source",
+      "n": 2048,
+      "H": 0.3,
+      "target": -0.4,
+      "valid_replicates": 20,
+      "mean": -0.4838321353757508,
+      "median": -0.4895092915302902,
+      "bias_mean_minus_target": -0.0838321353757508,
+      "mae_to_target": 0.0838321353757507,
+      "sd": 0.0433805538986523
+    },
+    {
+      "method": "SpectralBeta_source",
+      "n": 2048,
+      "H": 0.5,
+      "target": 0.0,
+      "valid_replicates": 20,
+      "mean": -0.0037213330984956,
+      "median": -0.0035355092001728,
+      "bias_mean_minus_target": -0.0037213330984956,
+      "mae_to_target": 0.0298675629418491,
+      "sd": 0.0389386945852667
+    },
+    {
+      "method": "SpectralBeta_source",
+      "n": 2048,
+      "H": 0.7,
+      "target": 0.3999999999999999,
+      "valid_replicates": 20,
+      "mean": 0.4563867277903348,
+      "median": 0.4629844973163182,
+      "bias_mean_minus_target": 0.0563867277903349,
+      "mae_to_target": 0.0563867277903348,
+      "sd": 0.0317862863574716
+    }
+  ],
+  "fGn_monotonicity": [
+    {
+      "method": "Hurst_RS_source",
+      "n": 512,
+      "n_records": 60,
+      "spearman_rho_vs_H": 0.8580754132577479,
+      "p_uncorrected": 1.971427515970616e-18,
+      "expected_direction": "increasing",
+      "monotone_direction_pass": true
+    },
+    {
+      "method": "Hurst_RS_source",
+      "n": 2048,
+      "n_records": 60,
+      "spearman_rho_vs_H": 0.8498246881302696,
+      "p_uncorrected": 9.003816173484338e-18,
+      "expected_direction": "increasing",
+      "monotone_direction_pass": true
+    },
+    {
+      "method": "SpectralBeta_Welch_comparison",
+      "n": 512,
+      "n_records": 60,
+      "spearman_rho_vs_H": 0.8722195134762822,
+      "p_uncorrected": 1.1515905189429413e-19,
+      "expected_direction": "increasing",
+      "monotone_direction_pass": true
+    },
+    {
+      "method": "SpectralBeta_Welch_comparison",
+      "n": 2048,
+      "n_records": 60,
+      "spearman_rho_vs_H": 0.9394039895143202,
+      "p_uncorrected": 1.1961899628441815e-28,
+      "expected_direction": "increasing",
+      "monotone_direction_pass": true
+    },
+    {
+      "method": "SpectralBeta_source",
+      "n": 512,
+      "n_records": 60,
+      "spearman_rho_vs_H": 0.9429400145689538,
+      "p_uncorrected": 2.1974171073804538e-29,
+      "expected_direction": "increasing",
+      "monotone_direction_pass": true
+    },
+    {
+      "method": "SpectralBeta_source",
+      "n": 2048,
+      "n_records": 60,
+      "spearman_rho_vs_H": 0.9429400145689538,
+      "p_uncorrected": 2.1974171073804538e-29,
+      "expected_direction": "increasing",
+      "monotone_direction_pass": true
+    }
+  ],
+  "spectral_control_diagnostics": [
+    {
+      "family": "AR1_phi_0.8",
+      "control": "AR1_phi_0.8",
+      "method": "SpectralBeta_Welch_R2",
+      "n": 10,
+      "median": 0.7080319033824422,
+      "q10": 0.5426064832321298,
+      "q90": 0.7765242572618108
+    },
+    {
+      "family": "AR1_phi_0.8",
+      "control": "AR1_phi_0.8",
+      "method": "SpectralBeta_Welch_band_range",
+      "n": 10,
+      "median": 2.047101396333727,
+      "q10": 1.5268395113398996,
+      "q90": 2.3472338952138547
+    },
+    {
+      "family": "AR1_phi_0.8",
+      "control": "AR1_phi_0.8",
+      "method": "SpectralBeta_Welch_comparison",
+      "n": 10,
+      "median": 0.5891306564508908,
+      "q10": 0.5244800485222291,
+      "q90": 0.7647791193811009
+    },
+    {
+      "family": "AR1_phi_0.8",
+      "control": "AR1_phi_0.8",
+      "method": "SpectralBeta_Welch_high_band",
+      "n": 10,
+      "median": 1.7673967788268152,
+      "q10": 1.5925387689599366,
+      "q90": 1.8789063442955063
+    },
+    {
+      "family": "AR1_phi_0.8",
+      "control": "AR1_phi_0.8",
+      "method": "SpectralBeta_Welch_low_band",
+      "n": 10,
+      "median": -0.35981299795795557,
+      "q10": -0.5927643834137689,
+      "q90": 0.3250325963163852
+    },
+    {
+      "family": "AR1_phi_0.8",
+      "control": "AR1_phi_0.8",
+      "method": "SpectralBeta_Welch_middle_band",
+      "n": 10,
+      "median": 0.5047982696113686,
+      "q10": 0.16865778025526149,
+      "q90": 0.6914928392872288
+    },
+    {
+      "family": "AR1_phi_0.8",
+      "control": "AR1_phi_0.8",
+      "method": "SpectralBeta_source",
+      "n": 10,
+      "median": 1.2351268370224018,
+      "q10": 1.1697717711692248,
+      "q90": 1.2623520582333672
+    },
+    {
+      "family": "AR1_phi_0.8",
+      "control": "AR1_phi_0.8",
+      "method": "SpectralBeta_source_fullband_R2",
+      "n": 10,
+      "median": 0.46332695065731944,
+      "q10": 0.4240203567452167,
+      "q90": 0.4745308807038519
+    },
+    {
+      "family": "fGn",
+      "control": "fractional_gaussian_noise",
+      "method": "SpectralBeta_Welch_R2",
+      "n": 120,
+      "median": 0.571296749554908,
+      "q10": 0.01804578055676265,
+      "q90": 0.8987046114466268
+    },
+    {
+      "family": "fGn",
+      "control": "fractional_gaussian_noise",
+      "method": "SpectralBeta_Welch_band_range",
+      "n": 120,
+      "median": 0.5900738159928651,
+      "q10": 0.14983501079017772,
+      "q90": 1.3075826012797973
+    },
+    {
+      "family": "fGn",
+      "control": "fractional_gaussian_noise",
+      "method": "SpectralBeta_Welch_comparison",
+      "n": 120,
+      "median": -0.01026419653665515,
+      "q10": -0.47485144687045133,
+      "q90": 0.4523654648907075
+    },
+    {
+      "family": "fGn",
+      "control": "fractional_gaussian_noise",
+      "method": "SpectralBeta_Welch_high_band",
+      "n": 60,
+      "median": 0.034204546001333005,
+      "q10": -0.5442553370671802,
+      "q90": 0.5458353464923758
+    },
+    {
+      "family": "fGn",
+      "control": "fractional_gaussian_noise",
+      "method": "SpectralBeta_Welch_low_band",
+      "n": 120,
+      "median": -0.08615917076005665,
+      "q10": -0.8303247375691793,
+      "q90": 0.701903583269171
+    },
+    {
+      "family": "fGn",
+      "control": "fractional_gaussian_noise",
+      "method": "SpectralBeta_Welch_middle_band",
+      "n": 120,
+      "median": -0.0287507868223894,
+      "q10": -0.8664418126369166,
+      "q90": 0.6978919981380929
+    },
+    {
+      "family": "fGn",
+      "control": "fractional_gaussian_noise",
+      "method": "SpectralBeta_source",
+      "n": 120,
+      "median": -3.362409155549962e-06,
+      "q10": -0.5192932174025021,
+      "q90": 0.47768078191889013
+    },
+    {
+      "family": "fGn",
+      "control": "fractional_gaussian_noise",
+      "method": "SpectralBeta_source_fullband_R2",
+      "n": 120,
+      "median": 0.09990207890744024,
+      "q10": 0.00027812934430379,
+      "q90": 0.1474132559239311
+    },
+    {
+      "family": "logistic_map",
+      "control": "logistic_chaotic_r4.0",
+      "method": "SpectralBeta_Welch_R2",
+      "n": 10,
+      "median": 0.1846373995735836,
+      "q10": 0.024307892979859223,
+      "q90": 0.46156724504902436
+    },
+    {
+      "family": "logistic_map",
+      "control": "logistic_chaotic_r4.0",
+      "method": "SpectralBeta_Welch_band_range",
+      "n": 10,
+      "median": 0.40386837309031115,
+      "q10": 0.07951014549945097,
+      "q90": 0.6283912307040516
+    },
+    {
+      "family": "logistic_map",
+      "control": "logistic_chaotic_r4.0",
+      "method": "SpectralBeta_Welch_comparison",
+      "n": 10,
+      "median": 0.004986383299233449,
+      "q10": -0.09670527093692186,
+      "q90": 0.12844778229478035
+    },
+    {
+      "family": "logistic_map",
+      "control": "logistic_chaotic_r4.0",
+      "method": "SpectralBeta_Welch_high_band",
+      "n": 10,
+      "median": -0.0088918414240663,
+      "q10": -0.22974295836695757,
+      "q90": 0.21239756882653443
+    },
+    {
+      "family": "logistic_map",
+      "control": "logistic_chaotic_r4.0",
+      "method": "SpectralBeta_Welch_low_band",
+      "n": 10,
+      "median": -0.0595877592078406,
+      "q10": -0.5409720051590833,
+      "q90": 0.42633427760853554
+    },
+    {
+      "family": "logistic_map",
+      "control": "logistic_chaotic_r4.0",
+      "method": "SpectralBeta_Welch_middle_band",
+      "n": 10,
+      "median": 0.05015056187846025,
+      "q10": -0.050962231129317054,
+      "q90": 0.24848759677805707
+    },
+    {
+      "family": "logistic_map",
+      "control": "logistic_chaotic_r4.0",
+      "method": "SpectralBeta_source",
+      "n": 10,
+      "median": -0.0044540614328391,
+      "q10": -0.036342090475737,
+      "q90": 0.068414557413152
+    },
+    {
+      "family": "logistic_map",
+      "control": "logistic_chaotic_r4.0",
+      "method": "SpectralBeta_source_fullband_R2",
+      "n": 10,
+      "median": 0.0002459256475685,
+      "q10": 1.7511823770255398e-05,
+      "q90": 0.003642098804820609
+    },
+    {
+      "family": "logistic_map",
+      "control": "logistic_periodic_r3.2",
+      "method": "SpectralBeta_Welch_R2",
+      "n": 10,
+      "median": 0.1136037801498626,
+      "q10": 0.0269865381825269,
+      "q90": 0.1136037801498626
+    },
+    {
+      "family": "logistic_map",
+      "control": "logistic_periodic_r3.2",
+      "method": "SpectralBeta_Welch_band_range",
+      "n": 10,
+      "median": 3.259793904431976,
+      "q10": 3.259793904431976,
+      "q90": 4.822167236059017
+    },
+    {
+      "family": "logistic_map",
+      "control": "logistic_periodic_r3.2",
+      "method": "SpectralBeta_Welch_comparison",
+      "n": 10,
+      "median": 0.310639232520532,
+      "q10": 0.239209904687478,
+      "q90": 0.310639232520532
+    },
+    {
+      "family": "logistic_map",
+      "control": "logistic_periodic_r3.2",
+      "method": "SpectralBeta_Welch_high_band",
+      "n": 10,
+      "median": 2.239492158085813,
+      "q10": 1.26499517647915,
+      "q90": 2.239492158085813
+    },
+    {
+      "family": "logistic_map",
+      "control": "logistic_periodic_r3.2",
+      "method": "SpectralBeta_Welch_low_band",
+      "n": 10,
+      "median": 2.1079943341165763,
+      "q10": 2.1079943341165763,
+      "q90": 4.498102970494208
+    },
+    {
+      "family": "logistic_map",
+      "control": "logistic_periodic_r3.2",
+      "method": "SpectralBeta_Welch_middle_band",
+      "n": 10,
+      "median": -1.0203017463461628,
+      "q10": -1.0203017463461628,
+      "q90": -0.3240642655648088
+    },
+    {
+      "family": "logistic_map",
+      "control": "logistic_periodic_r3.2",
+      "method": "SpectralBeta_source",
+      "n": 0,
+      "median": NaN,
+      "q10": NaN,
+      "q90": NaN
+    },
+    {
+      "family": "logistic_map",
+      "control": "logistic_periodic_r3.2",
+      "method": "SpectralBeta_source_fullband_R2",
+      "n": 0,
+      "median": NaN,
+      "q10": NaN,
+      "q90": NaN
+    },
+    {
+      "family": "sinusoid_plus_noise",
+      "control": "sinusoid_plus_noise",
+      "method": "SpectralBeta_Welch_R2",
+      "n": 10,
+      "median": 0.00516594979724085,
+      "q10": 0.0016518990153190798,
+      "q90": 0.012132820232594438
+    },
+    {
+      "family": "sinusoid_plus_noise",
+      "control": "sinusoid_plus_noise",
+      "method": "SpectralBeta_Welch_band_range",
+      "n": 10,
+      "median": 1.986866675124951,
+      "q10": 0.967172982926664,
+      "q90": 2.3001088265564382
+    },
+    {
+      "family": "sinusoid_plus_noise",
+      "control": "sinusoid_plus_noise",
+      "method": "SpectralBeta_Welch_comparison",
+      "n": 10,
+      "median": 0.08631903130784835,
+      "q10": -0.09239403132950447,
+      "q90": 0.11696860594563709
+    },
+    {
+      "family": "sinusoid_plus_noise",
+      "control": "sinusoid_plus_noise",
+      "method": "SpectralBeta_Welch_high_band",
+      "n": 10,
+      "median": -0.00315110562812175,
+      "q10": -0.1910358078283641,
+      "q90": 0.2379844907242677
+    },
+    {
+      "family": "sinusoid_plus_noise",
+      "control": "sinusoid_plus_noise",
+      "method": "SpectralBeta_Welch_low_band",
+      "n": 10,
+      "median": -0.24709815359960524,
+      "q10": -0.46416165964051,
+      "q90": 0.23754258563193342
+    },
+    {
+      "family": "sinusoid_plus_noise",
+      "control": "sinusoid_plus_noise",
+      "method": "SpectralBeta_Welch_middle_band",
+      "n": 10,
+      "median": 1.620201306898664,
+      "q10": 1.0514407766788632,
+      "q90": 2.091656465876505
+    },
+    {
+      "family": "sinusoid_plus_noise",
+      "control": "sinusoid_plus_noise",
+      "method": "SpectralBeta_source",
+      "n": 10,
+      "median": 0.0459712303957817,
+      "q10": -0.0054448152918797,
+      "q90": 0.09139506571843214
+    },
+    {
+      "family": "sinusoid_plus_noise",
+      "control": "sinusoid_plus_noise",
+      "method": "SpectralBeta_source_fullband_R2",
+      "n": 10,
+      "median": 0.00125988650248365,
+      "q10": 0.00025660952297472227,
+      "q90": 0.004977958375164749
+    },
+    {
+      "family": "white_noise",
+      "control": "white_noise",
+      "method": "SpectralBeta_Welch_R2",
+      "n": 10,
+      "median": 0.07546603401396636,
+      "q10": 0.01592141468474727,
+      "q90": 0.16590073268956415
+    },
+    {
+      "family": "white_noise",
+      "control": "white_noise",
+      "method": "SpectralBeta_Welch_band_range",
+      "n": 10,
+      "median": 0.5284991629179985,
+      "q10": 0.1470656148367133,
+      "q90": 0.8778637165264276
+    },
+    {
+      "family": "white_noise",
+      "control": "white_noise",
+      "method": "SpectralBeta_Welch_comparison",
+      "n": 10,
+      "median": -0.02144175783790175,
+      "q10": -0.0866692793934757,
+      "q90": 0.06118687770127658
+    },
+    {
+      "family": "white_noise",
+      "control": "white_noise",
+      "method": "SpectralBeta_Welch_high_band",
+      "n": 10,
+      "median": -0.1094134287778196,
+      "q10": -0.3131628848341716,
+      "q90": 0.05713891360951496
+    },
+    {
+      "family": "white_noise",
+      "control": "white_noise",
+      "method": "SpectralBeta_Welch_low_band",
+      "n": 10,
+      "median": 0.05305087176364705,
+      "q10": -0.41585344153219744,
+      "q90": 0.6515068689474254
+    },
+    {
+      "family": "white_noise",
+      "control": "white_noise",
+      "method": "SpectralBeta_Welch_middle_band",
+      "n": 10,
+      "median": 0.08964506582896539,
+      "q10": -0.0735604794960777,
+      "q90": 0.4285508954485923
+    },
+    {
+      "family": "white_noise",
+      "control": "white_noise",
+      "method": "SpectralBeta_source",
+      "n": 10,
+      "median": 0.00870031830655395,
+      "q10": -0.05636180850091404,
+      "q90": 0.05391854258465094
+    },
+    {
+      "family": "white_noise",
+      "control": "white_noise",
+      "method": "SpectralBeta_source_fullband_R2",
+      "n": 10,
+      "median": 0.0007483173387742,
+      "q10": 2.6573434747745316e-05,
+      "q90": 0.0024235853416984293
+    }
+  ],
+  "affine_invariance": [
+    {
+      "method": "Anchor1_Higuchi",
+      "n": 72,
+      "median": 1.5543122344752192e-15,
+      "max": 2.153832667772804e-14
+    },
+    {
+      "method": "Anchor2_InformationD1",
+      "n": 72,
+      "median": 0.0,
+      "max": 0.0
+    },
+    {
+      "method": "Anchor3_LevinaBickel",
+      "n": 72,
+      "median": 0.0,
+      "max": 4.807265696626928e-12
+    },
+    {
+      "method": "DeltaAlpha_MFDFA_Legendre_candidate",
+      "n": 72,
+      "median": 2.55351295663786e-15,
+      "max": 4.046762924758696e-13
+    },
+    {
+      "method": "Hurst_RS_source",
+      "n": 72,
+      "median": 3.3306690738754696e-16,
+      "max": 6.595657353614115e-11
+    },
+    {
+      "method": "Lyapunov_Rosenstein_source",
+      "n": 72,
+      "median": 1.1752751549742868e-16,
+      "max": 1.0683554735324566e-13
+    },
+    {
+      "method": "MFA_width_source",
+      "n": 72,
+      "median": 4.440892098500626e-16,
+      "max": 2.3514523661560816e-13
+    },
+    {
+      "method": "MF_DFA_tau_width_source",
+      "n": 72,
+      "median": 2.664535259100376e-15,
+      "max": 3.602451670303708e-12
+    },
+    {
+      "method": "SampleEntropy_source",
+      "n": 72,
+      "median": 0.0,
+      "max": 0.0
+    },
+    {
+      "method": "Singularity_f_width_candidate",
+      "n": 72,
+      "median": 6.439293542825908e-15,
+      "max": 5.81534820298657e-13
+    },
+    {
+      "method": "SpectralBeta_Welch_R2",
+      "n": 72,
+      "median": 3.885780586188048e-16,
+      "max": 1.958655460043701e-12
+    },
+    {
+      "method": "SpectralBeta_Welch_band_range",
+      "n": 72,
+      "median": 3.2127078775090467e-15,
+      "max": 5.00111063672648e-12
+    },
+    {
+      "method": "SpectralBeta_Welch_band_sd",
+      "n": 72,
+      "median": 1.4988010832439613e-15,
+      "max": 2.446043367854145e-12
+    },
+    {
+      "method": "SpectralBeta_Welch_comparison",
+      "n": 72,
+      "median": 1.124100812432971e-15,
+      "max": 5.067057884389214e-13
+    },
+    {
+      "method": "SpectralBeta_Welch_high_R2",
+      "n": 72,
+      "median": 9.992007221626409e-16,
+      "max": 1.2095213719476304e-11
+    },
+    {
+      "method": "SpectralBeta_Welch_high_band",
+      "n": 72,
+      "median": 1.556046957951196e-15,
+      "max": 2.2487567363782546e-12
+    },
+    {
+      "method": "SpectralBeta_Welch_low_R2",
+      "n": 72,
+      "median": 8.881784197001252e-16,
+      "max": 5.683009618451251e-12
+    },
+    {
+      "method": "SpectralBeta_Welch_low_band",
+      "n": 72,
+      "median": 2.886579864025407e-15,
+      "max": 2.7803315205687795e-12
+    },
+    {
+      "method": "SpectralBeta_Welch_middle_R2",
+      "n": 72,
+      "median": 8.326672684688674e-16,
+      "max": 3.736566611678427e-12
+    },
+    {
+      "method": "SpectralBeta_Welch_middle_band",
+      "n": 72,
+      "median": 1.6896206656014101e-15,
+      "max": 2.220890138460163e-12
+    },
+    {
+      "method": "SpectralBeta_Welch_n_logbins",
+      "n": 72,
+      "median": 0.0,
+      "max": 0.0
+    },
+    {
+      "method": "SpectralBeta_Welch_span_decades",
+      "n": 72,
+      "median": 0.0,
+      "max": 0.0
+    },
+    {
+      "method": "SpectralBeta_source",
+      "n": 72,
+      "median": 4.586608870482678e-15,
+      "max": 6.044609257571665e-13
+    },
+    {
+      "method": "SpectralBeta_source_fullband_R2",
+      "n": 72,
+      "median": 1.1102230246251563e-16,
+      "max": 3.144151605738444e-13
+    },
+    {
+      "method": "SpectralBeta_source_fullband_span_decades",
+      "n": 72,
+      "median": 0.0,
+      "max": 0.0
+    }
+  ],
+  "noise_sensitivity": [
+    {
+      "H": 0.3,
+      "SNR_dB": 10,
+      "method": "Anchor1_Higuchi",
+      "n": 10,
+      "median_signed_delta": -0.0026080914901813503,
+      "median_absolute_delta": 0.0026080914901813503,
+      "q90_absolute_delta": 0.00367667666961964
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 10,
+      "method": "Anchor2_InformationD1",
+      "n": 10,
+      "median_signed_delta": 0.0089606810218635,
+      "median_absolute_delta": 0.022930263328668148,
+      "q90_absolute_delta": 0.04311325423005917
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 10,
+      "method": "Anchor3_LevinaBickel",
+      "n": 10,
+      "median_signed_delta": -0.0096543984585238,
+      "median_absolute_delta": 0.05418282913506145,
+      "q90_absolute_delta": 0.09384079716049418
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 10,
+      "method": "DeltaAlpha_MFDFA_Legendre_candidate",
+      "n": 10,
+      "median_signed_delta": -0.0149832820805414,
+      "median_absolute_delta": 0.025503254501505902,
+      "q90_absolute_delta": 0.07071323823087221
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 10,
+      "method": "Hurst_RS_source",
+      "n": 10,
+      "median_signed_delta": 0.11352248184822585,
+      "median_absolute_delta": 0.11352248184822585,
+      "q90_absolute_delta": 0.1566113434484427
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 10,
+      "method": "Lyapunov_Rosenstein_source",
+      "n": 10,
+      "median_signed_delta": 0.0051474009883312,
+      "median_absolute_delta": 0.00773264021958415,
+      "q90_absolute_delta": 0.014924098026375256
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 10,
+      "method": "MFA_width_source",
+      "n": 10,
+      "median_signed_delta": -0.0104414752991008,
+      "median_absolute_delta": 0.01520188426503935,
+      "q90_absolute_delta": 0.03961746502596257
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 10,
+      "method": "MF_DFA_tau_width_source",
+      "n": 10,
+      "median_signed_delta": 0.7690502101051602,
+      "median_absolute_delta": 0.7690502101051602,
+      "q90_absolute_delta": 1.1131834860235372
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 10,
+      "method": "SampleEntropy_source",
+      "n": 10,
+      "median_signed_delta": 0.0023737867006916004,
+      "median_absolute_delta": 0.0053608101239548,
+      "q90_absolute_delta": 0.032066118110373625
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 10,
+      "method": "Singularity_f_width_candidate",
+      "n": 10,
+      "median_signed_delta": -0.0064524051258324,
+      "median_absolute_delta": 0.0374924335276101,
+      "q90_absolute_delta": 0.09723314034493226
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 10,
+      "method": "SpectralBeta_Welch_R2",
+      "n": 10,
+      "median_signed_delta": -0.0478128515251263,
+      "median_absolute_delta": 0.05794175951694815,
+      "q90_absolute_delta": 0.16282527890104492
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 10,
+      "method": "SpectralBeta_Welch_band_range",
+      "n": 10,
+      "median_signed_delta": 0.0564115439818021,
+      "median_absolute_delta": 0.17397531334188981,
+      "q90_absolute_delta": 0.38537130218439136
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 10,
+      "method": "SpectralBeta_Welch_band_sd",
+      "n": 10,
+      "median_signed_delta": 0.04569339395592515,
+      "median_absolute_delta": 0.093507239710488,
+      "q90_absolute_delta": 0.19402884798208372
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 10,
+      "method": "SpectralBeta_Welch_comparison",
+      "n": 10,
+      "median_signed_delta": 0.0814510058891625,
+      "median_absolute_delta": 0.0814510058891625,
+      "q90_absolute_delta": 0.16438256832683637
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 10,
+      "method": "SpectralBeta_Welch_high_R2",
+      "n": 10,
+      "median_signed_delta": 0.0173260782849147,
+      "median_absolute_delta": 0.0281614377995484,
+      "q90_absolute_delta": 0.114499120607704
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 10,
+      "method": "SpectralBeta_Welch_high_band",
+      "n": 10,
+      "median_signed_delta": 0.06000472410426375,
+      "median_absolute_delta": 0.06346562764200331,
+      "q90_absolute_delta": 0.14206948886351195
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 10,
+      "method": "SpectralBeta_Welch_low_R2",
+      "n": 10,
+      "median_signed_delta": -0.056255682032350554,
+      "median_absolute_delta": 0.13539428132794357,
+      "q90_absolute_delta": 0.5816732555389977
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 10,
+      "method": "SpectralBeta_Welch_low_band",
+      "n": 10,
+      "median_signed_delta": 0.11483365112483325,
+      "median_absolute_delta": 0.11483365112483325,
+      "q90_absolute_delta": 0.47039616329473355
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 10,
+      "method": "SpectralBeta_Welch_middle_R2",
+      "n": 10,
+      "median_signed_delta": -0.051079101959053,
+      "median_absolute_delta": 0.1445417511005238,
+      "q90_absolute_delta": 0.5193884997894278
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 10,
+      "method": "SpectralBeta_Welch_middle_band",
+      "n": 10,
+      "median_signed_delta": 0.06553814879036295,
+      "median_absolute_delta": 0.1184879593149252,
+      "q90_absolute_delta": 0.19955803286030646
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 10,
+      "method": "SpectralBeta_Welch_n_logbins",
+      "n": 10,
+      "median_signed_delta": 0.0,
+      "median_absolute_delta": 0.0,
+      "q90_absolute_delta": 0.0
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 10,
+      "method": "SpectralBeta_Welch_span_decades",
+      "n": 10,
+      "median_signed_delta": 0.0,
+      "median_absolute_delta": 0.0,
+      "q90_absolute_delta": 0.0
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 10,
+      "method": "SpectralBeta_source",
+      "n": 10,
+      "median_signed_delta": 0.06810630725319844,
+      "median_absolute_delta": 0.06810630725319844,
+      "q90_absolute_delta": 0.08503088705686654
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 10,
+      "method": "SpectralBeta_source_fullband_R2",
+      "n": 10,
+      "median_signed_delta": -0.02434004811972705,
+      "median_absolute_delta": 0.02434004811972705,
+      "q90_absolute_delta": 0.03294392054119309
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 10,
+      "method": "SpectralBeta_source_fullband_span_decades",
+      "n": 10,
+      "median_signed_delta": 0.0,
+      "median_absolute_delta": 0.0,
+      "q90_absolute_delta": 0.0
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 20,
+      "method": "Anchor1_Higuchi",
+      "n": 10,
+      "median_signed_delta": -0.0006617203880514,
+      "median_absolute_delta": 0.0007899952167753,
+      "q90_absolute_delta": 0.0012011952104386896
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 20,
+      "method": "Anchor2_InformationD1",
+      "n": 10,
+      "median_signed_delta": 0.0008756859502681,
+      "median_absolute_delta": 0.0088102716225103,
+      "q90_absolute_delta": 0.0240501564629091
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 20,
+      "method": "Anchor3_LevinaBickel",
+      "n": 10,
+      "median_signed_delta": -0.0191416122041382,
+      "median_absolute_delta": 0.032252576868711455,
+      "q90_absolute_delta": 0.08904988809505943
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 20,
+      "method": "DeltaAlpha_MFDFA_Legendre_candidate",
+      "n": 10,
+      "median_signed_delta": -0.011469317393912399,
+      "median_absolute_delta": 0.019520132049019,
+      "q90_absolute_delta": 0.03837054084534338
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 20,
+      "method": "Hurst_RS_source",
+      "n": 10,
+      "median_signed_delta": 0.0011975914447378499,
+      "median_absolute_delta": 0.04078782307512535,
+      "q90_absolute_delta": 0.06331662697049127
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 20,
+      "method": "Lyapunov_Rosenstein_source",
+      "n": 10,
+      "median_signed_delta": 0.0018362271878264,
+      "median_absolute_delta": 0.00263344192901975,
+      "q90_absolute_delta": 0.009364506824359109
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 20,
+      "method": "MFA_width_source",
+      "n": 10,
+      "median_signed_delta": -0.008254419272125401,
+      "median_absolute_delta": 0.0130499893680325,
+      "q90_absolute_delta": 0.019220236092598035
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 20,
+      "method": "MF_DFA_tau_width_source",
+      "n": 10,
+      "median_signed_delta": 0.12924442922262336,
+      "median_absolute_delta": 0.16462810450911292,
+      "q90_absolute_delta": 0.28536965751013676
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 20,
+      "method": "SampleEntropy_source",
+      "n": 10,
+      "median_signed_delta": 0.0051413990520208005,
+      "median_absolute_delta": 0.0066529392982737,
+      "q90_absolute_delta": 0.0186789529744222
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 20,
+      "method": "Singularity_f_width_candidate",
+      "n": 10,
+      "median_signed_delta": 0.01446840194418855,
+      "median_absolute_delta": 0.03194919724389485,
+      "q90_absolute_delta": 0.05844629560249214
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 20,
+      "method": "SpectralBeta_Welch_R2",
+      "n": 10,
+      "median_signed_delta": -0.011735005894764849,
+      "median_absolute_delta": 0.011735005894764849,
+      "q90_absolute_delta": 0.02166801805751088
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 20,
+      "method": "SpectralBeta_Welch_band_range",
+      "n": 10,
+      "median_signed_delta": 0.006087421846959361,
+      "median_absolute_delta": 0.09686039947468425,
+      "q90_absolute_delta": 0.14112803313171277
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 20,
+      "method": "SpectralBeta_Welch_band_sd",
+      "n": 10,
+      "median_signed_delta": 0.011967759335378698,
+      "median_absolute_delta": 0.046402566660953604,
+      "q90_absolute_delta": 0.07433858894385964
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 20,
+      "method": "SpectralBeta_Welch_comparison",
+      "n": 10,
+      "median_signed_delta": 0.03256852061324295,
+      "median_absolute_delta": 0.03256852061324295,
+      "q90_absolute_delta": 0.04106074170240195
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 20,
+      "method": "SpectralBeta_Welch_high_R2",
+      "n": 10,
+      "median_signed_delta": -0.00703925655401665,
+      "median_absolute_delta": 0.033006610842727054,
+      "q90_absolute_delta": 0.0653597796430015
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 20,
+      "method": "SpectralBeta_Welch_high_band",
+      "n": 10,
+      "median_signed_delta": 0.013597682899349449,
+      "median_absolute_delta": 0.02663611178079725,
+      "q90_absolute_delta": 0.06641389079312468
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 20,
+      "method": "SpectralBeta_Welch_low_R2",
+      "n": 10,
+      "median_signed_delta": -0.0185669118517712,
+      "median_absolute_delta": 0.064993816429875,
+      "q90_absolute_delta": 0.18947515879025334
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 20,
+      "method": "SpectralBeta_Welch_low_band",
+      "n": 10,
+      "median_signed_delta": 0.040857970939694496,
+      "median_absolute_delta": 0.11029447533067474,
+      "q90_absolute_delta": 0.1412478595966654
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 20,
+      "method": "SpectralBeta_Welch_middle_R2",
+      "n": 10,
+      "median_signed_delta": 0.0246790305888437,
+      "median_absolute_delta": 0.047784806780474295,
+      "q90_absolute_delta": 0.22252510265761163
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 20,
+      "method": "SpectralBeta_Welch_middle_band",
+      "n": 10,
+      "median_signed_delta": 0.0388194362027284,
+      "median_absolute_delta": 0.0541256288661361,
+      "q90_absolute_delta": 0.08211068841374877
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 20,
+      "method": "SpectralBeta_Welch_n_logbins",
+      "n": 10,
+      "median_signed_delta": 0.0,
+      "median_absolute_delta": 0.0,
+      "q90_absolute_delta": 0.0
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 20,
+      "method": "SpectralBeta_Welch_span_decades",
+      "n": 10,
+      "median_signed_delta": 0.0,
+      "median_absolute_delta": 0.0,
+      "q90_absolute_delta": 0.0
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 20,
+      "method": "SpectralBeta_source",
+      "n": 10,
+      "median_signed_delta": 0.01057013969297355,
+      "median_absolute_delta": 0.01057013969297355,
+      "q90_absolute_delta": 0.02984763632050494
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 20,
+      "method": "SpectralBeta_source_fullband_R2",
+      "n": 10,
+      "median_signed_delta": -0.00361904741440145,
+      "median_absolute_delta": 0.0042301712687757495,
+      "q90_absolute_delta": 0.01214103704357453
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 20,
+      "method": "SpectralBeta_source_fullband_span_decades",
+      "n": 10,
+      "median_signed_delta": 0.0,
+      "median_absolute_delta": 0.0,
+      "q90_absolute_delta": 0.0
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 40,
+      "method": "Anchor1_Higuchi",
+      "n": 10,
+      "median_signed_delta": -3.931156036984795e-05,
+      "median_absolute_delta": 4.760203489651005e-05,
+      "q90_absolute_delta": 9.340852953768826e-05
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 40,
+      "method": "Anchor2_InformationD1",
+      "n": 10,
+      "median_signed_delta": -0.00183973250943945,
+      "median_absolute_delta": 0.00203916487941665,
+      "q90_absolute_delta": 0.00305241196974674
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 40,
+      "method": "Anchor3_LevinaBickel",
+      "n": 10,
+      "median_signed_delta": 0.0003048985426328,
+      "median_absolute_delta": 0.008464380145527,
+      "q90_absolute_delta": 0.023648736221407438
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 40,
+      "method": "DeltaAlpha_MFDFA_Legendre_candidate",
+      "n": 10,
+      "median_signed_delta": 0.00260513321875815,
+      "median_absolute_delta": 0.0033538370864198,
+      "q90_absolute_delta": 0.0051769474038620596
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 40,
+      "method": "Hurst_RS_source",
+      "n": 10,
+      "median_signed_delta": 0.00249152854654175,
+      "median_absolute_delta": 0.0025896664003768497,
+      "q90_absolute_delta": 0.00854434141934729
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 40,
+      "method": "Lyapunov_Rosenstein_source",
+      "n": 10,
+      "median_signed_delta": 0.00032073323381125,
+      "median_absolute_delta": 0.00153845046390035,
+      "q90_absolute_delta": 0.0033210636686959
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 40,
+      "method": "MFA_width_source",
+      "n": 10,
+      "median_signed_delta": 0.0015080120546070999,
+      "median_absolute_delta": 0.00208928235738475,
+      "q90_absolute_delta": 0.003330446237565499
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 40,
+      "method": "MF_DFA_tau_width_source",
+      "n": 10,
+      "median_signed_delta": -0.00429990426910605,
+      "median_absolute_delta": 0.0061019669336783,
+      "q90_absolute_delta": 0.018399257250985977
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 40,
+      "method": "SampleEntropy_source",
+      "n": 10,
+      "median_signed_delta": -0.0013005322203647,
+      "median_absolute_delta": 0.0035115667368141,
+      "q90_absolute_delta": 0.005157637875359199
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 40,
+      "method": "Singularity_f_width_candidate",
+      "n": 10,
+      "median_signed_delta": 0.0019053518463858,
+      "median_absolute_delta": 0.0019053518463858,
+      "q90_absolute_delta": 0.004305224049880609
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 40,
+      "method": "SpectralBeta_Welch_R2",
+      "n": 10,
+      "median_signed_delta": 0.0005597266011008,
+      "median_absolute_delta": 0.00180039495215815,
+      "q90_absolute_delta": 0.00288042831825176
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 40,
+      "method": "SpectralBeta_Welch_band_range",
+      "n": 10,
+      "median_signed_delta": -0.0010952715605173,
+      "median_absolute_delta": 0.0072999743627747,
+      "q90_absolute_delta": 0.02060796342554583
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 40,
+      "method": "SpectralBeta_Welch_band_sd",
+      "n": 10,
+      "median_signed_delta": -0.00241462758140085,
+      "median_absolute_delta": 0.0042561391498865,
+      "q90_absolute_delta": 0.010324262203601116
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 40,
+      "method": "SpectralBeta_Welch_comparison",
+      "n": 10,
+      "median_signed_delta": -0.00055262794346525,
+      "median_absolute_delta": 0.002032567607887,
+      "q90_absolute_delta": 0.00479271853723963
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 40,
+      "method": "SpectralBeta_Welch_high_R2",
+      "n": 10,
+      "median_signed_delta": 4.918831695185001e-05,
+      "median_absolute_delta": 0.00252529200253815,
+      "q90_absolute_delta": 0.010618342557192679
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 40,
+      "method": "SpectralBeta_Welch_high_band",
+      "n": 10,
+      "median_signed_delta": 0.0017225502967819,
+      "median_absolute_delta": 0.0031186468439263,
+      "q90_absolute_delta": 0.008410769984009449
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 40,
+      "method": "SpectralBeta_Welch_low_R2",
+      "n": 10,
+      "median_signed_delta": -0.00092461655451185,
+      "median_absolute_delta": 0.0054080885220177,
+      "q90_absolute_delta": 0.016924900914916594
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 40,
+      "method": "SpectralBeta_Welch_low_band",
+      "n": 10,
+      "median_signed_delta": 0.0021243079652698378,
+      "median_absolute_delta": 0.00726374163442805,
+      "q90_absolute_delta": 0.03049093419945775
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 40,
+      "method": "SpectralBeta_Welch_middle_R2",
+      "n": 10,
+      "median_signed_delta": 0.0057137277052127,
+      "median_absolute_delta": 0.0077376560365869,
+      "q90_absolute_delta": 0.021671318536824028
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 40,
+      "method": "SpectralBeta_Welch_middle_band",
+      "n": 10,
+      "median_signed_delta": -0.004250669741470051,
+      "median_absolute_delta": 0.00573898114145225,
+      "q90_absolute_delta": 0.01130431801533608
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 40,
+      "method": "SpectralBeta_Welch_n_logbins",
+      "n": 10,
+      "median_signed_delta": 0.0,
+      "median_absolute_delta": 0.0,
+      "q90_absolute_delta": 0.0
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 40,
+      "method": "SpectralBeta_Welch_span_decades",
+      "n": 10,
+      "median_signed_delta": 0.0,
+      "median_absolute_delta": 0.0,
+      "q90_absolute_delta": 0.0
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 40,
+      "method": "SpectralBeta_source",
+      "n": 10,
+      "median_signed_delta": -6.0667536468149994e-05,
+      "median_absolute_delta": 0.00062324171117705,
+      "q90_absolute_delta": 0.0037524521529651096
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 40,
+      "method": "SpectralBeta_source_fullband_R2",
+      "n": 10,
+      "median_signed_delta": 8.784427143164888e-05,
+      "median_absolute_delta": 0.00076852414211035,
+      "q90_absolute_delta": 0.0009328842889005798
+    },
+    {
+      "H": 0.3,
+      "SNR_dB": 40,
+      "method": "SpectralBeta_source_fullband_span_decades",
+      "n": 10,
+      "median_signed_delta": 0.0,
+      "median_absolute_delta": 0.0,
+      "q90_absolute_delta": 0.0
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 10,
+      "method": "Anchor1_Higuchi",
+      "n": 10,
+      "median_signed_delta": 0.00733777229096035,
+      "median_absolute_delta": 0.00733777229096035,
+      "q90_absolute_delta": 0.009538469859533459
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 10,
+      "method": "Anchor2_InformationD1",
+      "n": 10,
+      "median_signed_delta": 0.0038398639650438,
+      "median_absolute_delta": 0.013867762336612001,
+      "q90_absolute_delta": 0.03838328999419552
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 10,
+      "method": "Anchor3_LevinaBickel",
+      "n": 10,
+      "median_signed_delta": -0.0054428102750736,
+      "median_absolute_delta": 0.05284312665768916,
+      "q90_absolute_delta": 0.11127882946489184
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 10,
+      "method": "DeltaAlpha_MFDFA_Legendre_candidate",
+      "n": 10,
+      "median_signed_delta": -0.00484402073402905,
+      "median_absolute_delta": 0.02243445044480745,
+      "q90_absolute_delta": 0.05230480085372879
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 10,
+      "method": "Hurst_RS_source",
+      "n": 10,
+      "median_signed_delta": -0.0138314455399431,
+      "median_absolute_delta": 0.0169030908561755,
+      "q90_absolute_delta": 0.03421757979543648
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 10,
+      "method": "Lyapunov_Rosenstein_source",
+      "n": 10,
+      "median_signed_delta": -0.0013517509770508,
+      "median_absolute_delta": 0.00397375938128895,
+      "q90_absolute_delta": 0.00796350073896907
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 10,
+      "method": "MFA_width_source",
+      "n": 10,
+      "median_signed_delta": -0.00270703844291535,
+      "median_absolute_delta": 0.01044791406885635,
+      "q90_absolute_delta": 0.03715173193905369
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 10,
+      "method": "MF_DFA_tau_width_source",
+      "n": 10,
+      "median_signed_delta": -0.058260929181663854,
+      "median_absolute_delta": 0.1427200665323749,
+      "q90_absolute_delta": 0.2440880714261284
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 10,
+      "method": "SampleEntropy_source",
+      "n": 10,
+      "median_signed_delta": 0.01613944315976515,
+      "median_absolute_delta": 0.01613944315976515,
+      "q90_absolute_delta": 0.02190820302473812
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 10,
+      "method": "Singularity_f_width_candidate",
+      "n": 10,
+      "median_signed_delta": -0.032140333432275146,
+      "median_absolute_delta": 0.0361103886423155,
+      "q90_absolute_delta": 0.0526416233727472
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 10,
+      "method": "SpectralBeta_Welch_R2",
+      "n": 10,
+      "median_signed_delta": 0.00293325616459625,
+      "median_absolute_delta": 0.013858079494740601,
+      "q90_absolute_delta": 0.021418839840229017
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 10,
+      "method": "SpectralBeta_Welch_band_range",
+      "n": 10,
+      "median_signed_delta": -0.03456220217829075,
+      "median_absolute_delta": 0.06541422709516434,
+      "q90_absolute_delta": 0.09121460686343719
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 10,
+      "method": "SpectralBeta_Welch_band_sd",
+      "n": 10,
+      "median_signed_delta": -0.021197091973543802,
+      "median_absolute_delta": 0.034909060772121706,
+      "q90_absolute_delta": 0.04669657898304924
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 10,
+      "method": "SpectralBeta_Welch_comparison",
+      "n": 10,
+      "median_signed_delta": -0.02445288175796085,
+      "median_absolute_delta": 0.02445288175796085,
+      "q90_absolute_delta": 0.03183980059451288
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 10,
+      "method": "SpectralBeta_Welch_high_R2",
+      "n": 10,
+      "median_signed_delta": 0.0070290683621827,
+      "median_absolute_delta": 0.04247204111875895,
+      "q90_absolute_delta": 0.21391172499214342
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 10,
+      "method": "SpectralBeta_Welch_high_band",
+      "n": 10,
+      "median_signed_delta": -0.010236434323897951,
+      "median_absolute_delta": 0.0516077105570728,
+      "q90_absolute_delta": 0.10850658488699985
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 10,
+      "method": "SpectralBeta_Welch_low_R2",
+      "n": 10,
+      "median_signed_delta": -0.0078321807316522,
+      "median_absolute_delta": 0.043960217807501256,
+      "q90_absolute_delta": 0.13789142335408275
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 10,
+      "method": "SpectralBeta_Welch_low_band",
+      "n": 10,
+      "median_signed_delta": -0.02967470151757145,
+      "median_absolute_delta": 0.04425675034950645,
+      "q90_absolute_delta": 0.10239603684569268
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 10,
+      "method": "SpectralBeta_Welch_middle_R2",
+      "n": 10,
+      "median_signed_delta": 0.02067051258360265,
+      "median_absolute_delta": 0.06646233221898104,
+      "q90_absolute_delta": 0.16490202383711972
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 10,
+      "method": "SpectralBeta_Welch_middle_band",
+      "n": 10,
+      "median_signed_delta": -0.02091262776712455,
+      "median_absolute_delta": 0.0479301474643583,
+      "q90_absolute_delta": 0.06820977497052198
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 10,
+      "method": "SpectralBeta_Welch_n_logbins",
+      "n": 10,
+      "median_signed_delta": 0.0,
+      "median_absolute_delta": 0.0,
+      "q90_absolute_delta": 0.0
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 10,
+      "method": "SpectralBeta_Welch_span_decades",
+      "n": 10,
+      "median_signed_delta": 0.0,
+      "median_absolute_delta": 0.0,
+      "q90_absolute_delta": 0.0
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 10,
+      "method": "SpectralBeta_source",
+      "n": 10,
+      "median_signed_delta": -0.04009109919925665,
+      "median_absolute_delta": 0.04009109919925665,
+      "q90_absolute_delta": 0.04867876551580008
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 10,
+      "method": "SpectralBeta_source_fullband_R2",
+      "n": 10,
+      "median_signed_delta": -0.019448176053468,
+      "median_absolute_delta": 0.019448176053468,
+      "q90_absolute_delta": 0.02243560887573162
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 10,
+      "method": "SpectralBeta_source_fullband_span_decades",
+      "n": 10,
+      "median_signed_delta": 0.0,
+      "median_absolute_delta": 0.0,
+      "q90_absolute_delta": 0.0
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 20,
+      "method": "Anchor1_Higuchi",
+      "n": 10,
+      "median_signed_delta": 0.00072725032634465,
+      "median_absolute_delta": 0.00072725032634465,
+      "q90_absolute_delta": 0.00265279439761633
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 20,
+      "method": "Anchor2_InformationD1",
+      "n": 10,
+      "median_signed_delta": -0.0029433773280605003,
+      "median_absolute_delta": 0.01075936040508035,
+      "q90_absolute_delta": 0.03419027167863211
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 20,
+      "method": "Anchor3_LevinaBickel",
+      "n": 10,
+      "median_signed_delta": 0.024904762144784348,
+      "median_absolute_delta": 0.033668077677273256,
+      "q90_absolute_delta": 0.08109987008431827
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 20,
+      "method": "DeltaAlpha_MFDFA_Legendre_candidate",
+      "n": 10,
+      "median_signed_delta": -0.0076487427612474505,
+      "median_absolute_delta": 0.012648633518096801,
+      "q90_absolute_delta": 0.02879834716803186
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 20,
+      "method": "Hurst_RS_source",
+      "n": 10,
+      "median_signed_delta": -0.00652147064263405,
+      "median_absolute_delta": 0.00865888448425835,
+      "q90_absolute_delta": 0.014638872783454259
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 20,
+      "method": "Lyapunov_Rosenstein_source",
+      "n": 10,
+      "median_signed_delta": -0.00040383344553370003,
+      "median_absolute_delta": 0.00342538815046495,
+      "q90_absolute_delta": 0.009184912811288427
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 20,
+      "method": "MFA_width_source",
+      "n": 10,
+      "median_signed_delta": -0.0053984626351415,
+      "median_absolute_delta": 0.0087544115284682,
+      "q90_absolute_delta": 0.018344889821539086
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 20,
+      "method": "MF_DFA_tau_width_source",
+      "n": 10,
+      "median_signed_delta": -0.02774895247165515,
+      "median_absolute_delta": 0.031779418788651495,
+      "q90_absolute_delta": 0.09338622329531972
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 20,
+      "method": "SampleEntropy_source",
+      "n": 10,
+      "median_signed_delta": 0.0017421535256433999,
+      "median_absolute_delta": 0.0038661077071200003,
+      "q90_absolute_delta": 0.015375618804805329
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 20,
+      "method": "Singularity_f_width_candidate",
+      "n": 10,
+      "median_signed_delta": -0.01021696097552275,
+      "median_absolute_delta": 0.0106885004985701,
+      "q90_absolute_delta": 0.020858094543383176
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 20,
+      "method": "SpectralBeta_Welch_R2",
+      "n": 10,
+      "median_signed_delta": 0.0019571137560251,
+      "median_absolute_delta": 0.003994887291543649,
+      "q90_absolute_delta": 0.007891616614198139
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 20,
+      "method": "SpectralBeta_Welch_band_range",
+      "n": 10,
+      "median_signed_delta": -0.0155141684499003,
+      "median_absolute_delta": 0.0155141684499003,
+      "q90_absolute_delta": 0.053216837735970586
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 20,
+      "method": "SpectralBeta_Welch_band_sd",
+      "n": 10,
+      "median_signed_delta": -0.00607632961523595,
+      "median_absolute_delta": 0.00607632961523595,
+      "q90_absolute_delta": 0.0273946618118121
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 20,
+      "method": "SpectralBeta_Welch_comparison",
+      "n": 10,
+      "median_signed_delta": -0.0036093663922774502,
+      "median_absolute_delta": 0.00484006491438915,
+      "q90_absolute_delta": 0.007239942410514449
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 20,
+      "method": "SpectralBeta_Welch_high_R2",
+      "n": 10,
+      "median_signed_delta": -0.0011766293901977502,
+      "median_absolute_delta": 0.037218866273311155,
+      "q90_absolute_delta": 0.062097258211495664
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 20,
+      "method": "SpectralBeta_Welch_high_band",
+      "n": 10,
+      "median_signed_delta": -0.0129178007820847,
+      "median_absolute_delta": 0.0282657217274415,
+      "q90_absolute_delta": 0.03690235847549317
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 20,
+      "method": "SpectralBeta_Welch_low_R2",
+      "n": 10,
+      "median_signed_delta": 0.001024730350642,
+      "median_absolute_delta": 0.0095170901410579,
+      "q90_absolute_delta": 0.022849022132059495
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 20,
+      "method": "SpectralBeta_Welch_low_band",
+      "n": 10,
+      "median_signed_delta": -0.012730878661722352,
+      "median_absolute_delta": 0.016227579754076002,
+      "q90_absolute_delta": 0.023977585685070562
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 20,
+      "method": "SpectralBeta_Welch_middle_R2",
+      "n": 10,
+      "median_signed_delta": 0.0133699838614629,
+      "median_absolute_delta": 0.0330761509644691,
+      "q90_absolute_delta": 0.07318914611043718
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 20,
+      "method": "SpectralBeta_Welch_middle_band",
+      "n": 10,
+      "median_signed_delta": -0.0024682470453079,
+      "median_absolute_delta": 0.00929950220362165,
+      "q90_absolute_delta": 0.03680738988306361
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 20,
+      "method": "SpectralBeta_Welch_n_logbins",
+      "n": 10,
+      "median_signed_delta": 0.0,
+      "median_absolute_delta": 0.0,
+      "q90_absolute_delta": 0.0
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 20,
+      "method": "SpectralBeta_Welch_span_decades",
+      "n": 10,
+      "median_signed_delta": 0.0,
+      "median_absolute_delta": 0.0,
+      "q90_absolute_delta": 0.0
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 20,
+      "method": "SpectralBeta_source",
+      "n": 10,
+      "median_signed_delta": -0.00323477568015745,
+      "median_absolute_delta": 0.0039158414079357,
+      "q90_absolute_delta": 0.008330517396822739
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 20,
+      "method": "SpectralBeta_source_fullband_R2",
+      "n": 10,
+      "median_signed_delta": -0.00090173139665555,
+      "median_absolute_delta": 0.00270786478005745,
+      "q90_absolute_delta": 0.00424719124478153
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 20,
+      "method": "SpectralBeta_source_fullband_span_decades",
+      "n": 10,
+      "median_signed_delta": 0.0,
+      "median_absolute_delta": 0.0,
+      "q90_absolute_delta": 0.0
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 40,
+      "method": "Anchor1_Higuchi",
+      "n": 10,
+      "median_signed_delta": 4.986388608541059e-05,
+      "median_absolute_delta": 8.01114278091708e-05,
+      "q90_absolute_delta": 0.00010887232414016
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 40,
+      "method": "Anchor2_InformationD1",
+      "n": 10,
+      "median_signed_delta": 0.0006033697869484118,
+      "median_absolute_delta": 0.00176120988209735,
+      "q90_absolute_delta": 0.0029889766440221095
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 40,
+      "method": "Anchor3_LevinaBickel",
+      "n": 10,
+      "median_signed_delta": 0.0017735730878781313,
+      "median_absolute_delta": 0.00476422477427835,
+      "q90_absolute_delta": 0.01330135436390422
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 40,
+      "method": "DeltaAlpha_MFDFA_Legendre_candidate",
+      "n": 10,
+      "median_signed_delta": 0.00017682644819669386,
+      "median_absolute_delta": 0.00156210762247105,
+      "q90_absolute_delta": 0.0023251340506629
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 40,
+      "method": "Hurst_RS_source",
+      "n": 10,
+      "median_signed_delta": -0.000488585404897,
+      "median_absolute_delta": 0.0009448841590200001,
+      "q90_absolute_delta": 0.0011331847438994396
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 40,
+      "method": "Lyapunov_Rosenstein_source",
+      "n": 10,
+      "median_signed_delta": -0.00097336202209625,
+      "median_absolute_delta": 0.00158064696065615,
+      "q90_absolute_delta": 0.003001315862152059
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 40,
+      "method": "MFA_width_source",
+      "n": 10,
+      "median_signed_delta": 0.0001402227138364353,
+      "median_absolute_delta": 0.0007892495475861499,
+      "q90_absolute_delta": 0.0011203986534995898
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 40,
+      "method": "MF_DFA_tau_width_source",
+      "n": 10,
+      "median_signed_delta": 0.00269494652233595,
+      "median_absolute_delta": 0.00520305258933445,
+      "q90_absolute_delta": 0.009616637337530968
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 40,
+      "method": "SampleEntropy_source",
+      "n": 10,
+      "median_signed_delta": 0.0003879087426146,
+      "median_absolute_delta": 0.00167943121319995,
+      "q90_absolute_delta": 0.0029752370192188387
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 40,
+      "method": "Singularity_f_width_candidate",
+      "n": 10,
+      "median_signed_delta": 0.0007593597823072,
+      "median_absolute_delta": 0.00223476541362065,
+      "q90_absolute_delta": 0.0034204332228136
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 40,
+      "method": "SpectralBeta_Welch_R2",
+      "n": 10,
+      "median_signed_delta": -0.00019846667912949998,
+      "median_absolute_delta": 0.00024015290367575,
+      "q90_absolute_delta": 0.00049293706820812
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 40,
+      "method": "SpectralBeta_Welch_band_range",
+      "n": 10,
+      "median_signed_delta": -0.0010866472900664,
+      "median_absolute_delta": 0.00261343054071175,
+      "q90_absolute_delta": 0.005169999093043448
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 40,
+      "method": "SpectralBeta_Welch_band_sd",
+      "n": 10,
+      "median_signed_delta": -0.00082497330508395,
+      "median_absolute_delta": 0.0015785116167633,
+      "q90_absolute_delta": 0.002346345478188989
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 40,
+      "method": "SpectralBeta_Welch_comparison",
+      "n": 10,
+      "median_signed_delta": 0.00015433105108845,
+      "median_absolute_delta": 0.00015433105108845,
+      "q90_absolute_delta": 0.0004179535421870199
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 40,
+      "method": "SpectralBeta_Welch_high_R2",
+      "n": 10,
+      "median_signed_delta": -0.00032219693023275,
+      "median_absolute_delta": 0.00252037662795725,
+      "q90_absolute_delta": 0.01246470713720738
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 40,
+      "method": "SpectralBeta_Welch_high_band",
+      "n": 10,
+      "median_signed_delta": 0.00031083820000269997,
+      "median_absolute_delta": 0.00338545679210215,
+      "q90_absolute_delta": 0.006016500574056548
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 40,
+      "method": "SpectralBeta_Welch_low_R2",
+      "n": 10,
+      "median_signed_delta": 0.00027450552230608995,
+      "median_absolute_delta": 0.0013669731672302,
+      "q90_absolute_delta": 0.002786968117631228
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 40,
+      "method": "SpectralBeta_Welch_low_band",
+      "n": 10,
+      "median_signed_delta": -0.0005787928361806999,
+      "median_absolute_delta": 0.00222543840635995,
+      "q90_absolute_delta": 0.003939053846127309
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 40,
+      "method": "SpectralBeta_Welch_middle_R2",
+      "n": 10,
+      "median_signed_delta": -0.0010276385032966001,
+      "median_absolute_delta": 0.0027498561481078,
+      "q90_absolute_delta": 0.007833698748007309
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 40,
+      "method": "SpectralBeta_Welch_middle_band",
+      "n": 10,
+      "median_signed_delta": 0.00036648536091655,
+      "median_absolute_delta": 0.0011186057007253,
+      "q90_absolute_delta": 0.0022252346304657902
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 40,
+      "method": "SpectralBeta_Welch_n_logbins",
+      "n": 10,
+      "median_signed_delta": 0.0,
+      "median_absolute_delta": 0.0,
+      "q90_absolute_delta": 0.0
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 40,
+      "method": "SpectralBeta_Welch_span_decades",
+      "n": 10,
+      "median_signed_delta": 0.0,
+      "median_absolute_delta": 0.0,
+      "q90_absolute_delta": 0.0
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 40,
+      "method": "SpectralBeta_source",
+      "n": 10,
+      "median_signed_delta": -0.00019256275077094998,
+      "median_absolute_delta": 0.00031636792839539996,
+      "q90_absolute_delta": 0.0014295864148715699
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 40,
+      "method": "SpectralBeta_source_fullband_R2",
+      "n": 10,
+      "median_signed_delta": -0.00029659366732985,
+      "median_absolute_delta": 0.0003644401055735,
+      "q90_absolute_delta": 0.0009181853429389891
+    },
+    {
+      "H": 0.7,
+      "SNR_dB": 40,
+      "method": "SpectralBeta_source_fullband_span_decades",
+      "n": 10,
+      "median_signed_delta": 0.0,
+      "median_absolute_delta": 0.0,
+      "q90_absolute_delta": 0.0
+    }
+  ],
+  "surrogate_quality": [
+    {
+      "H": 0.5,
+      "null_type": "iaaft",
+      "n": 99,
+      "median_spectrum_error": 0.006787150057291,
+      "q95_spectrum_error": 0.0076290854485492,
+      "plateau_fraction": 1.0,
+      "converged_fraction": 0.0
+    },
+    {
+      "H": 0.5,
+      "null_type": "phase_randomized",
+      "n": 99,
+      "median_spectrum_error": 2.297154918703246e-16,
+      "q95_spectrum_error": 2.5545844493274034e-16,
+      "plateau_fraction": 0.0,
+      "converged_fraction": 0.0
+    },
+    {
+      "H": 0.5,
+      "null_type": "shuffle",
+      "n": 99,
+      "median_spectrum_error": 0.6602348932149164,
+      "q95_spectrum_error": 0.7047548054587212,
+      "plateau_fraction": 0.0,
+      "converged_fraction": 0.0
+    },
+    {
+      "H": 0.7,
+      "null_type": "iaaft",
+      "n": 99,
+      "median_spectrum_error": 0.0068728343795898,
+      "q95_spectrum_error": 0.0076984714933205104,
+      "plateau_fraction": 1.0,
+      "converged_fraction": 0.0
+    },
+    {
+      "H": 0.7,
+      "null_type": "phase_randomized",
+      "n": 99,
+      "median_spectrum_error": 2.2814996501006885e-16,
+      "q95_spectrum_error": 2.456359154953176e-16,
+      "plateau_fraction": 0.0,
+      "converged_fraction": 0.0
+    },
+    {
+      "H": 0.7,
+      "null_type": "shuffle",
+      "n": 99,
+      "median_spectrum_error": 0.7232517048172511,
+      "q95_spectrum_error": 0.760459044046092,
+      "plateau_fraction": 0.0,
+      "converged_fraction": 0.0
+    }
+  ],
+  "surrogate_candidate_tests": [
+    {
+      "H": 0.5,
+      "null_type": "shuffle",
+      "method": "SpectralBeta_source",
+      "observed": 0.0025834528152335,
+      "n_valid": 99,
+      "null_median": -0.007736337852977,
+      "p_two_sided": 0.87,
+      "null_spectrum_error_median": 0.6602348932149164,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.5,
+      "null_type": "shuffle",
+      "method": "SpectralBeta_Welch_comparison",
+      "observed": -0.1206110238417385,
+      "n_valid": 99,
+      "null_median": -0.0320728779247097,
+      "p_two_sided": 0.61,
+      "null_spectrum_error_median": 0.6602348932149164,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.5,
+      "null_type": "shuffle",
+      "method": "Hurst_RS_source",
+      "observed": 0.4856619277893564,
+      "n_valid": 99,
+      "null_median": 0.5366124922160149,
+      "p_two_sided": 0.62,
+      "null_spectrum_error_median": 0.6602348932149164,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.5,
+      "null_type": "shuffle",
+      "method": "SampleEntropy_source",
+      "observed": 2.1920945443214697,
+      "n_valid": 99,
+      "null_median": 2.171994970327272,
+      "p_two_sided": 0.7,
+      "null_spectrum_error_median": 0.6602348932149164,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.5,
+      "null_type": "shuffle",
+      "method": "Lyapunov_Rosenstein_source",
+      "observed": 0.0069138792811432,
+      "n_valid": 99,
+      "null_median": 0.0032949568878575,
+      "p_two_sided": 0.47,
+      "null_spectrum_error_median": 0.6602348932149164,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.5,
+      "null_type": "shuffle",
+      "method": "MFA_width_source",
+      "observed": 0.012403719735001,
+      "n_valid": 99,
+      "null_median": 0.0771194014415098,
+      "p_two_sided": 0.18,
+      "null_spectrum_error_median": 0.6602348932149164,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.5,
+      "null_type": "shuffle",
+      "method": "MF_DFA_tau_width_source",
+      "observed": 4.801660867670382,
+      "n_valid": 99,
+      "null_median": 5.135771891307696,
+      "p_two_sided": 0.6,
+      "null_spectrum_error_median": 0.6602348932149164,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.5,
+      "null_type": "shuffle",
+      "method": "DeltaAlpha_MFDFA_Legendre_candidate",
+      "observed": 0.0171228483362519,
+      "n_valid": 99,
+      "null_median": 0.1273600639633532,
+      "p_two_sided": 0.18,
+      "null_spectrum_error_median": 0.6602348932149164,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.5,
+      "null_type": "phase_randomized",
+      "method": "SpectralBeta_source",
+      "observed": 0.0025834528152335,
+      "n_valid": 99,
+      "null_median": 0.0025834528152335,
+      "p_two_sided": 1.0,
+      "null_spectrum_error_median": 2.297154918703246e-16,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.5,
+      "null_type": "phase_randomized",
+      "method": "SpectralBeta_Welch_comparison",
+      "observed": -0.1206110238417385,
+      "n_valid": 99,
+      "null_median": -0.1088283719215349,
+      "p_two_sided": 0.94,
+      "null_spectrum_error_median": 2.297154918703246e-16,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.5,
+      "null_type": "phase_randomized",
+      "method": "Hurst_RS_source",
+      "observed": 0.4856619277893564,
+      "n_valid": 99,
+      "null_median": 0.5289435157420176,
+      "p_two_sided": 0.25,
+      "null_spectrum_error_median": 2.297154918703246e-16,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.5,
+      "null_type": "phase_randomized",
+      "method": "SampleEntropy_source",
+      "observed": 2.1920945443214697,
+      "n_valid": 99,
+      "null_median": 2.197590912243685,
+      "p_two_sided": 0.91,
+      "null_spectrum_error_median": 2.297154918703246e-16,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.5,
+      "null_type": "phase_randomized",
+      "method": "Lyapunov_Rosenstein_source",
+      "observed": 0.0069138792811432,
+      "n_valid": 99,
+      "null_median": 0.0050075098034151,
+      "p_two_sided": 0.69,
+      "null_spectrum_error_median": 2.297154918703246e-16,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.5,
+      "null_type": "phase_randomized",
+      "method": "MFA_width_source",
+      "observed": 0.012403719735001,
+      "n_valid": 99,
+      "null_median": 0.0667303361538969,
+      "p_two_sided": 0.27,
+      "null_spectrum_error_median": 2.297154918703246e-16,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.5,
+      "null_type": "phase_randomized",
+      "method": "MF_DFA_tau_width_source",
+      "observed": 4.801660867670382,
+      "n_valid": 99,
+      "null_median": 4.941726444230548,
+      "p_two_sided": 0.8,
+      "null_spectrum_error_median": 2.297154918703246e-16,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.5,
+      "null_type": "phase_randomized",
+      "method": "DeltaAlpha_MFDFA_Legendre_candidate",
+      "observed": 0.0171228483362519,
+      "n_valid": 99,
+      "null_median": 0.1124623566365971,
+      "p_two_sided": 0.2,
+      "null_spectrum_error_median": 2.297154918703246e-16,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.5,
+      "null_type": "iaaft",
+      "method": "SpectralBeta_source",
+      "observed": 0.0025834528152335,
+      "n_valid": 99,
+      "null_median": 0.0027000658427485,
+      "p_two_sided": 0.96,
+      "null_spectrum_error_median": 0.006787150057291,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.5,
+      "null_type": "iaaft",
+      "method": "SpectralBeta_Welch_comparison",
+      "observed": -0.1206110238417385,
+      "n_valid": 99,
+      "null_median": -0.1078175823587792,
+      "p_two_sided": 0.86,
+      "null_spectrum_error_median": 0.006787150057291,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.5,
+      "null_type": "iaaft",
+      "method": "Hurst_RS_source",
+      "observed": 0.4856619277893564,
+      "n_valid": 99,
+      "null_median": 0.5161406741662246,
+      "p_two_sided": 0.46,
+      "null_spectrum_error_median": 0.006787150057291,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.5,
+      "null_type": "iaaft",
+      "method": "SampleEntropy_source",
+      "observed": 2.1920945443214697,
+      "n_valid": 99,
+      "null_median": 2.185038493833144,
+      "p_two_sided": 0.89,
+      "null_spectrum_error_median": 0.006787150057291,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.5,
+      "null_type": "iaaft",
+      "method": "Lyapunov_Rosenstein_source",
+      "observed": 0.0069138792811432,
+      "n_valid": 99,
+      "null_median": 0.0040708043561378,
+      "p_two_sided": 0.56,
+      "null_spectrum_error_median": 0.006787150057291,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.5,
+      "null_type": "iaaft",
+      "method": "MFA_width_source",
+      "observed": 0.012403719735001,
+      "n_valid": 99,
+      "null_median": 0.0818445604848523,
+      "p_two_sided": 0.15,
+      "null_spectrum_error_median": 0.006787150057291,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.5,
+      "null_type": "iaaft",
+      "method": "MF_DFA_tau_width_source",
+      "observed": 4.801660867670382,
+      "n_valid": 99,
+      "null_median": 4.831955362786538,
+      "p_two_sided": 0.93,
+      "null_spectrum_error_median": 0.006787150057291,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.5,
+      "null_type": "iaaft",
+      "method": "DeltaAlpha_MFDFA_Legendre_candidate",
+      "observed": 0.0171228483362519,
+      "n_valid": 99,
+      "null_median": 0.1469247649516929,
+      "p_two_sided": 0.08,
+      "null_spectrum_error_median": 0.006787150057291,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.7,
+      "null_type": "shuffle",
+      "method": "SpectralBeta_source",
+      "observed": 0.5259410373244482,
+      "n_valid": 99,
+      "null_median": -0.0141735229903837,
+      "p_two_sided": 0.01,
+      "null_spectrum_error_median": 0.7232517048172511,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 0.48
+    },
+    {
+      "H": 0.7,
+      "null_type": "shuffle",
+      "method": "SpectralBeta_Welch_comparison",
+      "observed": 0.549759255128259,
+      "n_valid": 99,
+      "null_median": -0.0318580810284787,
+      "p_two_sided": 0.01,
+      "null_spectrum_error_median": 0.7232517048172511,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 0.48
+    },
+    {
+      "H": 0.7,
+      "null_type": "shuffle",
+      "method": "Hurst_RS_source",
+      "observed": 0.8361700785839405,
+      "n_valid": 99,
+      "null_median": 0.5270948095047839,
+      "p_two_sided": 0.01,
+      "null_spectrum_error_median": 0.7232517048172511,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 0.48
+    },
+    {
+      "H": 0.7,
+      "null_type": "shuffle",
+      "method": "SampleEntropy_source",
+      "observed": 2.1696639669407967,
+      "n_valid": 99,
+      "null_median": 2.1844455498489768,
+      "p_two_sided": 0.85,
+      "null_spectrum_error_median": 0.7232517048172511,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.7,
+      "null_type": "shuffle",
+      "method": "Lyapunov_Rosenstein_source",
+      "observed": 0.0001337102616819,
+      "n_valid": 99,
+      "null_median": 0.0034302712599037,
+      "p_two_sided": 0.49,
+      "null_spectrum_error_median": 0.7232517048172511,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.7,
+      "null_type": "shuffle",
+      "method": "MFA_width_source",
+      "observed": 0.1747676837186681,
+      "n_valid": 99,
+      "null_median": 0.0842396706744856,
+      "p_two_sided": 0.07,
+      "null_spectrum_error_median": 0.7232517048172511,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.7,
+      "null_type": "shuffle",
+      "method": "MF_DFA_tau_width_source",
+      "observed": 6.74040091754505,
+      "n_valid": 99,
+      "null_median": 5.084711333754326,
+      "p_two_sided": 0.07,
+      "null_spectrum_error_median": 0.7232517048172511,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.7,
+      "null_type": "shuffle",
+      "method": "DeltaAlpha_MFDFA_Legendre_candidate",
+      "observed": 0.3001978863803058,
+      "n_valid": 99,
+      "null_median": 0.1525966353728063,
+      "p_two_sided": 0.09,
+      "null_spectrum_error_median": 0.7232517048172511,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.7,
+      "null_type": "phase_randomized",
+      "method": "SpectralBeta_source",
+      "observed": 0.5259410373244482,
+      "n_valid": 99,
+      "null_median": 0.5259410373244482,
+      "p_two_sided": 1.0,
+      "null_spectrum_error_median": 2.2814996501006885e-16,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.7,
+      "null_type": "phase_randomized",
+      "method": "SpectralBeta_Welch_comparison",
+      "observed": 0.549759255128259,
+      "n_valid": 99,
+      "null_median": 0.4713675868929058,
+      "p_two_sided": 0.36,
+      "null_spectrum_error_median": 2.2814996501006885e-16,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.7,
+      "null_type": "phase_randomized",
+      "method": "Hurst_RS_source",
+      "observed": 0.8361700785839405,
+      "n_valid": 99,
+      "null_median": 0.8519644431019132,
+      "p_two_sided": 0.71,
+      "null_spectrum_error_median": 2.2814996501006885e-16,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.7,
+      "null_type": "phase_randomized",
+      "method": "SampleEntropy_source",
+      "observed": 2.1696639669407967,
+      "n_valid": 99,
+      "null_median": 2.1111499358444843,
+      "p_two_sided": 0.39,
+      "null_spectrum_error_median": 2.2814996501006885e-16,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.7,
+      "null_type": "phase_randomized",
+      "method": "Lyapunov_Rosenstein_source",
+      "observed": 0.0001337102616819,
+      "n_valid": 99,
+      "null_median": 0.009416583866814,
+      "p_two_sided": 0.07,
+      "null_spectrum_error_median": 2.2814996501006885e-16,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.7,
+      "null_type": "phase_randomized",
+      "method": "MFA_width_source",
+      "observed": 0.1747676837186681,
+      "n_valid": 99,
+      "null_median": 0.1185686633517381,
+      "p_two_sided": 0.42,
+      "null_spectrum_error_median": 2.2814996501006885e-16,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.7,
+      "null_type": "phase_randomized",
+      "method": "MF_DFA_tau_width_source",
+      "observed": 6.74040091754505,
+      "n_valid": 99,
+      "null_median": 7.173865505573243,
+      "p_two_sided": 0.42,
+      "null_spectrum_error_median": 2.2814996501006885e-16,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.7,
+      "null_type": "phase_randomized",
+      "method": "DeltaAlpha_MFDFA_Legendre_candidate",
+      "observed": 0.3001978863803058,
+      "n_valid": 99,
+      "null_median": 0.2072276900565972,
+      "p_two_sided": 0.37,
+      "null_spectrum_error_median": 2.2814996501006885e-16,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.7,
+      "null_type": "iaaft",
+      "method": "SpectralBeta_source",
+      "observed": 0.5259410373244482,
+      "n_valid": 99,
+      "null_median": 0.527146516689502,
+      "p_two_sided": 0.73,
+      "null_spectrum_error_median": 0.0068728343795898,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.7,
+      "null_type": "iaaft",
+      "method": "SpectralBeta_Welch_comparison",
+      "observed": 0.549759255128259,
+      "n_valid": 99,
+      "null_median": 0.4836747108060344,
+      "p_two_sided": 0.44,
+      "null_spectrum_error_median": 0.0068728343795898,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.7,
+      "null_type": "iaaft",
+      "method": "Hurst_RS_source",
+      "observed": 0.8361700785839405,
+      "n_valid": 99,
+      "null_median": 0.8525956877828117,
+      "p_two_sided": 0.61,
+      "null_spectrum_error_median": 0.0068728343795898,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.7,
+      "null_type": "iaaft",
+      "method": "SampleEntropy_source",
+      "observed": 2.1696639669407967,
+      "n_valid": 99,
+      "null_median": 2.104474587965787,
+      "p_two_sided": 0.39,
+      "null_spectrum_error_median": 0.0068728343795898,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.7,
+      "null_type": "iaaft",
+      "method": "Lyapunov_Rosenstein_source",
+      "observed": 0.0001337102616819,
+      "n_valid": 99,
+      "null_median": 0.011063289300492,
+      "p_two_sided": 0.05,
+      "null_spectrum_error_median": 0.0068728343795898,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.7,
+      "null_type": "iaaft",
+      "method": "MFA_width_source",
+      "observed": 0.1747676837186681,
+      "n_valid": 99,
+      "null_median": 0.1227135105552762,
+      "p_two_sided": 0.55,
+      "null_spectrum_error_median": 0.0068728343795898,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.7,
+      "null_type": "iaaft",
+      "method": "MF_DFA_tau_width_source",
+      "observed": 6.74040091754505,
+      "n_valid": 99,
+      "null_median": 7.220828250404679,
+      "p_two_sided": 0.44,
+      "null_spectrum_error_median": 0.0068728343795898,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    },
+    {
+      "H": 0.7,
+      "null_type": "iaaft",
+      "method": "DeltaAlpha_MFDFA_Legendre_candidate",
+      "observed": 0.3001978863803058,
+      "n_valid": 99,
+      "null_median": 0.2035583770374796,
+      "p_two_sided": 0.54,
+      "null_spectrum_error_median": 0.0068728343795898,
+      "interpretation": "Phase and IAAFT preserve Fourier amplitude; spectral beta is expected to have no power against those nulls by construction. Shuffle preserves marginal only and destroys temporal spectrum.",
+      "holm_p_family": 1.0
+    }
+  ],
+  "anchor_association": [
+    {
+      "null_candidate": "SpectralBeta_source",
+      "primary_anchor": "Anchor1_Higuchi",
+      "n_pairs": 120,
+      "spearman_rho": -0.9344537815126048,
+      "p_uncorrected": 9.4896698831708e-55,
+      "interpretation": "Association diagnostic only; correlation neither proves nor disproves conceptual independence."
+    },
+    {
+      "null_candidate": "SpectralBeta_source",
+      "primary_anchor": "Anchor2_InformationD1",
+      "n_pairs": 120,
+      "spearman_rho": -0.1070074310716021,
+      "p_uncorrected": 0.2447151924948363,
+      "interpretation": "Association diagnostic only; correlation neither proves nor disproves conceptual independence."
+    },
+    {
+      "null_candidate": "SpectralBeta_source",
+      "primary_anchor": "Anchor3_LevinaBickel",
+      "n_pairs": 120,
+      "spearman_rho": -0.0012709215917772,
+      "p_uncorrected": 0.9890082673454051,
+      "interpretation": "Association diagnostic only; correlation neither proves nor disproves conceptual independence."
+    },
+    {
+      "null_candidate": "SpectralBeta_Welch_comparison",
+      "primary_anchor": "Anchor1_Higuchi",
+      "n_pairs": 120,
+      "spearman_rho": -0.8548163066879644,
+      "p_uncorrected": 2.064373527420488e-35,
+      "interpretation": "Association diagnostic only; correlation neither proves nor disproves conceptual independence."
+    },
+    {
+      "null_candidate": "SpectralBeta_Welch_comparison",
+      "primary_anchor": "Anchor2_InformationD1",
+      "n_pairs": 120,
+      "spearman_rho": -0.0278699909715952,
+      "p_uncorrected": 0.7625273502891048,
+      "interpretation": "Association diagnostic only; correlation neither proves nor disproves conceptual independence."
+    },
+    {
+      "null_candidate": "SpectralBeta_Welch_comparison",
+      "primary_anchor": "Anchor3_LevinaBickel",
+      "n_pairs": 120,
+      "spearman_rho": -0.0591638308215848,
+      "p_uncorrected": 0.5209470568119372,
+      "interpretation": "Association diagnostic only; correlation neither proves nor disproves conceptual independence."
+    },
+    {
+      "null_candidate": "Hurst_RS_source",
+      "primary_anchor": "Anchor1_Higuchi",
+      "n_pairs": 120,
+      "spearman_rho": -0.8024307243558579,
+      "p_uncorrected": 3.175362829217355e-28,
+      "interpretation": "Association diagnostic only; correlation neither proves nor disproves conceptual independence."
+    },
+    {
+      "null_candidate": "Hurst_RS_source",
+      "primary_anchor": "Anchor2_InformationD1",
+      "n_pairs": 120,
+      "spearman_rho": -0.04351691089659,
+      "p_uncorrected": 0.6369711001554875,
+      "interpretation": "Association diagnostic only; correlation neither proves nor disproves conceptual independence."
+    },
+    {
+      "null_candidate": "Hurst_RS_source",
+      "primary_anchor": "Anchor3_LevinaBickel",
+      "n_pairs": 120,
+      "spearman_rho": -0.0530731300784776,
+      "p_uncorrected": 0.5648128012232606,
+      "interpretation": "Association diagnostic only; correlation neither proves nor disproves conceptual independence."
+    },
+    {
+      "null_candidate": "SampleEntropy_source",
+      "primary_anchor": "Anchor1_Higuchi",
+      "n_pairs": 120,
+      "spearman_rho": 0.2023404403083547,
+      "p_uncorrected": 0.0266705460410262,
+      "interpretation": "Association diagnostic only; correlation neither proves nor disproves conceptual independence."
+    },
+    {
+      "null_candidate": "SampleEntropy_source",
+      "primary_anchor": "Anchor2_InformationD1",
+      "n_pairs": 120,
+      "spearman_rho": 0.1200083339120772,
+      "p_uncorrected": 0.1916922782946886,
+      "interpretation": "Association diagnostic only; correlation neither proves nor disproves conceptual independence."
+    },
+    {
+      "null_candidate": "SampleEntropy_source",
+      "primary_anchor": "Anchor3_LevinaBickel",
+      "n_pairs": 120,
+      "spearman_rho": -0.0057365094798249,
+      "p_uncorrected": 0.9504170410654406,
+      "interpretation": "Association diagnostic only; correlation neither proves nor disproves conceptual independence."
+    },
+    {
+      "null_candidate": "Lyapunov_Rosenstein_source",
+      "primary_anchor": "Anchor1_Higuchi",
+      "n_pairs": 120,
+      "spearman_rho": -0.169511771650809,
+      "p_uncorrected": 0.064185264631731,
+      "interpretation": "Association diagnostic only; correlation neither proves nor disproves conceptual independence."
+    },
+    {
+      "null_candidate": "Lyapunov_Rosenstein_source",
+      "primary_anchor": "Anchor2_InformationD1",
+      "n_pairs": 120,
+      "spearman_rho": 0.1788943676644211,
+      "p_uncorrected": 0.0505855908567221,
+      "interpretation": "Association diagnostic only; correlation neither proves nor disproves conceptual independence."
+    },
+    {
+      "null_candidate": "Lyapunov_Rosenstein_source",
+      "primary_anchor": "Anchor3_LevinaBickel",
+      "n_pairs": 120,
+      "spearman_rho": -0.036273352316133,
+      "p_uncorrected": 0.6940794035209685,
+      "interpretation": "Association diagnostic only; correlation neither proves nor disproves conceptual independence."
+    },
+    {
+      "null_candidate": "MFA_width_source",
+      "primary_anchor": "Anchor1_Higuchi",
+      "n_pairs": 120,
+      "spearman_rho": -0.3990207653309257,
+      "p_uncorrected": 6.353753688272605e-06,
+      "interpretation": "Association diagnostic only; correlation neither proves nor disproves conceptual independence."
+    },
+    {
+      "null_candidate": "MFA_width_source",
+      "primary_anchor": "Anchor2_InformationD1",
+      "n_pairs": 120,
+      "spearman_rho": -0.0103340509757622,
+      "p_uncorrected": 0.9108060078365104,
+      "interpretation": "Association diagnostic only; correlation neither proves nor disproves conceptual independence."
+    },
+    {
+      "null_candidate": "MFA_width_source",
+      "primary_anchor": "Anchor3_LevinaBickel",
+      "n_pairs": 120,
+      "spearman_rho": 0.1578720744496145,
+      "p_uncorrected": 0.0850482698095318,
+      "interpretation": "Association diagnostic only; correlation neither proves nor disproves conceptual independence."
+    },
+    {
+      "null_candidate": "MF_DFA_tau_width_source",
+      "primary_anchor": "Anchor1_Higuchi",
+      "n_pairs": 120,
+      "spearman_rho": -0.8530384054448226,
+      "p_uncorrected": 4.008431150630652e-35,
+      "interpretation": "Association diagnostic only; correlation neither proves nor disproves conceptual independence."
+    },
+    {
+      "null_candidate": "MF_DFA_tau_width_source",
+      "primary_anchor": "Anchor2_InformationD1",
+      "n_pairs": 120,
+      "spearman_rho": -0.0862073755121883,
+      "p_uncorrected": 0.3491628347744326,
+      "interpretation": "Association diagnostic only; correlation neither proves nor disproves conceptual independence."
+    },
+    {
+      "null_candidate": "MF_DFA_tau_width_source",
+      "primary_anchor": "Anchor3_LevinaBickel",
+      "n_pairs": 120,
+      "spearman_rho": -0.0113549552052225,
+      "p_uncorrected": 0.9020363769708156,
+      "interpretation": "Association diagnostic only; correlation neither proves nor disproves conceptual independence."
+    },
+    {
+      "null_candidate": "DeltaAlpha_MFDFA_Legendre_candidate",
+      "primary_anchor": "Anchor1_Higuchi",
+      "n_pairs": 120,
+      "spearman_rho": -0.4153969025626779,
+      "p_uncorrected": 2.3841051588043637e-06,
+      "interpretation": "Association diagnostic only; correlation neither proves nor disproves conceptual independence."
+    },
+    {
+      "null_candidate": "DeltaAlpha_MFDFA_Legendre_candidate",
+      "primary_anchor": "Anchor2_InformationD1",
+      "n_pairs": 120,
+      "spearman_rho": 0.0084450309049239,
+      "p_uncorrected": 0.9270603449419296,
+      "interpretation": "Association diagnostic only; correlation neither proves nor disproves conceptual independence."
+    },
+    {
+      "null_candidate": "DeltaAlpha_MFDFA_Legendre_candidate",
+      "primary_anchor": "Anchor3_LevinaBickel",
+      "n_pairs": 120,
+      "spearman_rho": 0.1716924786443502,
+      "p_uncorrected": 0.0607845337498678,
+      "interpretation": "Association diagnostic only; correlation neither proves nor disproves conceptual independence."
+    }
+  ],
+  "partial_anchor_association": [
+    {
+      "null_candidate": "SpectralBeta_source",
+      "primary_anchor": "Anchor1_Higuchi",
+      "n_pairs": 120,
+      "partial_pearson_after_linear_H_and_logN": -0.3872306702329366,
+      "interpretation": "Exploratory residual association; not a test of conceptual independence."
+    },
+    {
+      "null_candidate": "SpectralBeta_source",
+      "primary_anchor": "Anchor2_InformationD1",
+      "n_pairs": 120,
+      "partial_pearson_after_linear_H_and_logN": 0.010500774129399267,
+      "interpretation": "Exploratory residual association; not a test of conceptual independence."
+    },
+    {
+      "null_candidate": "SpectralBeta_source",
+      "primary_anchor": "Anchor3_LevinaBickel",
+      "n_pairs": 120,
+      "partial_pearson_after_linear_H_and_logN": -0.10872521150091174,
+      "interpretation": "Exploratory residual association; not a test of conceptual independence."
+    },
+    {
+      "null_candidate": "SpectralBeta_Welch_comparison",
+      "primary_anchor": "Anchor1_Higuchi",
+      "n_pairs": 120,
+      "partial_pearson_after_linear_H_and_logN": -0.14309717073767275,
+      "interpretation": "Exploratory residual association; not a test of conceptual independence."
+    },
+    {
+      "null_candidate": "SpectralBeta_Welch_comparison",
+      "primary_anchor": "Anchor2_InformationD1",
+      "n_pairs": 120,
+      "partial_pearson_after_linear_H_and_logN": 0.10078101793822158,
+      "interpretation": "Exploratory residual association; not a test of conceptual independence."
+    },
+    {
+      "null_candidate": "SpectralBeta_Welch_comparison",
+      "primary_anchor": "Anchor3_LevinaBickel",
+      "n_pairs": 120,
+      "partial_pearson_after_linear_H_and_logN": -0.17503577278161556,
+      "interpretation": "Exploratory residual association; not a test of conceptual independence."
+    },
+    {
+      "null_candidate": "Hurst_RS_source",
+      "primary_anchor": "Anchor1_Higuchi",
+      "n_pairs": 120,
+      "partial_pearson_after_linear_H_and_logN": -0.08033512975965103,
+      "interpretation": "Exploratory residual association; not a test of conceptual independence."
+    },
+    {
+      "null_candidate": "Hurst_RS_source",
+      "primary_anchor": "Anchor2_InformationD1",
+      "n_pairs": 120,
+      "partial_pearson_after_linear_H_and_logN": 0.07384774080102766,
+      "interpretation": "Exploratory residual association; not a test of conceptual independence."
+    },
+    {
+      "null_candidate": "Hurst_RS_source",
+      "primary_anchor": "Anchor3_LevinaBickel",
+      "n_pairs": 120,
+      "partial_pearson_after_linear_H_and_logN": -0.09241980739814408,
+      "interpretation": "Exploratory residual association; not a test of conceptual independence."
+    },
+    {
+      "null_candidate": "SampleEntropy_source",
+      "primary_anchor": "Anchor1_Higuchi",
+      "n_pairs": 120,
+      "partial_pearson_after_linear_H_and_logN": 0.30646515602635305,
+      "interpretation": "Exploratory residual association; not a test of conceptual independence."
+    },
+    {
+      "null_candidate": "SampleEntropy_source",
+      "primary_anchor": "Anchor2_InformationD1",
+      "n_pairs": 120,
+      "partial_pearson_after_linear_H_and_logN": 0.09590376629048519,
+      "interpretation": "Exploratory residual association; not a test of conceptual independence."
+    },
+    {
+      "null_candidate": "SampleEntropy_source",
+      "primary_anchor": "Anchor3_LevinaBickel",
+      "n_pairs": 120,
+      "partial_pearson_after_linear_H_and_logN": -0.028373018714201254,
+      "interpretation": "Exploratory residual association; not a test of conceptual independence."
+    },
+    {
+      "null_candidate": "Lyapunov_Rosenstein_source",
+      "primary_anchor": "Anchor1_Higuchi",
+      "n_pairs": 120,
+      "partial_pearson_after_linear_H_and_logN": 0.018248142470386607,
+      "interpretation": "Exploratory residual association; not a test of conceptual independence."
+    },
+    {
+      "null_candidate": "Lyapunov_Rosenstein_source",
+      "primary_anchor": "Anchor2_InformationD1",
+      "n_pairs": 120,
+      "partial_pearson_after_linear_H_and_logN": 0.04783235324540251,
+      "interpretation": "Exploratory residual association; not a test of conceptual independence."
+    },
+    {
+      "null_candidate": "Lyapunov_Rosenstein_source",
+      "primary_anchor": "Anchor3_LevinaBickel",
+      "n_pairs": 120,
+      "partial_pearson_after_linear_H_and_logN": 0.00017421590822085182,
+      "interpretation": "Exploratory residual association; not a test of conceptual independence."
+    },
+    {
+      "null_candidate": "MFA_width_source",
+      "primary_anchor": "Anchor1_Higuchi",
+      "n_pairs": 120,
+      "partial_pearson_after_linear_H_and_logN": -0.1757988985651432,
+      "interpretation": "Exploratory residual association; not a test of conceptual independence."
+    },
+    {
+      "null_candidate": "MFA_width_source",
+      "primary_anchor": "Anchor2_InformationD1",
+      "n_pairs": 120,
+      "partial_pearson_after_linear_H_and_logN": -0.07083894100488891,
+      "interpretation": "Exploratory residual association; not a test of conceptual independence."
+    },
+    {
+      "null_candidate": "MFA_width_source",
+      "primary_anchor": "Anchor3_LevinaBickel",
+      "n_pairs": 120,
+      "partial_pearson_after_linear_H_and_logN": 0.1916898019439025,
+      "interpretation": "Exploratory residual association; not a test of conceptual independence."
+    },
+    {
+      "null_candidate": "MF_DFA_tau_width_source",
+      "primary_anchor": "Anchor1_Higuchi",
+      "n_pairs": 120,
+      "partial_pearson_after_linear_H_and_logN": 0.060877896330493585,
+      "interpretation": "Exploratory residual association; not a test of conceptual independence."
+    },
+    {
+      "null_candidate": "MF_DFA_tau_width_source",
+      "primary_anchor": "Anchor2_InformationD1",
+      "n_pairs": 120,
+      "partial_pearson_after_linear_H_and_logN": -0.17080787932675917,
+      "interpretation": "Exploratory residual association; not a test of conceptual independence."
+    },
+    {
+      "null_candidate": "MF_DFA_tau_width_source",
+      "primary_anchor": "Anchor3_LevinaBickel",
+      "n_pairs": 120,
+      "partial_pearson_after_linear_H_and_logN": -0.024990804027103925,
+      "interpretation": "Exploratory residual association; not a test of conceptual independence."
+    },
+    {
+      "null_candidate": "DeltaAlpha_MFDFA_Legendre_candidate",
+      "primary_anchor": "Anchor1_Higuchi",
+      "n_pairs": 120,
+      "partial_pearson_after_linear_H_and_logN": -0.16699651314900216,
+      "interpretation": "Exploratory residual association; not a test of conceptual independence."
+    },
+    {
+      "null_candidate": "DeltaAlpha_MFDFA_Legendre_candidate",
+      "primary_anchor": "Anchor2_InformationD1",
+      "n_pairs": 120,
+      "partial_pearson_after_linear_H_and_logN": -0.07780333671189649,
+      "interpretation": "Exploratory residual association; not a test of conceptual independence."
+    },
+    {
+      "null_candidate": "DeltaAlpha_MFDFA_Legendre_candidate",
+      "primary_anchor": "Anchor3_LevinaBickel",
+      "n_pairs": 120,
+      "partial_pearson_after_linear_H_and_logN": 0.1935127894193273,
+      "interpretation": "Exploratory residual association; not a test of conceptual independence."
+    }
+  ],
+  "source_code_findings": {
+    "SpectralBeta_source": "V8.12 est_spectral_beta returns the positive decay exponent -slope(log P, log f).",
+    "legacy_dnull_sign": "V8.12 _tg_spectral_slope returns the raw signed slope, while est_spectral_beta returns the positive decay exponent; these conventions have opposite signs.",
+    "MFDFA_tau_width": "V8.12 est_mfdfa_spectrum computes the range of τ(q)=q h(q)-1; this is not itself the width Δα of f(α).",
+    "Hurst_overlap": "TLog lists DFA+Hurst under saturation and Hurst again in class 4; the roles must be explicitly disambiguated before calling H an independent null anchor."
+  },
+  "decisions": {
+    "d_null_selected": false,
+    "most_promising_candidate": "SpectralBeta as a signal descriptor on known fGn-like power-law controls, but not validated as universal d_null.",
+    "why_not_selected": [
+      "Raw all-frequency β gives a false positive-looking slope on AR(1) short-memory data (median β≈1.24).",
+      "β and H are theoretically linked on fGn by β=2H−1; they are not independent confirmations of the same scaling law.",
+      "The 48-test Holm family has minimum adjusted p=0.48; no candidate survives.",
+      "Phase randomization and IAAFT preserve the spectrum, so spectral β cannot distinguish these nulls by construction.",
+      "IAAFT spectral fit plateaus (all 198 stop_reason=plateau; median epsFFT≈0.0068 for tol=0.001).",
+      "Sample entropy is unit-invariant but not monotone in H in this fGn grid.",
+      "Rosenstein Lyapunov source estimator underestimates logistic reference magnitudes substantially.",
+      "Multifractal width candidates remain biased/nonzero on monofractal fGn controls and need a corrected null-calibrated spectrum estimator."
+    ],
+    "T_log_calculated": false,
+    "three_anchor_triangulation": false,
+    "d_ref_4_validated": false
+  },
+  "elapsed_seconds": 0
+}

@@ -1,0 +1,150 @@
+{
+  "verdict": "APPORT NON DÉMONTRÉ",
+  "delta_min": 0.02,
+  "meilleur_individuel_selection_train": "individuel:delta_alpha",
+  "meilleure_ancre_selection_train": "ancre:reference_null",
+  "differences_appariees_test": {
+    "delta_individuel": {
+      "comparateur": "individuel:delta_alpha",
+      "delta_logloss": 13.856888929415621,
+      "ic95": [
+        12.244552539813114,
+        15.416292722605965
+      ]
+    },
+    "delta_ancre": {
+      "comparateur": "ancre:reference_null",
+      "delta_logloss": 11.998107742427417,
+      "ic95": [
+        10.104011700622948,
+        13.903622949755787
+      ]
+    }
+  },
+  "modeles": {
+    "individuel:beta": {
+      "cv_logloss_train": 0.40925696283018664,
+      "test_logloss": 2.5787410076237594,
+      "test_auc": 0.428125,
+      "test_accuracy_0.5": 0.409375,
+      "n_features": 35
+    },
+    "individuel:delta_alpha": {
+      "cv_logloss_train": 0.3371799219953314,
+      "test_logloss": 3.473497079128039,
+      "test_auc": 0.5761328125,
+      "test_accuracy_0.5": 0.428125,
+      "n_features": 35
+    },
+    "individuel:higuchi": {
+      "cv_logloss_train": 0.34559479477733523,
+      "test_logloss": 9.89399498520902,
+      "test_auc": 0.41515625,
+      "test_accuracy_0.5": 0.41875,
+      "n_features": 35
+    },
+    "individuel:d1_m3": {
+      "cv_logloss_train": 0.6054694549680734,
+      "test_logloss": 3.8176302283026518,
+      "test_auc": 0.38908203125,
+      "test_accuracy_0.5": 0.50625,
+      "n_features": 35
+    },
+    "individuel:d1_m5": {
+      "cv_logloss_train": 0.6272866302546007,
+      "test_logloss": 1.613613565640458,
+      "test_auc": 0.44669921875,
+      "test_accuracy_0.5": 0.45,
+      "n_features": 35
+    },
+    "individuel:lb_m3": {
+      "cv_logloss_train": 0.5212730748909584,
+      "test_logloss": 7.723878080372307,
+      "test_auc": 0.5184375,
+      "test_accuracy_0.5": 0.440625,
+      "n_features": 35
+    },
+    "individuel:lb_m5": {
+      "cv_logloss_train": 0.4364934966941525,
+      "test_logloss": 4.313047760382569,
+      "test_auc": 0.50634765625,
+      "test_accuracy_0.5": 0.353125,
+      "n_features": 35
+    },
+    "ancre:reference_null": {
+      "cv_logloss_train": 0.18316473326799404,
+      "test_logloss": 5.3322782661162424,
+      "test_auc": 0.549296875,
+      "test_accuracy_0.5": 0.453125,
+      "n_features": 70
+    },
+    "ancre:saturation": {
+      "cv_logloss_train": 0.34559479477733523,
+      "test_logloss": 9.89399498520902,
+      "test_auc": 0.41515625,
+      "test_accuracy_0.5": 0.41875,
+      "n_features": 35
+    },
+    "ancre:criticite": {
+      "cv_logloss_train": 0.5737697575991072,
+      "test_logloss": 4.875884854093379,
+      "test_auc": 0.272890625,
+      "test_accuracy_0.5": 0.503125,
+      "n_features": 70
+    },
+    "ancre:divergence": {
+      "cv_logloss_train": 0.432632819520102,
+      "test_logloss": 8.435760453741128,
+      "test_auc": 0.53890625,
+      "test_accuracy_0.5": 0.3875,
+      "n_features": 70
+    },
+    "confrontation": {
+      "cv_logloss_train": 0.06479686743561405,
+      "test_logloss": 17.33038600854366,
+      "test_auc": 0.1820703125,
+      "test_accuracy_0.5": 0.303125,
+      "n_features": 245
+    },
+    "confrontation_reponses_seules": {
+      "cv_logloss_train": 0.06731503539620441,
+      "test_logloss": 17.593917713731436,
+      "test_auc": 0.1821484375,
+      "test_accuracy_0.5": 0.29375,
+      "n_features": 231
+    }
+  },
+  "logloss_par_famille_test": {
+    "cascade": {
+      "confrontation": 25.90428219554056,
+      "individuel:delta_alpha": 3.1604823767836168,
+      "ancre:reference_null": 8.130188341501135
+    },
+    "fbm": {
+      "confrontation": 19.19095683781766,
+      "individuel:delta_alpha": 4.89067042135728,
+      "ancre:reference_null": 5.783652761173745
+    },
+    "ising": {
+      "confrontation": 10.19708654332465,
+      "individuel:delta_alpha": 5.23788986124098,
+      "ancre:reference_null": 5.654411579016497
+    },
+    "ode": {
+      "confrontation": 14.02921845749176,
+      "individuel:delta_alpha": 0.6049456571302816,
+      "ancre:reference_null": 1.760860382773591
+    }
+  },
+  "n_train": 320,
+  "n_test": 320,
+  "iqr_train": {
+    "beta": 0.5223128087908686,
+    "delta_alpha": 0.3473444121873902,
+    "higuchi": 0.1525342379252519,
+    "d1_m3": 0.05363354146951771,
+    "d1_m5": NaN,
+    "lb_m3": 0.07521627355925542,
+    "lb_m5": 0.21685439234421722
+  }
+}

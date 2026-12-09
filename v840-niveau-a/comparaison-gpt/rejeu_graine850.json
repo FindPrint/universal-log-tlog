@@ -1,0 +1,140 @@
+{
+  "version": "V8.40-A exploratory prototype",
+  "seed": 850,
+  "n_train": 1000,
+  "n_test": 500,
+  "series_length": 192,
+  "truth": "theta~Uniform(0,1); A is AR(1) with phi=0.10+0.78*theta; B is independent Gaussian with sd=0.45+1.35*theta",
+  "estimands": {
+    "A": "lag-one autocorrelation / persistence",
+    "B": "standard deviation / scale",
+    "pooling": "none; features retain separate meanings"
+  },
+  "perturbations": [
+    {
+      "id": "noise_10pct",
+      "kind": "gaussian_noise",
+      "severity": 0.1
+    },
+    {
+      "id": "noise_25pct",
+      "kind": "gaussian_noise",
+      "severity": 0.25
+    },
+    {
+      "id": "drop_10pct",
+      "kind": "drop_rows",
+      "severity": 0.1
+    },
+    {
+      "id": "drop_25pct",
+      "kind": "drop_rows",
+      "severity": 0.25
+    },
+    {
+      "id": "scale_x10",
+      "kind": "positive_scale",
+      "severity": 10.0
+    },
+    {
+      "id": "asinh",
+      "kind": "monotone_asinh",
+      "severity": 1.0
+    },
+    {
+      "id": "permutation",
+      "kind": "permute_rows",
+      "severity": 1.0
+    }
+  ],
+  "fingerprint_summary": {
+    "A_coordinate_median_delta": [
+      -0.004372771434748873,
+      -0.02778021328644109,
+      -0.023791393560249702,
+      -0.061240505998509,
+      0.0,
+      -0.0035391431377623933,
+      -0.45809723126788626
+    ],
+    "A_coordinate_mad": [
+      0.008556269267202469,
+      0.02588812830716132,
+      0.024186650742348284,
+      0.04479729577534189,
+      2.4690249844638856e-16,
+      0.011697048608161129,
+      0.290594284784399
+    ],
+    "A_median_response_norm": 0.4710294131229529,
+    "B_coordinate_median_delta": [
+      0.0054200124503719915,
+      0.02607300177048555,
+      0.002058416054336626,
+      0.0013950403628451569,
+      9.823093154608259,
+      -0.28795303402871614,
+      0.0
+    ],
+    "B_coordinate_mad": [
+      0.0073701131933239196,
+      0.019650225427704126,
+      0.016288413833331385,
+      0.030017550079842664,
+      4.524230128464271,
+      0.49844309313263957,
+      0.0
+    ],
+    "B_median_response_norm": 9.82749248666983,
+    "cross_estimand_distance": "not computed; A and B have different estimands"
+  },
+  "training_single_channel_rmse": {
+    "A": 0.07929076332599455,
+    "B": 0.04187574435099814
+  },
+  "best_single_selected_on_training": "B_standard_deviation",
+  "heldout": {
+    "best_single": {
+      "rmse": 0.044003349551513374,
+      "mae": 0.033693040162521115,
+      "r2": 0.9762538076718331
+    },
+    "joint_A_plus_B": {
+      "rmse": 0.037984347500888915,
+      "mae": 0.029603140279200565,
+      "r2": 0.9823057626306723
+    },
+    "fingerprint_A_only": {
+      "rmse": 0.11120376632419843,
+      "mae": 0.08972213535787751,
+      "r2": 0.84834333510675
+    },
+    "fingerprint_B_only": {
+      "rmse": 0.044016262403420214,
+      "mae": 0.03370466543772387,
+      "r2": 0.9762398689122298
+    },
+    "fingerprint_joint_A_plus_B": {
+      "rmse": 0.04105863834906624,
+      "mae": 0.03142797659919566,
+      "r2": 0.9793256629031444
+    },
+    "joint_with_B_mispairing_negative_control": {
+      "rmse": 0.3248164241173449,
+      "mae": 0.2625874745577223,
+      "r2": -0.2938933178564578
+    },
+    "mean_squared_loss_improvement_joint_vs_best_single": 0.0004934841166843862,
+    "paired_bootstrap_95_ci_joint_vs_best_single": [
+      0.00036549499790381346,
+      0.0006296646602801373
+    ],
+    "mean_squared_loss_improvement_fingerprint_vs_best_single": 0.00025048298867325926,
+    "paired_bootstrap_95_ci_fingerprint_vs_best_single": [
+      0.00014627598239601164,
+      0.000359744598978062
+    ]
+  },
+  "falsification_rule": "Evidence for useful confrontation requires the lower 95% paired-bootstrap bound of held-out MSE improvement to exceed 0, plus joint performance to beat the mispairing negative control. If the upper bound is <=0, useful incremental information is falsified for this generator and design; otherwise inconclusive.",
+  "scope": "single synthetic construction only; no claim about universal TLOG geometry, d_ref=4, d_null, or real domains"
+}

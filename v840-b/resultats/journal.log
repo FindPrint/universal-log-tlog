@@ -1,0 +1,106 @@
+/usr/lib/python3/dist-packages/numpy/lib/nanfunctions.py:1384: RuntimeWarning: All-NaN slice encountered
+  return _nanquantile_unchecked(
+/home/hatch/workspace/projet-tlog-chatgpt/refonte/v840-b/code/v840b.py:27: RuntimeWarning: All-NaN slice encountered
+  mu=np.nanmedian(X,axis=0); mu=np.where(np.isfinite(mu),mu,0)
+/home/hatch/workspace/projet-tlog-chatgpt/refonte/v840-b/code/v840b.py:132: RuntimeWarning: All-NaN slice encountered
+  for e in ESTS: vec[e]=np.array([np.nanmedian([np.clip(delta(t,e,p)/st[("iqr",e)],-10,10) if math.isfinite(delta(t,e,p)) else np.nan for t in mem]) for p in PERTS])
+{
+  "n_trajectoires": 640,
+  "cellules_matrice": 32,
+  "comparaisons": 32,
+  "primaires": 16,
+  "verdicts_primaires": {
+    "apport": 6,
+    "insuffisant": 7,
+    "non_concluant": 3
+  },
+  "meilleur_logloss_par_cible": {
+    "commune_transfert": {
+      "cible": "commune_transfert",
+      "representation": "natives",
+      "architecture": "meilleur_individuel",
+      "selection_train": "beta",
+      "n_train": 320,
+      "n_test": 320,
+      "logloss_test": 2.978476631845851,
+      "exactitude": 0.45,
+      "logloss_par_famille": "{\"cascade\": 2.6721010600767863, \"fbm\": 4.812839869497481, \"ising\": 3.2549263805233877, \"ode\": 1.1740392172857477}"
+    },
+    "specifique_intra_famille": {
+      "cible": "specifique_intra_famille",
+      "representation": "reponses_calibrees",
+      "architecture": "confrontation_non_collapsante",
+      "selection_train": "7_estimateurs",
+      "n_train": 320,
+      "n_test": 320,
+      "logloss_test": 0.20972400424379942,
+      "exactitude": 0.925,
+      "logloss_par_famille": "{\"ar1\": 0.21314755442050295, \"cascade\": 0.008990461821893173, \"fbm\": 0.4614688456412937, \"fgn\": 0.18366035940188502, \"garch\": 0.43384841063147783, \"ising\": 0.2686325170000532, \"ode\": 0.05857606361262095, \"periodic\": 0.04946782142066848}"
+    }
+  },
+  "non_calibrables": 36
+}
+commune_transfert natives meilleur_individuel beta 2.9785
+commune_transfert natives meilleure_ancre reference_null 3.007
+commune_transfert natives confrontation_non_collapsante 7_estimateurs 7.6742
+commune_transfert natives superviseur_adaptatif empilement_ancres 5.1854
+commune_transfert deltas_bruts meilleur_individuel delta_alpha 3.4557
+commune_transfert deltas_bruts meilleure_ancre reference_null 4.9553
+commune_transfert deltas_bruts confrontation_non_collapsante 7_estimateurs 14.8564
+commune_transfert deltas_bruts superviseur_adaptatif empilement_ancres 8.0997
+commune_transfert deltas_relatifs meilleur_individuel delta_alpha 3.4557
+commune_transfert deltas_relatifs meilleure_ancre reference_null 4.9553
+commune_transfert deltas_relatifs confrontation_non_collapsante 7_estimateurs 10.4047
+commune_transfert deltas_relatifs superviseur_adaptatif empilement_ancres 7.2913
+commune_transfert reponses_calibrees meilleur_individuel higuchi 5.5901
+commune_transfert reponses_calibrees meilleure_ancre reference_null 4.6134
+commune_transfert reponses_calibrees confrontation_non_collapsante 7_estimateurs 5.5121
+commune_transfert reponses_calibrees superviseur_adaptatif empilement_ancres 6.7523
+specifique_intra_famille natives meilleur_individuel delta_alpha 0.5426
+specifique_intra_famille natives meilleure_ancre reference_null 0.5311
+specifique_intra_famille natives confrontation_non_collapsante 7_estimateurs 0.4907
+specifique_intra_famille natives superviseur_adaptatif empilement_ancres 0.4929
+specifique_intra_famille deltas_bruts meilleur_individuel higuchi 0.4697
+specifique_intra_famille deltas_bruts meilleure_ancre reference_null 0.422
+specifique_intra_famille deltas_bruts confrontation_non_collapsante 7_estimateurs 0.2501
+specifique_intra_famille deltas_bruts superviseur_adaptatif empilement_ancres 0.3438
+specifique_intra_famille deltas_relatifs meilleur_individuel higuchi 0.4697
+specifique_intra_famille deltas_relatifs meilleure_ancre reference_null 0.422
+specifique_intra_famille deltas_relatifs confrontation_non_collapsante 7_estimateurs 0.277
+specifique_intra_famille deltas_relatifs superviseur_adaptatif empilement_ancres 0.3399
+specifique_intra_famille reponses_calibrees meilleur_individuel higuchi 0.5252
+specifique_intra_famille reponses_calibrees meilleure_ancre reference_null 0.4382
+specifique_intra_famille reponses_calibrees confrontation_non_collapsante 7_estimateurs 0.2097
+specifique_intra_famille reponses_calibrees superviseur_adaptatif empilement_ancres 0.3566
+CMP commune_transfert natives confrontation_non_collapsante vs meilleur_individuel 4.6957 3.7831 5.6105 insuffisant 1
+CMP commune_transfert natives confrontation_non_collapsante vs meilleure_ancre 4.6672 3.8194 5.6635 insuffisant 
+CMP commune_transfert natives superviseur_adaptatif vs meilleur_individuel 2.2069 1.497 2.9725 insuffisant 1
+CMP commune_transfert natives superviseur_adaptatif vs meilleure_ancre 2.1784 1.4669 2.9408 insuffisant 
+CMP commune_transfert deltas_bruts confrontation_non_collapsante vs meilleur_individuel 11.4007 10.0924 12.7692 insuffisant 1
+CMP commune_transfert deltas_bruts confrontation_non_collapsante vs meilleure_ancre 9.9012 8.2988 11.4637 insuffisant 
+CMP commune_transfert deltas_bruts superviseur_adaptatif vs meilleur_individuel 4.644 3.4962 5.7396 insuffisant 1
+CMP commune_transfert deltas_bruts superviseur_adaptatif vs meilleure_ancre 3.1444 2.3351 3.9171 insuffisant 
+CMP commune_transfert deltas_relatifs confrontation_non_collapsante vs meilleur_individuel 6.949 5.4924 8.4386 insuffisant 1
+CMP commune_transfert deltas_relatifs confrontation_non_collapsante vs meilleure_ancre 5.4494 3.9032 6.9463 insuffisant 
+CMP commune_transfert deltas_relatifs superviseur_adaptatif vs meilleur_individuel 3.8356 2.8373 4.9036 insuffisant 1
+CMP commune_transfert deltas_relatifs superviseur_adaptatif vs meilleure_ancre 2.336 1.5635 3.0765 insuffisant 
+CMP commune_transfert reponses_calibrees confrontation_non_collapsante vs meilleur_individuel -0.078 -0.4243 0.2744 non_concluant 1
+CMP commune_transfert reponses_calibrees confrontation_non_collapsante vs meilleure_ancre 0.8987 0.1768 1.6124 insuffisant 
+CMP commune_transfert reponses_calibrees superviseur_adaptatif vs meilleur_individuel 1.1623 0.4393 1.8681 insuffisant 1
+CMP commune_transfert reponses_calibrees superviseur_adaptatif vs meilleure_ancre 2.1389 1.5332 2.763 insuffisant 
+CMP specifique_intra_famille natives confrontation_non_collapsante vs meilleur_individuel -0.0519 -0.0873 -0.017 non_concluant 0.34
+CMP specifique_intra_famille natives confrontation_non_collapsante vs meilleure_ancre -0.0404 -0.0683 -0.011 non_concluant 
+CMP specifique_intra_famille natives superviseur_adaptatif vs meilleur_individuel -0.0497 -0.0843 -0.0149 non_concluant 0.39149999999999996
+CMP specifique_intra_famille natives superviseur_adaptatif vs meilleure_ancre -0.0382 -0.0645 -0.0129 non_concluant 
+CMP specifique_intra_famille deltas_bruts confrontation_non_collapsante vs meilleur_individuel -0.2196 -0.288 -0.1421 apport 0
+CMP specifique_intra_famille deltas_bruts confrontation_non_collapsante vs meilleure_ancre -0.1719 -0.2402 -0.0999 apport 
+CMP specifique_intra_famille deltas_bruts superviseur_adaptatif vs meilleur_individuel -0.1258 -0.1701 -0.084 apport 0
+CMP specifique_intra_famille deltas_bruts superviseur_adaptatif vs meilleure_ancre -0.0781 -0.1171 -0.0413 apport 
+CMP specifique_intra_famille deltas_relatifs confrontation_non_collapsante vs meilleur_individuel -0.1927 -0.2751 -0.1031 apport 0
+CMP specifique_intra_famille deltas_relatifs confrontation_non_collapsante vs meilleure_ancre -0.145 -0.2289 -0.0576 apport 
+CMP specifique_intra_famille deltas_relatifs superviseur_adaptatif vs meilleur_individuel -0.1298 -0.1702 -0.0879 apport 0
+CMP specifique_intra_famille deltas_relatifs superviseur_adaptatif vs meilleure_ancre -0.0821 -0.1206 -0.0464 apport 
+CMP specifique_intra_famille reponses_calibrees confrontation_non_collapsante vs meilleur_individuel -0.3155 -0.3768 -0.2471 apport 0
+CMP specifique_intra_famille reponses_calibrees confrontation_non_collapsante vs meilleure_ancre -0.2285 -0.3029 -0.1513 apport 
+CMP specifique_intra_famille reponses_calibrees superviseur_adaptatif vs meilleur_individuel -0.1686 -0.2131 -0.1234 apport 0
+CMP specifique_intra_famille reponses_calibrees superviseur_adaptatif vs meilleure_ancre -0.0816 -0.1272 -0.0369 apport 

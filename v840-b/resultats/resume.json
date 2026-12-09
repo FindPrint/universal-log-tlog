@@ -1,0 +1,36 @@
+{
+  "n_trajectoires": 640,
+  "cellules_matrice": 32,
+  "comparaisons": 32,
+  "primaires": 16,
+  "verdicts_primaires": {
+    "apport": 6,
+    "insuffisant": 7,
+    "non_concluant": 3
+  },
+  "meilleur_logloss_par_cible": {
+    "commune_transfert": {
+      "cible": "commune_transfert",
+      "representation": "natives",
+      "architecture": "meilleur_individuel",
+      "selection_train": "beta",
+      "n_train": 320,
+      "n_test": 320,
+      "logloss_test": 2.978476631845851,
+      "exactitude": 0.45,
+      "logloss_par_famille": "{\"cascade\": 2.6721010600767863, \"fbm\": 4.812839869497481, \"ising\": 3.2549263805233877, \"ode\": 1.1740392172857477}"
+    },
+    "specifique_intra_famille": {
+      "cible": "specifique_intra_famille",
+      "representation": "reponses_calibrees",
+      "architecture": "confrontation_non_collapsante",
+      "selection_train": "7_estimateurs",
+      "n_train": 320,
+      "n_test": 320,
+      "logloss_test": 0.20972400424379942,
+      "exactitude": 0.925,
+      "logloss_par_famille": "{\"ar1\": 0.21314755442050295, \"cascade\": 0.008990461821893173, \"fbm\": 0.4614688456412937, \"fgn\": 0.18366035940188502, \"garch\": 0.43384841063147783, \"ising\": 0.2686325170000532, \"ode\": 0.05857606361262095, \"periodic\": 0.04946782142066848}"
+    }
+  },
+  "non_calibrables": 36
+}

@@ -1,0 +1,10 @@
+# Protocole gelé V8.40-B — représentation, cible, confrontation
+Date gel: 9 déc. 2026, avant tout run B. Base: proposition GPT ×28 vérifiée.
+Données: réutilisation des checkpoints V8.40-A (640 trajectoires, 8 familles x2 régimes x40, 7 estimateurs, 11 perturbations, N=2048), provenance A. Aucune régénération. Limite nommée: familles réservées déjà vues en A; B est diagnostique/exploratoire, pas confirmatoire frais. Résultats A intacts.
+Représentations (définies entraînement seulement): natives (valeur propre), deltas_bruts (11), deltas_relatifs (delta/IQR propre train, clip [-10,10]), reponses_calibrees (delta/(1.4826*MAD train du delta); non-calibrable explicite si <30 valeurs finies train, MAD nul, ou dénominateur <0.01*IQR; clip [-10,10]). Indicateurs manquant/changement statut toujours conservés distincts.
+Cibles: commune_transfert (train ar1/fgn/periodic/garch -> test fbm/ode/ising/cascade; fGn/fBm apparentées nommées, pas preuves indépendantes), specifique_intra_famille (répliques 0-19 train, 20-39 test, toutes familles; sémantique par famille préservée, évaluation par famille + poolée).
+Architectures: meilleur_individuel (sélection CV5 train), meilleure_ancre (CV5), confrontation_non_collapsante (7 estimateurs distincts), superviseur_adaptatif (empilement logistique sur logits hors-plis des 4 ancres, poids appris train seulement).
+Modèle: logistique L2 lambda=1, standardisation train, imputation médiane train + indicateurs. Sélection train seulement.
+Seuil gelé: delta_min=0,02 nat logloss. Delta=logloss_confrontation-logloss_référence. Apport si borne sup IC95 bootstrap apparié (2000, trajectoires) < -0,02; insuffisant si borne inf > -0,02; sinon non concluant. Famille primaire 16 comparaisons (2 architectures confrontation x4 représentations x2 cibles vs meilleur individuel), Holm; vs ancre secondaire rapportée.
+Cosinus: support commun seulement, couverture n/11 explicite, statuts distincts, étiquette comportement.
+Refus: aucun d_null, d_ref, résultante, T_log. Verdict analyse, pas prédiction réelle.

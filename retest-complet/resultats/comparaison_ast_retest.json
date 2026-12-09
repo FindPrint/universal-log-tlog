@@ -1,0 +1,94 @@
+{
+  "monolithe_depart": {
+    "fonctions_toutes": 465,
+    "fonctions_premier_niveau": 373,
+    "noms_premier_niveau_uniques": 365,
+    "classes": 17
+  },
+  "v824": {
+    "fonctions_toutes": 25,
+    "fonctions_premier_niveau": 24,
+    "noms_premier_niveau_uniques": 24,
+    "classes": 0
+  },
+  "v825": {
+    "fonctions_toutes": 12,
+    "fonctions_premier_niveau": 11,
+    "noms_premier_niveau_uniques": 11,
+    "classes": 0
+  },
+  "fusionne": {
+    "fonctions_toutes": 502,
+    "fonctions_premier_niveau": 408,
+    "noms_premier_niveau_uniques": 400,
+    "classes": 17
+  },
+  "monolithe_depart_dans_fusionne": {
+    "presents": 464,
+    "total": 465,
+    "manquants": 1,
+    "noms_corps_manquants": [
+      "_main_v839"
+    ]
+  },
+  "v824_dans_fusionne": {
+    "presents": 25,
+    "total": 25,
+    "manquants": 0,
+    "noms_corps_manquants": []
+  },
+  "v825_dans_fusionne": {
+    "presents": 12,
+    "total": 12,
+    "manquants": 0,
+    "noms_corps_manquants": []
+  },
+  "ajoutes_premier_niveau": [
+    "_main_v824",
+    "_main_v825",
+    "_run_ising_cli",
+    "_run_synthetic_cli",
+    "_v824_abs_skew",
+    "_v824_acf1",
+    "_v824_cluster_residuals",
+    "_v824_delta_alpha",
+    "_v824_finite_series",
+    "_v824_holm",
+    "_v824_nonlinear_prediction_gain",
+    "_v824_upper_tail_calibration",
+    "_v824_wilson",
+    "_v824_write_json",
+    "_v825_validate_series",
+    "_v825_write_json",
+    "v824_anchor_dependency_audit",
+    "v824_anchor_signature",
+    "v824_generate_signal",
+    "v824_higuchi",
+    "v824_katz",
+    "v824_petrosian",
+    "v824_run_ising_anchor_audit",
+    "v824_run_synthetic_falsification",
+    "v824_run_validation_tests",
+    "v824_spectral_beta",
+    "v824_statistic",
+    "v825_anchor_signature",
+    "v825_katz_amplitude_only_quarantined",
+    "v825_katz_coordinate_sensitivity",
+    "v825_katz_planar",
+    "v825_katz_planar_unit_square",
+    "v825_run_ising_katz_audit",
+    "v825_run_tests",
+    "v825_synthetic_katz_audit"
+  ],
+  "perdus_premier_niveau": [],
+  "redefinitions_apres": {
+    "analyze": 2,
+    "run_regression_tests": 2,
+    "_longest_finite_run": 2,
+    "analyze_structural_dataset": 2,
+    "get_v821_contract_audit": 2,
+    "build_v821_unpooled_spectrum": 2,
+    "build_v821_pairwise_compatibility": 2,
+    "run_v821_contract_tests": 2
+  }
+}

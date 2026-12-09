@@ -1,0 +1,337 @@
+[
+ {
+  "id": "v830_verify_repare",
+  "argv": [
+   "/usr/bin/python3",
+   "/home/hatch/workspace/projet-tlog-chatgpt/refonte/retest-complet/sorties-brutes/extra-work/repare-v830/scripts/v830/verify_v830_package.py"
+  ],
+  "cwd": "/home/hatch/workspace/projet-tlog-chatgpt/refonte/retest-complet/sorties-brutes/extra-work/repare-v830",
+  "annonce": "compte annoncé du verify",
+  "note": "copie locale, 4 fichiers patchés portabilité (/mnt/data, include_groups)",
+  "code_sortie": 1,
+  "duree_s": 1.93,
+  "sha256_stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_extrait": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/pathlib.py\", line 1021, in read_bytes\n    with self.open(mode='rb') as f:\n         ^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/pathlib.py\", line 1015, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/projet-tlog-chatgpt/dossier-propre/fichiers-uniques/Universal Log V8 12 0 Agents Monolith Dual Axis.py'",
+  "stdout_extrait": ""
+ },
+ {
+  "id": "v832_verify_repare",
+  "argv": [
+   "/usr/bin/python3",
+   "/home/hatch/workspace/projet-tlog-chatgpt/refonte/retest-complet/sorties-brutes/extra-work/repare-v832/scripts/v832/verify_v832_package.py"
+  ],
+  "cwd": "/home/hatch/workspace/projet-tlog-chatgpt/refonte/retest-complet/sorties-brutes/extra-work/repare-v832",
+  "annonce": "compte annoncé du verify",
+  "note": "copie locale, 4 fichiers patchés portabilité (/mnt/data, include_groups)",
+  "code_sortie": 1,
+  "duree_s": 2.1,
+  "sha256_stdout": "3446d581362b09f3376f66e8bb59ff1b4973281622708f7ccc4b709c5abbe4f9",
+  "stderr_extrait": "",
+  "stdout_extrait": ": \"No real-market results are claimed\",\n      \"passed\": true,\n      \"detail\": null\n    },\n    {\n      \"check\": \"All 60 reused Ising CSV files match their V8.27 SHA-256 manifest\",\n      \"passed\": true,\n      \"detail\": []\n    },\n    {\n      \"check\": \"TLog.txt is byte-identical to user source\",\n      \"passed\": true,\n      \"detail\": null\n    },\n    {\n      \"check\": \"User monolith is byte-identical to supplied source\",\n      \"passed\": false,\n      \"detail\": null\n    },\n    {\n      \"check\": \"All principal V8.32 reports, scripts and figures exist\",\n      \"passed\": true,\n      \"detail\": []\n    }\n  ]\n}"
+ },
+ {
+  "id": "v833_verify_repare",
+  "argv": [
+   "/usr/bin/python3",
+   "/home/hatch/workspace/projet-tlog-chatgpt/refonte/retest-complet/sorties-brutes/extra-work/repare-v833/scripts/v833/verify_v833_package.py"
+  ],
+  "cwd": "/home/hatch/workspace/projet-tlog-chatgpt/refonte/retest-complet/sorties-brutes/extra-work/repare-v833",
+  "annonce": "compte annoncé du verify",
+  "note": "copie locale, 5 fichiers patchés portabilité (/mnt/data, include_groups)",
+  "code_sortie": 1,
+  "duree_s": 1.94,
+  "sha256_stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_extrait": "=hashlib.sha256(copy.read_bytes()).hexdigest()\n                     ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/pathlib.py\", line 1021, in read_bytes\n    with self.open(mode='rb') as f:\n         ^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/pathlib.py\", line 1015, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/projet-tlog-chatgpt/dossier-propre/fichiers-uniques/Universal Log V8 12 0 Agents Monolith Dual Axis.py'",
+  "stdout_extrait": ""
+ },
+ {
+  "id": "v834_verify_repare",
+  "argv": [
+   "/usr/bin/python3",
+   "/home/hatch/workspace/projet-tlog-chatgpt/refonte/retest-complet/sorties-brutes/extra-work/repare-v834/scripts/v834/verify_v834_package.py"
+  ],
+  "cwd": "/home/hatch/workspace/projet-tlog-chatgpt/refonte/retest-complet/sorties-brutes/extra-work/repare-v834",
+  "annonce": "compte annoncé du verify",
+  "note": "copie locale, 2 fichiers patchés portabilité (/mnt/data, include_groups)",
+  "code_sortie": 1,
+  "duree_s": 3.84,
+  "sha256_stdout": "904af59f32d5a0a61d02bd3c9478f80b1dd66c159316713d9d9fa807c1d7fc28",
+  "stderr_extrait": "",
+  "stdout_extrait": ": \"\"\n    },\n    {\n      \"check\": \"manifest keeps d_null unselected\",\n      \"passed\": true,\n      \"detail\": \"\"\n    },\n    {\n      \"check\": \"no final T_log or three-anchor triangulation\",\n      \"passed\": true,\n      \"detail\": \"\"\n    },\n    {\n      \"check\": \"spectral slope convention difference is recorded\",\n      \"passed\": true,\n      \"detail\": \"\"\n    },\n    {\n      \"check\": \"MFDFA tau-width is not mislabelled as DeltaAlpha\",\n      \"passed\": true,\n      \"detail\": \"\"\n    },\n    {\n      \"check\": \"all principal V8.34 reports and figures exist\",\n      \"passed\": true,\n      \"detail\": \"[]\"\n    }\n  ]\n}"
+ },
+ {
+  "id": "v835_verify_repare",
+  "argv": [
+   "/usr/bin/python3",
+   "/home/hatch/workspace/projet-tlog-chatgpt/refonte/retest-complet/sorties-brutes/extra-work/repare-v835/scripts/v835/verify_v835_package.py"
+  ],
+  "cwd": "/home/hatch/workspace/projet-tlog-chatgpt/refonte/retest-complet/sorties-brutes/extra-work/repare-v835",
+  "annonce": "compte annoncé du verify",
+  "note": "copie locale, 2 fichiers patchés portabilité (/mnt/data, include_groups)",
+  "code_sortie": 1,
+  "duree_s": 1.9,
+  "sha256_stdout": "cf42294955c9101329cc6f6414b356c07082da3a1bf21f04c8707ea1f1c19c24",
+  "stderr_extrait": "",
+  "stdout_extrait": "\n    {\n      \"check\": \"No final T_log is calculated\",\n      \"passed\": true,\n      \"detail\": \"\"\n    },\n    {\n      \"check\": \"No anchor triangulation is executed\",\n      \"passed\": true,\n      \"detail\": \"\"\n    },\n    {\n      \"check\": \"Source audit distinguishes opposite spectral-slope conventions\",\n      \"passed\": true,\n      \"detail\": \"\"\n    },\n    {\n      \"check\": \"Source MF-DFA tau-width is not misnamed DeltaAlpha\",\n      \"passed\": true,\n      \"detail\": \"\"\n    },\n    {\n      \"check\": \"All reports, scripts and five principal figures exist\",\n      \"passed\": true,\n      \"detail\": \"[]\"\n    }\n  ]\n}"
+ },
+ {
+  "id": "v836_verify_repare",
+  "argv": [
+   "/usr/bin/python3",
+   "/home/hatch/workspace/projet-tlog-chatgpt/refonte/retest-complet/sorties-brutes/extra-work/repare-v836/scripts/v836/verify_v836_package.py"
+  ],
+  "cwd": "/home/hatch/workspace/projet-tlog-chatgpt/refonte/retest-complet/sorties-brutes/extra-work/repare-v836",
+  "annonce": "compte annoncé du verify",
+  "note": "copie locale, 5 fichiers patchés portabilité (/mnt/data, include_groups)",
+  "code_sortie": 1,
+  "duree_s": 3.26,
+  "sha256_stdout": "671058498a137e131ca05918db65f510dd214b982fd9aba15eaefdbc0cc3bc2a",
+  "stderr_extrait": "",
+  "stdout_extrait": "_null selected\",\n      \"passed\": true,\n      \"detail\": \"\"\n    },\n    {\n      \"check\": \"No d_ref=4 validation claimed\",\n      \"passed\": true,\n      \"detail\": \"\"\n    },\n    {\n      \"check\": \"No final T_log calculated\",\n      \"passed\": true,\n      \"detail\": \"\"\n    },\n    {\n      \"check\": \"No triangulation or resultant executed\",\n      \"passed\": true,\n      \"detail\": \"\"\n    },\n    {\n      \"check\": \"No empirical BTC data claimed\",\n      \"passed\": true,\n      \"detail\": \"\"\n    },\n    {\n      \"check\": \"All V8.36 report and figure artifacts exist\",\n      \"passed\": true,\n      \"detail\": \"[]\"\n    }\n  ]\n}"
+ },
+ {
+  "id": "mono_version",
+  "argv": [
+   "/usr/bin/python3",
+   "/home/hatch/workspace/projet-tlog-chatgpt/refonte/monolithe-officiel/Universal_Log_V8_39_1_Monolith.py",
+   "--version"
+  ],
+  "cwd": "/home/hatch/workspace/projet-tlog-chatgpt/refonte/retest-complet/sorties-brutes/extra-work/mono",
+  "annonce": "8.39.1-unified-monolith-v824-v825-reintegrated",
+  "note": "",
+  "code_sortie": 0,
+  "duree_s": 5.21,
+  "sha256_stdout": "b7a2e9328825212a4824c42324a213b9c6326c2c75ae0fb001e801cfa869a712",
+  "stderr_extrait": "",
+  "stdout_extrait": "UNIVERSAL_LOG 8.39.1-unified-monolith-v824-v825-reintegrated (single-file unified monolith)"
+ },
+ {
+  "id": "mono_self_test_all_1",
+  "argv": [
+   "/usr/bin/python3",
+   "/home/hatch/workspace/projet-tlog-chatgpt/refonte/monolithe-officiel/Universal_Log_V8_39_1_Monolith.py",
+   "--self-test-all"
+  ],
+  "cwd": "/home/hatch/workspace/projet-tlog-chatgpt/refonte/retest-complet/sorties-brutes/extra-work/mono",
+  "annonce": "15/15+18/18+11/11+9/9",
+  "note": "",
+  "code_sortie": 0,
+  "duree_s": 13.61,
+  "sha256_stdout": "b0290f8c729e844566206c7e71f1727cfb6f8d65d041c689d8b360c41c50842a",
+  "stderr_extrait": "",
+  "stdout_extrait": "{\n  \"version\": \"8.39.1-unified-monolith-v824-v825-reintegrated\",\n  \"suites\": {\n    \"v823\": {\n      \"passed\": 15,\n      \"n_tests\": 15,\n      \"all_passed\": true\n    },\n    \"v824\": {\n      \"passed\": 18,\n      \"n_tests\": 18,\n      \"all_passed\": true\n    },\n    \"v825\": {\n      \"passed\": 11,\n      \"n_tests\": 11,\n      \"all_passed\": true\n    },\n    \"v839_greffe\": {\n      \"passed\": 9,\n      \"n_tests\": 9,\n      \"all_passed\": true\n    }\n  },\n  \"all_passed\": true,\n  \"scientific_boundary\": {\n    \"d_ref_4_approved\": false,\n    \"pooled_resultant_computed\": false\n  }\n}"
+ },
+ {
+  "id": "mono_self_test_all_2",
+  "argv": [
+   "/usr/bin/python3",
+   "/home/hatch/workspace/projet-tlog-chatgpt/refonte/monolithe-officiel/Universal_Log_V8_39_1_Monolith.py",
+   "--self-test-all"
+  ],
+  "cwd": "/home/hatch/workspace/projet-tlog-chatgpt/refonte/retest-complet/sorties-brutes/extra-work/mono",
+  "annonce": "identique run1 (déterminisme)",
+  "note": "",
+  "code_sortie": 0,
+  "duree_s": 14.49,
+  "sha256_stdout": "b0290f8c729e844566206c7e71f1727cfb6f8d65d041c689d8b360c41c50842a",
+  "stderr_extrait": "",
+  "stdout_extrait": "{\n  \"version\": \"8.39.1-unified-monolith-v824-v825-reintegrated\",\n  \"suites\": {\n    \"v823\": {\n      \"passed\": 15,\n      \"n_tests\": 15,\n      \"all_passed\": true\n    },\n    \"v824\": {\n      \"passed\": 18,\n      \"n_tests\": 18,\n      \"all_passed\": true\n    },\n    \"v825\": {\n      \"passed\": 11,\n      \"n_tests\": 11,\n      \"all_passed\": true\n    },\n    \"v839_greffe\": {\n      \"passed\": 9,\n      \"n_tests\": 9,\n      \"all_passed\": true\n    }\n  },\n  \"all_passed\": true,\n  \"scientific_boundary\": {\n    \"d_ref_4_approved\": false,\n    \"pooled_resultant_computed\": false\n  }\n}"
+ },
+ {
+  "id": "mono_self_test_v824",
+  "argv": [
+   "/usr/bin/python3",
+   "/home/hatch/workspace/projet-tlog-chatgpt/refonte/monolithe-officiel/Universal_Log_V8_39_1_Monolith.py",
+   "--self-test-v824"
+  ],
+  "cwd": "/home/hatch/workspace/projet-tlog-chatgpt/refonte/retest-complet/sorties-brutes/extra-work/mono",
+  "annonce": "18/18",
+  "note": "",
+  "code_sortie": 0,
+  "duree_s": 9.19,
+  "sha256_stdout": "21de994a1e19b865cda19aeceffff142f54fa6f3add342fc5798cc0d6ab7a112",
+  "stderr_extrait": "",
+  "stdout_extrait": "es the exact empirical marginal\",\n      \"passed\": true,\n      \"detail\": null\n    },\n    {\n      \"name\": \"anchor dependence retains each observable separately\",\n      \"passed\": true,\n      \"detail\": null\n    },\n    {\n      \"name\": \"anchor dependency audit keeps cross-family relations explicit\",\n      \"passed\": true,\n      \"detail\": null\n    },\n    {\n      \"name\": \"spectral reference is not declared a dimension\",\n      \"passed\": true,\n      \"detail\": null\n    }\n  ],\n  \"scope\": \"Algorithmic property tests only; not a substitute for the synthetic size/power run or independent domain validation.\"\n}"
+ },
+ {
+  "id": "mono_self_test_v825",
+  "argv": [
+   "/usr/bin/python3",
+   "/home/hatch/workspace/projet-tlog-chatgpt/refonte/monolithe-officiel/Universal_Log_V8_39_1_Monolith.py",
+   "--self-test-v825"
+  ],
+  "cwd": "/home/hatch/workspace/projet-tlog-chatgpt/refonte/retest-complet/sorties-brutes/extra-work/mono",
+  "annonce": "11/11",
+  "note": "",
+  "code_sortie": 0,
+  "duree_s": 4.6,
+  "sha256_stdout": "251420760c7d7f4e885e24e1e327e9a3893bd5ecd6037bfe05428e8b21a03772",
+  "stderr_extrait": "",
+  "stdout_extrait": "\n    {\n      \"name\": \"coordinate sensitivity grid retains all 25 declared combinations\",\n      \"passed\": true,\n      \"detail\": null\n    },\n    {\n      \"name\": \"invalid coordinate units are rejected explicitly\",\n      \"passed\": true,\n      \"detail\": null\n    },\n    {\n      \"name\": \"legacy amplitude-only port differs from planar formula on a nontrivial signal\",\n      \"passed\": true,\n      \"detail\": [\n        1.7310851590028704,\n        1.0523646167349903\n      ]\n    }\n  ],\n  \"scope\": \"Algorithmic property tests for Katz formula/geometry only; no universal validity of the 1-2 range is claimed.\"\n}"
+ },
+ {
+  "id": "mono_self_test_v839_greffe",
+  "argv": [
+   "/usr/bin/python3",
+   "/home/hatch/workspace/projet-tlog-chatgpt/refonte/monolithe-officiel/Universal_Log_V8_39_1_Monolith.py",
+   "--self-test-v839"
+  ],
+  "cwd": "/home/hatch/workspace/projet-tlog-chatgpt/refonte/retest-complet/sorties-brutes/extra-work/mono",
+  "annonce": "9/9 (greffe, pas 12/12 d'origine)",
+  "note": "",
+  "code_sortie": 0,
+  "duree_s": 4.88,
+  "sha256_stdout": "67c4cbf07329a966948e0f4c474862b8f195f32ed037b9d82cef49ed68e6fe93",
+  "stderr_extrait": "",
+  "stdout_extrait": "e,\n      \"detail\": null\n    },\n    {\n      \"name\": \"v835_spectral_beta_finite\",\n      \"passed\": true,\n      \"detail\": 0.1777061141550386\n    },\n    {\n      \"name\": \"v835_mfdfa_ok\",\n      \"passed\": true,\n      \"detail\": 0.42623133828289195\n    },\n    {\n      \"name\": \"v836_acf_tau_positive\",\n      \"passed\": true,\n      \"detail\": 1\n    },\n    {\n      \"name\": \"v836_holm_monotone\",\n      \"passed\": true,\n      \"detail\": [\n        0.03,\n        0.08,\n        0.2\n      ]\n    },\n    {\n      \"name\": \"v839_live_reference_scope_29_agents\",\n      \"passed\": true,\n      \"detail\": \"dim=14, sig=15\"\n    }\n  ]\n}"
+ },
+ {
+  "id": "mono_audit_reference_1",
+  "argv": [
+   "/usr/bin/python3",
+   "/home/hatch/workspace/projet-tlog-chatgpt/refonte/monolithe-officiel/Universal_Log_V8_39_1_Monolith.py",
+   "--audit-reference-scope"
+  ],
+  "cwd": "/home/hatch/workspace/projet-tlog-chatgpt/refonte/retest-complet/sorties-brutes/extra-work/mono",
+  "annonce": "d_ref_4_approved:false, pooled_resultant_computed:false",
+  "note": "",
+  "code_sortie": 0,
+  "duree_s": 3.92,
+  "sha256_stdout": "dca761ccb350de025b4f95387dd02acb76cff095ed3228410e762aed14ea87e6",
+  "stderr_extrait": "",
+  "stdout_extrait": "ture\",\n      \"estimand_id\": \"kurtosis_v812\",\n      \"output_kind\": \"signature\",\n      \"status\": \"ok\",\n      \"value\": -0.009281677554811907\n    }\n  ],\n  \"v835_spectral_qualification\": {\n    \"beta\": 0.3711480510309582,\n    \"r2\": 0.33549860036388235,\n    \"qualification\": \"NO_QUALIFIED_STABLE_LOW_FREQUENCY_SIGNATURE\"\n  },\n  \"v835_mfdfa\": {\n    \"status\": \"ok\",\n    \"delta_alpha\": 0.08977396177646613\n  },\n  \"scientific_boundary\": {\n    \"d_ref_4_approved\": false,\n    \"pooled_resultant_computed\": false,\n    \"note\": \"Each estimand is kept strictly separate; candidate_T is a sensitivity probe only.\"\n  }\n}"
+ },
+ {
+  "id": "mono_audit_reference_2",
+  "argv": [
+   "/usr/bin/python3",
+   "/home/hatch/workspace/projet-tlog-chatgpt/refonte/monolithe-officiel/Universal_Log_V8_39_1_Monolith.py",
+   "--audit-reference-scope"
+  ],
+  "cwd": "/home/hatch/workspace/projet-tlog-chatgpt/refonte/retest-complet/sorties-brutes/extra-work/mono",
+  "annonce": "identique run1",
+  "note": "",
+  "code_sortie": 0,
+  "duree_s": 4.47,
+  "sha256_stdout": "dca761ccb350de025b4f95387dd02acb76cff095ed3228410e762aed14ea87e6",
+  "stderr_extrait": "",
+  "stdout_extrait": "ture\",\n      \"estimand_id\": \"kurtosis_v812\",\n      \"output_kind\": \"signature\",\n      \"status\": \"ok\",\n      \"value\": -0.009281677554811907\n    }\n  ],\n  \"v835_spectral_qualification\": {\n    \"beta\": 0.3711480510309582,\n    \"r2\": 0.33549860036388235,\n    \"qualification\": \"NO_QUALIFIED_STABLE_LOW_FREQUENCY_SIGNATURE\"\n  },\n  \"v835_mfdfa\": {\n    \"status\": \"ok\",\n    \"delta_alpha\": 0.08977396177646613\n  },\n  \"scientific_boundary\": {\n    \"d_ref_4_approved\": false,\n    \"pooled_resultant_computed\": false,\n    \"note\": \"Each estimand is kept strictly separate; candidate_T is a sensitivity probe only.\"\n  }\n}"
+ },
+ {
+  "id": "mono_self_test_herite",
+  "argv": [
+   "/usr/bin/python3",
+   "/home/hatch/workspace/projet-tlog-chatgpt/refonte/monolithe-officiel/Universal_Log_V8_39_1_Monolith.py",
+   "--self-test"
+  ],
+  "cwd": "/home/hatch/workspace/projet-tlog-chatgpt/refonte/retest-complet/sorties-brutes/extra-work/mono",
+  "annonce": "défaut hérité nommé : code 1 AttributeError _longest_finite_run",
+  "note": "",
+  "code_sortie": 1,
+  "duree_s": 221.94,
+  "sha256_stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_extrait": "onolithe-officiel/Universal_Log_V8_39_1_Monolith.py\", line 15194, in build_holographic_tensor_for_series\n    nt_res = apply_four_noise_tests_per_estimator(x, window=max(30, min(80, n // 3)), step=max(2, n // 30), seed=seed)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/hatch/workspace/projet-tlog-chatgpt/refonte/monolithe-officiel/Universal_Log_V8_39_1_Monolith.py\", line 12996, in apply_four_noise_tests_per_estimator\n    if run.size >= 8:\n       ^^^^^^^^\nAttributeError: 'tuple' object has no attribute 'size'",
+  "stdout_extrait": ""
+ },
+ {
+  "id": "mono_run_synthetic_reduit",
+  "argv": [
+   "/usr/bin/python3",
+   "/home/hatch/workspace/projet-tlog-chatgpt/refonte/monolithe-officiel/Universal_Log_V8_39_1_Monolith.py",
+   "--run-synthetic",
+   "--null-reps",
+   "2",
+   "--power-reps",
+   "2",
+   "--surrogates",
+   "19",
+   "--output-dir",
+   "/home/hatch/workspace/projet-tlog-chatgpt/refonte/retest-complet/sorties-brutes/extra-work/mono-synth"
+  ],
+  "cwd": "/home/hatch/workspace/projet-tlog-chatgpt/refonte/retest-complet/sorties-brutes/extra-work/mono",
+  "annonce": "défaut hérité nommé : code 1 NaN JSON (paramètres réduits du rapport monolithe)",
+  "note": "",
+  "code_sortie": 1,
+  "duree_s": 5.58,
+  "sha256_stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_extrait": "t_level)\n  File \"/usr/lib/python3.12/json/encoder.py\", line 406, in _iterencode_dict\n    yield from chunks\n  File \"/usr/lib/python3.12/json/encoder.py\", line 326, in _iterencode_list\n    yield from chunks\n  File \"/usr/lib/python3.12/json/encoder.py\", line 406, in _iterencode_dict\n    yield from chunks\n  File \"/usr/lib/python3.12/json/encoder.py\", line 317, in _iterencode_list\n    yield buf + _floatstr(value)\n                ^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/json/encoder.py\", line 240, in floatstr\n    raise ValueError(\nValueError: Out of range float values are not JSON compliant: nan",
+  "stdout_extrait": ""
+ },
+ {
+  "id": "mono_comparaison_ast",
+  "argv": [
+   "/usr/bin/python3",
+   "/home/hatch/workspace/projet-tlog-chatgpt/refonte/monolithe-officiel/scripts/comparaison_ast.py"
+  ],
+  "cwd": "/home/hatch/workspace/projet-tlog-chatgpt/refonte/retest-complet/sorties-brutes/extra-work/mono",
+  "annonce": "V8.24 25/25, V8.25 12/12, départ 464/465",
+  "note": "",
+  "code_sortie": 1,
+  "duree_s": 0.19,
+  "sha256_stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_extrait": "ib/python3.12/pathlib.py\", line 1029, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors) as f:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/pathlib.py\", line 1015, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/projet-tlog-chatgpt/refonte/retest-complet/sorties-brutes/extra-work/home/workspace/user/files/Universal_Log_V8_39_0_Monolith.py_0_lk5q.txt'",
+  "stdout_extrait": ""
+ },
+ {
+  "id": "run_v815_validation",
+  "argv": [
+   "/usr/bin/python3",
+   "/home/hatch/workspace/projet-tlog-chatgpt/dossier-propre/fichiers-uniques/run_v815_validation.py"
+  ],
+  "cwd": "/home/hatch/workspace/projet-tlog-chatgpt/refonte/retest-complet/sorties-brutes/extra-work/run-v815",
+  "annonce": "validation V8.15 (Ising classique+quantique, GBSG, finance synthétique)",
+  "note": "lancé tel quel depuis les pièces uniques ; GBSG attendu par le script, présence à mesurer",
+  "code_sortie": 2,
+  "duree_s": 3.57,
+  "sha256_stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_extrait": "usage: run_v815_validation.py [-h] --gbsg GBSG [--out OUT]\nrun_v815_validation.py: error: the following arguments are required: --gbsg",
+  "stdout_extrait": ""
+ },
+ {
+  "id": "run_optional_danco",
+  "argv": [
+   "/usr/bin/python3",
+   "/home/hatch/workspace/projet-tlog-chatgpt/dossier-propre/fichiers-uniques/run_optional_canonical_danco.py"
+  ],
+  "cwd": "/home/hatch/workspace/projet-tlog-chatgpt/refonte/retest-complet/sorties-brutes/extra-work/run-danco",
+  "annonce": "DANCo canonique optionnel",
+  "note": "dépendance scikit-dimension déclarée absente par le script",
+  "code_sortie": 1,
+  "duree_s": 2.46,
+  "sha256_stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_extrait": "estimand_benchmark import (\n  File \"/home/hatch/workspace/projet-tlog-chatgpt/dossier-propre/fichiers-uniques/run_v829_same_estimand_benchmark.py\", line 38, in <module>\n    spec.loader.exec_module(v822)\n  File \"<frozen importlib._bootstrap_external>\", line 991, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1128, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1186, in get_data\nFileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/projet-tlog-chatgpt/reference/v822/UNIVERSAL_LOG_v8_22_0_estimand_repair_mathematical_validation.py'",
+  "stdout_extrait": ""
+ },
+ {
+  "id": "run_v827_paquet",
+  "argv": [
+   "/usr/bin/python3",
+   "/home/hatch/workspace/projet-tlog-chatgpt/refonte/retest-complet/sorties-brutes/harnais-b/extracted/v827/UNIVERSAL_LOG_V8_27_MATCHED_STABILITY_VALIDATION_PACKAGE/scripts/v827/run_v827_ising_stability.py",
+   "--help"
+  ],
+  "cwd": "/home/hatch/workspace/projet-tlog-chatgpt/refonte/retest-complet/sorties-brutes/harnais-b/extracted/v827/UNIVERSAL_LOG_V8_27_MATCHED_STABILITY_VALIDATION_PACKAGE",
+  "annonce": "aide/arguments du run de campagne",
+  "note": "--help seulement ici ; campagne complète classée dans le rapport (données/temps)",
+  "code_sortie": 0,
+  "duree_s": 1.78,
+  "sha256_stdout": "4fbd64b1c144665deb2b80d6332eb24a8b0bed92dcf4194993a6aa569a27e395",
+  "stderr_extrait": "",
+  "stdout_extrait": "usage: run_v827_ising_stability.py [-h] [--data-dir DATA_DIR]\n                                   [--output-dir OUTPUT_DIR]\n\noptions:\n  -h, --help            show this help message and exit\n  --data-dir DATA_DIR\n  --output-dir OUTPUT_DIR"
+ },
+ {
+  "id": "run_v829_paquet",
+  "argv": [
+   "/usr/bin/python3",
+   "/home/hatch/workspace/projet-tlog-chatgpt/refonte/retest-complet/sorties-brutes/harnais-b/extracted/v829/UNIVERSAL_LOG_V8_29_SAME_ESTIMAND_CONVERGENCE_PACKAGE/scripts/v829/run_v829_same_estimand_benchmark.py",
+   "--help"
+  ],
+  "cwd": "/home/hatch/workspace/projet-tlog-chatgpt/refonte/retest-complet/sorties-brutes/harnais-b/extracted/v829/UNIVERSAL_LOG_V8_29_SAME_ESTIMAND_CONVERGENCE_PACKAGE",
+  "annonce": "aide/arguments du run de campagne",
+  "note": "--help seulement ici ; campagne complète classée dans le rapport (données/temps)",
+  "code_sortie": 0,
+  "duree_s": 92.59,
+  "sha256_stdout": "f65100a2ec1c56fda9de2b5a56ed0987ce9afdd0392bae88ba534e503efe13a4",
+  "stderr_extrait": "/usr/lib/python3/dist-packages/scipy/sparse/_index.py:143: SparseEfficiencyWarning: Changing the sparsity structure of a csr_matrix is expensive. lil_matrix is more efficient.\n  self._set_arrayXarray(i, j, x)",
+  "stdout_extrait": "generate\",\n        \"passed\": true,\n        \"detail\": null\n      },\n      {\n        \"check\": \"Repaired D2 m=5/Theiler=10 falls within the declared fixture bands\",\n        \"passed\": true,\n        \"detail\": {\n          \"D1_median\": 1.0506535813382136,\n          \"D2_median\": 1.8455324377285616\n        }\n      },\n      {\n        \"check\": \"D2 noise panel has no unsupported noiseless target scoring\",\n        \"passed\": true,\n        \"detail\": null\n      },\n      {\n        \"check\": \"No final T_log or d_null generated\",\n        \"passed\": true,\n        \"detail\": \"V8.29 benchmark only\"\n      }\n    ]\n  }\n}"
+ }
+]

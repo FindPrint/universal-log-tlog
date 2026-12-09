@@ -1,0 +1,82 @@
+{
+ "campagne_v837": {
+  "tests_42_lignes": 42,
+  "colonnes_tests": [
+   "domain",
+   "candidate",
+   "anchor",
+   "n_cellules",
+   "n_traj_qualifiees",
+   "n_lignes",
+   "strates_contribuantes",
+   "rho_partiel_spearman",
+   "p_permutation",
+   "ic95_bootstrap_bas",
+   "ic95_bootstrap_haut",
+   "n_boot_valides",
+   "tost_intervalle_bas",
+   "tost_intervalle_haut",
+   "puissance_equivalence_rho0",
+   "detection_rho0",
+   "puissance_detection_rho020",
+   "equivalence_rho020",
+   "nonqual_par_cellule",
+   "p_holm_42",
+   "verdict",
+   "raisons_non_identifiable"
+  ],
+  "verdicts": {
+   "verdict": {
+    "non_identifiable": 33,
+    "dependance_residuelle_demontree": 3,
+    "equivalence_pratique_demontree": 5,
+    "non_concluante": 1
+   }
+  },
+  "signatures_lignes": 7702,
+  "trajectoires_uniques_signatures": 3702,
+  "stress_lignes": 2640,
+  "provenance_lignes": 3702,
+  "manifeste_graines_lignes": 3702,
+  "checkpoints_cellules": 33,
+  "sha_tests_42": "423bd4e1e83985f02d625b6f3421468e086a1dd222dc49f84d75cdcb44b0f8ee",
+  "sha_signatures": "84cc821813da24c9fb486873ca645fbb43bf048c0877f2380a6fae9809c6c0ad"
+ },
+ "monolithe_v8391": {
+  "octets": 1205095,
+  "lignes": 24029,
+  "sha256": "771dd249938d208a0bbc584ea0453008188ab1fd0d79546b3d3875e4b597f805"
+ },
+ "rapports": {
+  "dossier-propre/RAPPORT_AUDIT_QUALITE_TLOG.md": {
+   "octets": 35999,
+   "lignes": 515,
+   "sha256": "b17337a73e3fe601a7624c04eb02b0e7d2669e1cd3258b680cd45506565c98ea"
+  },
+  "refonte/RAPPORT_REFONTE_TLOG.md": {
+   "octets": 10117,
+   "lignes": 167,
+   "sha256": "245100156c02bd8b2b7a9867f950a620e957708d8290a90d1c74912a1df78218"
+  },
+  "refonte/monolithe-officiel/RAPPORT_MONOLITHE_OFFICIEL.md": {
+   "octets": 13099,
+   "lignes": 204,
+   "sha256": "320d8a7f30ab921d4ac38619edcd771a38854f15acfd2b5eaa5d3e98bbf5814a"
+  },
+  "refonte/campagne-v837/RAPPORT_CAMPAGNE_V837.md": {
+   "octets": 53366,
+   "lignes": 611,
+   "sha256": "a2586aaf215708e95ae44b9e5ce963d3054a5fbea29210c351c07c6fd57beb3d"
+  },
+  "refonte/sorties/B_retests_complets.md": {
+   "octets": 20472,
+   "lignes": 115,
+   "sha256": "32a3d506cc4d054179c6198600ce13e060bf3e853baba9a71a2cdf3fc1498783"
+  },
+  "refonte/sorties/C_analyses_refaites.md": {
+   "octets": 38487,
+   "lignes": 288,
+   "sha256": "f3bbc41f21b74c46419df38656a6546ea6c54dc5adb01df75618e46d750addfc"
+  }
+ }
+}

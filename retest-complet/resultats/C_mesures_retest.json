@@ -1,0 +1,4967 @@
+{
+ "zips": [
+  {
+   "zip": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_1.zip",
+   "membres_hors_manifeste": [
+    "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_1/PACKAGE_MANIFEST.json",
+    "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_1/SHA256SUMS.txt",
+    "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_1/UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/PACKAGE_MANIFEST.json",
+    "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_1/UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/SHA256SUMS.txt",
+    "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_1/UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/runtime/engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/SHA256SUMS.txt"
+   ],
+   "octets": 115194935,
+   "fichiers": 143,
+   "dossiers": 70,
+   "entrees": 213,
+   "testzip": "OK",
+   "sha256sums": [
+    {
+     "membre": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_1/SHA256SUMS.txt",
+     "lignes": 140,
+     "ok": 140,
+     "hash_ko": 0,
+     "introuvables": 0,
+     "illisibles": 0,
+     "exemples_ko": []
+    },
+    {
+     "membre": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_1/UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/SHA256SUMS.txt",
+     "lignes": 80,
+     "ok": 79,
+     "hash_ko": 1,
+     "introuvables": 0,
+     "illisibles": 0,
+     "exemples_ko": [
+      "README.md"
+     ]
+    },
+    {
+     "membre": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_1/UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/runtime/engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/SHA256SUMS.txt",
+     "lignes": 10,
+     "ok": 8,
+     "hash_ko": 2,
+     "introuvables": 0,
+     "illisibles": 0,
+     "exemples_ko": [
+      "results/v8371_monte_carlo_results.json",
+      "results/v8371_monte_carlo_summary.csv"
+     ]
+    }
+   ],
+   "manifeste": {
+    "membre": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_1/PACKAGE_MANIFEST.json",
+    "comptes_declares": {
+     "file_count_excluding_manifest_and_checksum": 138
+    },
+    "version": "8.38.1",
+    "fichiers_listes": 138,
+    "liste_ok": 138,
+    "liste_hash_ko": 0,
+    "liste_introuvables": 0,
+    "liste_sans_hash": 0
+   }
+  },
+  {
+   "zip": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_2.zip",
+   "membres_hors_manifeste": [
+    "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_2/PACKAGE_MANIFEST.json",
+    "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_2/SHA256SUMS.txt",
+    "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_2/UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/PACKAGE_MANIFEST.json",
+    "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_2/UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/SHA256SUMS.txt",
+    "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_2/UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/runtime/engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/SHA256SUMS.txt"
+   ],
+   "octets": 130752883,
+   "fichiers": 173,
+   "dossiers": 61,
+   "entrees": 234,
+   "testzip": "OK",
+   "sha256sums": [
+    {
+     "membre": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_2/SHA256SUMS.txt",
+     "lignes": 170,
+     "ok": 170,
+     "hash_ko": 0,
+     "introuvables": 0,
+     "illisibles": 0,
+     "exemples_ko": []
+    },
+    {
+     "membre": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_2/UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/SHA256SUMS.txt",
+     "lignes": 162,
+     "ok": 162,
+     "hash_ko": 0,
+     "introuvables": 0,
+     "illisibles": 0,
+     "exemples_ko": []
+    },
+    {
+     "membre": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_2/UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/runtime/engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/SHA256SUMS.txt",
+     "lignes": 10,
+     "ok": 8,
+     "hash_ko": 2,
+     "introuvables": 0,
+     "illisibles": 0,
+     "exemples_ko": [
+      "results/v8371_monte_carlo_results.json",
+      "results/v8371_monte_carlo_summary.csv"
+     ]
+    }
+   ],
+   "manifeste": {
+    "membre": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_2/PACKAGE_MANIFEST.json",
+    "comptes_declares": {
+     "file_count_excluding_manifest_and_checksum": 168
+    },
+    "version": "8.38.2",
+    "fichiers_listes": 168,
+    "liste_ok": 168,
+    "liste_hash_ko": 0,
+    "liste_introuvables": 0,
+    "liste_sans_hash": 0
+   }
+  },
+  {
+   "zip": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0.zip",
+   "membres_hors_manifeste": [
+    "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0/PACKAGE_MANIFEST.json",
+    "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0/SHA256SUMS.txt"
+   ],
+   "octets": 135827530,
+   "fichiers": 196,
+   "dossiers": 61,
+   "entrees": 257,
+   "testzip": "OK",
+   "sha256sums": [
+    {
+     "membre": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0/SHA256SUMS.txt",
+     "lignes": 194,
+     "ok": 194,
+     "hash_ko": 0,
+     "introuvables": 0,
+     "illisibles": 0,
+     "exemples_ko": []
+    },
+    {
+     "membre": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0/UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/SHA256SUMS.txt",
+     "lignes": 162,
+     "ok": 162,
+     "hash_ko": 0,
+     "introuvables": 0,
+     "illisibles": 0,
+     "exemples_ko": []
+    },
+    {
+     "membre": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0/UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/runtime/engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/SHA256SUMS.txt",
+     "lignes": 10,
+     "ok": 8,
+     "hash_ko": 2,
+     "introuvables": 0,
+     "illisibles": 0,
+     "exemples_ko": [
+      "results/v8371_monte_carlo_results.json",
+      "results/v8371_monte_carlo_summary.csv"
+     ]
+    }
+   ],
+   "manifeste": {
+    "membre": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0/PACKAGE_MANIFEST.json",
+    "comptes_declares": {
+     "file_count_excluding_manifest_and_checksum": 194
+    },
+    "version": "8.39.0",
+    "fichiers_listes": 194,
+    "liste_ok": 194,
+    "liste_hash_ko": 0,
+    "liste_introuvables": 0,
+    "liste_sans_hash": 0
+   }
+  },
+  {
+   "zip": "UNIVERSAL_LOG_V8_15_validation_package.zip",
+   "membres_hors_manifeste": null,
+   "octets": 236418,
+   "fichiers": 13,
+   "dossiers": 0,
+   "entrees": 13,
+   "testzip": "OK",
+   "sha256sums": [],
+   "manifeste": null
+  },
+  {
+   "zip": "UNIVERSAL_LOG_V8_16_1_FAMILYWISE_PACKAGE.zip",
+   "membres_hors_manifeste": [
+    "UNIVERSAL_LOG_V8_16_1_FAMILYWISE_PACKAGE/PACKAGE_MANIFEST.json",
+    "UNIVERSAL_LOG_V8_16_1_FAMILYWISE_PACKAGE/SHA256SUMS.txt"
+   ],
+   "octets": 1173275,
+   "fichiers": 80,
+   "dossiers": 15,
+   "entrees": 95,
+   "testzip": "OK",
+   "sha256sums": [
+    {
+     "membre": "UNIVERSAL_LOG_V8_16_1_FAMILYWISE_PACKAGE/SHA256SUMS.txt",
+     "lignes": 79,
+     "ok": 79,
+     "hash_ko": 0,
+     "introuvables": 0,
+     "illisibles": 0,
+     "exemples_ko": []
+    }
+   ],
+   "manifeste": {
+    "membre": "UNIVERSAL_LOG_V8_16_1_FAMILYWISE_PACKAGE/PACKAGE_MANIFEST.json",
+    "comptes_declares": {
+     "file_count": 78
+    },
+    "version": null,
+    "fichiers_listes": 78,
+    "liste_ok": 78,
+    "liste_hash_ko": 0,
+    "liste_introuvables": 0,
+    "liste_sans_hash": 0
+   }
+  },
+  {
+   "zip": "UNIVERSAL_LOG_V8_17_ISING_VOIE2_VALIDATION_PACKAGE.zip",
+   "membres_hors_manifeste": null,
+   "octets": 2028488,
+   "fichiers": 138,
+   "dossiers": 0,
+   "entrees": 138,
+   "testzip": "OK",
+   "sha256sums": [
+    {
+     "membre": "UNIVERSAL_LOG_V8_17_ISING_VOIE2_VALIDATION_PACKAGE/SHA256SUMS.txt",
+     "lignes": 137,
+     "ok": 137,
+     "hash_ko": 0,
+     "introuvables": 0,
+     "illisibles": 0,
+     "exemples_ko": []
+    }
+   ],
+   "manifeste": null
+  },
+  {
+   "zip": "UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE.zip",
+   "membres_hors_manifeste": [
+    "UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE/PACKAGE_MANIFEST.json",
+    "UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE/SHA256SUMS.txt",
+    "UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE/reference/v8_17/SHA256SUMS.txt"
+   ],
+   "octets": 6349741,
+   "fichiers": 205,
+   "dossiers": 16,
+   "entrees": 221,
+   "testzip": "OK",
+   "sha256sums": [
+    {
+     "membre": "UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE/SHA256SUMS.txt",
+     "lignes": 203,
+     "ok": 203,
+     "hash_ko": 0,
+     "introuvables": 0,
+     "illisibles": 0,
+     "exemples_ko": []
+    },
+    {
+     "membre": "UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE/reference/v8_17/SHA256SUMS.txt",
+     "lignes": 137,
+     "ok": 137,
+     "hash_ko": 0,
+     "introuvables": 0,
+     "illisibles": 0,
+     "exemples_ko": []
+    }
+   ],
+   "manifeste": {
+    "membre": "UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE/PACKAGE_MANIFEST.json",
+    "comptes_declares": {
+     "file_count": 202
+    },
+    "version": "8.18.0",
+    "fichiers_listes": 202,
+    "liste_ok": 202,
+    "liste_hash_ko": 0,
+    "liste_introuvables": 0,
+    "liste_sans_hash": 0
+   }
+  },
+  {
+   "zip": "UNIVERSAL_LOG_V8_19_GEOMETRIC_TENSION_PACKAGE.zip",
+   "membres_hors_manifeste": [
+    "UNIVERSAL_LOG_V8_19_GEOMETRIC_TENSION_PACKAGE/MANIFEST.json",
+    "UNIVERSAL_LOG_V8_19_GEOMETRIC_TENSION_PACKAGE/SHA256SUMS.txt"
+   ],
+   "octets": 329646,
+   "fichiers": 25,
+   "dossiers": 6,
+   "entrees": 31,
+   "testzip": "OK",
+   "sha256sums": [
+    {
+     "membre": "UNIVERSAL_LOG_V8_19_GEOMETRIC_TENSION_PACKAGE/SHA256SUMS.txt",
+     "lignes": 24,
+     "ok": 24,
+     "hash_ko": 0,
+     "introuvables": 0,
+     "illisibles": 0,
+     "exemples_ko": []
+    }
+   ],
+   "manifeste": {
+    "membre": "UNIVERSAL_LOG_V8_19_GEOMETRIC_TENSION_PACKAGE/MANIFEST.json",
+    "comptes_declares": {
+     "file_count": 23
+    },
+    "version": "8.19.0",
+    "fichiers_listes": 23,
+    "liste_ok": 23,
+    "liste_hash_ko": 0,
+    "liste_introuvables": 0,
+    "liste_sans_hash": 0
+   }
+  },
+  {
+   "zip": "UNIVERSAL_LOG_V8_20_MULTISCALE_FALSIFICATION_PACKAGE.zip",
+   "membres_hors_manifeste": [
+    "UNIVERSAL_LOG_V8_20_MULTISCALE_FALSIFICATION_PACKAGE/PACKAGE_MANIFEST.json",
+    "UNIVERSAL_LOG_V8_20_MULTISCALE_FALSIFICATION_PACKAGE/SHA256SUMS.txt"
+   ],
+   "octets": 16588111,
+   "fichiers": 366,
+   "dossiers": 17,
+   "entrees": 383,
+   "testzip": "OK",
+   "sha256sums": [
+    {
+     "membre": "UNIVERSAL_LOG_V8_20_MULTISCALE_FALSIFICATION_PACKAGE/SHA256SUMS.txt",
+     "lignes": 365,
+     "ok": 365,
+     "hash_ko": 0,
+     "introuvables": 0,
+     "illisibles": 0,
+     "exemples_ko": []
+    }
+   ],
+   "manifeste": {
+    "membre": "UNIVERSAL_LOG_V8_20_MULTISCALE_FALSIFICATION_PACKAGE/PACKAGE_MANIFEST.json",
+    "comptes_declares": {
+     "file_count": 364
+    },
+    "version": "8.20.0",
+    "fichiers_listes": 364,
+    "liste_ok": 364,
+    "liste_hash_ko": 0,
+    "liste_introuvables": 0,
+    "liste_sans_hash": 0
+   }
+  },
+  {
+   "zip": "UNIVERSAL_LOG_V8_21_1_package.zip",
+   "membres_hors_manifeste": null,
+   "octets": 292547,
+   "fichiers": 9,
+   "dossiers": 0,
+   "entrees": 9,
+   "testzip": "OK",
+   "sha256sums": [],
+   "manifeste": null
+  },
+  {
+   "zip": "UNIVERSAL_LOG_V8_21_ESTIMAND_METHOD_CONTRACT_PACKAGE.zip",
+   "membres_hors_manifeste": [
+    "UNIVERSAL_LOG_V8_21_ESTIMAND_METHOD_CONTRACT_PACKAGE/PACKAGE_MANIFEST.json",
+    "UNIVERSAL_LOG_V8_21_ESTIMAND_METHOD_CONTRACT_PACKAGE/SHA256SUMS.txt"
+   ],
+   "octets": 612421,
+   "fichiers": 38,
+   "dossiers": 6,
+   "entrees": 44,
+   "testzip": "OK",
+   "sha256sums": [
+    {
+     "membre": "UNIVERSAL_LOG_V8_21_ESTIMAND_METHOD_CONTRACT_PACKAGE/SHA256SUMS.txt",
+     "lignes": 37,
+     "ok": 37,
+     "hash_ko": 0,
+     "introuvables": 0,
+     "illisibles": 0,
+     "exemples_ko": []
+    }
+   ],
+   "manifeste": {
+    "membre": "UNIVERSAL_LOG_V8_21_ESTIMAND_METHOD_CONTRACT_PACKAGE/PACKAGE_MANIFEST.json",
+    "comptes_declares": {
+     "file_count": 36
+    },
+    "version": "8.21.0",
+    "fichiers_listes": 36,
+    "liste_ok": 36,
+    "liste_hash_ko": 0,
+    "liste_introuvables": 0,
+    "liste_sans_hash": 0
+   }
+  },
+  {
+   "zip": "UNIVERSAL_LOG_V8_22_ESTIMAND_REPAIR_VALIDATION_PACKAGE.zip",
+   "membres_hors_manifeste": [
+    "UNIVERSAL_LOG_V8_22_ESTIMAND_REPAIR_VALIDATION_PACKAGE/PACKAGE_MANIFEST.json",
+    "UNIVERSAL_LOG_V8_22_ESTIMAND_REPAIR_VALIDATION_PACKAGE/SHA256SUMS.txt"
+   ],
+   "octets": 2561914,
+   "fichiers": 109,
+   "dossiers": 8,
+   "entrees": 117,
+   "testzip": "OK",
+   "sha256sums": [
+    {
+     "membre": "UNIVERSAL_LOG_V8_22_ESTIMAND_REPAIR_VALIDATION_PACKAGE/SHA256SUMS.txt",
+     "lignes": 108,
+     "ok": 108,
+     "hash_ko": 0,
+     "introuvables": 0,
+     "illisibles": 0,
+     "exemples_ko": []
+    }
+   ],
+   "manifeste": {
+    "membre": "UNIVERSAL_LOG_V8_22_ESTIMAND_REPAIR_VALIDATION_PACKAGE/PACKAGE_MANIFEST.json",
+    "comptes_declares": {
+     "file_count": 107
+    },
+    "version": "8.22.0",
+    "fichiers_listes": 107,
+    "liste_ok": 107,
+    "liste_hash_ko": 0,
+    "liste_introuvables": 0,
+    "liste_sans_hash": 0
+   }
+  },
+  {
+   "zip": "UNIVERSAL_LOG_V8_23_UNCERTAINTY_NULL_CROSS_SCALE_PACKAGE.zip",
+   "membres_hors_manifeste": [
+    "UNIVERSAL_LOG_V8_23_UNCERTAINTY_NULL_CROSS_SCALE_PACKAGE/PACKAGE_MANIFEST.json",
+    "UNIVERSAL_LOG_V8_23_UNCERTAINTY_NULL_CROSS_SCALE_PACKAGE/SHA256SUMS.txt"
+   ],
+   "octets": 2408124,
+   "fichiers": 107,
+   "dossiers": 9,
+   "entrees": 116,
+   "testzip": "OK",
+   "sha256sums": [
+    {
+     "membre": "UNIVERSAL_LOG_V8_23_UNCERTAINTY_NULL_CROSS_SCALE_PACKAGE/SHA256SUMS.txt",
+     "lignes": 106,
+     "ok": 106,
+     "hash_ko": 0,
+     "introuvables": 0,
+     "illisibles": 0,
+     "exemples_ko": []
+    }
+   ],
+   "manifeste": {
+    "membre": "UNIVERSAL_LOG_V8_23_UNCERTAINTY_NULL_CROSS_SCALE_PACKAGE/PACKAGE_MANIFEST.json",
+    "comptes_declares": {
+     "file_count": 105
+    },
+    "version": "8.23.0",
+    "fichiers_listes": 105,
+    "liste_ok": 105,
+    "liste_hash_ko": 0,
+    "liste_introuvables": 0,
+    "liste_sans_hash": 0
+   }
+  },
+  {
+   "zip": "UNIVERSAL_LOG_V8_24_CONFIRMATORY_FALSIFICATION_PACKAGE.zip",
+   "membres_hors_manifeste": [
+    "UNIVERSAL_LOG_V8_24_CONFIRMATORY_FALSIFICATION_PACKAGE/PACKAGE_MANIFEST.json",
+    "UNIVERSAL_LOG_V8_24_CONFIRMATORY_FALSIFICATION_PACKAGE/SHA256SUMS.txt"
+   ],
+   "octets": 2546310,
+   "fichiers": 133,
+   "dossiers": 12,
+   "entrees": 145,
+   "testzip": "OK",
+   "sha256sums": [
+    {
+     "membre": "UNIVERSAL_LOG_V8_24_CONFIRMATORY_FALSIFICATION_PACKAGE/SHA256SUMS.txt",
+     "lignes": 132,
+     "ok": 132,
+     "hash_ko": 0,
+     "introuvables": 0,
+     "illisibles": 0,
+     "exemples_ko": []
+    }
+   ],
+   "manifeste": {
+    "membre": "UNIVERSAL_LOG_V8_24_CONFIRMATORY_FALSIFICATION_PACKAGE/PACKAGE_MANIFEST.json",
+    "comptes_declares": {
+     "file_count": 131
+    },
+    "version": "8.24.0",
+    "fichiers_listes": 131,
+    "liste_ok": 131,
+    "liste_hash_ko": 0,
+    "liste_introuvables": 0,
+    "liste_sans_hash": 0
+   }
+  },
+  {
+   "zip": "UNIVERSAL_LOG_V8_25_KATZ_GEOMETRY_REPAIR_PACKAGE.zip",
+   "membres_hors_manifeste": [
+    "UNIVERSAL_LOG_V8_25_KATZ_GEOMETRY_REPAIR_PACKAGE/PACKAGE_MANIFEST.json",
+    "UNIVERSAL_LOG_V8_25_KATZ_GEOMETRY_REPAIR_PACKAGE/SHA256SUMS.txt"
+   ],
+   "octets": 3032672,
+   "fichiers": 160,
+   "dossiers": 13,
+   "entrees": 173,
+   "testzip": "OK",
+   "sha256sums": [
+    {
+     "membre": "UNIVERSAL_LOG_V8_25_KATZ_GEOMETRY_REPAIR_PACKAGE/SHA256SUMS.txt",
+     "lignes": 159,
+     "ok": 159,
+     "hash_ko": 0,
+     "introuvables": 0,
+     "illisibles": 0,
+     "exemples_ko": []
+    }
+   ],
+   "manifeste": {
+    "membre": "UNIVERSAL_LOG_V8_25_KATZ_GEOMETRY_REPAIR_PACKAGE/PACKAGE_MANIFEST.json",
+    "comptes_declares": {
+     "file_count": 158
+    },
+    "version": "8.25.0",
+    "fichiers_listes": 158,
+    "liste_ok": 158,
+    "liste_hash_ko": 0,
+    "liste_introuvables": 0,
+    "liste_sans_hash": 0
+   }
+  },
+  {
+   "zip": "UNIVERSAL_LOG_V8_26_METRIC_HARMONIZATION_PACKAGE.zip",
+   "membres_hors_manifeste": [
+    "UNIVERSAL_LOG_V8_26_METRIC_HARMONIZATION_PACKAGE/PACKAGE_MANIFEST.json",
+    "UNIVERSAL_LOG_V8_26_METRIC_HARMONIZATION_PACKAGE/SHA256SUMS.txt"
+   ],
+   "octets": 3985864,
+   "fichiers": 113,
+   "dossiers": 17,
+   "entrees": 130,
+   "testzip": "OK",
+   "sha256sums": [
+    {
+     "membre": "UNIVERSAL_LOG_V8_26_METRIC_HARMONIZATION_PACKAGE/SHA256SUMS.txt",
+     "lignes": 112,
+     "ok": 112,
+     "hash_ko": 0,
+     "introuvables": 0,
+     "illisibles": 0,
+     "exemples_ko": []
+    }
+   ],
+   "manifeste": {
+    "membre": "UNIVERSAL_LOG_V8_26_METRIC_HARMONIZATION_PACKAGE/PACKAGE_MANIFEST.json",
+    "comptes_declares": {
+     "file_count": 111
+    },
+    "version": "8.26.0",
+    "fichiers_listes": 111,
+    "liste_ok": 111,
+    "liste_hash_ko": 0,
+    "liste_introuvables": 0,
+    "liste_sans_hash": 0
+   }
+  },
+  {
+   "zip": "UNIVERSAL_LOG_V8_27_MATCHED_STABILITY_VALIDATION_PACKAGE.zip",
+   "membres_hors_manifeste": [
+    "UNIVERSAL_LOG_V8_27_MATCHED_STABILITY_VALIDATION_PACKAGE/PACKAGE_MANIFEST.json",
+    "UNIVERSAL_LOG_V8_27_MATCHED_STABILITY_VALIDATION_PACKAGE/SHA256SUMS.txt"
+   ],
+   "octets": 7025891,
+   "fichiers": 160,
+   "dossiers": 25,
+   "entrees": 185,
+   "testzip": "OK",
+   "sha256sums": [
+    {
+     "membre": "UNIVERSAL_LOG_V8_27_MATCHED_STABILITY_VALIDATION_PACKAGE/SHA256SUMS.txt",
+     "lignes": 159,
+     "ok": 159,
+     "hash_ko": 0,
+     "introuvables": 0,
+     "illisibles": 0,
+     "exemples_ko": []
+    }
+   ],
+   "manifeste": {
+    "membre": "UNIVERSAL_LOG_V8_27_MATCHED_STABILITY_VALIDATION_PACKAGE/PACKAGE_MANIFEST.json",
+    "comptes_declares": {
+     "file_count": 158
+    },
+    "version": "8.27.0",
+    "fichiers_listes": 158,
+    "liste_ok": 158,
+    "liste_hash_ko": 0,
+    "liste_introuvables": 0,
+    "liste_sans_hash": 0
+   }
+  },
+  {
+   "zip": "UNIVERSAL_LOG_V8_28_ANCHOR_PROJECTION_CALIBRATION_PACKAGE.zip",
+   "membres_hors_manifeste": [
+    "UNIVERSAL_LOG_V8_28_ANCHOR_PROJECTION_CALIBRATION_PACKAGE/PACKAGE_MANIFEST.json",
+    "UNIVERSAL_LOG_V8_28_ANCHOR_PROJECTION_CALIBRATION_PACKAGE/SHA256SUMS.txt"
+   ],
+   "octets": 7729042,
+   "fichiers": 189,
+   "dossiers": 31,
+   "entrees": 220,
+   "testzip": "OK",
+   "sha256sums": [
+    {
+     "membre": "UNIVERSAL_LOG_V8_28_ANCHOR_PROJECTION_CALIBRATION_PACKAGE/SHA256SUMS.txt",
+     "lignes": 188,
+     "ok": 188,
+     "hash_ko": 0,
+     "introuvables": 0,
+     "illisibles": 0,
+     "exemples_ko": []
+    }
+   ],
+   "manifeste": {
+    "membre": "UNIVERSAL_LOG_V8_28_ANCHOR_PROJECTION_CALIBRATION_PACKAGE/PACKAGE_MANIFEST.json",
+    "comptes_declares": {
+     "file_count_excluding_manifest_and_checksum_list": 187
+    },
+    "version": "8.28.0",
+    "fichiers_listes": 187,
+    "liste_ok": 187,
+    "liste_hash_ko": 0,
+    "liste_introuvables": 0,
+    "liste_sans_hash": 0
+   }
+  },
+  {
+   "zip": "UNIVERSAL_LOG_V8_29_SAME_ESTIMAND_CONVERGENCE_PACKAGE.zip",
+   "membres_hors_manifeste": [
+    "UNIVERSAL_LOG_V8_29_SAME_ESTIMAND_CONVERGENCE_PACKAGE/PACKAGE_MANIFEST.json",
+    "UNIVERSAL_LOG_V8_29_SAME_ESTIMAND_CONVERGENCE_PACKAGE/SHA256SUMS.txt"
+   ],
+   "octets": 2029412,
+   "fichiers": 54,
+   "dossiers": 14,
+   "entrees": 68,
+   "testzip": "OK",
+   "sha256sums": [
+    {
+     "membre": "UNIVERSAL_LOG_V8_29_SAME_ESTIMAND_CONVERGENCE_PACKAGE/SHA256SUMS.txt",
+     "lignes": 53,
+     "ok": 53,
+     "hash_ko": 0,
+     "introuvables": 0,
+     "illisibles": 0,
+     "exemples_ko": []
+    }
+   ],
+   "manifeste": {
+    "membre": "UNIVERSAL_LOG_V8_29_SAME_ESTIMAND_CONVERGENCE_PACKAGE/PACKAGE_MANIFEST.json",
+    "comptes_declares": {
+     "file_count_excluding_manifest_checksum": 52
+    },
+    "version": "8.29.0",
+    "fichiers_listes": 52,
+    "liste_ok": 52,
+    "liste_hash_ko": 0,
+    "liste_introuvables": 0,
+    "liste_sans_hash": 0
+   }
+  },
+  {
+   "zip": "UNIVERSAL_LOG_V8_30_INTRINSIC_DYNAMICAL_GEOMETRY_BRIDGE_PACKAGE.zip",
+   "membres_hors_manifeste": [
+    "UNIVERSAL_LOG_V8_30_INTRINSIC_DYNAMICAL_GEOMETRY_BRIDGE_PACKAGE/PACKAGE_MANIFEST.json",
+    "UNIVERSAL_LOG_V8_30_INTRINSIC_DYNAMICAL_GEOMETRY_BRIDGE_PACKAGE/SHA256SUMS.txt"
+   ],
+   "octets": 1010893,
+   "fichiers": 49,
+   "dossiers": 15,
+   "entrees": 64,
+   "testzip": "OK",
+   "sha256sums": [
+    {
+     "membre": "UNIVERSAL_LOG_V8_30_INTRINSIC_DYNAMICAL_GEOMETRY_BRIDGE_PACKAGE/SHA256SUMS.txt",
+     "lignes": 48,
+     "ok": 48,
+     "hash_ko": 0,
+     "introuvables": 0,
+     "illisibles": 0,
+     "exemples_ko": []
+    }
+   ],
+   "manifeste": {
+    "membre": "UNIVERSAL_LOG_V8_30_INTRINSIC_DYNAMICAL_GEOMETRY_BRIDGE_PACKAGE/PACKAGE_MANIFEST.json",
+    "comptes_declares": {
+     "file_count_excluding_manifest_checksum": 47
+    },
+    "version": "8.30.0",
+    "fichiers_listes": 47,
+    "liste_ok": 47,
+    "liste_hash_ko": 0,
+    "liste_introuvables": 0,
+    "liste_sans_hash": 0
+   }
+  },
+  {
+   "zip": "UNIVERSAL_LOG_V8_31_MULTISCALE_TENSION_SPECTRUM_PACKAGE.zip",
+   "membres_hors_manifeste": [
+    "UNIVERSAL_LOG_V8_31_MULTISCALE_TENSION_SPECTRUM_PACKAGE/PACKAGE_MANIFEST.json",
+    "UNIVERSAL_LOG_V8_31_MULTISCALE_TENSION_SPECTRUM_PACKAGE/SHA256SUMS.txt"
+   ],
+   "octets": 2083763,
+   "fichiers": 54,
+   "dossiers": 15,
+   "entrees": 69,
+   "testzip": "OK",
+   "sha256sums": [
+    {
+     "membre": "UNIVERSAL_LOG_V8_31_MULTISCALE_TENSION_SPECTRUM_PACKAGE/SHA256SUMS.txt",
+     "lignes": 53,
+     "ok": 53,
+     "hash_ko": 0,
+     "introuvables": 0,
+     "illisibles": 0,
+     "exemples_ko": []
+    }
+   ],
+   "manifeste": {
+    "membre": "UNIVERSAL_LOG_V8_31_MULTISCALE_TENSION_SPECTRUM_PACKAGE/PACKAGE_MANIFEST.json",
+    "comptes_declares": {
+     "file_count_excluding_manifest_and_checksum": 52
+    },
+    "version": "8.31.0",
+    "fichiers_listes": 52,
+    "liste_ok": 52,
+    "liste_hash_ko": 0,
+    "liste_introuvables": 0,
+    "liste_sans_hash": 0
+   }
+  },
+  {
+   "zip": "UNIVERSAL_LOG_V8_32_CROSS_SYSTEM_REPLICATION_PACKAGE.zip",
+   "membres_hors_manifeste": [
+    "UNIVERSAL_LOG_V8_32_CROSS_SYSTEM_REPLICATION_PACKAGE/PACKAGE_MANIFEST.json",
+    "UNIVERSAL_LOG_V8_32_CROSS_SYSTEM_REPLICATION_PACKAGE/SHA256SUMS.txt",
+    "UNIVERSAL_LOG_V8_32_CROSS_SYSTEM_REPLICATION_PACKAGE/reference/v822/__pycache__/UNIVERSAL_LOG_v8_22_0_estimand_repair_mathematical_validation.cpython-313.pyc",
+    "UNIVERSAL_LOG_V8_32_CROSS_SYSTEM_REPLICATION_PACKAGE/reference/v826/__pycache__/UNIVERSAL_LOG_v8_26_metric_harmonization.cpython-313.pyc",
+    "UNIVERSAL_LOG_V8_32_CROSS_SYSTEM_REPLICATION_PACKAGE/scripts/v832/__pycache__/build_v832_reports.cpython-313.pyc",
+    "UNIVERSAL_LOG_V8_32_CROSS_SYSTEM_REPLICATION_PACKAGE/scripts/v832/__pycache__/run_v832_cross_system_replication.cpython-313.pyc",
+    "UNIVERSAL_LOG_V8_32_CROSS_SYSTEM_REPLICATION_PACKAGE/scripts/v832/__pycache__/run_v832_ising_theiler_sensitivity.cpython-313.pyc",
+    "UNIVERSAL_LOG_V8_32_CROSS_SYSTEM_REPLICATION_PACKAGE/scripts/v832/__pycache__/verify_v832_package.cpython-313.pyc"
+   ],
+   "octets": 3435308,
+   "fichiers": 143,
+   "dossiers": 25,
+   "entrees": 168,
+   "testzip": "OK",
+   "sha256sums": [
+    {
+     "membre": "UNIVERSAL_LOG_V8_32_CROSS_SYSTEM_REPLICATION_PACKAGE/SHA256SUMS.txt",
+     "lignes": 136,
+     "ok": 136,
+     "hash_ko": 0,
+     "introuvables": 0,
+     "illisibles": 0,
+     "exemples_ko": []
+    }
+   ],
+   "manifeste": {
+    "membre": "UNIVERSAL_LOG_V8_32_CROSS_SYSTEM_REPLICATION_PACKAGE/PACKAGE_MANIFEST.json",
+    "comptes_declares": {
+     "file_count_excluding_manifest_and_checksum": 135
+    },
+    "version": "8.32.0",
+    "fichiers_listes": 135,
+    "liste_ok": 135,
+    "liste_hash_ko": 0,
+    "liste_introuvables": 0,
+    "liste_sans_hash": 0
+   }
+  },
+  {
+   "zip": "UNIVERSAL_LOG_V8_33_POWER_IDENTIFIABILITY_PACKAGE.zip",
+   "membres_hors_manifeste": [
+    "UNIVERSAL_LOG_V8_33_POWER_IDENTIFIABILITY_PACKAGE/PACKAGE_MANIFEST.json",
+    "UNIVERSAL_LOG_V8_33_POWER_IDENTIFIABILITY_PACKAGE/SHA256SUMS.txt"
+   ],
+   "octets": 4247012,
+   "fichiers": 183,
+   "dossiers": 0,
+   "entrees": 183,
+   "testzip": "OK",
+   "sha256sums": [
+    {
+     "membre": "UNIVERSAL_LOG_V8_33_POWER_IDENTIFIABILITY_PACKAGE/SHA256SUMS.txt",
+     "lignes": 182,
+     "ok": 182,
+     "hash_ko": 0,
+     "introuvables": 0,
+     "illisibles": 0,
+     "exemples_ko": []
+    }
+   ],
+   "manifeste": {
+    "membre": "UNIVERSAL_LOG_V8_33_POWER_IDENTIFIABILITY_PACKAGE/PACKAGE_MANIFEST.json",
+    "comptes_declares": {
+     "file_count_excluding_manifest_and_checksum": 181
+    },
+    "version": "8.33.0",
+    "fichiers_listes": 181,
+    "liste_ok": 181,
+    "liste_hash_ko": 0,
+    "liste_introuvables": 0,
+    "liste_sans_hash": 0
+   }
+  },
+  {
+   "zip": "UNIVERSAL_LOG_V8_34_NULL_ANCHOR_CALIBRATION_PACKAGE.zip",
+   "membres_hors_manifeste": [
+    "UNIVERSAL_LOG_V8_34_NULL_ANCHOR_CALIBRATION_PACKAGE/PACKAGE_MANIFEST.json",
+    "UNIVERSAL_LOG_V8_34_NULL_ANCHOR_CALIBRATION_PACKAGE/SHA256SUMS.txt"
+   ],
+   "octets": 1007954,
+   "fichiers": 46,
+   "dossiers": 14,
+   "entrees": 60,
+   "testzip": "OK",
+   "sha256sums": [
+    {
+     "membre": "UNIVERSAL_LOG_V8_34_NULL_ANCHOR_CALIBRATION_PACKAGE/SHA256SUMS.txt",
+     "lignes": 45,
+     "ok": 45,
+     "hash_ko": 0,
+     "introuvables": 0,
+     "illisibles": 0,
+     "exemples_ko": []
+    }
+   ],
+   "manifeste": {
+    "membre": "UNIVERSAL_LOG_V8_34_NULL_ANCHOR_CALIBRATION_PACKAGE/PACKAGE_MANIFEST.json",
+    "comptes_declares": {
+     "file_count_excluding_manifest_and_checksum": 44
+    },
+    "version": "8.34.0",
+    "fichiers_listes": 44,
+    "liste_ok": 44,
+    "liste_hash_ko": 0,
+    "liste_introuvables": 0,
+    "liste_sans_hash": 0
+   }
+  },
+  {
+   "zip": "UNIVERSAL_LOG_V8_35_SPECTRAL_MULTIFRACTAL_VALIDATION_PACKAGE.zip",
+   "membres_hors_manifeste": [
+    "UNIVERSAL_LOG_V8_35_SPECTRAL_MULTIFRACTAL_VALIDATION_PACKAGE/PACKAGE_MANIFEST.json",
+    "UNIVERSAL_LOG_V8_35_SPECTRAL_MULTIFRACTAL_VALIDATION_PACKAGE/SHA256SUMS.txt"
+   ],
+   "octets": 704133,
+   "fichiers": 50,
+   "dossiers": 13,
+   "entrees": 63,
+   "testzip": "OK",
+   "sha256sums": [
+    {
+     "membre": "UNIVERSAL_LOG_V8_35_SPECTRAL_MULTIFRACTAL_VALIDATION_PACKAGE/SHA256SUMS.txt",
+     "lignes": 49,
+     "ok": 49,
+     "hash_ko": 0,
+     "introuvables": 0,
+     "illisibles": 0,
+     "exemples_ko": []
+    }
+   ],
+   "manifeste": {
+    "membre": "UNIVERSAL_LOG_V8_35_SPECTRAL_MULTIFRACTAL_VALIDATION_PACKAGE/PACKAGE_MANIFEST.json",
+    "comptes_declares": {
+     "file_count_excluding_manifest_and_checksum": 48
+    },
+    "version": "8.35.0",
+    "fichiers_listes": 48,
+    "liste_ok": 48,
+    "liste_hash_ko": 0,
+    "liste_introuvables": 0,
+    "liste_sans_hash": 0
+   }
+  },
+  {
+   "zip": "UNIVERSAL_LOG_V8_36_DOMAIN_TRANSFER_CONDITIONAL_INDEPENDENCE_PACKAGE.zip",
+   "membres_hors_manifeste": [
+    "UNIVERSAL_LOG_V8_36_DOMAIN_TRANSFER_CONDITIONAL_INDEPENDENCE_PACKAGE/PACKAGE_MANIFEST.json",
+    "UNIVERSAL_LOG_V8_36_DOMAIN_TRANSFER_CONDITIONAL_INDEPENDENCE_PACKAGE/SHA256SUMS.txt"
+   ],
+   "octets": 22763210,
+   "fichiers": 50,
+   "dossiers": 20,
+   "entrees": 70,
+   "testzip": "OK",
+   "sha256sums": [
+    {
+     "membre": "UNIVERSAL_LOG_V8_36_DOMAIN_TRANSFER_CONDITIONAL_INDEPENDENCE_PACKAGE/SHA256SUMS.txt",
+     "lignes": 49,
+     "ok": 49,
+     "hash_ko": 0,
+     "introuvables": 0,
+     "illisibles": 0,
+     "exemples_ko": []
+    }
+   ],
+   "manifeste": {
+    "membre": "UNIVERSAL_LOG_V8_36_DOMAIN_TRANSFER_CONDITIONAL_INDEPENDENCE_PACKAGE/PACKAGE_MANIFEST.json",
+    "comptes_declares": {
+     "file_count_excluding_manifest_and_checksum": 48
+    },
+    "version": "8.36.0",
+    "fichiers_listes": 48,
+    "liste_ok": 48,
+    "liste_hash_ko": 0,
+    "liste_introuvables": 0,
+    "liste_sans_hash": 0
+   }
+  },
+  {
+   "zip": "UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION.zip",
+   "membres_hors_manifeste": [
+    "UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/MANIFEST.json",
+    "UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/SHA256SUMS.txt"
+   ],
+   "octets": 11400,
+   "fichiers": 12,
+   "dossiers": 0,
+   "entrees": 12,
+   "testzip": "OK",
+   "sha256sums": [
+    {
+     "membre": "UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/SHA256SUMS.txt",
+     "lignes": 10,
+     "ok": 10,
+     "hash_ko": 0,
+     "introuvables": 0,
+     "illisibles": 0,
+     "exemples_ko": []
+    }
+   ],
+   "manifeste": {
+    "membre": "UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/MANIFEST.json",
+    "comptes_declares": {},
+    "version": null,
+    "fichiers_listes": 10,
+    "liste_ok": 10,
+    "liste_hash_ko": 0,
+    "liste_introuvables": 0,
+    "liste_sans_hash": 0
+   }
+  },
+  {
+   "zip": "UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION.zip",
+   "membres_hors_manifeste": null,
+   "octets": 15596,
+   "fichiers": 9,
+   "dossiers": 6,
+   "entrees": 15,
+   "testzip": "OK",
+   "sha256sums": [],
+   "manifeste": null
+  },
+  {
+   "zip": "UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE.zip",
+   "membres_hors_manifeste": [
+    "UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/PACKAGE_MANIFEST.json",
+    "UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/SHA256SUMS.txt",
+    "UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/runtime/engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/SHA256SUMS.txt",
+    "UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/tests/v838_archive_integrity.json",
+    "UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/tests/v838_archive_integrity_stdout.json"
+   ],
+   "octets": 37959805,
+   "fichiers": 84,
+   "dossiers": 59,
+   "entrees": 143,
+   "testzip": "OK",
+   "sha256sums": [
+    {
+     "membre": "UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/SHA256SUMS.txt",
+     "lignes": 80,
+     "ok": 80,
+     "hash_ko": 0,
+     "introuvables": 0,
+     "illisibles": 0,
+     "exemples_ko": []
+    },
+    {
+     "membre": "UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/runtime/engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/SHA256SUMS.txt",
+     "lignes": 10,
+     "ok": 8,
+     "hash_ko": 2,
+     "introuvables": 0,
+     "illisibles": 0,
+     "exemples_ko": [
+      "results/v8371_monte_carlo_results.json",
+      "results/v8371_monte_carlo_summary.csv"
+     ]
+    }
+   ],
+   "manifeste": {
+    "membre": "UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/PACKAGE_MANIFEST.json",
+    "comptes_declares": {
+     "file_count_excluding_manifest_checksum_and_mutable_self_audit_outputs": 79
+    },
+    "version": "8.38.0",
+    "fichiers_listes": 79,
+    "liste_ok": 79,
+    "liste_hash_ko": 0,
+    "liste_introuvables": 0,
+    "liste_sans_hash": 0
+   }
+  }
+ ],
+ "manifestes_niveau_superieur": [
+  {
+   "fichier": "PACKAGE_MANIFEST.json",
+   "octets": 42006,
+   "comptes_declares": {
+    "file_count_excluding_manifest_and_checksum": 138
+   },
+   "version": "8.38.1",
+   "package": "UNIVERSAL_LOG T_log COMPLETE ARCHIVE",
+   "fichiers_listes": 138
+  },
+  {
+   "fichier": "PACKAGE_MANIFEST__10067709.json",
+   "octets": 25224,
+   "comptes_declares": {
+    "file_count": 111
+   },
+   "version": "8.26.0",
+   "package": "UNIVERSAL_LOG V8.26 — Metric Harmonization & Cross-Domain Invariance",
+   "fichiers_listes": 111
+  },
+  {
+   "fichier": "PACKAGE_MANIFEST__23dc2058.json",
+   "octets": 41662,
+   "comptes_declares": {
+    "file_count": 202
+   },
+   "version": "8.18.0",
+   "package": "UNIVERSAL_LOG V8.18.0 — Dual Tension / Holographic Engine",
+   "fichiers_listes": 202
+  },
+  {
+   "fichier": "PACKAGE_MANIFEST__26fe4d16.json",
+   "octets": 18143,
+   "comptes_declares": {
+    "file_count_excluding_manifest_checksum_and_mutable_self_audit_outputs": 79
+   },
+   "version": "8.38.0",
+   "package": "UNIVERSAL_LOG V8.38 MASTER MONOLITH ARCHIVE",
+   "fichiers_listes": 79
+  },
+  {
+   "fichier": "PACKAGE_MANIFEST__2d4e5767.json",
+   "octets": 8832,
+   "comptes_declares": {
+    "file_count": 36
+   },
+   "version": "8.21.0",
+   "package": "UNIVERSAL_LOG V8.21 — Estimand & Method Contract Audit",
+   "fichiers_listes": 36
+  },
+  {
+   "fichier": "PACKAGE_MANIFEST__94b2b16c.json",
+   "octets": 22792,
+   "comptes_declares": {
+    "file_count": 105
+   },
+   "version": "8.23.0",
+   "package": "UNIVERSAL_LOG V8.23 — Uncertainty, Null Calibration & Cross-Scale Validation",
+   "fichiers_listes": 105
+  },
+  {
+   "fichier": "SHA256SUMS.txt",
+   "octets": 8944,
+   "lignes": 79
+  },
+  {
+   "fichier": "SHA256SUMS__c0fd0fe3.txt",
+   "octets": 10309,
+   "lignes": 80
+  }
+ ],
+ "payloads": [
+  {
+   "fichier": "UNIVERSAL_LOG_COMPLETE_ARCHIVE_MONOLITH_V8_38_1.py",
+   "octets": 4854543,
+   "sha256_fichier": "355b055e66c47a6d7930a5ef49ea2dbb59bc95ee1424515bd9c4ac17a2bf7571",
+   "version_declaree": "8.38.1-complete-archive-monolith",
+   "payload_sha256_declare": "d0e7ccc7594ada03bd6e0e195bda6e96cdcd277250ff41d9db3729ba7be8e669",
+   "payload_octets": 3626023,
+   "payload_sha256_mesure": "d0e7ccc7594ada03bd6e0e195bda6e96cdcd277250ff41d9db3729ba7be8e669",
+   "payload_conforme": true,
+   "magic": "504b0304",
+   "payload_zip_fichiers": 5,
+   "payload_zip_dossiers": 0,
+   "payload_zip_testzip": "OK",
+   "payload_zip_membres": [
+    "UNIVERSAL_LOG_V8_38_MASTER_MONOLITH.py",
+    "UNIVERSAL_LOG_ARCHIVE_MONOLITH.py",
+    "TLog.txt",
+    "UNIVERSAL_LOG_V8_12_ORIGINAL.py",
+    "V838_INDEX_SOURCES_ET_PROVENANCE_FR.md"
+   ],
+   "payload_zip_octets_decompresses": 5262792
+  },
+  {
+   "fichier": "UNIVERSAL_LOG_COMPLETE_ARCHIVE_MONOLITH_V8_38_2.py",
+   "octets": 4947678,
+   "sha256_fichier": "cb85df702f0cc91d479f75cca65841916f1b961f955df168e820a5560ac82128",
+   "version_declaree": "8.38.2-complete-archive-monolith",
+   "payload_sha256_declare": "6ed39bd4a5db8132393639cad311362d1c5f7ae33faea6ce23890393233491e3",
+   "payload_octets": 3642529,
+   "payload_sha256_mesure": "6ed39bd4a5db8132393639cad311362d1c5f7ae33faea6ce23890393233491e3",
+   "payload_conforme": true,
+   "magic": "504b0304",
+   "payload_zip_fichiers": 5,
+   "payload_zip_dossiers": 0,
+   "payload_zip_testzip": "OK",
+   "payload_zip_membres": [
+    "UNIVERSAL_LOG_V8_12_ORIGINAL.py",
+    "TLog.txt",
+    "UNIVERSAL_LOG_V8_38_MASTER_MONOLITH.py",
+    "UNIVERSAL_LOG_ARCHIVE_MONOLITH.py",
+    "V838_INDEX_SOURCES_ET_PROVENANCE_FR.md"
+   ],
+   "payload_zip_octets_decompresses": 5295277
+  },
+  {
+   "fichier": "UNIVERSAL_LOG_COMPLETE_ARCHIVE_MONOLITH_V8_39_0.py",
+   "octets": 5697229,
+   "sha256_fichier": "f85bf8a48c5a1e4453f51a29b23a82c573558d20b8924fee07da371002db9757",
+   "version_declaree": "8.39.0-complete-archive-monolith",
+   "payload_sha256_declare": "0f23efc071bfee495455d3660526b43844a0ae50eacb1e6cf4518c23a47f6158",
+   "payload_octets": 4254194,
+   "payload_sha256_mesure": "0f23efc071bfee495455d3660526b43844a0ae50eacb1e6cf4518c23a47f6158",
+   "payload_conforme": true,
+   "magic": "504b0304",
+   "payload_zip_fichiers": 26,
+   "payload_zip_dossiers": 0,
+   "payload_zip_testzip": "OK",
+   "payload_zip_membres": [
+    "UNIVERSAL_LOG_V8_12_ORIGINAL.py",
+    "TLog.txt",
+    "UNIVERSAL_LOG_V8_38_MASTER_MONOLITH.py",
+    "UNIVERSAL_LOG_ARCHIVE_MONOLITH.py",
+    "V838_INDEX_SOURCES_ET_PROVENANCE_FR.md",
+    "source_inputs/UNIVERSAL_LOG_v8_19_0_geometric_tension_falsification_engine.py.txt",
+    "source_inputs/TLog_user_upload.txt",
+    "docs/V8382_RAPPORT_CALIBRATION_ESTIMATEURS_FR.md",
+    "docs/V8382_CONTRAT_EXPERIMENTAL_FR.md",
+    "docs/V8382_ARCHIVE_INTEGRITY.json",
+    "engines/v8390/UNIVERSAL_LOG_V8_39_REFERENCE_SCOPE_ENGINE.py",
+    "docs/V8390_RAPPORT_PORTÉE_DREF_FR.md",
+    "docs/V8390_CONTRAT_REFERENCE_FR.md",
+    "docs/CHANGELOG_V8_39_0.md",
+    "docs/README_V8390_FR.md",
+    "tests/v8390_self_test.json",
+    "engines/v8390/package_data/v8382/v8382_29_agent_noncollapsing_spectrum.csv",
+    "engines/v8390/package_data/v8382/v8382_series_signatures.csv",
+    "engines/v8390/package_data/v8382/v8382_truth_matched_calibration.csv",
+    "engines/v8390/package_data/v8382/v8382_key_results.json",
+    "results/v8390/v8390_estimand_family_inventory.csv",
+    "results/v8390/v8390_key_results.json",
+    "results/v8390/v8390_method_estimand_audit.csv",
+    "results/v8390/v8390_reference_gate_audit.csv",
+    "results/v8390/v8390_reference_sensitivity_noncollapsing.csv",
+    "results/v8390/v8390_truth_calibration_coverage.csv"
+   ],
+   "payload_zip_octets_decompresses": 11502898
+  },
+  {
+   "fichier": "UNIVERSAL_LOG_V8_38_MASTER_MONOLITH.py",
+   "octets": 1882460,
+   "sha256_fichier": "fddf2a488f79051973a59accc85cfb0ee254e2f81fae7a47d7a413c65918cfee",
+   "version_declaree": "8.38.0-master-monolith",
+   "payload_sha256_declare": "a5be403fb8f7c0d45cbf8886e92617d90996cea4619e8ac6fae0ec5fb52164ad",
+   "payload_octets": 1315181,
+   "payload_sha256_mesure": "a5be403fb8f7c0d45cbf8886e92617d90996cea4619e8ac6fae0ec5fb52164ad",
+   "payload_conforme": true,
+   "magic": "504b0304",
+   "payload_zip_fichiers": 39,
+   "payload_zip_dossiers": 0,
+   "payload_zip_testzip": "OK",
+   "payload_zip_membres": [
+    "engines/v812/UNIVERSAL_LOG_V8_12_MONOLITH.py",
+    "engines/v822/UNIVERSAL_LOG_v8_22.py",
+    "engines/v826/UNIVERSAL_LOG_v8_26.py",
+    "engines/v826/reference/Universal Log V8 12 0 Agents Monolith Dual Axis.py",
+    "engines/v835/package/TLog.txt",
+    "engines/v835/package/reference/user_sources/TLog.txt",
+    "engines/v835/package/reference/user_sources/Universal Log V8 12 0 Agents Monolith Dual Axis.py",
+    "engines/v835/package/scripts/v835/build_v835_reports.py",
+    "engines/v835/package/scripts/v835/run_v835_spectral_multifractal.py",
+    "engines/v835/package/scripts/v835/verify_v835_package.py",
+    "engines/v836/package/TLog.txt",
+    "engines/v836/package/reference/user_sources/TLog.txt",
+    "engines/v836/package/reference/user_sources/UNIVERSAL_LOG_v8_22_0_estimand_repair_mathematical_validation.py",
+    "engines/v836/package/reference/user_sources/UNIVERSAL_LOG_v8_26_metric_harmonization.py",
+    "engines/v836/package/reference/user_sources/Universal Log V8 12 0 Agents Monolith Dual Axis.py",
+    "engines/v836/package/reference/user_sources/run_v835_spectral_multifractal.py",
+    "engines/v836/package/scripts/v836/build_v836_reports.py",
+    "engines/v836/package/scripts/v836/run_v836_domain_transfer.py",
+    "engines/v836/package/scripts/v836/verify_v836_package.py",
+    "engines/v837/UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/CHANGELOG.md",
+    "engines/v837/UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/README.md",
+    "engines/v837/UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/docs/V837_CONTRAT_PREENREGISTREMENT_FR.md",
+    "engines/v837/UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/results/audit_stdout.json",
+    "engines/v837/UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/results/v837_design_audit.json",
+    "engines/v837/UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/results/v837_replication_matrix.csv",
+    "engines/v837/UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/scripts/audit_v837_design.py",
+    "engines/v837/UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/tests/v837_design_audit.txt",
+    "engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/CHANGELOG.md",
+    "engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/MANIFEST.json",
+    "engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/README.md",
+    "engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/SHA256SUMS.txt",
+    "engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/docs/ERRATUM_V837.md",
+    "engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/docs/V8371_RAPPORT_FR.md",
+    "engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/docs/V8371_RESULTATS_MONTE_CARLO_FR.md",
+    "engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/results/run_stdout.json",
+    "engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/results/v8371_monte_carlo_results.json",
+    "engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/results/v8371_monte_carlo_summary.csv",
+    "engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/scripts/run_v8371_monte_carlo.py",
+    "engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/tests/validation.txt"
+   ],
+   "payload_zip_octets_decompresses": 5145701
+  },
+  {
+   "fichier": "UNIVERSAL_LOG_V8_38_MASTER_MONOLITH__371ff0e9.py",
+   "octets": 1914945,
+   "sha256_fichier": "371ff0e9b5e56c0d295212a1ce5ed7c4c3585e21c3e5aa7774c44cc552ee206a",
+   "version_declaree": "8.38.2-master-monolith",
+   "payload_sha256_declare": "22b809cf96e9325106e344a829eb97d41bc5edd96c7c90ec15b78c430b9f3511",
+   "payload_octets": 1337758,
+   "payload_sha256_mesure": "22b809cf96e9325106e344a829eb97d41bc5edd96c7c90ec15b78c430b9f3511",
+   "payload_conforme": true,
+   "magic": "504b0304",
+   "payload_zip_fichiers": 40,
+   "payload_zip_dossiers": 36,
+   "payload_zip_testzip": "OK",
+   "payload_zip_membres": [
+    "engines/v822/UNIVERSAL_LOG_v8_22.py",
+    "engines/v826/UNIVERSAL_LOG_v8_26.py",
+    "engines/v826/reference/Universal Log V8 12 0 Agents Monolith Dual Axis.py",
+    "engines/v835/package/reference/user_sources/TLog.txt",
+    "engines/v835/package/reference/user_sources/Universal Log V8 12 0 Agents Monolith Dual Axis.py",
+    "engines/v835/package/TLog.txt",
+    "engines/v835/package/scripts/v835/build_v835_reports.py",
+    "engines/v835/package/scripts/v835/run_v835_spectral_multifractal.py",
+    "engines/v835/package/scripts/v835/verify_v835_package.py",
+    "engines/v8382/UNIVERSAL_LOG_V8_38_2_SCIENTIFIC_ESTIMATOR_BENCHMARK.py",
+    "engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/SHA256SUMS.txt",
+    "engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/README.md",
+    "engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/tests/validation.txt",
+    "engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/docs/V8371_RAPPORT_FR.md",
+    "engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/docs/ERRATUM_V837.md",
+    "engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/docs/V8371_RESULTATS_MONTE_CARLO_FR.md",
+    "engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/MANIFEST.json",
+    "engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/results/v8371_monte_carlo_results.json",
+    "engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/results/v8371_monte_carlo_summary.csv",
+    "engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/results/run_stdout.json",
+    "engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/scripts/run_v8371_monte_carlo.py",
+    "engines/v8371/UNIVERSAL_LOG_V8_37_1_MONTE_CARLO_POWER_VALIDATION/CHANGELOG.md",
+    "engines/v812/UNIVERSAL_LOG_V8_12_MONOLITH.py",
+    "engines/v837/UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/README.md",
+    "engines/v837/UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/tests/v837_design_audit.txt",
+    "engines/v837/UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/docs/V837_CONTRAT_PREENREGISTREMENT_FR.md",
+    "engines/v837/UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/results/audit_stdout.json",
+    "engines/v837/UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/results/v837_replication_matrix.csv",
+    "engines/v837/UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/results/v837_design_audit.json",
+    "engines/v837/UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/scripts/audit_v837_design.py",
+    "engines/v837/UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/CHANGELOG.md",
+    "engines/v836/package/reference/user_sources/run_v835_spectral_multifractal.py",
+    "engines/v836/package/reference/user_sources/TLog.txt",
+    "engines/v836/package/reference/user_sources/UNIVERSAL_LOG_v8_22_0_estimand_repair_mathematical_validation.py",
+    "engines/v836/package/reference/user_sources/UNIVERSAL_LOG_v8_26_metric_harmonization.py",
+    "engines/v836/package/reference/user_sources/Universal Log V8 12 0 Agents Monolith Dual Axis.py",
+    "engines/v836/package/TLog.txt",
+    "engines/v836/package/scripts/v836/build_v836_reports.py",
+    "engines/v836/package/scripts/v836/run_v836_domain_transfer.py",
+    "engines/v836/package/scripts/v836/verify_v836_package.py"
+   ],
+   "payload_zip_octets_decompresses": 5164812
+  },
+  {
+   "fichier": "UNIVERSAL_LOG_ARCHIVE_MONOLITH.py",
+   "octets": 2676380,
+   "sha256_fichier": "96733c3f8ff69625bf6faf1ec10759ad7371839d9d8138de9e58e8745fa8f7cc",
+   "version_declaree": null,
+   "payload_sha256_declare": null,
+   "payload_octets": 2001160,
+   "payload_sha256_mesure": "d024e90c02d36954c225edccef404f6afb8029bb5cf4cf8e6517f45aa955b7f2",
+   "payload_conforme": false,
+   "magic": "504b0304",
+   "payload_zip_fichiers": 21,
+   "payload_zip_dossiers": 0,
+   "payload_zip_testzip": "OK",
+   "payload_zip_membres": [
+    "ARCHIVE_STATUS.md",
+    "README_FR.md",
+    "monte_carlo_v8371/v8371_monte_carlo_results.json",
+    "monte_carlo_v8371/run_v8371_monte_carlo.py",
+    "manifest/syntax_audit.json",
+    "manifest/MANIFEST.json",
+    "source_snapshots/UNIVERSAL_LOG_v8_15_0_domain_agnostic_structural_observation_engine.py",
+    "source_snapshots/UNIVERSAL_LOG_v8_19_0_geometric_tension_falsification_engine.py",
+    "source_snapshots/UNIVERSAL_LOG_v8_13_0_unified_observation_monolith.py",
+    "source_snapshots/UNIVERSAL_LOG_v8_21_1_scientific_contract_enforcement.py",
+    "source_snapshots/UNIVERSAL_LOG_v8_17_0_voie2_holographic_triangulation.py",
+    "source_snapshots/UNIVERSAL_LOG_v8_20_0_multiscale_falsification_reproducibility_engine.py",
+    "source_snapshots/UNIVERSAL_LOG_v8_18_0_dual_tension_holographic_engine.py",
+    "source_snapshots/UNIVERSAL_LOG_v8_21_0_estimand_method_contract_audit.py",
+    "source_snapshots/UNIVERSAL_LOG_v8_23_0_uncertainty_null_calibration_cross_scale.py",
+    "docs/v836_package_integrity.json",
+    "docs/V836_RAPPORT_TRANSFERT_INDEPENDANCE_FR.md",
+    "docs/V825_ADDENDUM_KATZ_TLOG.md",
+    "protocols/v837/v837_design_audit.json",
+    "protocols/v837/v837_replication_matrix.csv",
+    "protocols/v837/V837_CONTRAT_PREENREGISTREMENT_FR.md"
+   ],
+   "payload_zip_octets_decompresses": 7998473
+  }
+ ],
+ "csv_inventaire": [
+  {
+   "fichier": "tlog_familywise_calibration_499.csv",
+   "lignes_donnees": 24,
+   "colonnes": 30,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "family",
+    "methods",
+    "n_methods_declared",
+    "n_methods_observed",
+    "n_permutations_requested",
+    "n_permutations_valid",
+    "n_observations",
+    "observed_method_values",
+    "observed_family_median",
+    "observed_family_iqr",
+    "geometric_T_log_(d-4)ln(n)",
+    "family_consensus_eligible",
+    "status",
+    "reason",
+    "d_null_median",
+    "d_null_std",
+    "T_log_family_permutation",
+    "z_score",
+    "p_permutation",
+    "p_resolution",
+    "method_null_medians",
+    "L",
+    "source_chain_n",
+    "sampling",
+    "bonferroni_p_adj_all24",
+    "holm_p_adj_all24",
+    "holm_reject_all24",
+    "bonferroni_p_adj_consensus12",
+    "holm_p_adj_consensus12",
+    "holm_reject_consensus12"
+   ]
+  },
+  {
+   "fichier": "v815_estimator_metrics.csv",
+   "lignes_donnees": 182,
+   "colonnes": 7,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "test_family",
+    "structure",
+    "block",
+    "estimator",
+    "estimand",
+    "value",
+    "status"
+   ]
+  },
+  {
+   "fichier": "v817_ising_magnetization_summary.csv",
+   "lignes_donnees": 24,
+   "colonnes": 29,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "L",
+    "T",
+    "replicate",
+    "observable",
+    "n_system",
+    "n_observations",
+    "mean_m",
+    "sd_m",
+    "lag1_m",
+    "n_surrogates",
+    "bootstrap_common",
+    "triangulation_status",
+    "n_sat",
+    "n_crit",
+    "n_div",
+    "n_null",
+    "Ttri_sat_minus_null",
+    "Ttri_crit_minus_null",
+    "Ttri_div_minus_null",
+    "tri_magnitude_projection",
+    "tri_magnitude_interval_box",
+    "sat_q05_q95",
+    "crit_q05_q95",
+    "div_q05_q95",
+    "bootstrap_status",
+    "bootstrap_vector_ci95",
+    "bootstrap_magnitude_ci95",
+    "n_policy_z_max_abs_diff",
+    "n_policy_vector_max_abs_diff"
+   ]
+  },
+  {
+   "fichier": "v819_ising_method_perturbation_deltas.csv",
+   "lignes_donnees": 116,
+   "colonnes": 12,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "method",
+    "anchor",
+    "estimand",
+    "output_kind",
+    "perturbation",
+    "response_basis",
+    "delta",
+    "baseline_value",
+    "perturbed_value",
+    "baseline_geometric_tlog",
+    "perturbed_geometric_tlog",
+    "delta_calibrated_z"
+   ]
+  },
+  {
+   "fichier": "v820_confirmation_method_spectra.csv",
+   "lignes_donnees": 1740,
+   "colonnes": 15,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "file",
+    "L",
+    "T",
+    "replicate",
+    "seed",
+    "method",
+    "status",
+    "anchor",
+    "estimand",
+    "is_dimension",
+    "value",
+    "T_log_n_system",
+    "T_log_n_observations",
+    "T_log_n_policy_difference",
+    "reference_role"
+   ]
+  },
+  {
+   "fichier": "v820_matched_null_family_summary.csv",
+   "lignes_donnees": 33,
+   "colonnes": 14,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "file",
+    "observable",
+    "L",
+    "T",
+    "replicate",
+    "condition",
+    "null_family",
+    "n_methods_tested",
+    "n_raw_p_le_0p05",
+    "n_holm_p_le_0p05",
+    "min_raw_p",
+    "min_holm_p",
+    "p_resolution",
+    "inferential_status"
+   ]
+  },
+  {
+   "fichier": "v820_method_contract_theory_alignment.csv",
+   "lignes_donnees": 29,
+   "colonnes": 7,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "method",
+    "anchor",
+    "estimand",
+    "is_dimension",
+    "theory_alignment_note",
+    "eligible_for_T_log_formula",
+    "audit_status"
+   ]
+  },
+  {
+   "fichier": "v820_stress_method_deltas.csv",
+   "lignes_donnees": 5220,
+   "colonnes": 18,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "file",
+    "L",
+    "T",
+    "replicate",
+    "condition",
+    "method",
+    "anchor",
+    "estimand",
+    "output_kind",
+    "response_basis",
+    "baseline_value",
+    "perturbed_value",
+    "delta",
+    "baseline_T_log",
+    "perturbed_T_log",
+    "T_log_n_system",
+    "T_log_n_observations",
+    "T_log_n_policy_difference"
+   ]
+  },
+  {
+   "fichier": "v821_direct_same_estimand_pairs.csv",
+   "lignes_donnees": 4,
+   "colonnes": 9,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "method_a",
+    "method_b",
+    "estimand_a",
+    "estimand_b",
+    "comparison_group_a",
+    "comparison_group_b",
+    "relation",
+    "direct_Tlog_difference_is_comparable",
+    "caution"
+   ]
+  },
+  {
+   "fichier": "v821_metamorphic_method_results.csv",
+   "lignes_donnees": 435,
+   "colonnes": 15,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "fixture",
+    "condition",
+    "method",
+    "anchor",
+    "is_dimension",
+    "expected_invariance",
+    "baseline_value",
+    "transformed_value",
+    "delta",
+    "abs_relative_delta",
+    "test_passed",
+    "status",
+    "tau_baseline",
+    "tau_transformed",
+    "interpretation"
+   ]
+  },
+  {
+   "fichier": "v821_method_contracts.csv",
+   "lignes_donnees": 29,
+   "colonnes": 28,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "method",
+    "implementation_symbol",
+    "theory_class",
+    "theory_name",
+    "software_class",
+    "software_is_dimension",
+    "software_min_points",
+    "software_embedding_dim_field",
+    "software_complexity_hint",
+    "software_notes",
+    "iaaft_calibratable_contract",
+    "iaaft_invariant_marginal_contract",
+    "iaaft_boundary_sensitive_contract",
+    "software_output",
+    "estimand_id",
+    "comparison_group",
+    "estimand_definition",
+    "implementation",
+    "unit",
+    "dimension_status",
+    "tlog_eligibility",
+    "theory_alignment",
+    "typing_consistent",
+    "assumptions_json",
+    "parameters_json",
+    "invariance_json",
+    "null_policy_json",
+    "limitations_json"
+   ]
+  },
+  {
+   "fichier": "v821_method_null_eligibility.csv",
+   "lignes_donnees": 87,
+   "colonnes": 9,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "method",
+    "theory_class",
+    "software_class",
+    "is_dimension",
+    "iaaft_calibratable_contract",
+    "iaaft_invariant_marginal_contract",
+    "iaaft_boundary_sensitive_contract",
+    "null_family",
+    "method_specific_interpretation"
+   ]
+  },
+  {
+   "fichier": "v821_pairwise_estimand_compatibility.csv",
+   "lignes_donnees": 406,
+   "colonnes": 9,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "method_a",
+    "method_b",
+    "estimand_a",
+    "estimand_b",
+    "comparison_group_a",
+    "comparison_group_b",
+    "relation",
+    "direct_Tlog_difference_is_comparable",
+    "caution"
+   ]
+  },
+  {
+   "fichier": "v821_theory_code_crosswalk.csv",
+   "lignes_donnees": 30,
+   "colonnes": 5,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "theory_class",
+    "theory_source_lines",
+    "theory_item",
+    "software_method",
+    "alignment_status"
+   ]
+  },
+  {
+   "fichier": "v821_unpooled_demo_method_spectrum.csv",
+   "lignes_donnees": 29,
+   "colonnes": 20,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "method",
+    "anchor",
+    "estimand_id",
+    "comparison_group",
+    "software_output",
+    "is_dimension",
+    "value",
+    "status",
+    "runtime_ms",
+    "n_surrogates_requested",
+    "n_surrogates_valid",
+    "z_vs_null",
+    "p_vs_null",
+    "dimension_reference",
+    "n_system",
+    "n_observations",
+    "T_log_n_system",
+    "T_log_n_observations",
+    "n_policy_difference",
+    "T_log_applicable"
+   ]
+  },
+  {
+   "fichier": "v822_ising_d2_method_results.csv",
+   "lignes_donnees": 288,
+   "colonnes": 12,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "observable",
+    "L",
+    "T",
+    "replicate",
+    "embedding_dim",
+    "theiler_window",
+    "D2",
+    "status",
+    "r2",
+    "span_decades",
+    "T_log_n_system_candidate",
+    "T_log_n_observations_candidate"
+   ]
+  },
+  {
+   "fichier": "v822_ising_d2_threshold_summary.csv",
+   "lignes_donnees": 8,
+   "colonnes": 8,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "observable",
+    "embedding_dim",
+    "criterion",
+    "n_valid",
+    "median_D2",
+    "q10_D2",
+    "q90_D2",
+    "median_R2"
+   ]
+  },
+  {
+   "fichier": "v822_ising_other_repaired_methods.csv",
+   "lignes_donnees": 432,
+   "colonnes": 7,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "observable",
+    "L",
+    "T",
+    "replicate",
+    "method",
+    "estimate",
+    "status"
+   ]
+  },
+  {
+   "fichier": "v822_repair_registry.csv",
+   "lignes_donnees": 10,
+   "colonnes": 10,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "repair_method",
+    "class",
+    "estimand",
+    "type",
+    "function",
+    "theiler_window",
+    "scaling_window_audit",
+    "replaces_legacy_json",
+    "note",
+    "T_log_applicable"
+   ]
+  },
+  {
+   "fichier": "v822_synthetic_known_dimension_results.csv",
+   "lignes_donnees": 11,
+   "colonnes": 5,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "test_family",
+    "known_dimension",
+    "estimate",
+    "status",
+    "r2"
+   ]
+  },
+  {
+   "fichier": "v823_ising_between_seed_d2_dispersion.csv",
+   "lignes_donnees": 96,
+   "colonnes": 10,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "observable",
+    "L",
+    "T",
+    "embedding_dim",
+    "n_seed_estimates",
+    "D2_median",
+    "D2_sd_between_seeds",
+    "D2_q10",
+    "D2_q90",
+    "accepted"
+   ]
+  },
+  {
+   "fichier": "v823_ising_block_bootstrap_uncertainty.csv",
+   "lignes_donnees": 144,
+   "colonnes": 25,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "chain_file",
+    "L",
+    "T",
+    "replicate",
+    "n_system",
+    "n_observations",
+    "observable",
+    "estimator",
+    "embedding_dim",
+    "theiler_window",
+    "mean_block_length",
+    "n_resamples",
+    "n_valid",
+    "valid_fraction",
+    "ci_status",
+    "median",
+    "mean",
+    "std",
+    "ci_lower",
+    "ci_upper",
+    "conditional_q025",
+    "conditional_q975",
+    "median_number_of_blocks",
+    "few_blocks_flag",
+    "status_counts_json"
+   ]
+  },
+  {
+   "fichier": "v823_ising_cross_scale_grid.csv",
+   "lignes_donnees": 4608,
+   "colonnes": 23,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "chain_file",
+    "L",
+    "T",
+    "replicate",
+    "n_system",
+    "n_observations",
+    "observable",
+    "n_prefix",
+    "prefix_fraction",
+    "embedding_dim",
+    "tau",
+    "tau_acf_1e",
+    "theiler_multiplier",
+    "theiler_window",
+    "radius_q_low",
+    "radius_q_high",
+    "min_r2",
+    "D2",
+    "candidate_slope",
+    "status",
+    "fit_r2",
+    "span_decades",
+    "n_pairs_used"
+   ]
+  },
+  {
+   "fichier": "v823_ising_d2_surrogate_maxT.csv",
+   "lignes_donnees": 288,
+   "colonnes": 20,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "chain_file",
+    "L",
+    "T",
+    "replicate",
+    "n_system",
+    "n_observations",
+    "observable",
+    "statistic",
+    "null_family",
+    "embedding_dim",
+    "observed",
+    "null_median",
+    "null_q025",
+    "null_q975",
+    "p_raw",
+    "p_maxT_fwer",
+    "n_valid_surrogates",
+    "n_common_surrogates",
+    "calibration_status",
+    "familywise_status"
+   ]
+  },
+  {
+   "fichier": "v823_ising_surrogate_quality_diagnostics.csv",
+   "lignes_donnees": 216,
+   "colonnes": 14,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "chain_file",
+    "L",
+    "T",
+    "replicate",
+    "n_system",
+    "n_observations",
+    "observable",
+    "statistic",
+    "null_family",
+    "n_surrogates",
+    "marginal_exact_fraction",
+    "median_relative_spectrum_error",
+    "q90_relative_spectrum_error",
+    "median_iaaft_iterations"
+   ]
+  },
+  {
+   "fichier": "v824_ising_anchor_dependency.csv",
+   "lignes_donnees": 198,
+   "colonnes": 14,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "observable",
+    "metric_a",
+    "family_a",
+    "metric_b",
+    "family_b",
+    "within_condition_correlation",
+    "n_seed_rows_pairwise",
+    "n_condition_clusters",
+    "cluster_bootstrap_ci95_lower",
+    "cluster_bootstrap_ci95_upper",
+    "n_cluster_bootstrap_valid",
+    "correlation_estimand",
+    "cross_family_pair",
+    "interpretation_warning"
+   ]
+  },
+  {
+   "fichier": "v824_ising_anchor_signatures.csv",
+   "lignes_donnees": 180,
+   "colonnes": 31,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "series_id",
+    "condition_id",
+    "observable",
+    "replicate",
+    "n_observations",
+    "acf_tau_1e",
+    "theiler_window",
+    "saturation_higuchi",
+    "saturation_katz",
+    "saturation_katz_declared_1_2_range_status",
+    "saturation_petrosian",
+    "criticality_D1",
+    "criticality_D1_status",
+    "criticality_D2",
+    "criticality_D2_status",
+    "criticality_D2_strict",
+    "criticality_D2_strict_status",
+    "criticality_TwoNN",
+    "criticality_TwoNN_status",
+    "divergence_LevinaBickel",
+    "divergence_LevinaBickel_status",
+    "divergence_PCA_rank95",
+    "divergence_PCA_participation_ratio",
+    "divergence_PCA_status",
+    "spectral_beta",
+    "MFDFA_delta_alpha",
+    "MFDFA_status",
+    "criticality_D2_fit_r2",
+    "criticality_D2_span_decades",
+    "criticality_D2_strict_fit_r2",
+    "criticality_D2_strict_span_decades"
+   ]
+  },
+  {
+   "fichier": "v824_synthetic_power_summary.csv",
+   "lignes_donnees": 6,
+   "colonnes": 9,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "test_id",
+    "signal_kind",
+    "statistic",
+    "null_family",
+    "n_power_valid",
+    "rejections_p_le_0_05",
+    "empirical_power_at_0_05",
+    "wilson_95",
+    "familywise_adjustment"
+   ]
+  },
+  {
+   "fichier": "v825_ising_anchor_dependency_corrected_katz.csv",
+   "lignes_donnees": 198,
+   "colonnes": 14,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "observable",
+    "metric_a",
+    "family_a",
+    "metric_b",
+    "family_b",
+    "within_condition_correlation",
+    "n_seed_rows_pairwise",
+    "n_condition_clusters",
+    "cluster_bootstrap_ci95_lower",
+    "cluster_bootstrap_ci95_upper",
+    "n_cluster_bootstrap_valid",
+    "correlation_estimand",
+    "cross_family_pair",
+    "interpretation_warning"
+   ]
+  },
+  {
+   "fichier": "v825_ising_katz_signatures.csv",
+   "lignes_donnees": 180,
+   "colonnes": 42,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "series_id",
+    "condition_id",
+    "observable",
+    "replicate",
+    "n_observations",
+    "acf_tau_1e",
+    "theiler_window",
+    "saturation_higuchi",
+    "saturation_katz",
+    "saturation_katz_declared_1_2_range_status",
+    "saturation_petrosian",
+    "criticality_D1",
+    "criticality_D1_status",
+    "criticality_D2",
+    "criticality_D2_status",
+    "criticality_D2_strict",
+    "criticality_D2_strict_status",
+    "criticality_TwoNN",
+    "criticality_TwoNN_status",
+    "divergence_LevinaBickel",
+    "divergence_LevinaBickel_status",
+    "divergence_PCA_rank95",
+    "divergence_PCA_participation_ratio",
+    "divergence_PCA_status",
+    "spectral_beta",
+    "MFDFA_delta_alpha",
+    "MFDFA_status",
+    "criticality_D2_fit_r2",
+    "criticality_D2_span_decades",
+    "criticality_D2_strict_fit_r2",
+    "criticality_D2_strict_span_decades",
+    "saturation_katz_v824_amplitude_only_quarantined",
+    "saturation_katz_v824_amplitude_only_status",
+    "saturation_katz_status",
+    "saturation_katz_estimand_id",
+    "saturation_katz_path_length",
+    "saturation_katz_extent",
+    "saturation_katz_time_step",
+    "saturation_katz_amplitude_scale",
+    "saturation_katz_typical_1_2_status",
+    "saturation_katz_unit_square_experimental",
+    "saturation_katz_unit_square_status"
+   ]
+  },
+  {
+   "fichier": "v825_katz_coordinate_sensitivity.csv",
+   "lignes_donnees": 4500,
+   "colonnes": 11,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "series_id",
+    "condition_id",
+    "observable",
+    "L",
+    "T",
+    "replicate",
+    "time_step",
+    "amplitude_scale",
+    "value",
+    "status",
+    "inside_typical_1_2"
+   ]
+  },
+  {
+   "fichier": "v825_katz_dependency_delta.csv",
+   "lignes_donnees": 33,
+   "colonnes": 5,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "observable",
+    "other_metric",
+    "v824_amplitude_only_r",
+    "v825_planar_r",
+    "delta_r_v825_minus_v824"
+   ]
+  },
+  {
+   "fichier": "v825_katz_variant_comparison.csv",
+   "lignes_donnees": 9,
+   "colonnes": 9,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "variant",
+    "observable",
+    "n",
+    "median",
+    "q10",
+    "q90",
+    "min",
+    "max",
+    "in_typical_1_2"
+   ]
+  },
+  {
+   "fichier": "v826_fbm_known_dimension_records.csv",
+   "lignes_donnees": 1280,
+   "colonnes": 10,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "signal_class",
+    "hurst",
+    "true_graph_dimension",
+    "seed",
+    "n_intervals",
+    "n_observations",
+    "preprocessing",
+    "method",
+    "estimate",
+    "status"
+   ]
+  },
+  {
+   "fichier": "v826_fbm_median_absolute_error_raw.csv",
+   "lignes_donnees": 7,
+   "colonnes": 6,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "method",
+    "128",
+    "256",
+    "512",
+    "1024",
+    "2048"
+   ]
+  },
+  {
+   "fichier": "v826_ising_preprocessing_delta.csv",
+   "lignes_donnees": 27,
+   "colonnes": 5,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "observable",
+    "method",
+    "quantile_clip_zscore",
+    "raw",
+    "median_shift_clipz_minus_raw"
+   ]
+  },
+  {
+   "fichier": "v826_ising_window_metrics.csv",
+   "lignes_donnees": 77760,
+   "colonnes": 17,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "chain_file",
+    "L",
+    "T",
+    "replicate",
+    "observable",
+    "preprocessing",
+    "preprocessing_scope",
+    "window_index",
+    "start",
+    "end_exclusive",
+    "n_observations",
+    "window",
+    "stride",
+    "method",
+    "estimate",
+    "status",
+    "method_metadata_json"
+   ]
+  },
+  {
+   "fichier": "v827_ising_matched_window_metrics.csv",
+   "lignes_donnees": 5400,
+   "colonnes": 37,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "series_id",
+    "chain_id",
+    "condition_id",
+    "L",
+    "T",
+    "replicate",
+    "seed",
+    "observable",
+    "window_size",
+    "window_start",
+    "window_end_exclusive",
+    "stride",
+    "sampled_window_position",
+    "n_candidate_starts_on_stride_grid",
+    "preprocessing",
+    "preprocessing_scope",
+    "n_observations",
+    "time_step_sweeps",
+    "clip_fraction",
+    "v__Katz_planar_native",
+    "s__Katz_planar_native",
+    "v__Katz_planar_unit_square",
+    "s__Katz_planar_unit_square",
+    "v__Katz_amplitude_only",
+    "s__Katz_amplitude_only",
+    "v__Higuchi_kmax10",
+    "s__Higuchi_kmax10",
+    "v__Sevcik_unit_square",
+    "s__Sevcik_unit_square",
+    "v__BoxCount_legacy_scales",
+    "s__BoxCount_legacy_scales",
+    "v__BoxCount_extended_scales",
+    "s__BoxCount_extended_scales",
+    "v__AmplitudeOccupancy_1D_slope",
+    "s__AmplitudeOccupancy_1D_slope",
+    "v__Katz_planar_actual_time",
+    "s__Katz_planar_actual_time"
+   ]
+  },
+  {
+   "fichier": "v827_ising_perturbation_summary.csv",
+   "lignes_donnees": 6480,
+   "colonnes": 12,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "observable",
+    "L",
+    "T",
+    "preprocessing",
+    "stress_type",
+    "stress_level",
+    "n",
+    "median_signed_delta",
+    "q10_signed_delta",
+    "q90_signed_delta",
+    "median_absolute_delta",
+    "method"
+   ]
+  },
+  {
+   "fichier": "v827_ising_resolution_paired_delta.csv",
+   "lignes_donnees": 2160,
+   "colonnes": 11,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "observable",
+    "L",
+    "T",
+    "preprocessing",
+    "thinning_factor",
+    "method",
+    "n_pairs",
+    "median_signed_delta",
+    "median_absolute_delta",
+    "q10",
+    "q90"
+   ]
+  },
+  {
+   "fichier": "v827_selected_pairwise_compatibility.csv",
+   "lignes_donnees": 21,
+   "colonnes": 5,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "method_a",
+    "method_b",
+    "relation",
+    "direct_Tlog_difference_is_comparable",
+    "caution"
+   ]
+  },
+  {
+   "fichier": "v828_projection_screen_summary.csv",
+   "lignes_donnees": 8,
+   "colonnes": 12,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "method",
+    "transfer_mae_fbm_to_weierstrass",
+    "transfer_bias_fbm_to_weierstrass",
+    "transfer_p90_fbm_to_weierstrass",
+    "transfer_spearman_fbm_to_weierstrass",
+    "transfer_mae_weierstrass_to_fbm",
+    "transfer_bias_weierstrass_to_fbm",
+    "transfer_p90_weierstrass_to_fbm",
+    "transfer_spearman_weierstrass_to_fbm",
+    "within_family_mean_mae",
+    "smooth_D1_boundary_mae",
+    "decision"
+   ]
+  },
+  {
+   "fichier": "v829_correlation_dimension_time_series_records.csv",
+   "lignes_donnees": 141,
+   "colonnes": 25,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "signal_family",
+    "nominal_attractor_dimension",
+    "frequency_contract",
+    "n_observations",
+    "replicate",
+    "seed",
+    "tau",
+    "noise_snr_db",
+    "method",
+    "estimand",
+    "estimate",
+    "status",
+    "embedding_dim",
+    "max_embedded_points",
+    "theiler_window",
+    "scaling_diagnostic",
+    "max_points",
+    "n_pairs_used",
+    "scaling_r2",
+    "scaling_span_decades",
+    "scaling_points",
+    "candidate_slope",
+    "nominal_dimension_for_scoring",
+    "scoring_target",
+    "interpretation"
+   ]
+  },
+  {
+   "fichier": "v829_intrinsic_dimension_clean_records.csv",
+   "lignes_donnees": 192,
+   "colonnes": 20,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "geometry",
+    "intrinsic_dimension_truth",
+    "ambient_dimension",
+    "n_points",
+    "replicate",
+    "seed",
+    "noise_sigma",
+    "support_dimension_for_scoring",
+    "scoring_status",
+    "method",
+    "estimand",
+    "estimate",
+    "status",
+    "k",
+    "n_valid_centers",
+    "diagnostic_r2",
+    "diagnostic_slope",
+    "local_q10",
+    "local_median",
+    "local_q90"
+   ]
+  },
+  {
+   "fichier": "v829_intrinsic_same_estimand_paired_differences.csv",
+   "lignes_donnees": 48,
+   "colonnes": 16,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "geometry",
+    "intrinsic_dimension_truth",
+    "ambient_dimension",
+    "n_points",
+    "replicate",
+    "seed",
+    "noise_sigma",
+    "support_dimension_for_scoring",
+    "scoring_status",
+    "method_a",
+    "method_b",
+    "estimate_a",
+    "estimate_b",
+    "difference_b_minus_a",
+    "absolute_difference",
+    "warning"
+   ]
+  },
+  {
+   "fichier": "v830_henon_original_surrogate_same_embedded_records.csv",
+   "lignes_donnees": 228,
+   "colonnes": 35,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "sequence_id",
+    "system",
+    "base_replicate",
+    "surrogate_type",
+    "surrogate_replicate",
+    "n_original",
+    "embedding_m",
+    "tau",
+    "theiler_window",
+    "n_surrogates_per_null_per_base",
+    "truth_dimension",
+    "embedded_n",
+    "ambient_m",
+    "max_points",
+    "common_embedded_cloud",
+    "method",
+    "estimand",
+    "estimate",
+    "status",
+    "k_or_m",
+    "scaling_r2",
+    "scaling_span_decades",
+    "scaling_radii_min",
+    "scaling_radii_max",
+    "n_pairs_used",
+    "local_q10",
+    "local_median",
+    "local_q90",
+    "diagnostic_r2",
+    "n_valid_centers",
+    "marginal_KS_distance",
+    "marginal_exact_multiset",
+    "relative_spectrum_amplitude_error",
+    "iterations",
+    "marginal_preserved_by_rank_remapping"
+   ]
+  },
+  {
+   "fichier": "v830_same_embedded_smooth_records.csv",
+   "lignes_donnees": 192,
+   "colonnes": 31,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "system",
+    "nominal_intrinsic_dimension",
+    "nominal_D1",
+    "nominal_D2",
+    "n_original",
+    "replicate",
+    "seed",
+    "embedding_m",
+    "tau",
+    "expected_overlap_min_theiler",
+    "theiler_rule",
+    "embedded_n",
+    "ambient_m",
+    "theiler_window",
+    "max_points",
+    "common_embedded_cloud",
+    "method",
+    "estimand",
+    "estimate",
+    "status",
+    "k_or_m",
+    "scaling_r2",
+    "scaling_span_decades",
+    "scaling_radii_min",
+    "scaling_radii_max",
+    "n_pairs_used",
+    "local_q10",
+    "local_median",
+    "local_q90",
+    "diagnostic_r2",
+    "n_valid_centers"
+   ]
+  },
+  {
+   "fichier": "v830_weighted_cantor_same_embedded_records.csv",
+   "lignes_donnees": 96,
+   "colonnes": 33,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "system",
+    "digit_zero_probability",
+    "D0_support",
+    "D1_information",
+    "D2_correlation",
+    "embedding_m",
+    "tau",
+    "theiler_window",
+    "n_original",
+    "replicate",
+    "seed",
+    "expected_product_D0",
+    "expected_product_D1",
+    "expected_product_D2",
+    "embedded_n",
+    "ambient_m",
+    "max_points",
+    "common_embedded_cloud",
+    "method",
+    "estimand",
+    "estimate",
+    "status",
+    "k_or_m",
+    "scaling_r2",
+    "scaling_span_decades",
+    "scaling_radii_min",
+    "scaling_radii_max",
+    "n_pairs_used",
+    "local_q10",
+    "local_median",
+    "local_q90",
+    "diagnostic_r2",
+    "n_valid_centers"
+   ]
+  },
+  {
+   "fichier": "v831_henon_surrogate_multiscale_records.csv",
+   "lignes_donnees": 894,
+   "colonnes": 74,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "base_replicate",
+    "source_type",
+    "source_replicate",
+    "seed",
+    "n_original",
+    "embedding_m",
+    "tau",
+    "theiler_window",
+    "embedded_n",
+    "ambient_m",
+    "max_points",
+    "common_embedded_cloud",
+    "correlation_d2",
+    "correlation_d2_status",
+    "d2_scaling_r2",
+    "d2_scaling_span_decades",
+    "d2_scaling_radius_min",
+    "d2_scaling_radius_max",
+    "d2_n_pairs_used",
+    "knn_valid_centers",
+    "knn_points_used",
+    "knn_points_subsampled",
+    "twonn",
+    "twonn_local_median",
+    "twonn_local_q10",
+    "twonn_local_q90",
+    "levina_bickel_k5",
+    "lb_k5_local_median",
+    "lb_k5_local_q10",
+    "lb_k5_local_q90",
+    "lb_k5_local_sd",
+    "levina_bickel_k10",
+    "lb_k10_local_median",
+    "lb_k10_local_q10",
+    "lb_k10_local_q90",
+    "lb_k10_local_sd",
+    "levina_bickel_k20",
+    "lb_k20_local_median",
+    "lb_k20_local_q10",
+    "lb_k20_local_q90",
+    "lb_k20_local_sd",
+    "levina_bickel_k40",
+    "lb_k40_local_median",
+    "lb_k40_local_q10",
+    "lb_k40_local_q90",
+    "lb_k40_local_sd",
+    "d2_radius_band_1",
+    "d2_radius_band_1_r2",
+    "d2_radius_band_1_radius_geomean",
+    "d2_radius_band_1_n_radii",
+    "d2_radius_band_2",
+    "d2_radius_band_2_r2",
+    "d2_radius_band_2_radius_geomean",
+    "d2_radius_band_2_n_radii",
+    "d2_radius_band_3",
+    "d2_radius_band_3_r2",
+    "d2_radius_band_3_radius_geomean",
+    "d2_radius_band_3_n_radii",
+    "d2_radius_band_4",
+    "d2_radius_band_4_r2",
+    "d2_radius_band_4_radius_geomean",
+    "d2_radius_band_4_n_radii",
+    "d2_radius_band_5",
+    "d2_radius_band_5_r2",
+    "d2_radius_band_5_radius_geomean",
+    "d2_radius_band_5_n_radii",
+    "marginal_KS_distance",
+    "marginal_exact_multiset",
+    "relative_spectrum_amplitude_error",
+    "iterations",
+    "stop_reason",
+    "iaaft_eps_fft",
+    "iaaft_eps_fft_centered",
+    "iaaft_best_iteration"
+   ]
+  },
+  {
+   "fichier": "v831_multiscale_tension_spectrum_long.csv",
+   "lignes_donnees": 8940,
+   "colonnes": 10,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "base_replicate",
+    "source_type",
+    "source_replicate",
+    "scale_family",
+    "scale_id",
+    "scale_parameter",
+    "estimand",
+    "estimate",
+    "diagnostic_r2",
+    "radius_geomean"
+   ]
+  },
+  {
+   "fichier": "v831_primary_fisher_holm_summary.csv",
+   "lignes_donnees": 12,
+   "colonnes": 7,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "null_type",
+    "method",
+    "n_independent_base_replicates",
+    "fisher_p_unadjusted",
+    "median_base_replicate_p",
+    "n_surrogates_per_base",
+    "holm_p_across_12_primary_tests"
+   ]
+  },
+  {
+   "fichier": "v831_profile_maxT_fisher_holm_summary.csv",
+   "lignes_donnees": 6,
+   "colonnes": 6,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "null_type",
+    "profile_family",
+    "n_base_replicates",
+    "fisher_p_unadjusted",
+    "median_base_replicate_p_maxT",
+    "holm_p_across_6_profile_tests"
+   ]
+  },
+  {
+   "fichier": "v832_fbm_graph_known_dimension_records.csv",
+   "lignes_donnees": 72,
+   "colonnes": 14,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "system_family",
+    "system",
+    "hurst",
+    "true_graph_dimension_2_minus_H",
+    "seed",
+    "n_intervals",
+    "n_observations",
+    "method",
+    "estimate",
+    "status",
+    "estimand",
+    "absolute_error_to_graph_dimension",
+    "scoring_eligible_for_2_minus_H",
+    "warning"
+   ]
+  },
+  {
+   "fichier": "v832_ising_60chain_cross_system_signatures.csv",
+   "lignes_donnees": 360,
+   "colonnes": 96,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "system_family",
+    "system",
+    "L",
+    "temperature",
+    "temperature_distance_to_Tc",
+    "temperature_regime",
+    "replicate",
+    "chain_seed",
+    "observable",
+    "source_file",
+    "source_study",
+    "algorithm",
+    "samples_per_chain",
+    "warmup_sweeps",
+    "sweeps_between_measurements",
+    "boundary",
+    "sampling_interval",
+    "status",
+    "acf_tau_1e",
+    "tau_censored",
+    "acf_at_selected_lag",
+    "acf_threshold",
+    "max_lag_examined",
+    "n_observations",
+    "embedding_m",
+    "tau_embedding",
+    "theiler_window",
+    "max_points",
+    "n_embedded",
+    "correlation_d2",
+    "correlation_d2_status",
+    "d2_candidate_slope",
+    "d2_scaling_r2",
+    "d2_scaling_span_decades",
+    "d2_n_pairs_used",
+    "d2_band_1",
+    "d2_band_1_r2",
+    "d2_band_2",
+    "d2_band_2_r2",
+    "d2_band_3",
+    "d2_band_3_r2",
+    "d2_band_4",
+    "d2_band_4_r2",
+    "d2_band_5",
+    "d2_band_5_r2",
+    "knn_valid_centers",
+    "knn_n_points_used",
+    "knn_n_points_subsampled",
+    "twonn",
+    "levina_bickel_k5",
+    "lb5_local_q10",
+    "lb5_local_median",
+    "lb5_local_q90",
+    "levina_bickel_k10",
+    "lb10_local_q10",
+    "lb10_local_median",
+    "lb10_local_q90",
+    "levina_bickel_k20",
+    "lb20_local_q10",
+    "lb20_local_median",
+    "lb20_local_q90",
+    "levina_bickel_k40",
+    "lb40_local_q10",
+    "lb40_local_median",
+    "lb40_local_q90",
+    "information_d1",
+    "information_d1_status",
+    "information_d1_r2",
+    "pca_rank95",
+    "pca_participation_ratio",
+    "estimand_family",
+    "source_signal",
+    "graph__Katz_planar_native",
+    "graph_status__Katz_planar_native",
+    "graph_estimand__Katz_planar_native",
+    "graph__Katz_planar_unit_square",
+    "graph_status__Katz_planar_unit_square",
+    "graph_estimand__Katz_planar_unit_square",
+    "graph__Katz_amplitude_only",
+    "graph_status__Katz_amplitude_only",
+    "graph_estimand__Katz_amplitude_only",
+    "graph__Higuchi_kmax10",
+    "graph_status__Higuchi_kmax10",
+    "graph_estimand__Higuchi_kmax10",
+    "graph__Sevcik_unit_square",
+    "graph_status__Sevcik_unit_square",
+    "graph_estimand__Sevcik_unit_square",
+    "graph__BoxCount_legacy_scales",
+    "graph_status__BoxCount_legacy_scales",
+    "graph_estimand__BoxCount_legacy_scales",
+    "graph__BoxCount_extended_scales",
+    "graph_status__BoxCount_extended_scales",
+    "graph_estimand__BoxCount_extended_scales",
+    "graph__AmplitudeOccupancy_1D_slope",
+    "graph_status__AmplitudeOccupancy_1D_slope",
+    "graph_estimand__AmplitudeOccupancy_1D_slope"
+   ]
+  },
+  {
+   "fichier": "v832_lorenz_rossler_periodic_signatures.csv",
+   "lignes_donnees": 48,
+   "colonnes": 91,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "system_family",
+    "system",
+    "observable",
+    "replicate",
+    "initial_condition",
+    "integration_dt",
+    "sample_decimation",
+    "sampling_interval",
+    "n_observations",
+    "parameters",
+    "truth_dimension",
+    "status",
+    "acf_tau_1e",
+    "tau_censored",
+    "acf_at_selected_lag",
+    "acf_threshold",
+    "max_lag_examined",
+    "embedding_m",
+    "tau_embedding",
+    "theiler_window",
+    "max_points",
+    "n_embedded",
+    "correlation_d2",
+    "correlation_d2_status",
+    "d2_candidate_slope",
+    "d2_scaling_r2",
+    "d2_scaling_span_decades",
+    "d2_n_pairs_used",
+    "d2_band_1",
+    "d2_band_1_r2",
+    "d2_band_2",
+    "d2_band_2_r2",
+    "d2_band_3",
+    "d2_band_3_r2",
+    "d2_band_4",
+    "d2_band_4_r2",
+    "d2_band_5",
+    "d2_band_5_r2",
+    "knn_valid_centers",
+    "knn_n_points_used",
+    "knn_n_points_subsampled",
+    "twonn",
+    "levina_bickel_k5",
+    "lb5_local_q10",
+    "lb5_local_median",
+    "lb5_local_q90",
+    "levina_bickel_k10",
+    "lb10_local_q10",
+    "lb10_local_median",
+    "lb10_local_q90",
+    "levina_bickel_k20",
+    "lb20_local_q10",
+    "lb20_local_median",
+    "lb20_local_q90",
+    "levina_bickel_k40",
+    "lb40_local_q10",
+    "lb40_local_median",
+    "lb40_local_q90",
+    "information_d1",
+    "information_d1_status",
+    "information_d1_r2",
+    "pca_rank95",
+    "pca_participation_ratio",
+    "estimand_family",
+    "source_signal",
+    "graph__Katz_planar_native",
+    "graph_status__Katz_planar_native",
+    "graph_estimand__Katz_planar_native",
+    "graph__Katz_planar_unit_square",
+    "graph_status__Katz_planar_unit_square",
+    "graph_estimand__Katz_planar_unit_square",
+    "graph__Katz_amplitude_only",
+    "graph_status__Katz_amplitude_only",
+    "graph_estimand__Katz_amplitude_only",
+    "graph__Higuchi_kmax10",
+    "graph_status__Higuchi_kmax10",
+    "graph_estimand__Higuchi_kmax10",
+    "graph__Sevcik_unit_square",
+    "graph_status__Sevcik_unit_square",
+    "graph_estimand__Sevcik_unit_square",
+    "graph__BoxCount_legacy_scales",
+    "graph_status__BoxCount_legacy_scales",
+    "graph_estimand__BoxCount_legacy_scales",
+    "graph__BoxCount_extended_scales",
+    "graph_status__BoxCount_extended_scales",
+    "graph_estimand__BoxCount_extended_scales",
+    "graph__AmplitudeOccupancy_1D_slope",
+    "graph_status__AmplitudeOccupancy_1D_slope",
+    "graph_estimand__AmplitudeOccupancy_1D_slope",
+    "phase",
+    "frequency_rad_per_time"
+   ]
+  },
+  {
+   "fichier": "v832_surrogate_empirical_tests.csv",
+   "lignes_donnees": 270,
+   "colonnes": 16,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "system_id",
+    "system_family",
+    "null_type",
+    "method",
+    "estimand",
+    "observed",
+    "n_null",
+    "p_lower",
+    "p_upper",
+    "p_two_sided",
+    "cliff_delta_null_minus_obs",
+    "null_median",
+    "null_q05",
+    "null_q95",
+    "holm_p_within_system",
+    "holm_p_global_270"
+   ]
+  },
+  {
+   "fichier": "v833_fbm_empirical_power.csv",
+   "lignes_donnees": 60,
+   "colonnes": 22,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "n_intervals",
+    "method",
+    "group_n_per_H",
+    "monte_carlo_trials",
+    "sample_size_per_group",
+    "alpha",
+    "null_H0",
+    "null_type_I_rate",
+    "null_type_I_ci95_low",
+    "null_type_I_ci95_high",
+    "null_trials_valid",
+    "alternative_HA",
+    "estimated_power",
+    "power_ci95_low",
+    "power_ci95_high",
+    "power_trials_valid",
+    "cohen_d_low_minus_high",
+    "mean_estimate_H03",
+    "mean_estimate_H07",
+    "truth_H03",
+    "truth_H07",
+    "method_estimand_warning"
+   ]
+  },
+  {
+   "fichier": "v833_fbm_known_graph_dimension.csv",
+   "lignes_donnees": 4320,
+   "colonnes": 13,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "system",
+    "H",
+    "truth_graph_dimension_2_minus_H",
+    "replicate",
+    "seed",
+    "n_intervals",
+    "n_observations",
+    "method",
+    "estimate",
+    "status",
+    "absolute_error",
+    "estimand",
+    "score_eligible_for_graph_truth"
+   ]
+  },
+  {
+   "fichier": "v833_fbm_noise_stress.csv",
+   "lignes_donnees": 2160,
+   "colonnes": 12,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "H",
+    "clean_graph_dimension_reference",
+    "replicate",
+    "seed",
+    "n_intervals",
+    "snr_db",
+    "noise_sd",
+    "method",
+    "clean_estimate",
+    "noisy_estimate",
+    "delta_noisy_minus_clean",
+    "estimand_scope"
+   ]
+  },
+  {
+   "fichier": "v833_iaaft_primary_tests.csv",
+   "lignes_donnees": 6,
+   "colonnes": 21,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "L",
+    "T",
+    "T_over_Tc",
+    "replicate",
+    "observable",
+    "method",
+    "observed",
+    "B_valid",
+    "p_two_sided",
+    "null_median",
+    "null_q025",
+    "null_q975",
+    "observed_minus_null_median",
+    "B_requested",
+    "iaaft_converged_fraction",
+    "iaaft_eps_fft_median",
+    "iaaft_eps_fft_q95",
+    "source_series_sha256",
+    "null_scope",
+    "interpretation_limit",
+    "holm_p_six_tests"
+   ]
+  },
+  {
+   "fichier": "v833_ising_anchor_signatures.csv",
+   "lignes_donnees": 96,
+   "colonnes": 45,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "system",
+    "L",
+    "T",
+    "T_over_Tc",
+    "Tc_reference",
+    "replicate",
+    "seed",
+    "observable",
+    "n_observations",
+    "acf_tau_1e",
+    "acf_tau_int",
+    "ess_estimate",
+    "tau_censored",
+    "dependence_status",
+    "acf_pairs_in_tau_int",
+    "embedding_m",
+    "embedding_tau",
+    "theiler_window",
+    "delay_space_D2",
+    "delay_space_D2_status",
+    "D2_candidate_slope",
+    "D2_scaling_R2",
+    "D2_scaling_span_decades",
+    "D2_n_pairs_used",
+    "D2_band_1",
+    "D2_band_2",
+    "D2_band_3",
+    "D2_band_4",
+    "D2_band_5",
+    "TwoNN",
+    "Levina_Bickel_k10",
+    "Levina_Bickel_k20",
+    "information_D1",
+    "information_D1_status",
+    "PCA_rank95",
+    "PCA_participation_ratio",
+    "Higuchi_kmax10",
+    "Sevcik_unit_square",
+    "BoxCount_legacy_scales",
+    "BoxCount_extended_scales",
+    "SpectralBeta",
+    "PermutationEntropy_order3",
+    "D2_estimand",
+    "graph_estimand",
+    "identifiability_note"
+   ]
+  },
+  {
+   "fichier": "v833_ising_chain_dependence.csv",
+   "lignes_donnees": 96,
+   "colonnes": 23,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "system",
+    "algorithm",
+    "L",
+    "T",
+    "T_over_Tc",
+    "Tc_reference",
+    "replicate",
+    "seed",
+    "observable",
+    "n_observations",
+    "burn_sweeps",
+    "sweeps_per_observation",
+    "acceptance_rate",
+    "acf_tau_1e",
+    "acf_tau_int",
+    "ess_estimate",
+    "tau_censored",
+    "dependence_status",
+    "acf_pairs_in_tau_int",
+    "series_mean",
+    "series_sd",
+    "series_q05",
+    "series_q95"
+   ]
+  },
+  {
+   "fichier": "v834_measurement_noise_sensitivity.csv",
+   "lignes_donnees": 1500,
+   "colonnes": 8,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "H",
+    "replicate",
+    "SNR_dB",
+    "method",
+    "noise_sd",
+    "clean_estimate",
+    "noisy_estimate",
+    "delta_noisy_minus_clean"
+   ]
+  },
+  {
+   "fichier": "v834_null_candidate_control_records.csv",
+   "lignes_donnees": 4250,
+   "colonnes": 16,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "family",
+    "control",
+    "H",
+    "theoretical_beta",
+    "n",
+    "replicate",
+    "seed",
+    "method",
+    "estimate",
+    "target",
+    "estimand",
+    "source_estimator",
+    "H_reference",
+    "beta_reference",
+    "lyapunov_reference",
+    "r"
+   ]
+  },
+  {
+   "fichier": "v834_null_candidate_surrogate_tests.csv",
+   "lignes_donnees": 48,
+   "colonnes": 10,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "H",
+    "null_type",
+    "method",
+    "observed",
+    "n_valid",
+    "null_median",
+    "p_two_sided",
+    "null_spectrum_error_median",
+    "interpretation",
+    "holm_p_family"
+   ]
+  },
+  {
+   "fichier": "v835_mfdfa_replicate_error_summary.csv",
+   "lignes_donnees": 9,
+   "colonnes": 9,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "p",
+    "n",
+    "n_replicates",
+    "median_estimate",
+    "analytical_truth",
+    "abs_bias_of_median",
+    "median_absolute_error",
+    "q90_absolute_error",
+    "estimate_sd"
+   ]
+  },
+  {
+   "fichier": "v835_multifractal_calibration_records.csv",
+   "lignes_donnees": 300,
+   "colonnes": 18,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "family",
+    "p",
+    "n",
+    "J",
+    "replicate",
+    "seed",
+    "theory_delta_alpha",
+    "partition_delta_alpha",
+    "partition_delta_alpha_abs_error",
+    "partition_tau_fit_r2_min",
+    "mfdfa_delta_alpha",
+    "mfdfa_status",
+    "mfdfa_h_fit_r2_min",
+    "mfdfa_n_scales",
+    "source_MFA_hq_width",
+    "source_MFDFA_tau_width",
+    "source_tau_width_estimand",
+    "H"
+   ]
+  },
+  {
+   "fichier": "v835_multifractal_surrogate_family_tests.csv",
+   "lignes_donnees": 4,
+   "colonnes": 11,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "base_family",
+    "null",
+    "n_base_replicates",
+    "n_non_tied",
+    "observed_above_null_median",
+    "observed_below_null_median",
+    "ties",
+    "median_paired_difference",
+    "exact_sign_test_p",
+    "interpretation",
+    "holm_p_four_family_tests"
+   ]
+  },
+  {
+   "fichier": "v835_multifractal_surrogate_records.csv",
+   "lignes_donnees": 1568,
+   "colonnes": 8,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "base_family",
+    "base_replicate",
+    "null",
+    "surrogate",
+    "seed",
+    "delta_alpha",
+    "status",
+    "preserved_property"
+   ]
+  },
+  {
+   "fichier": "v835_spectral_qualification_records.csv",
+   "lignes_donnees": 400,
+   "colonnes": 25,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "family",
+    "H",
+    "seed",
+    "beta_lowfreq",
+    "replicate",
+    "n",
+    "beta_source_V812",
+    "beta_multitaper_lowband",
+    "beta_multitaper_nested_half",
+    "nested_beta_drift",
+    "r2",
+    "span_decades",
+    "n_log_bins",
+    "band_slope_range",
+    "beta_low_fixed",
+    "beta_mid_fixed",
+    "beta_high_fixed",
+    "freq_min",
+    "freq_max",
+    "qualification",
+    "truth_class",
+    "phi",
+    "theta",
+    "powerlaw_truth",
+    "period"
+   ]
+  },
+  {
+   "fichier": "v836_conditional_dependence_map.csv",
+   "lignes_donnees": 42,
+   "colonnes": 17,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "domain",
+    "NULL_candidate",
+    "primary_anchor",
+    "n",
+    "n_strata",
+    "rho_partial_spearman",
+    "p_permutation",
+    "ci95_low",
+    "ci95_high",
+    "status",
+    "interpretation",
+    "n_boot_valid",
+    "permutation_scheme",
+    "bootstrap_scheme",
+    "p_holm_global",
+    "p_holm_estimable_subfamily",
+    "conditional_status"
+   ]
+  },
+  {
+   "fichier": "v836_cross_domain_noise_stress.csv",
+   "lignes_donnees": 112,
+   "colonnes": 12,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "domain",
+    "series_id",
+    "SNR_dB",
+    "noise_sd",
+    "beta_clean",
+    "beta_noisy",
+    "beta_abs_shift",
+    "beta_qualification_clean",
+    "beta_qualification_noisy",
+    "DeltaAlpha_clean",
+    "DeltaAlpha_noisy",
+    "DeltaAlpha_abs_shift"
+   ]
+  },
+  {
+   "fichier": "v836_domain_identifiability_summary.csv",
+   "lignes_donnees": 7,
+   "colonnes": 18,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "domain",
+    "n_series",
+    "n_trajectories",
+    "beta_qualified_rate",
+    "beta_nonzero_rate",
+    "deltaalpha_valid_rate",
+    "higuchi_valid_rate",
+    "D1_m3_valid_rate",
+    "D1_m5_valid_rate",
+    "LB_m3_valid_rate",
+    "LB_m5_valid_rate",
+    "beta_median_qualified",
+    "DeltaAlpha_median",
+    "Higuchi_median",
+    "D1_m3_median",
+    "LB_m3_median",
+    "LB_m3_m5_median_abs_drift",
+    "D1_m3_m5_median_abs_drift"
+   ]
+  },
+  {
+   "fichier": "v836_domain_transfer_signatures.csv",
+   "lignes_donnees": 360,
+   "colonnes": 59,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "domain",
+    "system",
+    "observable",
+    "replicate",
+    "condition_group",
+    "trajectory_id",
+    "condition",
+    "seed",
+    "sampling_interval",
+    "L",
+    "T",
+    "T_over_Tc",
+    "Tc",
+    "algorithm",
+    "axis_semantics",
+    "series_id",
+    "SpectralBeta_source_V812",
+    "beta_multitaper_lowband",
+    "beta_R2",
+    "beta_span_decades",
+    "beta_band_slope_range",
+    "beta_nested_half_drift",
+    "beta_qualification",
+    "MFDFA_DeltaAlpha",
+    "MFDFA_status",
+    "MFDFA_h_fit_R2_min",
+    "MFDFA_n_scales",
+    "d_sat_Higuchi_graph",
+    "Higuchi_status",
+    "d_crit_InformationD1_m3",
+    "D1_m3_status",
+    "D1_m3_scales_fit",
+    "d_crit_InformationD1_m5",
+    "D1_m5_status",
+    "d_div_LevinaBickel_m3",
+    "LB_m3_status",
+    "LB_m3_n_valid_centers",
+    "LB_m3_n_points_used",
+    "d_div_LevinaBickel_m5",
+    "LB_m5_status",
+    "LB_m5_n_valid_centers",
+    "LB_m5_n_points_used",
+    "ACF_tau_1e",
+    "ACF_tau_censored",
+    "embedding_m_primary",
+    "embedding_tau",
+    "Theiler_window_m3",
+    "Theiler_window_m5",
+    "D1_thinning_stride",
+    "D1_m3_n_points",
+    "estimand_note",
+    "truth_status",
+    "projection",
+    "H",
+    "truth_beta",
+    "truth_graph_dimension",
+    "p",
+    "alpha",
+    "beta_garch"
+   ]
+  },
+  {
+   "fichier": "v837_replication_matrix.csv",
+   "lignes_donnees": 7,
+   "colonnes": 6,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "domain",
+    "strata",
+    "replicates_per_stratum",
+    "independent_trajectories",
+    "stratification_factor",
+    "meets_80pct_fisherz_target"
+   ]
+  },
+  {
+   "fichier": "v8382_29_agent_noncollapsing_spectrum.csv",
+   "lignes_donnees": 5800,
+   "colonnes": 11,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "series_id",
+    "domain",
+    "cell",
+    "replicate",
+    "seed",
+    "agent",
+    "tlog_class",
+    "is_dimension",
+    "value",
+    "status",
+    "runtime_ms"
+   ]
+  },
+  {
+   "fichier": "v8382_truth_matched_calibration.csv",
+   "lignes_donnees": 34,
+   "colonnes": 12,
+   "lignes_irregulieres": 0,
+   "entete": [
+    "domain",
+    "cell",
+    "estimand",
+    "estimator",
+    "truth",
+    "n_valid",
+    "n_total",
+    "valid_rate",
+    "median_estimate",
+    "median_bias",
+    "median_absolute_error",
+    "q90_absolute_error"
+   ]
+  }
+ ],
+ "v8382_spectre": {
+  "lignes": 5800,
+  "series": 200,
+  "agents": 29,
+  "par_classe": {
+   "C1_Saturation": 1400,
+   "C2_Criticality": 1400,
+   "C3_Divergence": 1400,
+   "C4_Null": 1600
+  },
+  "par_domaine": {
+   "fGn": 1740,
+   "fBm_graph": 1740,
+   "binomial_cascade": 1160,
+   "AR1_control": 580,
+   "periodic_control": 580
+  },
+  "statuts": {
+   "out_of_expected_range": 130,
+   "ok": 5670
+  },
+  "hors_plage_total": 130,
+  "hors_plage_par_agent": {
+   "TwoNN": 41,
+   "Higuchi": 32,
+   "Skewness": 20,
+   "Kurtosis": 20,
+   "DFA": 9,
+   "Hurst": 8
+  },
+  "lignes_par_agent": {
+   "Higuchi": 200,
+   "DFA": 200,
+   "Katz": 200,
+   "Petrosian": 200,
+   "Sevcik": 200,
+   "BoxCounting": 200,
+   "PermutationEntropy": 200,
+   "CorrelationD2": 200,
+   "GrassbergerProcaccia": 200,
+   "InformationD1": 200,
+   "TwoNN": 200,
+   "Danco": 200,
+   "VisibilityGraph": 200,
+   "FisherDimension": 200,
+   "LevinaBickel": 200,
+   "PCA_Participation": 200,
+   "LocalPCA": 200,
+   "GraphCluster": 200,
+   "PersistentHomology": 200,
+   "MFA": 200,
+   "KolmogorovLZ": 200,
+   "Hurst": 200,
+   "SampleEn": 200,
+   "SpectralBeta": 200,
+   "LyapunovRosenstein": 200,
+   "MFDFASpectrum": 200,
+   "Autocorr1": 200,
+   "Skewness": 200,
+   "Kurtosis": 200
+  },
+  "series_par_domaine": {
+   "AR1_control": 20,
+   "binomial_cascade": 40,
+   "fBm_graph": 60,
+   "fGn": 60,
+   "periodic_control": 20
+  }
+ },
+ "v8382_calibration": {
+  "lignes": 34,
+  "estimateurs": [
+   "BoxCounting",
+   "DFA_agent",
+   "Higuchi",
+   "Hurst",
+   "Katz",
+   "MFDFA_V835",
+   "Petrosian",
+   "Sevcik",
+   "beta_global_v812",
+   "beta_multitaper_v835"
+  ],
+  "domaines": {
+   "binomial_cascade": 2,
+   "fBm_graph": 15,
+   "fGn": 12,
+   "periodic_control": 5
+  }
+ },
+ "v8382_csv_dans_zips": [
+  {
+   "zip": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_2.zip",
+   "membre": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_2/UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/results/v8382/v8382_agent_pairwise_descriptive.csv",
+   "octets": 563976
+  },
+  {
+   "zip": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_2.zip",
+   "membre": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_2/UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/results/v8382/v8382_29_agent_noncollapsing_spectrum.csv",
+   "octets": 652146
+  },
+  {
+   "zip": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_2.zip",
+   "membre": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_2/UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/results/v8382/v8382_truth_matched_calibration.csv",
+   "octets": 5277
+  },
+  {
+   "zip": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_2.zip",
+   "membre": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_2/UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/results/v8382/v8382_matched_perturbation_stress.csv",
+   "octets": 283954
+  },
+  {
+   "zip": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_2.zip",
+   "membre": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_2/UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/results/v8382/v8382_series_signatures.csv",
+   "octets": 97039
+  },
+  {
+   "zip": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_2.zip",
+   "membre": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_2/UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/results/v8382/v8382_stress_summary.csv",
+   "octets": 4405
+  },
+  {
+   "zip": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_2.zip",
+   "membre": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_2/UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/results/v8382/v8382_agent_status_counts.csv",
+   "octets": 1397
+  },
+  {
+   "zip": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_2.zip",
+   "membre": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_2/UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/results/v8382/v8382_domain_summary.csv",
+   "octets": 612
+  },
+  {
+   "zip": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0.zip",
+   "membre": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0/UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/results/v8382/v8382_29_agent_noncollapsing_spectrum.csv",
+   "octets": 652146
+  },
+  {
+   "zip": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0.zip",
+   "membre": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0/UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/results/v8382/v8382_agent_pairwise_descriptive.csv",
+   "octets": 563976
+  },
+  {
+   "zip": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0.zip",
+   "membre": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0/UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/results/v8382/v8382_agent_status_counts.csv",
+   "octets": 1397
+  },
+  {
+   "zip": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0.zip",
+   "membre": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0/UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/results/v8382/v8382_domain_summary.csv",
+   "octets": 612
+  },
+  {
+   "zip": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0.zip",
+   "membre": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0/UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/results/v8382/v8382_matched_perturbation_stress.csv",
+   "octets": 283954
+  },
+  {
+   "zip": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0.zip",
+   "membre": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0/UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/results/v8382/v8382_series_signatures.csv",
+   "octets": 97039
+  },
+  {
+   "zip": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0.zip",
+   "membre": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0/UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/results/v8382/v8382_stress_summary.csv",
+   "octets": 4405
+  },
+  {
+   "zip": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0.zip",
+   "membre": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0/UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/results/v8382/v8382_truth_matched_calibration.csv",
+   "octets": 5277
+  },
+  {
+   "zip": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0.zip",
+   "membre": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0/engines/v8390/package_data/v8382/v8382_29_agent_noncollapsing_spectrum.csv",
+   "octets": 652146
+  },
+  {
+   "zip": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0.zip",
+   "membre": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0/engines/v8390/package_data/v8382/v8382_series_signatures.csv",
+   "octets": 97039
+  },
+  {
+   "zip": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0.zip",
+   "membre": "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0/engines/v8390/package_data/v8382/v8382_truth_matched_calibration.csv",
+   "octets": 5277
+  }
+ ],
+ "v837_matrice": {
+  "lignes": [
+   {
+    "domain": "ising_2d",
+    "strata": "6",
+    "replicates_per_stratum": "100",
+    "independent_trajectories": "600",
+    "stratification_factor": "L × T/Tc",
+    "meets_80pct_fisherz_target": "True"
+   },
+   {
+    "domain": "lorenz_rossler",
+    "strata": "6",
+    "replicates_per_stratum": "100",
+    "independent_trajectories": "600",
+    "stratification_factor": "système × régime paramétrique",
+    "meets_80pct_fisherz_target": "True"
+   },
+   {
+    "domain": "periodic_oscillator",
+    "strata": "5",
+    "replicates_per_stratum": "100",
+    "independent_trajectories": "500",
+    "stratification_factor": "fréquence × perturbation",
+    "meets_80pct_fisherz_target": "True"
+   },
+   {
+    "domain": "fgn",
+    "strata": "3",
+    "replicates_per_stratum": "167",
+    "independent_trajectories": "501",
+    "stratification_factor": "H",
+    "meets_80pct_fisherz_target": "True"
+   },
+   {
+    "domain": "fbm",
+    "strata": "3",
+    "replicates_per_stratum": "167",
+    "independent_trajectories": "501",
+    "stratification_factor": "H",
+    "meets_80pct_fisherz_target": "True"
+   },
+   {
+    "domain": "binomial_cascade",
+    "strata": "5",
+    "replicates_per_stratum": "100",
+    "independent_trajectories": "500",
+    "stratification_factor": "p",
+    "meets_80pct_fisherz_target": "True"
+   },
+   {
+    "domain": "garch_synthetic",
+    "strata": "5",
+    "replicates_per_stratum": "100",
+    "independent_trajectories": "500",
+    "stratification_factor": "régime paramétrique",
+    "meets_80pct_fisherz_target": "True"
+   }
+  ],
+  "somme_strates": 33,
+  "somme_trajectoires": 3702,
+  "produit_strates_x_replicats": [
+   600,
+   600,
+   500,
+   501,
+   501,
+   500,
+   500
+  ]
+ },
+ "v837_zip_membres": [
+  "UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/",
+  "UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/CHANGELOG.md",
+  "UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/results/",
+  "UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/results/audit_stdout.json",
+  "UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/results/v837_design_audit.json",
+  "UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/results/v837_replication_matrix.csv",
+  "UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/README.md",
+  "UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/scripts/",
+  "UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/scripts/__pycache__/",
+  "UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/scripts/__pycache__/audit_v837_design.cpython-313.pyc",
+  "UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/scripts/audit_v837_design.py",
+  "UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/tests/",
+  "UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/tests/v837_design_audit.txt",
+  "UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/docs/",
+  "UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/docs/V837_CONTRAT_PREENREGISTREMENT_FR.md"
+ ],
+ "v837_mentions_31": [
+  {
+   "membre": "UNIVERSAL_LOG_V8_37_IDENTIFIABILITY_POWER_PREREGISTRATION/docs/V837_CONTRAT_PREENREGISTREMENT_FR.md",
+   "extrait": "| **Total** | **31 cellules** | — | **3 702** |"
+  }
+ ],
+ "v833_ess": {
+  "lignes": 96,
+  "chaines": 24,
+  "n_observations": [
+   "2500"
+  ],
+  "medianes": [
+   {
+    "L": "16",
+    "T_sur_Tc": "0.97",
+    "observable": "energy_per_spin",
+    "n": 4,
+    "ess_median": 372.17117225161064,
+    "tau_median": 3.3698065114579867,
+    "ess_valeurs": [
+     339.70869308574777,
+     350.7756570602172,
+     393.566687443004,
+     641.5197401339968
+    ]
+   },
+   {
+    "L": "16",
+    "T_sur_Tc": "0.97",
+    "observable": "flip_fraction",
+    "n": 4,
+    "ess_median": 305.2349519439735,
+    "tau_median": 4.098013884054849,
+    "ess_valeurs": [
+     283.5159531611542,
+     297.24509856047626,
+     313.22480532747073,
+     379.7992792369924
+    ]
+   },
+   {
+    "L": "16",
+    "T_sur_Tc": "0.97",
+    "observable": "magnetization_abs",
+    "n": 4,
+    "ess_median": 193.26161073783226,
+    "tau_median": 6.487303202792958,
+    "ess_valeurs": [
+     158.56040494764807,
+     182.69676385479573,
+     203.82645762086878,
+     246.48919293584422
+    ]
+   },
+   {
+    "L": "16",
+    "T_sur_Tc": "0.97",
+    "observable": "magnetization_signed",
+    "n": 4,
+    "ess_median": 8.404430133081865,
+    "tau_median": 149.75763138464475,
+    "ess_valeurs": [
+     6.343932790554329,
+     7.70859974136221,
+     9.10026052480152,
+     18.21278753830596
+    ]
+   },
+   {
+    "L": "16",
+    "T_sur_Tc": "1.0",
+    "observable": "energy_per_spin",
+    "n": 4,
+    "ess_median": 457.82770204227324,
+    "tau_median": 2.7378267858763774,
+    "ess_valeurs": [
+     403.25576581615496,
+     433.7983012722786,
+     481.85710281226795,
+     492.9100610900677
+    ]
+   },
+   {
+    "L": "16",
+    "T_sur_Tc": "1.0",
+    "observable": "flip_fraction",
+    "n": 4,
+    "ess_median": 371.7959600065856,
+    "tau_median": 3.3749696767025927,
+    "ess_valeurs": [
+     338.53133018610964,
+     348.8004985872329,
+     394.7914214259382,
+     414.5085514914565
+    ]
+   },
+   {
+    "L": "16",
+    "T_sur_Tc": "1.0",
+    "observable": "magnetization_abs",
+    "n": 4,
+    "ess_median": 246.27854714572257,
+    "tau_median": 5.092964771823826,
+    "ess_valeurs": [
+     218.00788650136025,
+     231.87884348731524,
+     260.6782508041299,
+     267.20838862133195
+    ]
+   },
+   {
+    "L": "16",
+    "T_sur_Tc": "1.0",
+    "observable": "magnetization_signed",
+    "n": 4,
+    "ess_median": 9.065254221740831,
+    "tau_median": 146.17658093055417,
+    "ess_valeurs": [
+     5.998542948017721,
+     6.906756350785902,
+     11.22375209269576,
+     15.202763926688833
+    ]
+   },
+   {
+    "L": "16",
+    "T_sur_Tc": "1.03",
+    "observable": "energy_per_spin",
+    "n": 4,
+    "ess_median": 352.16665801569405,
+    "tau_median": 3.55674791282384,
+    "ess_valeurs": [
+     316.97493007253706,
+     336.2208227915967,
+     368.11249323979143,
+     465.00185982912194
+    ]
+   },
+   {
+    "L": "16",
+    "T_sur_Tc": "1.03",
+    "observable": "flip_fraction",
+    "n": 4,
+    "ess_median": 320.6244091425944,
+    "tau_median": 3.907960175347326,
+    "ess_valeurs": [
+     279.4099310256601,
+     304.9687438992199,
+     336.28007438596893,
+     400.18537217376763
+    ]
+   },
+   {
+    "L": "16",
+    "T_sur_Tc": "1.03",
+    "observable": "magnetization_abs",
+    "n": 4,
+    "ess_median": 236.02280456030235,
+    "tau_median": 5.395581891803786,
+    "ess_valeurs": [
+     194.56549794973412,
+     203.97411249492703,
+     268.07149662567764,
+     297.18352635756776
+    ]
+   },
+   {
+    "L": "16",
+    "T_sur_Tc": "1.03",
+    "observable": "magnetization_signed",
+    "n": 4,
+    "ess_median": 24.5845461370861,
+    "tau_median": 50.85087761889494,
+    "ess_valeurs": [
+     20.27746154079589,
+     24.31909683764234,
+     24.849995436529856,
+     27.321210127743388
+    ]
+   },
+   {
+    "L": "32",
+    "T_sur_Tc": "0.97",
+    "observable": "energy_per_spin",
+    "n": 4,
+    "ess_median": 455.9923882624598,
+    "tau_median": 2.7535535593529974,
+    "ess_valeurs": [
+     329.74732232334605,
+     425.54112943599716,
+     486.44364708892255,
+     500.78705668990585
+    ]
+   },
+   {
+    "L": "32",
+    "T_sur_Tc": "0.97",
+    "observable": "flip_fraction",
+    "n": 4,
+    "ess_median": 379.4840671700357,
+    "tau_median": 3.3096871303823567,
+    "ess_valeurs": [
+     269.443592797888,
+     353.31314974803627,
+     405.6549845920351,
+     416.96274869669236
+    ]
+   },
+   {
+    "L": "32",
+    "T_sur_Tc": "0.97",
+    "observable": "magnetization_abs",
+    "n": 4,
+    "ess_median": 226.40179097744078,
+    "tau_median": 5.556267091806704,
+    "ess_valeurs": [
+     144.0353227262106,
+     208.40480728086456,
+     244.39877467401703,
+     258.40934736385657
+    ]
+   },
+   {
+    "L": "32",
+    "T_sur_Tc": "0.97",
+    "observable": "magnetization_signed",
+    "n": 4,
+    "ess_median": 226.40179097744078,
+    "tau_median": 5.556267091806704,
+    "ess_valeurs": [
+     144.0353227262106,
+     208.40480728086456,
+     244.39877467401703,
+     258.40934736385657
+    ]
+   },
+   {
+    "L": "32",
+    "T_sur_Tc": "1.0",
+    "observable": "energy_per_spin",
+    "n": 4,
+    "ess_median": 210.71346988745955,
+    "tau_median": 5.93471300456613,
+    "ess_valeurs": [
+     94.84238254321367,
+     206.40027093994127,
+     215.02666883497787,
+     306.1871613495296
+    ]
+   },
+   {
+    "L": "32",
+    "T_sur_Tc": "1.0",
+    "observable": "flip_fraction",
+    "n": 4,
+    "ess_median": 177.3357397193077,
+    "tau_median": 7.068858854063839,
+    "ess_valeurs": [
+     89.09264261632926,
+     167.8836332449978,
+     186.78784619361758,
+     261.9833729321674
+    ]
+   },
+   {
+    "L": "32",
+    "T_sur_Tc": "1.0",
+    "observable": "magnetization_abs",
+    "n": 4,
+    "ess_median": 93.653860754887,
+    "tau_median": 13.356510116432801,
+    "ess_valeurs": [
+     44.12874631858296,
+     91.15752286113528,
+     96.15019864863875,
+     146.97182831852075
+    ]
+   },
+   {
+    "L": "32",
+    "T_sur_Tc": "1.0",
+    "observable": "magnetization_signed",
+    "n": 4,
+    "ess_median": 48.035251701566125,
+    "tau_median": 100.32776767409382,
+    "ess_valeurs": [
+     3.275518006495495,
+     6.696330809203496,
+     89.37417259392875,
+     146.97182831852075
+    ]
+   },
+   {
+    "L": "32",
+    "T_sur_Tc": "1.03",
+    "observable": "energy_per_spin",
+    "n": 4,
+    "ess_median": 161.9635223570112,
+    "tau_median": 7.7604181248124835,
+    "ess_valeurs": [
+     85.69447098480411,
+     149.95921737606932,
+     173.96782733795308,
+     211.8905868780235
+    ]
+   },
+   {
+    "L": "32",
+    "T_sur_Tc": "1.03",
+    "observable": "flip_fraction",
+    "n": 4,
+    "ess_median": 143.1858915622841,
+    "tau_median": 8.790017878719425,
+    "ess_valeurs": [
+     82.22882846980083,
+     131.3454008229996,
+     155.0263823015686,
+     194.1962401493827
+    ]
+   },
+   {
+    "L": "32",
+    "T_sur_Tc": "1.03",
+    "observable": "magnetization_abs",
+    "n": 4,
+    "ess_median": 66.13727447875982,
+    "tau_median": 18.93517139700374,
+    "ess_valeurs": [
+     48.81194120570747,
+     63.29024942327953,
+     68.98429953424011,
+     79.59705403781334
+    ]
+   },
+   {
+    "L": "32",
+    "T_sur_Tc": "1.03",
+    "observable": "magnetization_signed",
+    "n": 4,
+    "ess_median": 16.97191711695828,
+    "tau_median": 73.68337323883239,
+    "ess_valeurs": [
+     9.480475864460526,
+     16.616603385285874,
+     17.32723084863069,
+     21.174396952198343
+    ]
+   }
+  ]
+ },
+ "v833_iaaft": {
+  "lignes": 6,
+  "tests": [
+   {
+    "observable": "energy_per_spin",
+    "methode": "Higuchi_kmax10",
+    "p": 0.545,
+    "holm_csv": 1.0,
+    "B": "199",
+    "converged": "1.0",
+    "eps_median": "0.0008097150496187",
+    "eps_q95": "0.00097084317088852"
+   },
+   {
+    "observable": "energy_per_spin",
+    "methode": "PermutationEntropy_order3",
+    "p": 0.875,
+    "holm_csv": 1.0,
+    "B": "199",
+    "converged": "1.0",
+    "eps_median": "0.0008097150496187",
+    "eps_q95": "0.00097084317088852"
+   },
+   {
+    "observable": "energy_per_spin",
+    "methode": "SpectralBeta",
+    "p": 0.105,
+    "holm_csv": 0.315,
+    "B": "199",
+    "converged": "1.0",
+    "eps_median": "0.0008097150496187",
+    "eps_q95": "0.00097084317088852"
+   },
+   {
+    "observable": "magnetization_abs",
+    "methode": "Higuchi_kmax10",
+    "p": 0.005,
+    "holm_csv": 0.03,
+    "B": "199",
+    "converged": "0.2562814070351759",
+    "eps_median": "0.0010985658767334",
+    "eps_q95": "0.00140896017575663"
+   },
+   {
+    "observable": "magnetization_abs",
+    "methode": "PermutationEntropy_order3",
+    "p": 0.065,
+    "holm_csv": 0.26,
+    "B": "199",
+    "converged": "0.2562814070351759",
+    "eps_median": "0.0010985658767334",
+    "eps_q95": "0.00140896017575663"
+   },
+   {
+    "observable": "magnetization_abs",
+    "methode": "SpectralBeta",
+    "p": 0.015,
+    "holm_csv": 0.075,
+    "B": "199",
+    "converged": "0.2562814070351759",
+    "eps_median": "0.0010985658767334",
+    "eps_q95": "0.00140896017575663"
+   }
+  ],
+  "holm_recalcule": [
+   1.0,
+   1.0,
+   0.315,
+   0.03,
+   0.26,
+   0.075
+  ],
+  "arithmetique_filtre": {
+   "p_filtre_annonce": 0.0192,
+   "B_reduit_annonce": 51,
+   "un_sur_52": 0.019230769230769232,
+   "holm_x6": 0.11538461538461539
+  }
+ },
+ "v833_key_results_cles": [
+  "version",
+  "Tc_exact",
+  "ising",
+  "fbm",
+  "power",
+  "affine_invariance",
+  "noise_stress",
+  "iaaft",
+  "non_claims",
+  "reproducibility",
+  "verdicts"
+ ],
+ "v833_key_results_extrait": "{\"version\": \"8.33.0\", \"Tc_exact\": 2.269185314213022, \"ising\": {\"L_values\": [16, 32], \"T_over_Tc\": [0.97, 1.0, 1.03], \"replicates_per_cell\": 4, \"burn_sweeps\": 1500, \"samples_per_chain\": 2500, \"sweeps_per_sample\": 2, \"n_chains\": 24, \"n_chain_observable_rows\": 96, \"n_anchor_signature_rows\": 96, \"median_tau_int_range\": [1.9484981081625128, 381.61902866087], \"median_ess_range\": [3.275518006495495, 641.5197401339968], \"D2_identified_fraction\": 1.0, \"median_D2\": 2.7177944505811373, \"chain_summary\": [{\"L\": 16, \"T_over_Tc\": 0.97, \"observable\": \"energy_per_spin\", \"n_chains\": 4, \"median_tau_int\": 3.3698065114579863, \"median_ess\": 372.17117225161064, \"censored_fraction\": 0.0, \"median_sd\": 0.15895736964151796}, {\"L\": 16, \"T_over_Tc\": 0.97, \"observable\": \"flip_fraction\", \"n_chains\": 4, \"median_tau_int\": 4.098013884054849, \"median_ess\": 305.2349519439735, \"censored_fraction\": 0.0, \"median_sd\": 0.05211628775715825}, {\"L\": 16, \"T_over_Tc\": 0.97, \"observable\": \"magnetization_abs\", \"n_chains\": 4, \"median_tau_int\": 6.487303202792958, \"median_ess\": 193.26161073783226, \"censored_fraction\": 0.0, \"median_sd\": 0.153166306896246}, {\"L\": 16, \"T_over_Tc\": 0.97, \"observable\": \"magnetization_signed\", \"n_chains\": 4, \"median_tau_int\": 149.75763138464475, \"median_ess\": 8.404430133081865, \"censored_fraction\": 0.0, \"median_sd\": 0.6641312784967508}, {\"L\": 16, \"T_over_Tc\": 1.0, \"observable\": \"energy_per_spin\", \"n_chains\": 4, \"median_tau_int\": 2.7378267858763774, \"median_ess\": 457.8277020422733, \"censored_fraction\": 0.0, \"median_sd\": 0.1702941315880388}, {\"L\": 16, \"T_over_Tc\": 1.0, \"observable\": \"flip_fraction\", \"n_chains\": 4, \"median_tau_int\": 3.3749696767025927, \"median_ess\": 371.7959600065856, \"censored_fraction\": 0.0, \"median_sd\": 0.05766152856863005}, {\"L\": 16, \"T_over_Tc\": 1.0, \"observable\": \"magnetization_abs\", \"n_chains\": 4, \"median_tau_int\": 5.092964771823826, \"median_ess\": 246.27854714572257, \"censored_fraction\": 0.0, \"median_sd\": 0.17773705849596777}, {\"L\": 16, \"T_over_Tc\": 1.0, \"observable\": \"magnetization_signed\", \"n_chains\": 4, \"median_tau_int\": 146.17658093055417, \"median_ess\": 9.065254221740831, \"censored_fraction\": 0.0, \"median_sd\": 0.6502336797210024}, {\"L\": 16, \"T_over_Tc\": 1.03, \"observable\": \"energy_per_spin\", \"n_chains\": 4, \"median_tau_int\": 3.5567479128238406, \"median_ess\": 352.166658015694, \"censored_fraction\": 0.0, \"median_sd\": 0.18073956596923615}, {\"L\": 16, \"T_over_Tc\": 1.03, \"observable\": \"flip_fraction\", \"n_chains\": 4, \"median_tau_int\": 3.907960175347326, \"median_ess\": 320.6244091425944, \"censored_fraction\": 0.0, \"median_sd\": 0.06284528308111531}, {\"L\": 16, \"T_over_Tc\": 1.03, \"observable\": \"magnetization_abs\", \"n_chains\": 4, \"median_tau_int\": 5.395581891803786, \"median_ess\": 236.02280456030235, \"censored_fraction\": 0.0, \"median_sd\": 0.22772328628622018}, {\"L\": 16, \"T_over_Tc\": 1.03, \"observable\": \"magnetization_signed\", \"n_chains\": 4, \"median_tau_int\": 50.85087761889494, \"median_ess\": 24.5845461370861, \"censored_fraction\": 0.0, \"median_sd\": 0.6354582308519006}, {\"L\": 32, \"T_over_Tc\": 0.97, \"observable\": \"energy_per_spin\", \"n_chains\": 4, \"median_tau_int\": 2.7535535593529974, \"median_ess\": 455.9923882624599, \"censored_fraction\": 0.0, \"median_sd\": 0.07975654936875096}, {\"L\": 32, \"T_over_Tc\": 0.97, \"observable\": \"flip_fraction\", \"n_chains\": 4, \"median_tau_int\": 3.3096871303823567, \"median_ess\": 379.4840671700357, \"censored_fraction\": 0.0, \"median_sd\": 0.026357800342393697}, {\"L\": 32, \"T_over_Tc\": 0.97, \"observable\": \"magnetization_abs\", \"n_chains\": 4, \"median_tau_int\": 5.5562670918067045, \"median_ess\": 226.40179097744078, \"censored_fraction\": 0.0, \"median_sd\": 0.0783739863421902}, {\"L\": 32, \"T_over_Tc\": 0.97, \"observable\": \"magnetization_signed\", \"n_chains\": 4, \"median_tau_int\": 5.5562670918067045, \"median_ess\": 226.40179097744078, \"censored_fraction\": 0.0, \"median_sd\": 0.0783739863421902}, {\"L\": 32, \"T_over_Tc\": 1.0, \"observable\": \"energy_per_spin\", \"n_chains\": 4, \"median_tau_int\": 5.93471300456613, \"median_ess\": 210.71346988745958, \"cens",
+ "katz": {
+  "v825_lignes": 180,
+  "v824_lignes": 180,
+  "v825_planar": {
+   "n": 180,
+   "dans_1_2": 180,
+   "au_dessus_2": 0,
+   "sous_1": 0,
+   "mediane": 1.0008918563330949,
+   "q10": 1.000124810478355,
+   "q90": 1.0049160041058767,
+   "min": 1.0000507052174954,
+   "max": 1.010613026492243
+  },
+  "v825_quarantaine": {
+   "n": 180,
+   "dans_1_2": 11,
+   "au_dessus_2": 169,
+   "sous_1": 0,
+   "mediane": 3.4155840739908663,
+   "q10": 2.1131007573295264,
+   "q90": 4.556285066470475,
+   "min": 1.7613478973427552,
+   "max": 6.146751535370948
+  },
+  "v824_amplitude": {
+   "n": 180,
+   "dans_1_2": 11,
+   "au_dessus_2": 169,
+   "sous_1": 0,
+   "mediane": 3.4155840739908663,
+   "q10": 2.1131007573295264,
+   "q90": 4.556285066470475,
+   "min": 1.7613478973427552,
+   "max": 6.146751535370948
+  },
+  "quarantaine_egale_v824": true,
+  "series_identiques": true,
+  "statut_declare_v825": {
+   "outside_declared_1_2_range": 169,
+   "within_declared_1_2_range": 11
+  },
+  "statut_typique_v825": {
+   "within_typical_1_2": 180
+  },
+  "statut_v824": {
+   "outside_declared_1_2_range": 169,
+   "within_declared_1_2_range": 11
+  },
+  "sensibilite": {
+   "lignes": 4500,
+   "entete": [
+    "series_id",
+    "condition_id",
+    "observable",
+    "L",
+    "T",
+    "replicate",
+    "time_step",
+    "amplitude_scale",
+    "value",
+    "status",
+    "inside_typical_1_2"
+   ]
+  }
+ },
+ "sha_6aa0bfc1": {
+  "fichiers_niveau_superieur_balayes": 279,
+  "membres_zip_balayes": 3091,
+  "occurrences_niveau_superieur": [],
+  "occurrences_membres_zip": [],
+  "monolithe_v8390_sha_mesure": "f85bf8a48c5a1e4453f51a29b23a82c573558d20b8924fee07da371002db9757"
+ },
+ "json_integrite": [
+  {
+   "fichier": "v8211_selftest.json",
+   "version": "v8.21.1-scientific-contract-enforcement",
+   "n_declare": 25,
+   "passed_declare": 25,
+   "failed_declare": null,
+   "all_passed": true,
+   "checks_listes": 25,
+   "checks_passes": 25,
+   "portee": {
+    "scope": "Software contract enforcement, algebraic T_log identities and synthetic metamorphic behavior. Not a proof of dimensional validity, d_ref=4 universality, or transfer across domains."
+   },
+   "cles": [
+    "version",
+    "all_passed",
+    "n_tests",
+    "passed",
+    "checks",
+    "scope"
+   ]
+  },
+  {
+   "fichier": "v828_integrity_checks.json",
+   "version": "v8.28.0",
+   "n_declare": 19,
+   "passed_declare": 19,
+   "failed_declare": null,
+   "all_passed": true,
+   "checks_listes": 19,
+   "checks_passes": 19,
+   "portee": {
+    "scope": "Integrity, parent-suite continuity, estimand routing and synthetic projection-scope checks; not proof of universal estimator validity."
+   },
+   "cles": [
+    "version",
+    "passed",
+    "n_checks",
+    "all_passed",
+    "checks",
+    "scope"
+   ]
+  },
+  {
+   "fichier": "v829_package_integrity.json",
+   "version": "v8.29.0",
+   "n_declare": 21,
+   "passed_declare": 21,
+   "failed_declare": null,
+   "all_passed": true,
+   "checks_listes": 21,
+   "checks_passes": 21,
+   "portee": {
+    "scope": "Package integrity and known-truth benchmark structure. Does not validate universal estimator correctness or real-market data."
+   },
+   "cles": [
+    "version",
+    "passed",
+    "n_checks",
+    "all_passed",
+    "checks",
+    "scope"
+   ]
+  },
+  {
+   "fichier": "v830_package_integrity.json",
+   "version": "v8.30.0",
+   "n_declare": 28,
+   "passed_declare": 28,
+   "failed_declare": null,
+   "all_passed": true,
+   "checks_listes": 28,
+   "checks_passes": 28,
+   "portee": {
+    "scope": "Package, source fidelity, shared-embedding design and prespecified synthetic-construct checks. Not a proof of universal validity or a confirmatory surrogate test."
+   },
+   "cles": [
+    "version",
+    "passed",
+    "n_checks",
+    "all_passed",
+    "scope",
+    "checks"
+   ]
+  },
+  {
+   "fichier": "v831_package_integrity.json",
+   "version": "8.31.0",
+   "n_declare": 37,
+   "passed_declare": 37,
+   "failed_declare": null,
+   "all_passed": true,
+   "checks_listes": 37,
+   "checks_passes": 37,
+   "portee": {
+    "scope": "Package integrity, source fidelity, surrogate-fidelity contracts and conditional multiscale calibration checks. This is not proof of a universal Hénon signature or a final T_log."
+   },
+   "cles": [
+    "version",
+    "passed",
+    "n_checks",
+    "all_passed",
+    "scope",
+    "checks"
+   ]
+  },
+  {
+   "fichier": "v832_package_integrity.json",
+   "version": "8.32.0",
+   "n_declare": 33,
+   "passed_declare": 33,
+   "failed_declare": null,
+   "all_passed": true,
+   "checks_listes": 33,
+   "checks_passes": 33,
+   "portee": {
+    "scope": "Source provenance, cohort completeness, system panels, null fidelity, multiple-testing outcomes and scope restrictions. Does not prove universal estimator validity or a global T_log."
+   },
+   "cles": [
+    "version",
+    "passed",
+    "n_checks",
+    "all_passed",
+    "scope",
+    "checks"
+   ]
+  },
+  {
+   "fichier": "v833_package_integrity.json",
+   "version": "8.33.0",
+   "n_declare": 38,
+   "passed_declare": 38,
+   "failed_declare": 0,
+   "all_passed": true,
+   "checks_listes": 38,
+   "checks_passes": 38,
+   "portee": {},
+   "cles": [
+    "version",
+    "n_checks",
+    "n_passed",
+    "n_failed",
+    "all_passed",
+    "checks"
+   ]
+  },
+  {
+   "fichier": "v834_package_integrity.json",
+   "version": "8.34.0",
+   "n_declare": 36,
+   "passed_declare": 36,
+   "failed_declare": 0,
+   "all_passed": true,
+   "checks_listes": 36,
+   "checks_passes": 36,
+   "portee": {},
+   "cles": [
+    "version",
+    "n_checks",
+    "n_passed",
+    "n_failed",
+    "all_passed",
+    "checks"
+   ]
+  },
+  {
+   "fichier": "v835_package_integrity.json",
+   "version": "8.35.0",
+   "n_declare": 50,
+   "passed_declare": 50,
+   "failed_declare": 0,
+   "all_passed": true,
+   "checks_listes": 50,
+   "checks_passes": 50,
+   "portee": {},
+   "cles": [
+    "version",
+    "n_checks",
+    "n_passed",
+    "n_failed",
+    "all_passed",
+    "checks"
+   ]
+  },
+  {
+   "fichier": "v836_package_integrity.json",
+   "version": "8.36.0",
+   "n_declare": 52,
+   "passed_declare": 52,
+   "failed_declare": 0,
+   "all_passed": true,
+   "checks_listes": 52,
+   "checks_passes": 52,
+   "portee": {},
+   "cles": [
+    "version",
+    "n_checks",
+    "n_passed",
+    "n_failed",
+    "all_passed",
+    "checks"
+   ]
+  },
+  {
+   "fichier": "v8381_complete_archive_integrity.json",
+   "version": "8.38.1-complete-archive",
+   "n_declare": 24,
+   "passed_declare": 24,
+   "failed_declare": 0,
+   "all_passed": true,
+   "checks_listes": 24,
+   "checks_passes": 24,
+   "portee": {},
+   "cles": [
+    "version",
+    "n_checks",
+    "n_passed",
+    "n_failed",
+    "all_passed",
+    "historical_zip_count",
+    "legacy_source_count",
+    "direct_source_count",
+    "checks"
+   ]
+  },
+  {
+   "fichier": "v8382_complete_archive_integrity.json",
+   "version": "8.38.2-complete-archive-monolith",
+   "n_declare": 56,
+   "passed_declare": 56,
+   "failed_declare": 0,
+   "all_passed": true,
+   "checks_listes": 56,
+   "checks_passes": 56,
+   "portee": {},
+   "cles": [
+    "version",
+    "n_checks",
+    "n_passed",
+    "n_failed",
+    "all_passed",
+    "checks"
+   ]
+  },
+  {
+   "fichier": "v838_archive_integrity.json",
+   "version": "8.38.0",
+   "n_declare": 18,
+   "passed_declare": 18,
+   "failed_declare": 0,
+   "all_passed": true,
+   "checks_listes": 18,
+   "checks_passes": 18,
+   "portee": {},
+   "cles": [
+    "version",
+    "n_checks",
+    "n_passed",
+    "n_failed",
+    "all_passed",
+    "checks"
+   ]
+  },
+  {
+   "fichier": "v8390_self_test.json",
+   "version": "8.39.0-reference-scope-audit",
+   "n_declare": 12,
+   "passed_declare": 12,
+   "failed_declare": 0,
+   "all_passed": true,
+   "checks_listes": 12,
+   "checks_passes": 12,
+   "portee": {
+    "scope": "registry/algebraic contracts only; not empirical validation of d_ref=4"
+   },
+   "cles": [
+    "version",
+    "n_tests",
+    "passed",
+    "failed",
+    "all_passed",
+    "checks",
+    "scope"
+   ]
+  }
+ ],
+ "json_key_results_drapeaux": {
+  "v826_btc_source_availability.json": {
+   "octets": 1171,
+   "drapeaux": {},
+   "nan_litteral": false
+  },
+  "v831_key_results.json": {
+   "octets": 18221,
+   "drapeaux": {},
+   "nan_litteral": true
+  },
+  "v832_key_results.json": {
+   "octets": 30147,
+   "drapeaux": {
+    "T_log_calculated": "false",
+    "d_ref_4_validated": "false"
+   },
+   "nan_litteral": false
+  },
+  "v833_key_results.json": {
+   "octets": 117003,
+   "drapeaux": {},
+   "nan_litteral": false
+  },
+  "v834_key_results.json": {
+   "octets": 106932,
+   "drapeaux": {
+    "d_null_selected": "false",
+    "T_log_calculated": "false",
+    "d_ref_4_validated": "false"
+   },
+   "nan_litteral": true
+  },
+  "v835_key_results.json": {
+   "octets": 22736,
+   "drapeaux": {
+    "d_null_selected": "false",
+    "T_log_calculated": "false",
+    "triangulation_executed": "false"
+   },
+   "nan_litteral": true
+  },
+  "v836_key_results.json": {
+   "octets": 57127,
+   "drapeaux": {
+    "d_null_selected": "false",
+    "d_ref_4_validated": "false",
+    "T_log_calculated": "false",
+    "triangulation_executed": "false"
+   },
+   "nan_litteral": false
+  },
+  "v8371_monte_carlo_results.json": {
+   "octets": 6000,
+   "drapeaux": {},
+   "nan_litteral": false
+  },
+  "v837_design_audit.json": {
+   "octets": 2232,
+   "drapeaux": {},
+   "nan_litteral": false
+  }
+ },
+ "preuves_limites": {
+  "btc_json": "{\n  \"version\": \"v8.26.0\",\n  \"status\": \"not_executed_no_raw_data_and_runtime_dns_failure\",\n  \"symbol\": \"BTCUSDT\",\n  \"interval\": \"1h\",\n  \"months_required\": [\n    \"2022-05\", \"2022-11\", \"2022-12\", \"2023-01\", \"2023-05\", \"2023-07\", \"2023-08\",\n    \"2023-09\", \"2023-10\", \"2024-02\", \"2024-03\", \"2024-04\", \"2024-06\", \"2024-08\"\n  ],\n  \"months_loaded\": 0,\n  \"metric_windows_computed\": 0,\n  \"accessible_library_contains_raw_btc_klines\": false,\n  \"accessible_library_contains_matrices_estimateurs_pickle\": false,\n  \"network_probe\": {\n    \"url\": \"https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2023-01.zip\",\n    \"status\": \"failed\",\n    \"error\": \"URLError: Temporary failure in name resolution\"\n  },\n  \"bulk_attempt\": \"An initial bulk attempt failed on successive monthly archive DNS resolutions and was stopped by the execution time limit; no partial metric output was kept as a completed BTC run.\",\n  \"adapter\": \"scripts/run_v826_btc_adapter.py\",\n  \"interpretation\": \"No BTC metric values or cross-domain numerical conclusions are claimed in V8.26. The ready adapter will write raw windows and explicit source manifests when files can be obtained.\"\n}\n",
+  "btc_rapport": [
+   {
+    "ligne": 29,
+    "texte": "Le pickle `matrices_estimateurs.pkl` n'est pas présent dans la bibliothèque accessible et aucune archive kline BTC brute n'a été matérialisée. Un test de téléchargement de janvier 2023 vers Binance Vision a échoué au niveau DNS (`Temporary failure in name resolution`). Aucun résultat BTC n'est donc "
+   }
+  ],
+  "danco": [
+   {
+    "ligne": 2,
+    "texte": "\"\"\"Optional canonical DANCo adapter using scikit-dimension."
+   },
+   {
+    "ligne": 4,
+    "texte": "Not run in the V8.29 base environment because scikit-dimension is absent. This"
+   },
+   {
+    "ligne": 5,
+    "texte": "script is separate from the legacy V8.21 Danco-inspired hybrid and never labels"
+   },
+   {
+    "ligne": 7,
+    "texte": "from the V8.29 design and writes canonical DANCo estimates to a separate file."
+   },
+   {
+    "ligne": 9,
+    "texte": "from __future__ import annotations"
+   },
+   {
+    "ligne": 23,
+    "texte": "from skdim.id import DANCo"
+   },
+   {
+    "ligne": 25,
+    "texte": "status={'status':'dependency_missing','canonical_DANCo_computed':False,"
+   },
+   {
+    "ligne": 28,
+    "texte": "target=output or ROOT/'results'/'v829'/'intrinsic'/'v829_canonical_danco_status.json'"
+   }
+  ],
+  "danco_rapport": [
+   {
+    "ligne": 10,
+    "texte": "Le CSV `v821_direct_same_estimand_pairs.csv` contient quatre paires directes, notamment TwoNN/DANCo et DANCo/Levina–Bickel. Le moteur V8.22, plus récent, reconstruit le registre de comparabilité et ne conserve que deux paires directes :"
+   },
+   {
+    "ligne": 15,
+    "texte": "La raison de la correction est substantielle : le registre V8.21 décrit `Danco` comme un estimateur hybride kNN MLE + correction angulaire compacte. L'audit de réparation V8.22 précise qu'il ne s'agit pas de la procédure canonique DANCo et qu'aucune équivalence complète avec celle-ci n'est établie. "
+   },
+   {
+    "ligne": 17,
+    "texte": "Le DANCo canonique combine concentration des distances normalisées aux voisins et concentration angulaire, avec calibration des distributions correspondantes ; l’API documentée de scikit-dimension expose notamment les paramètres k, D, ver et random_state, puis le résultat dimensionnel après fit. <ht"
+   },
+   {
+    "ligne": 155,
+    "texte": "- DANCo est laissé en suspens tant que la procédure canonique n'est pas disponible et validée ; son proxy legacy n'est pas requalifié artificiellement."
+   },
+   {
+    "ligne": 173,
+    "texte": "- DANCo canonique n'est pas exécuté ; aucune valeur n'est annoncée pour cette méthode."
+   },
+   {
+    "ligne": 180,
+    "texte": "- Ceruti, C. et al. (2012), *DANCo: Dimensionality from Angle and Norm Concentration*, arXiv:1206.3881. La méthode canonique combine concentration des normes et angles des voisins et des divergences de distributions."
+   }
+  ],
+  "dref_v839": [
+   {
+    "ligne": 9,
+    "texte": "V8.39.0 ne valide pas `d_ref=4` et ne choisit aucune référence propre à une famille. Il ajoute une couche d'audit non destructive qui distingue les rôles historiques d'ancrage (`C1` à `C4`), les familles mathématiques larges et les estimands stricts. Il conserve les résultats individuels et calcule "
+   },
+   {
+    "ligne": 23,
+    "texte": "| Sorties dimensionnelles finies retenues pour la sensibilité | 2 800 |"
+   },
+   {
+    "ligne": 24,
+    "texte": "| Valeurs candidates de sensibilité produites | 14 000 |"
+   },
+   {
+    "ligne": 81,
+    "texte": "Les valeurs de sensibilité V8.39.0 utilisent `n_input_series` (taille de la série fournie par V8.38.2). Elles ne prétendent pas utiliser la taille effective du voisinage, le nombre de centres effectivement exploités par chaque agent ni la taille effective d'échantillon (ESS). Cette limite est inscri"
+   }
+  ],
+  "dnull_v834": [
+   {
+    "ligne": 5,
+    "texte": "**Décision :** aucun candidat n’est encore retenu comme `d_null`. La pente spectrale β est prometteuse pour des signaux à loi de puissance connue, mais elle échoue comme descripteur universel sans diagnostic de bande de scaling. Les autres candidats restent des signatures complémentaires dont les co"
+   },
+   {
+    "ligne": 149,
+    "texte": "- **Shuffle** préserve la marginale et détruit l’ordre temporel/spectre. Pour H=0,7, β source, β Welch et Hurst ont chacun p brute=0,01, au plancher empirique avec 99 substituts. Après Holm sur les 48 comparaisons, p ajustée minimale = **0,48** ; aucun candidat ne passe."
+   }
+  ],
+  "v837_non_execute": [],
+  "v8371": [
+   {
+    "ligne": 4,
+    "texte": "Ce module teste le moteur statistique sur un banc gaussien synthétique stratifié. Il n'exécute pas les estimateurs scientifiques du pipeline. Chaque ligne correspond à une trajectoire indépendante ; les effets de strate sont retirés par centrage intra-strate."
+   },
+   {
+    "ligne": 12,
+    "texte": "Il s'agit d'une validation de principe du moteur de décision, non d'une validation du test de permutation conditionnelle V8.36 ni de la puissance du pipeline complet. Les simulations gaussiennes ne reproduisent ni les échecs de qualification des estimateurs, ni toutes les dépendances temporelles des"
+   }
+  ],
+  "resultante_v832": [
+   {
+    "ligne": 7,
+    "texte": "**Portée :** réplication exploratoire inter-systèmes ; aucune validation de `d_ref=4`, aucun `d_null`, aucune résultante géométrique et aucun T_log final."
+   },
+   {
+    "ligne": 165,
+    "texte": "Cela est conforme à l'exigence du document source : avant la triangulation, chaque méthode doit passer les stress-tests et modèles nuls ; la non-convergence est à conserver, pas à moyenner. V8.32 n'effectue donc ni sélection d'un gagnant, ni moyenne d'ancres, ni projection de `d_null`, ni calcul de "
+   },
+   {
+    "ligne": 181,
+    "texte": "La suite recommandée est **V8.33 — Power-calibrated replication** : réaugmenter la durée/les chaînes Ising près de Tc, porter les ensembles nuls à au moins 199–499 pour les hypothèses préenregistrées, et corriger la puissance/ multiplicité avant de tester une résultante vectorielle. V8.32 démontre j"
+   }
+  ]
+ },
+ "v8382_csv_zip_lignes": {
+  "v8382_agent_pairwise_descriptive.csv": {
+   "lignes_donnees": 4060,
+   "colonnes": 6
+  },
+  "v8382_29_agent_noncollapsing_spectrum.csv": {
+   "lignes_donnees": 5800,
+   "colonnes": 11
+  },
+  "v8382_truth_matched_calibration.csv": {
+   "lignes_donnees": 34,
+   "colonnes": 12
+  },
+  "v8382_matched_perturbation_stress.csv": {
+   "lignes_donnees": 1350,
+   "colonnes": 11
+  },
+  "v8382_series_signatures.csv": {
+   "lignes_donnees": 200,
+   "colonnes": 40
+  },
+  "v8382_stress_summary.csv": {
+   "lignes_donnees": 45,
+   "colonnes": 6
+  },
+  "v8382_agent_status_counts.csv": {
+   "lignes_donnees": 35,
+   "colonnes": 5
+  },
+  "v8382_domain_summary.csv": {
+   "lignes_donnees": 5,
+   "colonnes": 12
+  }
+ },
+ "recherches": {
+  "0.1154": {
+   "niveau_superieur": [
+    "v820_stress_method_deltas.csv",
+    "v826_ising_window_metrics.csv",
+    "v827_ising_resolution_paired_delta.csv",
+    "v834_null_candidate_control_records.csv",
+    "v836_cross_domain_noise_stress.csv",
+    "v8382_29_agent_noncollapsing_spectrum.csv"
+   ],
+   "membres_zip": [
+    "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_2.zip!UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_2/UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/results/v8382/v8382_29_agent_noncollapsing_spectrum.csv",
+    "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0.zip!UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0/UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/results/v8382/v8382_29_agent_noncollapsing_spectrum.csv",
+    "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0.zip!UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0/engines/v8390/package_data/v8382/v8382_29_agent_noncollapsing_spectrum.csv",
+    "UNIVERSAL_LOG_V8_17_ISING_VOIE2_VALIDATION_PACKAGE.zip!UNIVERSAL_LOG_V8_17_ISING_VOIE2_VALIDATION_PACKAGE/data/raw/ising2d_L24_T2p100000_rep0.csv",
+    "UNIVERSAL_LOG_V8_17_ISING_VOIE2_VALIDATION_PACKAGE.zip!UNIVERSAL_LOG_V8_17_ISING_VOIE2_VALIDATION_PACKAGE/data/raw/ising2d_L24_T2p100000_rep1.csv",
+    "UNIVERSAL_LOG_V8_17_ISING_VOIE2_VALIDATION_PACKAGE.zip!UNIVERSAL_LOG_V8_17_ISING_VOIE2_VALIDATION_PACKAGE/results/ising2d_L12_T2p450000_rep1_v817.json",
+    "UNIVERSAL_LOG_V8_17_ISING_VOIE2_VALIDATION_PACKAGE.zip!UNIVERSAL_LOG_V8_17_ISING_VOIE2_VALIDATION_PACKAGE/results/ising2d_L16_Tc_rep0_flip_fraction_v817.json",
+    "UNIVERSAL_LOG_V8_17_ISING_VOIE2_VALIDATION_PACKAGE.zip!UNIVERSAL_LOG_V8_17_ISING_VOIE2_VALIDATION_PACKAGE/results/ising2d_L24_T2p450000_rep0_v817.json",
+    "UNIVERSAL_LOG_V8_17_ISING_VOIE2_VALIDATION_PACKAGE.zip!UNIVERSAL_LOG_V8_17_ISING_VOIE2_VALIDATION_PACKAGE/results/ising2d_L8_T2p100000_rep0_v817.json",
+    "UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE.zip!UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE/results/chain_json/ising2d_L24_T2p450000_rep0_v818.json",
+    "UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE.zip!UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE/results/chain_json/ising2d_L24_Tc_rep1_v818.json",
+    "UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE.zip!UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE/results/chain_json/ising2d_L8_T2p100000_rep1_v818.json",
+    "UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE.zip!UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE/results/chain_json/ising2d_L8_T2p100000_rep0_v818.json",
+    "UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE.zip!UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE/results/chain_json/ising2d_L12_T2p450000_rep1_v818.json",
+    "UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE.zip!UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE/results/chain_json/ising2d_L16_Tc_rep0_flip_fraction_v818.json",
+    "UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE.zip!UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE/reference/v8_17/results/ising2d_L8_T2p100000_rep0_v817.json",
+    "UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE.zip!UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE/reference/v8_17/results/ising2d_L24_T2p450000_rep0_v817.json",
+    "UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE.zip!UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE/reference/v8_17/results/ising2d_L16_Tc_rep0_flip_fraction_v817.json",
+    "UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE.zip!UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE/reference/v8_17/results/ising2d_L12_T2p450000_rep1_v817.json",
+    "UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE.zip!UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE/reference/v8_17/data/raw/ising2d_L24_T2p100000_rep1.csv"
+   ],
+   "n_membres_zip": 116
+  },
+  "0,1154": {
+   "niveau_superieur": [
+    "V833_RAPPORT_CALIBRATION_IDENTIFIABILITE_FR.md",
+    "v831_henon_surrogate_multiscale_records.csv"
+   ],
+   "membres_zip": [
+    "UNIVERSAL_LOG_V8_28_ANCHOR_PROJECTION_CALIBRATION_PACKAGE.zip!UNIVERSAL_LOG_V8_28_ANCHOR_PROJECTION_CALIBRATION_PACKAGE/results/v828/projection/v828_synthetic_projection_records.csv",
+    "UNIVERSAL_LOG_V8_31_MULTISCALE_TENSION_SPECTRUM_PACKAGE.zip!UNIVERSAL_LOG_V8_31_MULTISCALE_TENSION_SPECTRUM_PACKAGE/results/v831/surrogate_records/v831_henon_surrogate_multiscale_records.csv",
+    "UNIVERSAL_LOG_V8_31_MULTISCALE_TENSION_SPECTRUM_PACKAGE.zip!UNIVERSAL_LOG_V8_31_MULTISCALE_TENSION_SPECTRUM_PACKAGE/results/v831/surrogate_records/v831_henon_surrogate_multiscale_records_base1.csv",
+    "UNIVERSAL_LOG_V8_32_CROSS_SYSTEM_REPLICATION_PACKAGE.zip!UNIVERSAL_LOG_V8_32_CROSS_SYSTEM_REPLICATION_PACKAGE/reference/v831/v831_henon_surrogate_multiscale_records.csv",
+    "UNIVERSAL_LOG_V8_33_POWER_IDENTIFIABILITY_PACKAGE.zip!UNIVERSAL_LOG_V8_33_POWER_IDENTIFIABILITY_PACKAGE/docs/V833_RAPPORT_CALIBRATION_IDENTIFIABILITE_FR.md",
+    "UNIVERSAL_LOG_V8_33_POWER_IDENTIFIABILITY_PACKAGE.zip!UNIVERSAL_LOG_V8_33_POWER_IDENTIFIABILITY_PACKAGE/reference/v831/v831_henon_surrogate_multiscale_records.csv",
+    "UNIVERSAL_LOG_V8_33_POWER_IDENTIFIABILITY_PACKAGE.zip!UNIVERSAL_LOG_V8_33_POWER_IDENTIFIABILITY_PACKAGE/results/v833/ising/v833_ising_iaaft_primary_series.csv"
+   ],
+   "n_membres_zip": 7
+  },
+  "0.0192": {
+   "niveau_superieur": [
+    "v815_cross_family_validation.json",
+    "v820_stress_method_deltas.csv",
+    "v821_metamorphic_method_results.csv",
+    "v826_ising_window_metrics.csv",
+    "v827_ising_perturbation_summary.csv",
+    "v827_ising_resolution_paired_delta.csv",
+    "v833_fbm_known_graph_dimension.csv",
+    "v833_fbm_noise_stress.csv",
+    "v833_ising_chain_dependence.csv",
+    "v833_key_results.json",
+    "v834_key_results.json",
+    "v834_measurement_noise_sensitivity.csv",
+    "v834_null_candidate_control_records.csv",
+    "v835_multifractal_surrogate_records.csv",
+    "v835_spectral_qualification_records.csv",
+    "v836_cross_domain_noise_stress.csv",
+    "v836_domain_transfer_signatures.csv",
+    "v8382_29_agent_noncollapsing_spectrum.csv"
+   ],
+   "membres_zip": [
+    "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_2.zip!UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_2/UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/results/v8382/v8382_29_agent_noncollapsing_spectrum.csv",
+    "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_2.zip!UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_2/UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/results/v8382/v8382_series_signatures.csv",
+    "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0.zip!UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0/UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/results/v8382/v8382_29_agent_noncollapsing_spectrum.csv",
+    "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0.zip!UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0/UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/results/v8382/v8382_series_signatures.csv",
+    "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0.zip!UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0/engines/v8390/package_data/v8382/v8382_29_agent_noncollapsing_spectrum.csv",
+    "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0.zip!UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0/engines/v8390/package_data/v8382/v8382_series_signatures.csv",
+    "UNIVERSAL_LOG_V8_15_validation_package.zip!v815_validation/v815_cross_family_validation.json",
+    "UNIVERSAL_LOG_V8_17_ISING_VOIE2_VALIDATION_PACKAGE.zip!UNIVERSAL_LOG_V8_17_ISING_VOIE2_VALIDATION_PACKAGE/results/ising2d_L12_Tc_rep0_energy_per_spin_v817.json",
+    "UNIVERSAL_LOG_V8_17_ISING_VOIE2_VALIDATION_PACKAGE.zip!UNIVERSAL_LOG_V8_17_ISING_VOIE2_VALIDATION_PACKAGE/results/ising2d_L8_T2p100000_rep0_v817.json",
+    "UNIVERSAL_LOG_V8_17_ISING_VOIE2_VALIDATION_PACKAGE.zip!UNIVERSAL_LOG_V8_17_ISING_VOIE2_VALIDATION_PACKAGE/results/joint_null/ising2d_L16_T2p450000_rep0_joint_null.json",
+    "UNIVERSAL_LOG_V8_17_ISING_VOIE2_VALIDATION_PACKAGE.zip!UNIVERSAL_LOG_V8_17_ISING_VOIE2_VALIDATION_PACKAGE/results/joint_null/ising2d_L8_Tc_rep0_joint_null.json",
+    "UNIVERSAL_LOG_V8_17_ISING_VOIE2_VALIDATION_PACKAGE.zip!UNIVERSAL_LOG_V8_17_ISING_VOIE2_VALIDATION_PACKAGE/results/v817_ising_joint_vector_temperature_aggregate.csv",
+    "UNIVERSAL_LOG_V8_17_ISING_VOIE2_VALIDATION_PACKAGE.zip!UNIVERSAL_LOG_V8_17_ISING_VOIE2_VALIDATION_PACKAGE/results/v817_ising_temperature_size_aggregate.csv",
+    "UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE.zip!UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE/results/chain_json/ising2d_L24_Tc_rep0_energy_per_spin_v818.json",
+    "UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE.zip!UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE/results/chain_json/ising2d_L8_T2p100000_rep0_v818.json",
+    "UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE.zip!UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE/results/chain_json/ising2d_L12_Tc_rep0_v818.json",
+    "UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE.zip!UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE/results/chain_json/ising2d_L12_Tc_rep0_energy_per_spin_v818.json",
+    "UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE.zip!UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE/reference/v8_17/results/ising2d_L8_T2p100000_rep0_v817.json",
+    "UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE.zip!UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE/reference/v8_17/results/ising2d_L12_Tc_rep0_energy_per_spin_v817.json",
+    "UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE.zip!UNIVERSAL_LOG_V8_18_DUAL_TENSION_PACKAGE/reference/v8_17/results/v817_ising_temperature_size_aggregate.csv"
+   ],
+   "n_membres_zip": 95
+  },
+  "197 fichiers": {
+   "niveau_superieur": [],
+   "membres_zip": [],
+   "n_membres_zip": 0
+  },
+  "184 fichiers": {
+   "niveau_superieur": [],
+   "membres_zip": [],
+   "n_membres_zip": 0
+  },
+  "176 fichiers": {
+   "niveau_superieur": [],
+   "membres_zip": [],
+   "n_membres_zip": 0
+  },
+  "188 + 9": {
+   "niveau_superieur": [],
+   "membres_zip": [],
+   "n_membres_zip": 0
+  },
+  "8.4044": {
+   "niveau_superieur": [
+    "v826_ising_window_metrics.csv",
+    "v833_key_results.json"
+   ],
+   "membres_zip": [
+    "UNIVERSAL_LOG_V8_26_METRIC_HARMONIZATION_PACKAGE.zip!UNIVERSAL_LOG_V8_26_METRIC_HARMONIZATION_PACKAGE/results/ising/v826_ising_window_metrics.csv",
+    "UNIVERSAL_LOG_V8_27_MATCHED_STABILITY_VALIDATION_PACKAGE.zip!UNIVERSAL_LOG_V8_27_MATCHED_STABILITY_VALIDATION_PACKAGE/results/ising/v826_ising_window_metrics.csv",
+    "UNIVERSAL_LOG_V8_28_ANCHOR_PROJECTION_CALIBRATION_PACKAGE.zip!UNIVERSAL_LOG_V8_28_ANCHOR_PROJECTION_CALIBRATION_PACKAGE/results/ising/v826_ising_window_metrics.csv",
+    "UNIVERSAL_LOG_V8_33_POWER_IDENTIFIABILITY_PACKAGE.zip!UNIVERSAL_LOG_V8_33_POWER_IDENTIFIABILITY_PACKAGE/results/v833/finalize_stdout.json",
+    "UNIVERSAL_LOG_V8_33_POWER_IDENTIFIABILITY_PACKAGE.zip!UNIVERSAL_LOG_V8_33_POWER_IDENTIFIABILITY_PACKAGE/results/v833/full_reproduction_stdout.json",
+    "UNIVERSAL_LOG_V8_33_POWER_IDENTIFIABILITY_PACKAGE.zip!UNIVERSAL_LOG_V8_33_POWER_IDENTIFIABILITY_PACKAGE/results/v833/summary/v833_ising_dependence_summary.csv",
+    "UNIVERSAL_LOG_V8_33_POWER_IDENTIFIABILITY_PACKAGE.zip!UNIVERSAL_LOG_V8_33_POWER_IDENTIFIABILITY_PACKAGE/results/v833/summary/v833_key_results.json"
+   ],
+   "n_membres_zip": 7
+  },
+  "8,40": {
+   "niveau_superieur": [
+    "v823_ising_cross_scale_grid.csv",
+    "v829_intrinsic_dimension_clean_records.csv",
+    "v829_intrinsic_same_estimand_paired_differences.csv",
+    "v830_henon_original_surrogate_same_embedded_records.csv",
+    "v831_henon_surrogate_multiscale_records.csv",
+    "v833_fbm_known_graph_dimension.csv",
+    "v833_fbm_noise_stress.csv",
+    "v833_ising_anchor_signatures.csv",
+    "v834_measurement_noise_sensitivity.csv",
+    "v835_mfdfa_replicate_error_summary.csv",
+    "v835_multifractal_calibration_records.csv",
+    "v835_multifractal_surrogate_records.csv",
+    "v836_cross_domain_noise_stress.csv",
+    "v836_domain_transfer_signatures.csv",
+    "v8382_29_agent_noncollapsing_spectrum.csv"
+   ],
+   "membres_zip": [
+    "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_2.zip!UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_2/UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/results/v8382/v8382_29_agent_noncollapsing_spectrum.csv",
+    "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_2.zip!UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_38_2/UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/results/v8382/v8382_series_signatures.csv",
+    "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0.zip!UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0/UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/results/v8382/v8382_29_agent_noncollapsing_spectrum.csv",
+    "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0.zip!UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0/UNIVERSAL_LOG_V8_38_MASTER_MONOLITH_ARCHIVE/results/v8382/v8382_series_signatures.csv",
+    "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0.zip!UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0/engines/v8390/package_data/v8382/v8382_29_agent_noncollapsing_spectrum.csv",
+    "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0.zip!UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0/engines/v8390/package_data/v8382/v8382_series_signatures.csv",
+    "UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0.zip!UNIVERSAL_LOG_TLOG_COMPLETE_ARCHIVE_V8_39_0/results/v8390/v8390_reference_sensitivity_noncollapsing.csv",
+    "UNIVERSAL_LOG_V8_16_1_FAMILYWISE_PACKAGE.zip!UNIVERSAL_LOG_V8_16_1_FAMILYWISE_PACKAGE/files/gbsg.csv",
+    "UNIVERSAL_LOG_V8_20_MULTISCALE_FALSIFICATION_PACKAGE.zip!UNIVERSAL_LOG_V8_20_MULTISCALE_FALSIFICATION_PACKAGE/results/v820_independent_physical_diagnostics.csv",
+    "UNIVERSAL_LOG_V8_20_MULTISCALE_FALSIFICATION_PACKAGE.zip!UNIVERSAL_LOG_V8_20_MULTISCALE_FALSIFICATION_PACKAGE/results/v820_energy_d_null_stress_audit.csv",
+    "UNIVERSAL_LOG_V8_23_UNCERTAINTY_NULL_CROSS_SCALE_PACKAGE.zip!UNIVERSAL_LOG_V8_23_UNCERTAINTY_NULL_CROSS_SCALE_PACKAGE/results/v823_ising_cross_scale_grid.csv",
+    "UNIVERSAL_LOG_V8_24_CONFIRMATORY_FALSIFICATION_PACKAGE.zip!UNIVERSAL_LOG_V8_24_CONFIRMATORY_FALSIFICATION_PACKAGE/results/v823_ising_cross_scale_grid.csv",
+    "UNIVERSAL_LOG_V8_25_KATZ_GEOMETRY_REPAIR_PACKAGE.zip!UNIVERSAL_LOG_V8_25_KATZ_GEOMETRY_REPAIR_PACKAGE/results/v823_ising_cross_scale_grid.csv",
+    "UNIVERSAL_LOG_V8_29_SAME_ESTIMAND_CONVERGENCE_PACKAGE.zip!UNIVERSAL_LOG_V8_29_SAME_ESTIMAND_CONVERGENCE_PACKAGE/results/v829/intrinsic/v829_intrinsic_dimension_clean_summary.csv",
+    "UNIVERSAL_LOG_V8_29_SAME_ESTIMAND_CONVERGENCE_PACKAGE.zip!UNIVERSAL_LOG_V8_29_SAME_ESTIMAND_CONVERGENCE_PACKAGE/results/v829/intrinsic/v829_intrinsic_same_estimand_paired_differences.csv",
+    "UNIVERSAL_LOG_V8_29_SAME_ESTIMAND_CONVERGENCE_PACKAGE.zip!UNIVERSAL_LOG_V8_29_SAME_ESTIMAND_CONVERGENCE_PACKAGE/results/v829/intrinsic/v829_levina_bickel_local_estimates.csv",
+    "UNIVERSAL_LOG_V8_29_SAME_ESTIMAND_CONVERGENCE_PACKAGE.zip!UNIVERSAL_LOG_V8_29_SAME_ESTIMAND_CONVERGENCE_PACKAGE/results/v829/intrinsic/v829_intrinsic_dimension_clean_records.csv",
+    "UNIVERSAL_LOG_V8_30_INTRINSIC_DYNAMICAL_GEOMETRY_BRIDGE_PACKAGE.zip!UNIVERSAL_LOG_V8_30_INTRINSIC_DYNAMICAL_GEOMETRY_BRIDGE_PACKAGE/results/v830/surrogate_nulls/v830_henon_original_surrogate_same_embedded_records.csv",
+    "UNIVERSAL_LOG_V8_31_MULTISCALE_TENSION_SPECTRUM_PACKAGE.zip!UNIVERSAL_LOG_V8_31_MULTISCALE_TENSION_SPECTRUM_PACKAGE/results/v831/surrogate_records/v831_henon_surrogate_multiscale_records.csv",
+    "UNIVERSAL_LOG_V8_31_MULTISCALE_TENSION_SPECTRUM_PACKAGE.zip!UNIVERSAL_LOG_V8_31_MULTISCALE_TENSION_SPECTRUM_PACKAGE/results/v831/surrogate_records/v831_henon_surrogate_multiscale_records_base2.csv"
+   ],
+   "n_membres_zip": 54
+  }
+ },
+ "json_integrite_portees_profondes": {
+  "v828_integrity_checks.json": {
+   "checks.detail.scope": "Algorithmic invariance and source-fidelity tests; not universal estimator validation.",
+   "scope": "Integrity, parent-suite continuity, estimand routing and synthetic projection-scope checks; not proof of universal estimator validity."
+  },
+  "v829_package_integrity.json": {
+   "scope": "Package integrity and known-truth benchmark structure. Does not validate universal estimator correctness or real-market data."
+  },
+  "v830_package_integrity.json": {
+   "scope": "Package, source fidelity, shared-embedding design and prespecified synthetic-construct checks. Not a proof of universal validity or a confirmatory surrogate test."
+  },
+  "v831_package_integrity.json": {
+   "scope": "Package integrity, source fidelity, surrogate-fidelity contracts and conditional multiscale calibration checks. This is not proof of a universal Hénon signature or a final T_log."
+  },
+  "v832_package_integrity.json": {
+   "scope": "Source provenance, cohort completeness, system panels, null fidelity, multiple-testing outcomes and scope restrictions. Does not prove universal estimator validity or a global T_log."
+  },
+  "v833_package_integrity.json": {},
+  "v834_package_integrity.json": {},
+  "v835_package_integrity.json": {},
+  "v836_package_integrity.json": {},
+  "v8381_complete_archive_integrity.json": {},
+  "v8382_complete_archive_integrity.json": {},
+  "v838_archive_integrity.json": {}
+ },
+ "monolithes_sha_declares_manifestes": {
+  "8.38.1": {
+   "single_file_entrypoint": {
+    "path": "UNIVERSAL_LOG_COMPLETE_ARCHIVE_MONOLITH_V8_38_1.py",
+    "bytes": 4854543,
+    "sha256": "355b055e66c47a6d7930a5ef49ea2dbb59bc95ee1424515bd9c4ac17a2bf7571"
+   },
+   "master_dispatcher": {
+    "path": "UNIVERSAL_LOG_V8_38_MASTER_MONOLITH.py",
+    "bytes": 1882460,
+    "sha256": "fddf2a488f79051973a59accc85cfb0ee254e2f81fae7a47d7a413c65918cfee",
+    "engines": [
+     "v812",
+     "v822",
+     "v826",
+     "v835",
+     "v836",
+     "v837",
+     "v8371"
+    ]
+   },
+   "legacy_source_extractor": {
+    "path": "UNIVERSAL_LOG_ARCHIVE_MONOLITH.py",
+    "bytes": 2676380,
+    "sha256": "96733c3f8ff69625bf6faf1ec10759ad7371839d9d8138de9e58e8745fa8f7cc"
+   }
+  },
+  "8.38.2": {
+   "standalone_monolith": {
+    "name": "UNIVERSAL_LOG_COMPLETE_ARCHIVE_MONOLITH_V8_38_2.py",
+    "bytes": 4947678,
+    "sha256": "cb85df702f0cc91d479f75cca65841916f1b961f955df168e820a5560ac82128"
+   },
+   "master_dispatcher": {
+    "name": "UNIVERSAL_LOG_V8_38_MASTER_MONOLITH.py",
+    "bytes": 1914945,
+    "sha256": "371ff0e9b5e56c0d295212a1ce5ed7c4c3585e21c3e5aa7774c44cc552ee206a"
+   }
+  },
+  "8.39.0": {
+   "standalone_monolith": {
+    "name": "UNIVERSAL_LOG_COMPLETE_ARCHIVE_MONOLITH_V8_39_0.py",
+    "bytes": 5697229,
+    "sha256": "f85bf8a48c5a1e4453f51a29b23a82c573558d20b8924fee07da371002db9757"
+   }
+  }
+ }
+}

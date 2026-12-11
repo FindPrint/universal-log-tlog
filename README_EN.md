@@ -49,3 +49,8 @@ established, and every delivery says so itself.
 python3 code/UNIVERSAL_LOG_V8_39_REFERENCE_SCOPE_ENGINE.py --self-test   # 12/12
 sha256sum -c MANIFEST_SHA256.txt
 ```
+
+## V8.40 — confrontation (A, B, GPT comparison, fresh confirmatory)
+- `v840-confirmatoire/`: fresh confirmatory test (Dec 10, 2026), never-seen
+  families/seeds, protocol frozen before runs — within-family 8/8 primary
+  gains, no usable transfer. See RAPPORT_V840_CONFIRMATOIRE.md (French).

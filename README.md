@@ -53,3 +53,11 @@ sha256sum -c MANIFEST_SHA256.txt
 
 Retests complets et recalculs : voir `rapports/B_retests_complets.md` et
 `rapports/C_analyses_refaites.md`, scripts dans `scripts-refonte/`.
+
+## V8.40 — confrontation (A, B, comparaison GPT, confirmatoire frais)
+- `v840-niveau-a/` : géométrie des réponses, apport non démontré en transfert.
+- `v840-b/` : diagnostique — confrontation apporte intra-famille, pas en transfert.
+- `v840-b-gpt/` : exécution GPT de B, concordante sur fichiers, synthèse chat fausse nommée.
+- `v840-confirmatoire/` : confirmatoire frais (10 déc. 2026), familles/graines
+  jamais vues, protocole gelé avant runs — intra-famille 8/8 apports primaires,
+  pas de transfert utilisable. Voir son RAPPORT_V840_CONFIRMATOIRE.md.

@@ -1,0 +1,17 @@
+family,y,n_trajectoires,n_series_uniques,n_doublons,statut
+bilinear_model,0,40,40,0,PASS
+bilinear_model,1,40,40,0,PASS
+duffing_noisy,0,40,40,0,PASS
+duffing_noisy,1,40,40,0,PASS
+ikeda_map_noisy,0,40,40,0,PASS
+ikeda_map_noisy,1,40,40,0,PASS
+mackey_glass_noisy,0,40,40,0,PASS
+mackey_glass_noisy,1,40,40,0,PASS
+noisy_tent_map,0,40,40,0,PASS
+noisy_tent_map,1,40,40,0,PASS
+queue_length,0,40,40,0,PASS
+queue_length,1,40,40,0,PASS
+renewal_counts,0,40,40,0,PASS
+renewal_counts,1,40,40,0,PASS
+stochastic_volatility,0,40,40,0,PASS
+stochastic_volatility,1,40,40,0,PASS

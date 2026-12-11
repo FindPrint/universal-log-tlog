@@ -1,0 +1,21 @@
+{
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "numpy": "2.3.5",
+  "zip_path": "/mnt/data/v840-intra-checkpoints-pour-gpt.zip",
+  "zip_sha256": "da6a7f1bf2cfe303b93454262aa71aa556d94f09e62d6f8aab5028b5892496fc",
+  "protocol_sha256": "04cacbdc372b95fb0d27e7e252f6fe125b22942d6374f68252dd68cb6e0a8864",
+  "analysis_script_sha256": "99424d2f0694ad31b10a1ba6e2541335ecba2f99665c76f8fe08acad9162c21a",
+  "supplied_report_sha256": "801be69d3b3022e4921b4f0319a29081793d02b2421c76663053010265688f84",
+  "checkpoint_csv_count": 16,
+  "checkpoint_rows": 53760,
+  "trajectory_ids": 640,
+  "unique_recorded_series_hashes": 640,
+  "trajectory_integrity_errors": [],
+  "analysis_run1_return_code": 0,
+  "analysis_run2_return_code": 0,
+  "analysis_result_files_bitwise_identical": true,
+  "analysis_stderr_run1": "/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1406: RuntimeWarning: All-NaN slice encountered\n  return _nanquantile_unchecked(\n/mnt/data/v840-intra-sans-reserve/code/v840i_analyse.py:31: RuntimeWarning: All-NaN slice encountered\n  mu=np.nanmedian(X,axis=0); mu=np.where(np.isfinite(mu),mu,0)\n/mnt/data/v840-intra-sans-reserve/code/v840i_analyse.py:139: RuntimeWarning: All-NaN slice encountered\n  for e in ESTS: vec[e]=np.array([np.nanmedian([np.clip(delta(t,e,p)/st[(\"iqr\",e)],-10,10) if math.isfinite(delta(t,e,p)) else np.nan for t in mem]) for p in PERTS])\n",
+  "analysis_stderr_run2": "/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1406: RuntimeWarning: All-NaN slice encountered\n  return _nanquantile_unchecked(\n/mnt/data/v840-intra-sans-reserve/code/v840i_analyse.py:31: RuntimeWarning: All-NaN slice encountered\n  mu=np.nanmedian(X,axis=0); mu=np.where(np.isfinite(mu),mu,0)\n/mnt/data/v840-intra-sans-reserve/code/v840i_analyse.py:139: RuntimeWarning: All-NaN slice encountered\n  for e in ESTS: vec[e]=np.array([np.nanmedian([np.clip(delta(t,e,p)/st[(\"iqr\",e)],-10,10) if math.isfinite(delta(t,e,p)) else np.nan for t in mem]) for p in PERTS])\n",
+  "note": "Les checkpoints ne contiennent pas les séries brutes ; l’audit vérifie les empreintes series_sha256 enregistrées, leur unicité et leur cohérence par trajectoire, pas un re-hachage des vecteurs bruts."
+}

@@ -1,0 +1,141 @@
+{
+  "csv_checkpoints": 16,
+  "rows": 53760,
+  "trajectory_ids": 640,
+  "cells": 16,
+  "unique_series_hashes": 640,
+  "duplicate_hash_groups": 0,
+  "duplicate_trajectory_excess": 0,
+  "per_cell": [
+    {
+      "family": "bilinear_model",
+      "y": "0",
+      "n_trajectoires": 40,
+      "n_series_uniques": 40,
+      "n_doublons": 0,
+      "statut": "PASS"
+    },
+    {
+      "family": "bilinear_model",
+      "y": "1",
+      "n_trajectoires": 40,
+      "n_series_uniques": 40,
+      "n_doublons": 0,
+      "statut": "PASS"
+    },
+    {
+      "family": "duffing_noisy",
+      "y": "0",
+      "n_trajectoires": 40,
+      "n_series_uniques": 40,
+      "n_doublons": 0,
+      "statut": "PASS"
+    },
+    {
+      "family": "duffing_noisy",
+      "y": "1",
+      "n_trajectoires": 40,
+      "n_series_uniques": 40,
+      "n_doublons": 0,
+      "statut": "PASS"
+    },
+    {
+      "family": "ikeda_map_noisy",
+      "y": "0",
+      "n_trajectoires": 40,
+      "n_series_uniques": 40,
+      "n_doublons": 0,
+      "statut": "PASS"
+    },
+    {
+      "family": "ikeda_map_noisy",
+      "y": "1",
+      "n_trajectoires": 40,
+      "n_series_uniques": 40,
+      "n_doublons": 0,
+      "statut": "PASS"
+    },
+    {
+      "family": "mackey_glass_noisy",
+      "y": "0",
+      "n_trajectoires": 40,
+      "n_series_uniques": 40,
+      "n_doublons": 0,
+      "statut": "PASS"
+    },
+    {
+      "family": "mackey_glass_noisy",
+      "y": "1",
+      "n_trajectoires": 40,
+      "n_series_uniques": 40,
+      "n_doublons": 0,
+      "statut": "PASS"
+    },
+    {
+      "family": "noisy_tent_map",
+      "y": "0",
+      "n_trajectoires": 40,
+      "n_series_uniques": 40,
+      "n_doublons": 0,
+      "statut": "PASS"
+    },
+    {
+      "family": "noisy_tent_map",
+      "y": "1",
+      "n_trajectoires": 40,
+      "n_series_uniques": 40,
+      "n_doublons": 0,
+      "statut": "PASS"
+    },
+    {
+      "family": "queue_length",
+      "y": "0",
+      "n_trajectoires": 40,
+      "n_series_uniques": 40,
+      "n_doublons": 0,
+      "statut": "PASS"
+    },
+    {
+      "family": "queue_length",
+      "y": "1",
+      "n_trajectoires": 40,
+      "n_series_uniques": 40,
+      "n_doublons": 0,
+      "statut": "PASS"
+    },
+    {
+      "family": "renewal_counts",
+      "y": "0",
+      "n_trajectoires": 40,
+      "n_series_uniques": 40,
+      "n_doublons": 0,
+      "statut": "PASS"
+    },
+    {
+      "family": "renewal_counts",
+      "y": "1",
+      "n_trajectoires": 40,
+      "n_series_uniques": 40,
+      "n_doublons": 0,
+      "statut": "PASS"
+    },
+    {
+      "family": "stochastic_volatility",
+      "y": "0",
+      "n_trajectoires": 40,
+      "n_series_uniques": 40,
+      "n_doublons": 0,
+      "statut": "PASS"
+    },
+    {
+      "family": "stochastic_volatility",
+      "y": "1",
+      "n_trajectoires": 40,
+      "n_series_uniques": 40,
+      "n_doublons": 0,
+      "statut": "PASS"
+    }
+  ],
+  "problems": [],
+  "gate": "PASS"
+}

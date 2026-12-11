@@ -1,0 +1,17 @@
+cible,representation,architecture,selection_train,n_train,n_test,logloss_test,exactitude
+commune_transfert,natives,meilleur_individuel,beta,320,320,0.6210459685757623,0.540625
+commune_transfert,natives,meilleure_ancre,reference_null,320,320,0.5526388741900331,0.740625
+commune_transfert,deltas_bruts,meilleur_individuel,d1_m3,320,320,1.7522098408940217,0.64375
+commune_transfert,deltas_bruts,meilleure_ancre,criticite,320,320,0.8309348335652984,0.640625
+commune_transfert,deltas_relatifs,meilleur_individuel,d1_m3,320,320,1.7522098408940217,0.64375
+commune_transfert,deltas_relatifs,meilleure_ancre,criticite,320,320,0.8309348335652984,0.640625
+commune_transfert,reponses_calibrees,meilleur_individuel,d1_m3,320,320,1.7522098408940217,0.64375
+commune_transfert,reponses_calibrees,meilleure_ancre,criticite,320,320,0.8309348335652984,0.640625
+specifique_intra_famille,natives,meilleur_individuel,beta,320,320,0.6199443594878737,0.55
+specifique_intra_famille,natives,meilleure_ancre,reference_null,320,320,0.5776157703434082,0.7125
+specifique_intra_famille,deltas_bruts,meilleur_individuel,higuchi,320,320,0.44949606534244924,0.75
+specifique_intra_famille,deltas_bruts,meilleure_ancre,criticite,320,320,0.3239176977013615,0.88125
+specifique_intra_famille,deltas_relatifs,meilleur_individuel,higuchi,320,320,0.44949606534244924,0.75
+specifique_intra_famille,deltas_relatifs,meilleure_ancre,criticite,320,320,0.32391769770136175,0.88125
+specifique_intra_famille,reponses_calibrees,meilleur_individuel,d1_m3,320,320,0.5163289850161593,0.834375
+specifique_intra_famille,reponses_calibrees,meilleure_ancre,criticite,320,320,0.33115984342520777,0.8625

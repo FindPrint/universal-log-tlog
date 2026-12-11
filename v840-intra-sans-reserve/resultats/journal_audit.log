@@ -1,0 +1,18 @@
+Audit unicité : 640/640 séries distinctes, 0 groupes dupliqués
+{'cellule': 'cellule_bilinear_model_y0', 'n_trajectoires': 40, 'n_uniques': 40, 'n_doublons_excedentaires': 0}
+{'cellule': 'cellule_bilinear_model_y1', 'n_trajectoires': 40, 'n_uniques': 40, 'n_doublons_excedentaires': 0}
+{'cellule': 'cellule_duffing_noisy_y0', 'n_trajectoires': 40, 'n_uniques': 40, 'n_doublons_excedentaires': 0}
+{'cellule': 'cellule_duffing_noisy_y1', 'n_trajectoires': 40, 'n_uniques': 40, 'n_doublons_excedentaires': 0}
+{'cellule': 'cellule_ikeda_map_noisy_y0', 'n_trajectoires': 40, 'n_uniques': 40, 'n_doublons_excedentaires': 0}
+{'cellule': 'cellule_ikeda_map_noisy_y1', 'n_trajectoires': 40, 'n_uniques': 40, 'n_doublons_excedentaires': 0}
+{'cellule': 'cellule_mackey_glass_noisy_y0', 'n_trajectoires': 40, 'n_uniques': 40, 'n_doublons_excedentaires': 0}
+{'cellule': 'cellule_mackey_glass_noisy_y1', 'n_trajectoires': 40, 'n_uniques': 40, 'n_doublons_excedentaires': 0}
+{'cellule': 'cellule_noisy_tent_map_y0', 'n_trajectoires': 40, 'n_uniques': 40, 'n_doublons_excedentaires': 0}
+{'cellule': 'cellule_noisy_tent_map_y1', 'n_trajectoires': 40, 'n_uniques': 40, 'n_doublons_excedentaires': 0}
+{'cellule': 'cellule_queue_length_y0', 'n_trajectoires': 40, 'n_uniques': 40, 'n_doublons_excedentaires': 0}
+{'cellule': 'cellule_queue_length_y1', 'n_trajectoires': 40, 'n_uniques': 40, 'n_doublons_excedentaires': 0}
+{'cellule': 'cellule_renewal_counts_y0', 'n_trajectoires': 40, 'n_uniques': 40, 'n_doublons_excedentaires': 0}
+{'cellule': 'cellule_renewal_counts_y1', 'n_trajectoires': 40, 'n_uniques': 40, 'n_doublons_excedentaires': 0}
+{'cellule': 'cellule_stochastic_volatility_y0', 'n_trajectoires': 40, 'n_uniques': 40, 'n_doublons_excedentaires': 0}
+{'cellule': 'cellule_stochastic_volatility_y1', 'n_trajectoires': 40, 'n_uniques': 40, 'n_doublons_excedentaires': 0}
+Audit §2 satisfait : 640/640 uniques, analyse autorisée.

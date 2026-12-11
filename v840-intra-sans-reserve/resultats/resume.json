@@ -1,0 +1,36 @@
+{
+  "n_trajectoires": 640,
+  "cellules_matrice": 32,
+  "comparaisons": 32,
+  "primaires": 8,
+  "verdicts_primaires": {
+    "apport": 8,
+    "insuffisant": 0,
+    "non_concluant": 0
+  },
+  "meilleur_logloss_par_cible": {
+    "commune_transfert": {
+      "cible": "commune_transfert",
+      "representation": "natives",
+      "architecture": "meilleure_ancre",
+      "selection_train": "reference_null",
+      "n_train": 320,
+      "n_test": 320,
+      "logloss_test": 0.552638874190033,
+      "exactitude": 0.740625,
+      "logloss_par_famille": "{\"bilinear_model\": 0.5580767986090058, \"duffing_noisy\": 0.6643457561936998, \"ikeda_map_noisy\": 0.6274687873345085, \"mackey_glass_noisy\": 0.360664154622918}"
+    },
+    "specifique_intra_famille": {
+      "cible": "specifique_intra_famille",
+      "representation": "deltas_relatifs",
+      "architecture": "confrontation_non_collapsante",
+      "selection_train": "7_estimateurs",
+      "n_train": 320,
+      "n_test": 320,
+      "logloss_test": 0.11331785893320727,
+      "exactitude": 0.971875,
+      "logloss_par_famille": "{\"bilinear_model\": 0.4969890957790891, \"duffing_noisy\": 0.0661012190598208, \"ikeda_map_noisy\": 0.025800906846249683, \"mackey_glass_noisy\": 0.06663393783284159, \"noisy_tent_map\": 0.04467133671791532, \"queue_length\": 0.054683945837496674, \"renewal_counts\": 0.09577936199758094, \"stochastic_volatility\": 0.05588306739466413}"
+    }
+  },
+  "non_calibrables": 36
+}

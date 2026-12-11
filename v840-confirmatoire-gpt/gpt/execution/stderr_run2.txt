@@ -1,0 +1,18 @@
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+/mnt/data/v840-confirmatoire/code/v840c_analyse.py:31: RuntimeWarning: All-NaN slice encountered
+  mu=np.nanmedian(X,axis=0); mu=np.where(np.isfinite(mu),mu,0)
+/mnt/data/v840-confirmatoire/code/v840c_analyse.py:136: RuntimeWarning: All-NaN slice encountered
+  for e in ESTS: vec[e]=np.array([np.nanmedian([np.clip(delta(t,e,p)/st[("iqr",e)],-10,10) if math.isfinite(delta(t,e,p)) else np.nan for t in mem]) for p in PERTS])
+/mnt/data/v840-confirmatoire/code/v840c_analyse.py:136: RuntimeWarning: invalid value encountered in scalar divide
+  for e in ESTS: vec[e]=np.array([np.nanmedian([np.clip(delta(t,e,p)/st[("iqr",e)],-10,10) if math.isfinite(delta(t,e,p)) else np.nan for t in mem]) for p in PERTS])
+/mnt/data/v840-confirmatoire/code/v840c_analyse.py:136: RuntimeWarning: divide by zero encountered in scalar divide
+  for e in ESTS: vec[e]=np.array([np.nanmedian([np.clip(delta(t,e,p)/st[("iqr",e)],-10,10) if math.isfinite(delta(t,e,p)) else np.nan for t in mem]) for p in PERTS])

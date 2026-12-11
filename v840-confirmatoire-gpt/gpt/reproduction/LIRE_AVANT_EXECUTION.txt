@@ -1,0 +1,6 @@
+Arborescence conforme à la note TagPrint.
+Depuis ce dossier (reproduction/), exécuter :
+  python3 code/v840c_analyse.py
+Le script lit checkpoints/cellule_*.csv et écrit resultats/.
+Script et protocole copiés sans modification ; checkpoints originaux inclus.
+Les résultats présents sont ceux de l'exécution indépendante livrée.

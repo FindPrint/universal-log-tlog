@@ -1,0 +1,6 @@
+# Provenance
+- Nature des lignes : sorties de calcul sur séries simulées (générateurs du protocole gelé), aucune mesure instrumentale, aucun spécimen, aucune donnée réelle.
+- Entrées envoyées à GPT le 10 déc. 2026 : checkpoints confirmatoire zip SHA-256 e60d16887c7a139a5469a5642d206f9bd75381b00a38a02a5c678757a0d1b6c7 (16 CSV, 640 trajectoires annoncées, 604 séries propres uniques — voir erratum) ; protocole gelé c6f93e7f39745e8407a8391ac47753c14e4977dad17fe62ea3566dff51abac93 ; script v840c_analyse.py c8bd16eed731e155dd05bd9eb41b7ef36c39f5b0770e8e2035a12a49dd6ce296 ; rapport local 8f914d552b4e5419d30c996cbceb41722666b9b6348e13a7da9811a656c9ca68.
+- Livrable GPT : zip 60 fichiers, 2 032 580 octets, SHA-256 57c816412827c3be370d4d958684ffe644bc500456f22f82a02218646cf8244a ; manifeste interne 59/59 vérifié ici. Fichiers texte extraits dans gpt/ ; checkpoints d'entrée non redupliqués (déjà publiés dans ../v840-confirmatoire/checkpoints/, empreintes dans gpt/SHA256SUMS.txt) ; zip complet dans l'archive de Release.
+- Comparaison locale : ../v840-confirmatoire/resultats/ (exécution du 10 déc. 2026).
+- Manque / limites : GPT n'a pas régénéré les séries ni relancé l'extraction des estimateurs (analyse seulement, dit par lui) ; son texte de synthèse en chat est faux sur plusieurs points (écarts nommés dans RAPPORT_COMPARAISON.md), non repris comme résultat.

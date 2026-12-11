@@ -1,5 +1,15 @@
 # Rapport V8.40 confirmatoire frais — la confrontation sur familles jamais vues
 
+> **ERRATUM 10 déc. 2026 (soir)** : l'exécution indépendante de GPT reproduit
+> ces chiffres, mais son audit, vérifié ici, révèle que la cellule
+> logistic_map y=0 ne contient que 4 séries uniques pour 40 trajectoires
+> (attracteur périodique), présentes des deux côtés du split intra-famille.
+> Réserve et comparaison complètes :
+> `ERRATUM_2026-12-10_DOUBLONS_ET_COMPARAISON_GPT.md`. Les chiffres ci-dessous
+> sont inchangés ; la force confirmatoire intra-famille est affaiblie, le
+> verdict transfert n'est pas touché.
+
+
 Date : 10 décembre 2026. Protocole gelé avant toute génération :
 `PROTOCOLE_GELE_V840_CONFIRMATOIRE.md`, SHA-256
 `c6f93e7f39745e8407a8391ac47753c14e4977dad17fe62ea3566dff51abac93`.

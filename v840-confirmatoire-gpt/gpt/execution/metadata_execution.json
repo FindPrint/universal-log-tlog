@@ -1,0 +1,41 @@
+{
+  "zip_sha256_expected_and_verified": "e60d16887c7a139a5469a5642d206f9bd75381b00a38a02a5c678757a0d1b6c7",
+  "protocol_sha256": "c6f93e7f39745e8407a8391ac47753c14e4977dad17fe62ea3566dff51abac93",
+  "script_sha256": "c8bd16eed731e155dd05bd9eb41b7ef36c39f5b0770e8e2035a12a49dd6ce296",
+  "provided_report_sha256": "8f914d552b4e5419d30c996cbceb41722666b9b6348e13a7da9811a656c9ca68",
+  "python_version": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy_version": "2.3.5",
+  "run1_return_code": 0,
+  "run1_elapsed_seconds": 10.567261457443237,
+  "run2_return_code": 0,
+  "run2_elapsed_seconds": 10.550546884536743,
+  "result_hashes_run1": {
+    "modeles_matrice.csv": "fe3201491cb68874771550c7a288a1b103060cd9bbfe74e2e2b395aafa0573be",
+    "comparaisons.csv": "f10505b77752b4c9008a32f3bc3ba659213ea3c3a64d204be2b32c40d5653f00",
+    "calibrabilite.csv": "6874cd885b9987e3a391af97cc21857de0fb96a8ec4cd070393462256f94c9af",
+    "cosinus_support_commun.csv": "6bbbbd10ba8b5b86d097ccb5df25d61a3c9ec55d11ae3bd5b0fb8d63a543b686",
+    "resume.json": "c2b217c2a72d490fe02d3fe69971adf850fd19fe240e45cd8d3bf85794ffe653"
+  },
+  "result_hashes_run2": {
+    "modeles_matrice.csv": "fe3201491cb68874771550c7a288a1b103060cd9bbfe74e2e2b395aafa0573be",
+    "comparaisons.csv": "f10505b77752b4c9008a32f3bc3ba659213ea3c3a64d204be2b32c40d5653f00",
+    "calibrabilite.csv": "6874cd885b9987e3a391af97cc21857de0fb96a8ec4cd070393462256f94c9af",
+    "cosinus_support_commun.csv": "6bbbbd10ba8b5b86d097ccb5df25d61a3c9ec55d11ae3bd5b0fb8d63a543b686",
+    "resume.json": "c2b217c2a72d490fe02d3fe69971adf850fd19fe240e45cd8d3bf85794ffe653"
+  },
+  "result_hashes_identical_between_runs": true,
+  "checkpoint_csv_count": 16,
+  "checkpoint_rows_total": 53760,
+  "trajectory_count": 640,
+  "trajectory_rows_each": 84,
+  "condition_count": 12,
+  "estimator_count": 7,
+  "model_rows": 32,
+  "comparison_rows": 32,
+  "primary_comparison_rows": 16,
+  "non_calibrable_coordinates": 28,
+  "cosine_rows": 336,
+  "cosine_defined": 163,
+  "cosine_support_lt_3": 173,
+  "cosine_coverage_median": 0.0
+}

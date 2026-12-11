@@ -14,3 +14,5 @@ MESSAGE_GPT_CONFIRMATOIRE.md, MANIFEST_SHA256.txt.
 ## Reproduire
 python3 code/v840c_generation.py --workers 2 && python3 code/v840c_analyse.py
 (panneau V8.37 importé de ../campagne-v837/scripts/). Déterministe.
+
+**Erratum 10 déc. 2026** : doublons logistic_map y=0 (4 séries uniques/40) et comparaison GPT — voir ERRATUM_2026-12-10_DOUBLONS_ET_COMPARAISON_GPT.md et ../v840-confirmatoire-gpt/.

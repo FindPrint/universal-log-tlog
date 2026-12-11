@@ -1,0 +1,17 @@
+{
+  "n_trajectoires": 960,
+  "modeles": 136,
+  "comparaisons": 140,
+  "primaires_par_question": {
+    "Q_proximite": 12,
+    "Q_semantique": 4,
+    "Q_calibration": 4
+  },
+  "verdicts_primaires": {
+    "apport": 2,
+    "insuffisant": 2,
+    "non_concluant": 12,
+    "recupere": 4
+  },
+  "non_calibrables": 31
+}

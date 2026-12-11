@@ -1,0 +1,229 @@
+{
+  "n_trajectoires": 960,
+  "modeles": 136,
+  "comparaisons": 140,
+  "primaires_par_question": {
+    "Q_proximite": 12,
+    "Q_semantique": 4,
+    "Q_calibration": 4
+  },
+  "verdicts_primaires": {
+    "apport": 2,
+    "insuffisant": 2,
+    "non_concluant": 12,
+    "recupere": 4
+  },
+  "non_calibrables": 31
+}
+intra_lointain natives meilleur_individuel d1_m3 0.5754 0.625
+intra_lointain natives meilleure_ancre criticite 0.5723 0.625
+intra_lointain natives confrontation_non_collapsante 7_estimateurs 0.248 0.925
+intra_lointain natives superviseur_adaptatif empilement_ancres 0.2742 0.925
+intra_lointain deltas_bruts meilleur_individuel higuchi 0.2374 0.925
+intra_lointain deltas_bruts meilleure_ancre saturation 0.2374 0.925
+intra_lointain deltas_bruts confrontation_non_collapsante 7_estimateurs 0.2232 0.9062
+intra_lointain deltas_bruts superviseur_adaptatif empilement_ancres 0.1573 0.95
+intra_lointain deltas_relatifs meilleur_individuel higuchi 0.2374 0.925
+intra_lointain deltas_relatifs meilleure_ancre saturation 0.2374 0.925
+intra_lointain deltas_relatifs confrontation_non_collapsante 7_estimateurs 0.2202 0.9062
+intra_lointain deltas_relatifs superviseur_adaptatif empilement_ancres 0.1568 0.95
+intra_lointain reponses_calibrees meilleur_individuel higuchi 0.2579 0.925
+intra_lointain reponses_calibrees meilleure_ancre saturation 0.2579 0.925
+intra_lointain reponses_calibrees confrontation_non_collapsante 7_estimateurs 0.21 0.9125
+intra_lointain reponses_calibrees superviseur_adaptatif empilement_ancres 0.1644 0.95
+transfert_proche natives meilleur_individuel higuchi 0.2526 0.875
+transfert_proche natives meilleure_ancre saturation 0.2526 0.875
+transfert_proche natives confrontation_non_collapsante 7_estimateurs 0.3988 0.875
+transfert_proche natives superviseur_adaptatif empilement_ancres 0.4356 0.875
+transfert_proche deltas_bruts meilleur_individuel higuchi 0.0391 1.0
+transfert_proche deltas_bruts meilleure_ancre saturation 0.0391 1.0
+transfert_proche deltas_bruts confrontation_non_collapsante 7_estimateurs 0.028 0.9938
+transfert_proche deltas_bruts superviseur_adaptatif empilement_ancres 0.046 0.9906
+transfert_proche deltas_relatifs meilleur_individuel higuchi 0.0391 1.0
+transfert_proche deltas_relatifs meilleure_ancre saturation 0.0391 1.0
+transfert_proche deltas_relatifs confrontation_non_collapsante 7_estimateurs 0.0279 0.9938
+transfert_proche deltas_relatifs superviseur_adaptatif empilement_ancres 0.0455 0.9906
+transfert_proche reponses_calibrees meilleur_individuel higuchi 0.0957 0.9906
+transfert_proche reponses_calibrees meilleure_ancre saturation 0.0957 0.9906
+transfert_proche reponses_calibrees confrontation_non_collapsante 7_estimateurs 0.0381 0.9875
+transfert_proche reponses_calibrees superviseur_adaptatif empilement_ancres 0.0918 0.9688
+transfert_lointain_commune natives meilleur_individuel higuchi 2.0728 0.375
+transfert_lointain_commune natives meilleure_ancre saturation 2.0728 0.375
+transfert_lointain_commune natives confrontation_non_collapsante 7_estimateurs 2.2084 0.3438
+transfert_lointain_commune natives superviseur_adaptatif empilement_ancres 2.2307 0.3656
+transfert_lointain_commune deltas_bruts meilleur_individuel higuchi 2.0651 0.2562
+transfert_lointain_commune deltas_bruts meilleure_ancre saturation 2.0651 0.2562
+transfert_lointain_commune deltas_bruts confrontation_non_collapsante 7_estimateurs 2.1001 0.3219
+transfert_lointain_commune deltas_bruts superviseur_adaptatif empilement_ancres 2.0216 0.3719
+transfert_lointain_commune deltas_relatifs meilleur_individuel higuchi 2.0651 0.2562
+transfert_lointain_commune deltas_relatifs meilleure_ancre saturation 2.0651 0.2562
+transfert_lointain_commune deltas_relatifs confrontation_non_collapsante 7_estimateurs 2.1058 0.3219
+transfert_lointain_commune deltas_relatifs superviseur_adaptatif empilement_ancres 2.0094 0.3719
+transfert_lointain_commune reponses_calibrees meilleur_individuel higuchi 2.0856 0.2531
+transfert_lointain_commune reponses_calibrees meilleure_ancre saturation 2.0856 0.2531
+transfert_lointain_commune reponses_calibrees confrontation_non_collapsante 7_estimateurs 2.1064 0.3219
+transfert_lointain_commune reponses_calibrees superviseur_adaptatif empilement_ancres 2.0204 0.3531
+calibration_k0 natives meilleur_individuel higuchi 2.0766 0.375
+calibration_k0 natives meilleure_ancre saturation 2.0766 0.375
+calibration_k0 natives confrontation_non_collapsante 7_estimateurs 2.2058 0.3375
+calibration_k0 natives superviseur_adaptatif empilement_ancres 2.232 0.3688
+calibration_k0 deltas_bruts meilleur_individuel higuchi 2.0619 0.2562
+calibration_k0 deltas_bruts meilleure_ancre saturation 2.0619 0.2562
+calibration_k0 deltas_bruts confrontation_non_collapsante 7_estimateurs 2.0709 0.35
+calibration_k0 deltas_bruts superviseur_adaptatif empilement_ancres 1.9738 0.3937
+calibration_k0 deltas_relatifs meilleur_individuel higuchi 2.0619 0.2562
+calibration_k0 deltas_relatifs meilleure_ancre saturation 2.0619 0.2562
+calibration_k0 deltas_relatifs confrontation_non_collapsante 7_estimateurs 2.0785 0.35
+calibration_k0 deltas_relatifs superviseur_adaptatif empilement_ancres 1.9617 0.3937
+calibration_k0 reponses_calibrees meilleur_individuel higuchi 2.0804 0.25
+calibration_k0 reponses_calibrees meilleure_ancre saturation 2.0804 0.25
+calibration_k0 reponses_calibrees confrontation_non_collapsante 7_estimateurs 2.0799 0.3438
+calibration_k0 reponses_calibrees superviseur_adaptatif empilement_ancres 1.971 0.3812
+calibration_k2 natives meilleur_individuel higuchi 1.6838 0.375
+calibration_k2 natives meilleure_ancre saturation 1.6838 0.375
+calibration_k2 natives confrontation_non_collapsante 7_estimateurs 1.6638 0.3375
+calibration_k2 natives superviseur_adaptatif empilement_ancres 1.6602 0.3438
+calibration_k2 deltas_bruts meilleur_individuel higuchi 1.5587 0.2687
+calibration_k2 deltas_bruts meilleure_ancre saturation 1.5587 0.2687
+calibration_k2 deltas_bruts confrontation_non_collapsante 7_estimateurs 1.3288 0.5625
+calibration_k2 deltas_bruts superviseur_adaptatif empilement_ancres 1.1015 0.5188
+calibration_k2 deltas_relatifs meilleur_individuel higuchi 1.5587 0.2687
+calibration_k2 deltas_relatifs meilleure_ancre saturation 1.5587 0.2687
+calibration_k2 deltas_relatifs confrontation_non_collapsante 7_estimateurs 1.1252 0.5563
+calibration_k2 deltas_relatifs superviseur_adaptatif empilement_ancres 1.1986 0.4437
+calibration_k2 reponses_calibrees meilleur_individuel higuchi 1.5776 0.2687
+calibration_k2 reponses_calibrees meilleure_ancre saturation 1.5776 0.2687
+calibration_k2 reponses_calibrees confrontation_non_collapsante 7_estimateurs 1.4532 0.4875
+calibration_k2 reponses_calibrees superviseur_adaptatif empilement_ancres 1.2992 0.4125
+calibration_k5 natives meilleur_individuel higuchi 1.432 0.375
+calibration_k5 natives meilleure_ancre saturation 1.432 0.375
+calibration_k5 natives confrontation_non_collapsante 7_estimateurs 1.3604 0.35
+calibration_k5 natives superviseur_adaptatif empilement_ancres 1.3657 0.3688
+calibration_k5 deltas_bruts meilleur_individuel higuchi 1.2832 0.2875
+calibration_k5 deltas_bruts meilleure_ancre saturation 1.2832 0.2875
+calibration_k5 deltas_bruts confrontation_non_collapsante 7_estimateurs 0.9086 0.6813
+calibration_k5 deltas_bruts superviseur_adaptatif empilement_ancres 0.9045 0.4875
+calibration_k5 deltas_relatifs meilleur_individuel higuchi 1.2832 0.2875
+calibration_k5 deltas_relatifs meilleure_ancre saturation 1.2832 0.2875
+calibration_k5 deltas_relatifs confrontation_non_collapsante 7_estimateurs 0.642 0.6875
+calibration_k5 deltas_relatifs superviseur_adaptatif empilement_ancres 0.9619 0.45
+calibration_k5 reponses_calibrees meilleur_individuel higuchi 1.2989 0.3
+calibration_k5 reponses_calibrees meilleure_ancre saturation 1.2989 0.3
+calibration_k5 reponses_calibrees confrontation_non_collapsante 7_estimateurs 1.0036 0.5563
+calibration_k5 reponses_calibrees superviseur_adaptatif empilement_ancres 1.0378 0.425
+calibration_k10 natives meilleur_individuel higuchi 1.2111 0.3688
+calibration_k10 natives meilleure_ancre saturation 1.2111 0.3688
+calibration_k10 natives confrontation_non_collapsante 7_estimateurs 1.1359 0.3563
+calibration_k10 natives superviseur_adaptatif empilement_ancres 1.134 0.3812
+calibration_k10 deltas_bruts meilleur_individuel higuchi 1.0466 0.375
+calibration_k10 deltas_bruts meilleure_ancre saturation 1.0466 0.375
+calibration_k10 deltas_bruts confrontation_non_collapsante 7_estimateurs 0.8906 0.7438
+calibration_k10 deltas_bruts superviseur_adaptatif empilement_ancres 0.7579 0.5312
+calibration_k10 deltas_relatifs meilleur_individuel higuchi 1.0466 0.375
+calibration_k10 deltas_relatifs meilleure_ancre saturation 1.0466 0.375
+calibration_k10 deltas_relatifs confrontation_non_collapsante 7_estimateurs 0.578 0.7562
+calibration_k10 deltas_relatifs superviseur_adaptatif empilement_ancres 0.7969 0.5
+calibration_k10 reponses_calibrees meilleur_individuel higuchi 1.0723 0.3937
+calibration_k10 reponses_calibrees meilleure_ancre saturation 1.0723 0.3937
+calibration_k10 reponses_calibrees confrontation_non_collapsante 7_estimateurs 0.8354 0.625
+calibration_k10 reponses_calibrees superviseur_adaptatif empilement_ancres 0.8791 0.4125
+calibration_k20 natives meilleur_individuel higuchi 0.9978 0.375
+calibration_k20 natives meilleure_ancre saturation 0.9978 0.375
+calibration_k20 natives confrontation_non_collapsante 7_estimateurs 0.9092 0.35
+calibration_k20 natives superviseur_adaptatif empilement_ancres 0.9026 0.3688
+calibration_k20 deltas_bruts meilleur_individuel higuchi 0.8141 0.4437
+calibration_k20 deltas_bruts meilleure_ancre criticite 0.7327 0.575
+calibration_k20 deltas_bruts confrontation_non_collapsante 7_estimateurs 0.7595 0.8063
+calibration_k20 deltas_bruts superviseur_adaptatif empilement_ancres 0.6239 0.6125
+calibration_k20 deltas_relatifs meilleur_individuel higuchi 0.8141 0.4437
+calibration_k20 deltas_relatifs meilleure_ancre criticite 0.7327 0.575
+calibration_k20 deltas_relatifs confrontation_non_collapsante 7_estimateurs 0.432 0.825
+calibration_k20 deltas_relatifs superviseur_adaptatif empilement_ancres 0.6478 0.6
+calibration_k20 reponses_calibrees meilleur_individuel higuchi 0.8569 0.375
+calibration_k20 reponses_calibrees meilleure_ancre criticite 0.7616 0.5687
+calibration_k20 reponses_calibrees confrontation_non_collapsante 7_estimateurs 0.6059 0.775
+calibration_k20 reponses_calibrees superviseur_adaptatif empilement_ancres 0.7282 0.4688
+transfert_lointain_specifique natives meilleur_individuel par_famille:higuchi,higuchi,higuchi,higuchi 1.5921 0.375
+transfert_lointain_specifique natives confrontation_non_collapsante 7_estimateurs_par_famille 1.7037 0.4906
+transfert_lointain_specifique deltas_bruts meilleur_individuel par_famille:higuchi,higuchi,higuchi,higuchi 1.606 0.3563
+transfert_lointain_specifique deltas_bruts confrontation_non_collapsante 7_estimateurs_par_famille 1.4628 0.4062
+transfert_lointain_specifique deltas_relatifs meilleur_individuel par_famille:higuchi,higuchi,higuchi,higuchi 1.606 0.3563
+transfert_lointain_specifique deltas_relatifs confrontation_non_collapsante 7_estimateurs_par_famille 1.4793 0.4062
+transfert_lointain_specifique reponses_calibrees meilleur_individuel par_famille:higuchi,higuchi,d1_m3,higuchi 1.5681 0.3438
+transfert_lointain_specifique reponses_calibrees confrontation_non_collapsante 7_estimateurs_par_famille 1.5617 0.4188
+CMP Q_proximite intra_lointain natives confrontation_non_collapsante vs meilleur_individuel -0.3274 -0.379 -0.2778 apport 0
+CMP  intra_lointain natives confrontation_non_collapsante vs meilleure_ancre -0.3243 -0.3714 -0.2731 apport 
+CMP Q_proximite intra_lointain deltas_bruts confrontation_non_collapsante vs meilleur_individuel -0.0142 -0.0621 0.0413 non_concluant 1
+CMP  intra_lointain deltas_bruts confrontation_non_collapsante vs meilleure_ancre -0.0142 -0.0653 0.0429 non_concluant 
+CMP Q_proximite intra_lointain deltas_relatifs confrontation_non_collapsante vs meilleur_individuel -0.0172 -0.0731 0.0432 non_concluant 1
+CMP  intra_lointain deltas_relatifs confrontation_non_collapsante vs meilleure_ancre -0.0172 -0.0687 0.0392 non_concluant 
+CMP Q_proximite intra_lointain reponses_calibrees confrontation_non_collapsante vs meilleur_individuel -0.0479 -0.0874 -0.0061 non_concluant 0.935
+CMP  intra_lointain reponses_calibrees confrontation_non_collapsante vs meilleure_ancre -0.0479 -0.0869 -0.0034 non_concluant 
+CMP Q_proximite transfert_proche natives confrontation_non_collapsante vs meilleur_individuel 0.1461 0.0918 0.2013 insuffisant 1
+CMP  transfert_proche natives confrontation_non_collapsante vs meilleure_ancre 0.1461 0.0929 0.2013 insuffisant 
+CMP Q_proximite transfert_proche deltas_bruts confrontation_non_collapsante vs meilleur_individuel -0.0111 -0.0243 0.0033 non_concluant 1
+CMP  transfert_proche deltas_bruts confrontation_non_collapsante vs meilleure_ancre -0.0111 -0.0237 0.0036 non_concluant 
+CMP Q_proximite transfert_proche deltas_relatifs confrontation_non_collapsante vs meilleur_individuel -0.0112 -0.0242 0.0038 non_concluant 1
+CMP  transfert_proche deltas_relatifs confrontation_non_collapsante vs meilleure_ancre -0.0112 -0.0237 0.0036 non_concluant 
+CMP Q_proximite transfert_proche reponses_calibrees confrontation_non_collapsante vs meilleur_individuel -0.0575 -0.0842 -0.031 apport 0.033
+CMP  transfert_proche reponses_calibrees confrontation_non_collapsante vs meilleure_ancre -0.0575 -0.0836 -0.0302 apport 
+CMP Q_proximite transfert_lointain_commune natives confrontation_non_collapsante vs meilleur_individuel 0.1356 0.056 0.2159 insuffisant 1
+CMP  transfert_lointain_commune natives confrontation_non_collapsante vs meilleure_ancre 0.1356 0.0574 0.2142 insuffisant 
+CMP Q_proximite transfert_lointain_commune deltas_bruts confrontation_non_collapsante vs meilleur_individuel 0.035 -0.0643 0.1341 non_concluant 1
+CMP  transfert_lointain_commune deltas_bruts confrontation_non_collapsante vs meilleure_ancre 0.035 -0.0626 0.1359 non_concluant 
+CMP Q_proximite transfert_lointain_commune deltas_relatifs confrontation_non_collapsante vs meilleur_individuel 0.0406 -0.0603 0.1395 non_concluant 1
+CMP  transfert_lointain_commune deltas_relatifs confrontation_non_collapsante vs meilleure_ancre 0.0406 -0.058 0.1409 non_concluant 
+CMP Q_proximite transfert_lointain_commune reponses_calibrees confrontation_non_collapsante vs meilleur_individuel 0.0208 -0.0766 0.1051 non_concluant 1
+CMP  transfert_lointain_commune reponses_calibrees confrontation_non_collapsante vs meilleure_ancre 0.0208 -0.0731 0.1215 non_concluant 
+CMP  calibration_k0 natives confrontation_non_collapsante vs meilleur_individuel 0.1292 0.0183 0.2426 insuffisant 
+CMP  calibration_k0 natives confrontation_non_collapsante vs meilleure_ancre 0.1292 0.0204 0.2397 insuffisant 
+CMP  calibration_k0 deltas_bruts confrontation_non_collapsante vs meilleur_individuel 0.009 -0.1534 0.1583 non_concluant 
+CMP  calibration_k0 deltas_bruts confrontation_non_collapsante vs meilleure_ancre 0.009 -0.1415 0.1635 non_concluant 
+CMP  calibration_k0 deltas_relatifs confrontation_non_collapsante vs meilleur_individuel 0.0166 -0.1448 0.1651 non_concluant 
+CMP  calibration_k0 deltas_relatifs confrontation_non_collapsante vs meilleure_ancre 0.0166 -0.1367 0.1778 non_concluant 
+CMP  calibration_k0 reponses_calibrees confrontation_non_collapsante vs meilleur_individuel -0.0005 -0.1579 0.1403 non_concluant 
+CMP  calibration_k0 reponses_calibrees confrontation_non_collapsante vs meilleure_ancre -0.0005 -0.1449 0.1428 non_concluant 
+CMP  calibration_k2 natives confrontation_non_collapsante vs meilleur_individuel -0.02 -0.0938 0.0552 non_concluant 
+CMP  calibration_k2 natives confrontation_non_collapsante vs meilleure_ancre -0.02 -0.092 0.053 non_concluant 
+CMP  calibration_k2 deltas_bruts confrontation_non_collapsante vs meilleur_individuel -0.2298 -0.708 0.3709 non_concluant 
+CMP  calibration_k2 deltas_bruts confrontation_non_collapsante vs meilleure_ancre -0.2298 -0.7159 0.3095 non_concluant 
+CMP  calibration_k2 deltas_relatifs confrontation_non_collapsante vs meilleur_individuel -0.4334 -0.7182 -0.1311 apport 
+CMP  calibration_k2 deltas_relatifs confrontation_non_collapsante vs meilleure_ancre -0.4334 -0.7064 -0.1037 apport 
+CMP  calibration_k2 reponses_calibrees confrontation_non_collapsante vs meilleur_individuel -0.1245 -0.3878 0.1461 non_concluant 
+CMP  calibration_k2 reponses_calibrees confrontation_non_collapsante vs meilleure_ancre -0.1245 -0.3918 0.159 non_concluant 
+CMP  calibration_k5 natives confrontation_non_collapsante vs meilleur_individuel -0.0716 -0.1207 -0.0241 apport 
+CMP  calibration_k5 natives confrontation_non_collapsante vs meilleure_ancre -0.0716 -0.1238 -0.0257 apport 
+CMP  calibration_k5 deltas_bruts confrontation_non_collapsante vs meilleur_individuel -0.3746 -0.7977 0.1481 non_concluant 
+CMP  calibration_k5 deltas_bruts confrontation_non_collapsante vs meilleure_ancre -0.3746 -0.7818 0.161 non_concluant 
+CMP  calibration_k5 deltas_relatifs confrontation_non_collapsante vs meilleur_individuel -0.6412 -0.8631 -0.4067 apport 
+CMP  calibration_k5 deltas_relatifs confrontation_non_collapsante vs meilleure_ancre -0.6412 -0.8677 -0.4049 apport 
+CMP  calibration_k5 reponses_calibrees confrontation_non_collapsante vs meilleur_individuel -0.2954 -0.5423 -0.034 apport 
+CMP  calibration_k5 reponses_calibrees confrontation_non_collapsante vs meilleure_ancre -0.2954 -0.5504 -0.0359 apport 
+CMP  calibration_k10 natives confrontation_non_collapsante vs meilleur_individuel -0.0753 -0.1188 -0.0349 apport 
+CMP  calibration_k10 natives confrontation_non_collapsante vs meilleure_ancre -0.0753 -0.1189 -0.0355 apport 
+CMP  calibration_k10 deltas_bruts confrontation_non_collapsante vs meilleur_individuel -0.156 -0.5988 0.4333 non_concluant 
+CMP  calibration_k10 deltas_bruts confrontation_non_collapsante vs meilleure_ancre -0.156 -0.5854 0.4487 non_concluant 
+CMP  calibration_k10 deltas_relatifs confrontation_non_collapsante vs meilleur_individuel -0.4685 -0.675 -0.2541 apport 
+CMP  calibration_k10 deltas_relatifs confrontation_non_collapsante vs meilleure_ancre -0.4685 -0.6714 -0.2505 apport 
+CMP  calibration_k10 reponses_calibrees confrontation_non_collapsante vs meilleur_individuel -0.2368 -0.5105 0.0614 non_concluant 
+CMP  calibration_k10 reponses_calibrees confrontation_non_collapsante vs meilleure_ancre -0.2368 -0.4964 0.1015 non_concluant 
+CMP  calibration_k20 natives confrontation_non_collapsante vs meilleur_individuel -0.0886 -0.1303 -0.0514 apport 
+CMP  calibration_k20 natives confrontation_non_collapsante vs meilleure_ancre -0.0886 -0.1294 -0.0513 apport 
+CMP  calibration_k20 deltas_bruts confrontation_non_collapsante vs meilleur_individuel -0.0546 -0.4694 0.5003 non_concluant 
+CMP  calibration_k20 deltas_bruts confrontation_non_collapsante vs meilleure_ancre 0.0268 -0.3941 0.6161 non_concluant 
+CMP  calibration_k20 deltas_relatifs confrontation_non_collapsante vs meilleur_individuel -0.3822 -0.5377 -0.2049 apport 
+CMP  calibration_k20 deltas_relatifs confrontation_non_collapsante vs meilleure_ancre -0.3008 -0.4671 -0.1189 apport 
+CMP  calibration_k20 reponses_calibrees confrontation_non_collapsante vs meilleur_individuel -0.251 -0.4653 0.0165 non_concluant 
+CMP  calibration_k20 reponses_calibrees confrontation_non_collapsante vs meilleure_ancre -0.1557 -0.3703 0.0954 non_concluant 
+CMP  transfert_lointain_specifique natives confrontation_non_collapsante vs meilleur_individuel 0.1115 -0.0534 0.2841 non_concluant 
+CMP  transfert_lointain_specifique deltas_bruts confrontation_non_collapsante vs meilleur_individuel -0.1432 -0.1843 -0.1024 apport 
+CMP  transfert_lointain_specifique deltas_relatifs confrontation_non_collapsante vs meilleur_individuel -0.1267 -0.1676 -0.0848 apport 
+CMP  transfert_lointain_specifique reponses_calibrees confrontation_non_collapsante vs meilleur_individuel -0.0065 -0.1276 0.1096 non_concluant 
+CMP Q_semantique specifique_moins_commune natives confrontation_non_collapsante vs delta_commune -0.0241 -0.2012 0.1524 non_concluant 0.942
+CMP Q_semantique specifique_moins_commune deltas_bruts confrontation_non_collapsante vs delta_commune -0.1782 -0.2585 -0.0959 recupere 0
+CMP Q_semantique specifique_moins_commune deltas_relatifs confrontation_non_collapsante vs delta_commune -0.1673 -0.2507 -0.0802 recupere 0
+CMP Q_semantique specifique_moins_commune reponses_calibrees confrontation_non_collapsante vs delta_commune -0.0273 -0.1802 0.1242 non_concluant 0.942
+CMP Q_calibration k10_moins_k0 natives confrontation_non_collapsante vs delta_k0 -0.2045 -0.291 -0.1159 recupere 0
+CMP Q_calibration k10_moins_k0 deltas_bruts confrontation_non_collapsante vs delta_k0 -0.165 -0.6272 0.4191 non_concluant 0.272
+CMP Q_calibration k10_moins_k0 deltas_relatifs confrontation_non_collapsante vs delta_k0 -0.4851 -0.7144 -0.2365 recupere 0
+CMP Q_calibration k10_moins_k0 reponses_calibrees confrontation_non_collapsante vs delta_k0 -0.2364 -0.531 0.0999 non_concluant 0.181

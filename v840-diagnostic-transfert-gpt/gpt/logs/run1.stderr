@@ -1,0 +1,6 @@
+/mnt/data/v840-diagnostic-transfert/code/v840d_analyse.py:30: RuntimeWarning: All-NaN slice encountered
+  mu=np.nanmedian(X,axis=0); mu=np.where(np.isfinite(mu),mu,0)
+/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1406: RuntimeWarning: All-NaN slice encountered
+  return _nanquantile_unchecked(
+/mnt/data/v840-diagnostic-transfert/code/v840d_analyse.py:210: RuntimeWarning: All-NaN slice encountered
+  for e in ESTS: vec[e]=np.array([np.nanmedian([np.clip(delta(t,e,p)/st[("iqr",e)],-10,10) if math.isfinite(delta(t,e,p)) else np.nan for t in mem]) for p in PERTS])

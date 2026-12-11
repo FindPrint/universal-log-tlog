@@ -1,0 +1,26 @@
+Audit unicité : 960/960 séries distinctes, 0 groupes dupliqués
+{'cellule': 'cellule_beta_logit_ar_proche_y0', 'n_trajectoires': 40, 'n_uniques': 40, 'n_doublons_excedentaires': 0}
+{'cellule': 'cellule_beta_logit_ar_proche_y1', 'n_trajectoires': 40, 'n_uniques': 40, 'n_doublons_excedentaires': 0}
+{'cellule': 'cellule_beta_logit_ar_y0', 'n_trajectoires': 40, 'n_uniques': 40, 'n_doublons_excedentaires': 0}
+{'cellule': 'cellule_beta_logit_ar_y1', 'n_trajectoires': 40, 'n_uniques': 40, 'n_doublons_excedentaires': 0}
+{'cellule': 'cellule_harmonic_state_proche_y0', 'n_trajectoires': 40, 'n_uniques': 40, 'n_doublons_excedentaires': 0}
+{'cellule': 'cellule_harmonic_state_proche_y1', 'n_trajectoires': 40, 'n_uniques': 40, 'n_doublons_excedentaires': 0}
+{'cellule': 'cellule_harmonic_state_y0', 'n_trajectoires': 40, 'n_uniques': 40, 'n_doublons_excedentaires': 0}
+{'cellule': 'cellule_harmonic_state_y1', 'n_trajectoires': 40, 'n_uniques': 40, 'n_doublons_excedentaires': 0}
+{'cellule': 'cellule_inar_poisson_proche_y0', 'n_trajectoires': 40, 'n_uniques': 40, 'n_doublons_excedentaires': 0}
+{'cellule': 'cellule_inar_poisson_proche_y1', 'n_trajectoires': 40, 'n_uniques': 40, 'n_doublons_excedentaires': 0}
+{'cellule': 'cellule_inar_poisson_y0', 'n_trajectoires': 40, 'n_uniques': 40, 'n_doublons_excedentaires': 0}
+{'cellule': 'cellule_inar_poisson_y1', 'n_trajectoires': 40, 'n_uniques': 40, 'n_doublons_excedentaires': 0}
+{'cellule': 'cellule_lotka_volterra_stoch_y0', 'n_trajectoires': 40, 'n_uniques': 40, 'n_doublons_excedentaires': 0}
+{'cellule': 'cellule_lotka_volterra_stoch_y1', 'n_trajectoires': 40, 'n_uniques': 40, 'n_doublons_excedentaires': 0}
+{'cellule': 'cellule_multiplicative_ar_proche_y0', 'n_trajectoires': 40, 'n_uniques': 40, 'n_doublons_excedentaires': 0}
+{'cellule': 'cellule_multiplicative_ar_proche_y1', 'n_trajectoires': 40, 'n_uniques': 40, 'n_doublons_excedentaires': 0}
+{'cellule': 'cellule_multiplicative_ar_y0', 'n_trajectoires': 40, 'n_uniques': 40, 'n_doublons_excedentaires': 0}
+{'cellule': 'cellule_multiplicative_ar_y1', 'n_trajectoires': 40, 'n_uniques': 40, 'n_doublons_excedentaires': 0}
+{'cellule': 'cellule_noisy_circle_map_y0', 'n_trajectoires': 40, 'n_uniques': 40, 'n_doublons_excedentaires': 0}
+{'cellule': 'cellule_noisy_circle_map_y1', 'n_trajectoires': 40, 'n_uniques': 40, 'n_doublons_excedentaires': 0}
+{'cellule': 'cellule_sis_epidemic_y0', 'n_trajectoires': 40, 'n_uniques': 40, 'n_doublons_excedentaires': 0}
+{'cellule': 'cellule_sis_epidemic_y1', 'n_trajectoires': 40, 'n_uniques': 40, 'n_doublons_excedentaires': 0}
+{'cellule': 'cellule_wilson_cowan_y0', 'n_trajectoires': 40, 'n_uniques': 40, 'n_doublons_excedentaires': 0}
+{'cellule': 'cellule_wilson_cowan_y1', 'n_trajectoires': 40, 'n_uniques': 40, 'n_doublons_excedentaires': 0}
+Audit §2 satisfait : 960/960 uniques, analyse autorisée.

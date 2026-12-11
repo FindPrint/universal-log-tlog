@@ -1,0 +1,36 @@
+{
+  "n_trajectoires": 640,
+  "cellules_matrice": 32,
+  "comparaisons": 32,
+  "primaires": 16,
+  "verdicts_primaires": {
+    "apport": 10,
+    "insuffisant": 4,
+    "non_concluant": 2
+  },
+  "meilleur_logloss_par_cible": {
+    "commune_transfert": {
+      "cible": "commune_transfert",
+      "representation": "natives",
+      "architecture": "meilleur_individuel",
+      "selection_train": "d1_m3",
+      "n_train": 320,
+      "n_test": 320,
+      "logloss_test": 0.8654485020431247,
+      "exactitude": 0.43125,
+      "logloss_par_famille": "{\"henon_map\": 0.6208655534435576, \"telegraph\": 0.6939899646893908, \"threshold_ar\": 1.4529485253501595, \"vanderpol\": 0.6939899646893908}"
+    },
+    "specifique_intra_famille": {
+      "cible": "specifique_intra_famille",
+      "representation": "deltas_relatifs",
+      "architecture": "confrontation_non_collapsante",
+      "selection_train": "7_estimateurs",
+      "n_train": 320,
+      "n_test": 320,
+      "logloss_test": 0.08824281955160525,
+      "exactitude": 0.9625,
+      "logloss_par_famille": "{\"hawkes\": 0.24999003394343097, \"henon_map\": 0.0015906611014759036, \"logistic_map\": 0.0017799270651142293, \"markov_switching\": 0.02284185559820044, \"shot_noise\": 0.10052695710315722, \"telegraph\": 0.024059801905344427, \"threshold_ar\": 0.2862578248013266, \"vanderpol\": 0.01889549489479215}"
+    }
+  },
+  "non_calibrables": 28
+}

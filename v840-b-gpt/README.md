@@ -1,0 +1,2 @@
+# V8.40-B — exécution GPT (complément)
+Double exécution du protocole B gelé par GPT le 10 déc. 2026, retestée ici chiffre par chiffre. Verdict : fichiers concordants à ~2e-15, synthèse en chat de GPT fausse sur plusieurs points (nommés dans RAPPORT_COMPARAISON.md). Contenu : RAPPORT_COMPARAISON.md, PROVENANCE.md, comparer.py, gpt/ (rapport, résultats, manifeste, stdout/stderr de GPT). Archive complète en Release GitHub. Reproduction : python3 comparer.py

@@ -1,0 +1,2 @@
+# V8.40-B — GPT execution (supplement)
+Independent double execution of the frozen B protocol by GPT on 2026-12-10, retested here number by number. Verdict: result files agree to ~2e-15; GPT's chat summary is wrong on several points (named in RAPPORT_COMPARAISON.md, French). Contents: comparison report, provenance, comparer.py, gpt/ (GPT report, results, manifest, stdout/stderr). Full archive in the GitHub Release. Reproduce: python3 comparer.py

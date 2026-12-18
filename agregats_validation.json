@@ -1,0 +1,165 @@
+{
+  "n_checkpoints": 320,
+  "n_axe": 0,
+  "chiffre_decisif": {
+    "faux_regimes_voie2_ref_cal": 0,
+    "n_nuls": 120,
+    "ic95_clopper_pearson": [
+      0.0,
+      0.03027297257742007
+    ],
+    "borne_sup_unilaterale95": 0.024655401055656376,
+    "zone": "signal favorable (0/120)",
+    "faux_regimes_voie2_ref4": 0,
+    "faux_regimes_voie1": 120
+  },
+  "nuls_detail": {
+    "bruit_blanc": {
+      "n": 40,
+      "voie2_ref_cal": {
+        "saturation": 0,
+        "criticité": 0,
+        "divergence": 0,
+        "pas de plateau": 37,
+        "indéterminé": 0,
+        "tension contradictoire": 0,
+        "indéterminé (porte C4)": 3
+      },
+      "voie1": {
+        "saturation": 40,
+        "criticité": 0,
+        "divergence": 0
+      }
+    },
+    "ar1_05": {
+      "n": 40,
+      "voie2_ref_cal": {
+        "saturation": 0,
+        "criticité": 0,
+        "divergence": 0,
+        "pas de plateau": 40,
+        "indéterminé": 0,
+        "tension contradictoire": 0,
+        "indéterminé (porte C4)": 0
+      },
+      "voie1": {
+        "saturation": 40,
+        "criticité": 0,
+        "divergence": 0
+      }
+    },
+    "ar1_09": {
+      "n": 40,
+      "voie2_ref_cal": {
+        "saturation": 0,
+        "criticité": 0,
+        "divergence": 0,
+        "pas de plateau": 40,
+        "indéterminé": 0,
+        "tension contradictoire": 0,
+        "indéterminé (porte C4)": 0
+      },
+      "voie1": {
+        "saturation": 40,
+        "criticité": 0,
+        "divergence": 0
+      }
+    }
+  },
+  "recuperation": {
+    "sinus_n800": {
+      "retrouves": 15,
+      "n": 20
+    },
+    "sinus_n2000": {
+      "retrouves": 17,
+      "n": 20
+    },
+    "lorenz_n800": {
+      "retrouves": 7,
+      "n": 20
+    },
+    "lorenz_n2000": {
+      "retrouves": 14,
+      "n": 20
+    },
+    "logistique_n800": {
+      "retrouves": 0,
+      "n": 20
+    },
+    "logistique_n2000": {
+      "retrouves": 0,
+      "n": 20
+    },
+    "cube3_n800": {
+      "retrouves": 20,
+      "n": 20
+    },
+    "cube3_n2000": {
+      "retrouves": 20,
+      "n": 20
+    },
+    "cube4_n800": {
+      "retrouves": 20,
+      "n": 20
+    },
+    "cube4_n2000": {
+      "retrouves": 20,
+      "n": 20
+    }
+  },
+  "verdicts_systemes": {
+    "sinus": {
+      "saturation": 18,
+      "criticité": 0,
+      "divergence": 0,
+      "pas de plateau": 0,
+      "indéterminé": 18,
+      "tension contradictoire": 0,
+      "indéterminé (porte C4)": 4
+    },
+    "lorenz": {
+      "saturation": 1,
+      "criticité": 0,
+      "divergence": 0,
+      "pas de plateau": 15,
+      "indéterminé": 19,
+      "tension contradictoire": 0,
+      "indéterminé (porte C4)": 5
+    },
+    "logistique": {
+      "saturation": 0,
+      "criticité": 0,
+      "divergence": 0,
+      "pas de plateau": 40,
+      "indéterminé": 0,
+      "tension contradictoire": 0,
+      "indéterminé (porte C4)": 0
+    }
+  },
+  "porte_C4": {
+    "PASS": 125,
+    "DEGRADED": 103,
+    "FAIL": 12
+  },
+  "couts_s": {
+    "mediane": 149.404198884964,
+    "min": 3.9051060676574707,
+    "max": 426.53498792648315,
+    "total": 47752.18730425835
+  },
+  "axe": {
+    "pas": {
+      "n": 0,
+      "SOLIDE": 0,
+      "FRAGILE": 0,
+      "NON": 0
+    },
+    "sanspas": {
+      "n": 0,
+      "SOLIDE": 0,
+      "FRAGILE": 0,
+      "NON": 0
+    }
+  }
+}

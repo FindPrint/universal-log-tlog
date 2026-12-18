@@ -1,0 +1,8 @@
+{
+  "n_zips_relus": 400,
+  "n_scores_relus": 8040,
+  "pas_solides_recalcules": 20,
+  "sanspas_solides_recalcules": 0,
+  "n_ecarts": 0,
+  "ecarts": []
+}

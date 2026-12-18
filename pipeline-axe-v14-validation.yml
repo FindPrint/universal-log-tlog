@@ -1,0 +1,91 @@
+# Validation famille axe-externe TLog V1.4 — protocole gelé 16 déc. 2026
+# (protocole-validation-v14-gele-2026-12-16.md, SHA ccc18cb1…).
+# 40 jeux synthétiques (20 pas graines 3000-3019, 20 sanspas 3100-3119),
+# 200 nuls 894 par jeu + réel. Déclenchement MANUEL uniquement.
+# Matrice scindée (limite GitHub 256 jobs) : axe-a = pas (200 jobs),
+# axe-b = sanspas (200 jobs). Bloc 0 inclut le réel.
+name: pipeline-axe-v14-validation
+
+on:
+  workflow_dispatch:
+
+jobs:
+  axe-a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        seed: [3000, 3001, 3002, 3003, 3004, 3005, 3006, 3007, 3008, 3009,
+               3010, 3011, 3012, 3013, 3014, 3015, 3016, 3017, 3018, 3019]
+        block: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy==1.26.4 pandas==2.1.4 scipy==1.11.4 matplotlib==3.6.3 seaborn==0.13.2
+      - name: Vérifier les empreintes
+        run: |
+          echo "f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf  universal_v6.2.0_cohen.py" | sha256sum -c -
+          echo "298a7791b3c91cd4f9f4d49a077d0ffc5ed686fa43124be3168b2195fa3ce683  scripts/build_null_894.py" | sha256sum -c -
+      - name: Réel (bloc 0) et nuls du bloc
+        run: |
+          SEED=${{ matrix.seed }}; BLOCK=${{ matrix.block }}
+          CSV="data_flux/axe_v14_pas_s${SEED}.csv"
+          if [ "$BLOCK" = "0" ]; then
+            python3 universal_v6.2.0_cohen.py --input "$CSV" --mode fast --output "res_axe_pas_s${SEED}_reel" --control-mode single --control ctrl --target F0 --no-telemetry --no-dashboard --max-workers 1
+          fi
+          for i in $(seq 0 19); do
+            S=$((SEED + BLOCK * 20 + i))
+            python3 scripts/build_null_894.py --real "$CSV" --seed "$S" --control ctrl --out "nul_${S}.csv"
+            python3 universal_v6.2.0_cohen.py --input "nul_${S}.csv" --mode fast --output "res_axe_pas_s${SEED}_nul_s${S}" --control-mode single --control ctrl --target F0 --no-telemetry --no-dashboard --max-workers 1
+          done
+          gzip -k res_axe_pas_s${SEED}_*/master_results.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: axe-pas-s${{ matrix.seed }}-b${{ matrix.block }}
+          path: res_axe_pas_s${{ matrix.seed }}_*/master_results.json.gz
+          retention-days: 7
+          if-no-files-found: error
+
+  axe-b:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        seed: [3100, 3101, 3102, 3103, 3104, 3105, 3106, 3107, 3108, 3109,
+               3110, 3111, 3112, 3113, 3114, 3115, 3116, 3117, 3118, 3119]
+        block: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy==1.26.4 pandas==2.1.4 scipy==1.11.4 matplotlib==3.6.3 seaborn==0.13.2
+      - name: Vérifier les empreintes
+        run: |
+          echo "f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf  universal_v6.2.0_cohen.py" | sha256sum -c -
+          echo "298a7791b3c91cd4f9f4d49a077d0ffc5ed686fa43124be3168b2195fa3ce683  scripts/build_null_894.py" | sha256sum -c -
+      - name: Réel (bloc 0) et nuls du bloc
+        run: |
+          SEED=${{ matrix.seed }}; BLOCK=${{ matrix.block }}
+          CSV="data_flux/axe_v14_sanspas_s${SEED}.csv"
+          if [ "$BLOCK" = "0" ]; then
+            python3 universal_v6.2.0_cohen.py --input "$CSV" --mode fast --output "res_axe_sanspas_s${SEED}_reel" --control-mode single --control ctrl --target F0 --no-telemetry --no-dashboard --max-workers 1
+          fi
+          for i in $(seq 0 19); do
+            S=$((SEED + BLOCK * 20 + i))
+            python3 scripts/build_null_894.py --real "$CSV" --seed "$S" --control ctrl --out "nul_${S}.csv"
+            python3 universal_v6.2.0_cohen.py --input "nul_${S}.csv" --mode fast --output "res_axe_sanspas_s${SEED}_nul_s${S}" --control-mode single --control ctrl --target F0 --no-telemetry --no-dashboard --max-workers 1
+          done
+          gzip -k res_axe_sanspas_s${SEED}_*/master_results.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: axe-sanspas-s${{ matrix.seed }}-b${{ matrix.block }}
+          path: res_axe_sanspas_s${{ matrix.seed }}_*/master_results.json.gz
+          retention-days: 7
+          if-no-files-found: error

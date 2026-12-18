@@ -1,0 +1,104 @@
+{
+ "r0_pas_s3000_F1": {
+  "rotation": 0,
+  "kind": "pas",
+  "graine_jeu": 3000,
+  "controle": "F1",
+  "controle_porte_pas": true,
+  "fichier": "axe_v14_pas_s3000_rot_F1.csv",
+  "sha256": "0515adc5790bb2007a7c13b3ac52bcc6fbd1e2fbd5da0ffd24bb4aa9851f068e",
+  "source": "axe_v14_pas_s3000.csv",
+  "source_sha256": "97a2840cb646d7626de07c7cd69a55927593e6f82734b3dfdd79fc8ef8da67c7",
+  "n": 218,
+  "cible": "F0",
+  "graines_nuls": [
+   5001,
+   5200
+  ]
+ },
+ "r1_pas_s3000_F6": {
+  "rotation": 1,
+  "kind": "pas",
+  "graine_jeu": 3000,
+  "controle": "F6",
+  "controle_porte_pas": false,
+  "fichier": "axe_v14_pas_s3000_rot_F6.csv",
+  "sha256": "33a4988acd91bc2255e6bd83fefeae219c9ae0471ef91cf4f5cd4238e52d5707",
+  "source": "axe_v14_pas_s3000.csv",
+  "source_sha256": "97a2840cb646d7626de07c7cd69a55927593e6f82734b3dfdd79fc8ef8da67c7",
+  "n": 218,
+  "cible": "F0",
+  "graines_nuls": [
+   5201,
+   5400
+  ]
+ },
+ "r2_pas_s3000_F11": {
+  "rotation": 2,
+  "kind": "pas",
+  "graine_jeu": 3000,
+  "controle": "F11",
+  "controle_porte_pas": false,
+  "fichier": "axe_v14_pas_s3000_rot_F11.csv",
+  "sha256": "19db32f6377699c157adc2705b2493e5306df756dbc1fe3efd4b30885ae2a364",
+  "source": "axe_v14_pas_s3000.csv",
+  "source_sha256": "97a2840cb646d7626de07c7cd69a55927593e6f82734b3dfdd79fc8ef8da67c7",
+  "n": 218,
+  "cible": "F0",
+  "graines_nuls": [
+   5401,
+   5600
+  ]
+ },
+ "r3_sanspas_s3100_F1": {
+  "rotation": 3,
+  "kind": "sanspas",
+  "graine_jeu": 3100,
+  "controle": "F1",
+  "controle_porte_pas": true,
+  "fichier": "axe_v14_sanspas_s3100_rot_F1.csv",
+  "sha256": "6415ddf51e5c2ccfc260ba21b7977835514a0b5b8037dd5c872c2f856247bac7",
+  "source": "axe_v14_sanspas_s3100.csv",
+  "source_sha256": "bcbee10e37beab4ea02c958124a48590ec261dcb12ee9062c38f39e617f35e6d",
+  "n": 218,
+  "cible": "F0",
+  "graines_nuls": [
+   5601,
+   5800
+  ]
+ },
+ "r4_sanspas_s3100_F6": {
+  "rotation": 4,
+  "kind": "sanspas",
+  "graine_jeu": 3100,
+  "controle": "F6",
+  "controle_porte_pas": false,
+  "fichier": "axe_v14_sanspas_s3100_rot_F6.csv",
+  "sha256": "a0fa2569cb38c9b2d389dc96dc8218cab57094f97ef0f82d46dc4e90067461c4",
+  "source": "axe_v14_sanspas_s3100.csv",
+  "source_sha256": "bcbee10e37beab4ea02c958124a48590ec261dcb12ee9062c38f39e617f35e6d",
+  "n": 218,
+  "cible": "F0",
+  "graines_nuls": [
+   5801,
+   6000
+  ]
+ },
+ "r5_sanspas_s3100_F11": {
+  "rotation": 5,
+  "kind": "sanspas",
+  "graine_jeu": 3100,
+  "controle": "F11",
+  "controle_porte_pas": false,
+  "fichier": "axe_v14_sanspas_s3100_rot_F11.csv",
+  "sha256": "053193a90b022eed74ec5b194a348640271f7a4fed976393cc598d9edd5cea6d",
+  "source": "axe_v14_sanspas_s3100.csv",
+  "source_sha256": "bcbee10e37beab4ea02c958124a48590ec261dcb12ee9062c38f39e617f35e6d",
+  "n": 218,
+  "cible": "F0",
+  "graines_nuls": [
+   6001,
+   6200
+  ]
+ }
+}

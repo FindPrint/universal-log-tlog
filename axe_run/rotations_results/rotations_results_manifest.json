@@ -1,0 +1,115 @@
+{
+ "description": "Résultats partiels rotations descriptives V1.4 : rotation r0 (pas s3000, contrôle F1) — réel + 12/200 nuls terminés (s5001-s5012), s5013 interrompu, r1-r5 non lancées. master_results.json gzipés (mtime=0) ; SHA des deux formes consignés. Aucun verdict de rotation.",
+ "runs": [
+  {
+   "run": "res_rot_pas_s3000_F1_nul_s5001",
+   "fichier": "res_rot_pas_s3000_F1_nul_s5001_master_results.json.gz",
+   "octets_json": 9217972,
+   "sha256_json": "f9ca68bf4e21b807d7d6e04ca2e25c7b382e2c37e88a684acb43d5a27ff83450",
+   "octets_gz": 948080,
+   "sha256_gz": "66798ea531e802d32ba419c58ef355502397dfd4830e984e9e067f6c78145944"
+  },
+  {
+   "run": "res_rot_pas_s3000_F1_nul_s5002",
+   "fichier": "res_rot_pas_s3000_F1_nul_s5002_master_results.json.gz",
+   "octets_json": 9211456,
+   "sha256_json": "28cfa90a31e9ebbb39b132eb313b54b0e6270ad94598ca622245d329a6fa5ec9",
+   "octets_gz": 944605,
+   "sha256_gz": "e758c67e89316113292e4695f9c4a34658e6a847b831f7e9a3f69f7aa9739487"
+  },
+  {
+   "run": "res_rot_pas_s3000_F1_nul_s5003",
+   "fichier": "res_rot_pas_s3000_F1_nul_s5003_master_results.json.gz",
+   "octets_json": 9200625,
+   "sha256_json": "ef0e8b01da3946753c7a31909a5261a1afcd6aa2514e956b689937761e751d9e",
+   "octets_gz": 938884,
+   "sha256_gz": "a24fd35b6f9c40a85b6ed0e9652ade261e3dfb821bb861de498cd41fb4815cbf"
+  },
+  {
+   "run": "res_rot_pas_s3000_F1_nul_s5004",
+   "fichier": "res_rot_pas_s3000_F1_nul_s5004_master_results.json.gz",
+   "octets_json": 9240652,
+   "sha256_json": "95568f8fc8c03725e9bfab2dc528e3540985a194c691f14034af2e9b72e0dedb",
+   "octets_gz": 944177,
+   "sha256_gz": "890bd033fe4ce68b6e758f2c87dfb0875fb530efebdb893a7c3e7a8990cce562"
+  },
+  {
+   "run": "res_rot_pas_s3000_F1_nul_s5005",
+   "fichier": "res_rot_pas_s3000_F1_nul_s5005_master_results.json.gz",
+   "octets_json": 9198117,
+   "sha256_json": "aabde469d320a1d6601002d214f2bd28e5c107b7119072d18f11d8676bb31515",
+   "octets_gz": 936998,
+   "sha256_gz": "7ed2f2ab46a586543447a9093f7db7fbd8b274578aad2f2babab93d00b67a958"
+  },
+  {
+   "run": "res_rot_pas_s3000_F1_nul_s5006",
+   "fichier": "res_rot_pas_s3000_F1_nul_s5006_master_results.json.gz",
+   "octets_json": 9204937,
+   "sha256_json": "ffcda6e658bfd811cd056a55b9eef44485be0c98cd4a95351f9d119f7e6c4914",
+   "octets_gz": 946518,
+   "sha256_gz": "ff07f2102ac154226207c052872d784c90f0a6d27baa896a6e234d0bcfb91728"
+  },
+  {
+   "run": "res_rot_pas_s3000_F1_nul_s5007",
+   "fichier": "res_rot_pas_s3000_F1_nul_s5007_master_results.json.gz",
+   "octets_json": 9286209,
+   "sha256_json": "4e2a7d69ae22b508919205820dd3746cd7c5edca25a79fa320fe3eb0998418a7",
+   "octets_gz": 929169,
+   "sha256_gz": "c5c98ca923a498142a8d0443520b4ffdf74d7119a7d873b99067e1445e913234"
+  },
+  {
+   "run": "res_rot_pas_s3000_F1_nul_s5008",
+   "fichier": "res_rot_pas_s3000_F1_nul_s5008_master_results.json.gz",
+   "octets_json": 9173790,
+   "sha256_json": "536128977962fa0dea2e3ff6a34e538108a125a472e5e89060dc39e2c0c3e673",
+   "octets_gz": 937952,
+   "sha256_gz": "dea6d8ee88a6736b854a7820e109c69fc2e483f7bd4ce7824e8250bae747fb12"
+  },
+  {
+   "run": "res_rot_pas_s3000_F1_nul_s5009",
+   "fichier": "res_rot_pas_s3000_F1_nul_s5009_master_results.json.gz",
+   "octets_json": 9207040,
+   "sha256_json": "0ecef09606468489f4db9af15ee833a31a4af1d6496c0ac600b3ba1f5579d894",
+   "octets_gz": 942055,
+   "sha256_gz": "583d6df57650fe51a9882cea5754568d93717acd36c1fcf953e66710e1819d25"
+  },
+  {
+   "run": "res_rot_pas_s3000_F1_nul_s5010",
+   "fichier": "res_rot_pas_s3000_F1_nul_s5010_master_results.json.gz",
+   "octets_json": 9181807,
+   "sha256_json": "44a9b56c116e0a73b07c31434921208d0227af450142c8fae32ed7f7d0fb1bd7",
+   "octets_gz": 924027,
+   "sha256_gz": "140a5b593279a917d579f19bc533b00faa72cdff9d8321eb6d4c25af9cf634b7"
+  },
+  {
+   "run": "res_rot_pas_s3000_F1_nul_s5011",
+   "fichier": "res_rot_pas_s3000_F1_nul_s5011_master_results.json.gz",
+   "octets_json": 9215023,
+   "sha256_json": "08d3ac8d0d43d1caacadba95e4948196acc569b91c217de97015a5894b32521e",
+   "octets_gz": 945445,
+   "sha256_gz": "1196162d035e0c7f1a479ec6f6ca254d1929a5b9f534d1d9db130e39d6245575"
+  },
+  {
+   "run": "res_rot_pas_s3000_F1_nul_s5012",
+   "fichier": "res_rot_pas_s3000_F1_nul_s5012_master_results.json.gz",
+   "octets_json": 9148958,
+   "sha256_json": "3cbdec5c4bfc2fcc0185987a331a32f2a1c8d7b4945e5433e370d7cfbf105c0f",
+   "octets_gz": 927108,
+   "sha256_gz": "c1ac38b22e1996a380f77b53dbdfac45e31aac6060acdf4e568a3319fc3edb93"
+  },
+  {
+   "run": "res_rot_pas_s3000_F1_reel",
+   "fichier": "res_rot_pas_s3000_F1_reel_master_results.json.gz",
+   "octets_json": 9215533,
+   "sha256_json": "b6752a1807e0c5eb4ae20f3667fe746a4ee019dcaf9a39de77787a1ae5084e11",
+   "octets_gz": 945638,
+   "sha256_gz": "bf57ca47fe188b0e11ff5c20455f5e0924c03c42b5b66b3609a02cb1bbf4edd0"
+  },
+  {
+   "run": "nul_r0_s5013 (CSV du nul interrompu)",
+   "fichier": "nul_r0_s5013.csv",
+   "octets_json": 50255,
+   "sha256_json": "50a8bd748eaf1927a61f16b8fdce342ee7a6fa6511cea08d120a303446b1cee7"
+  }
+ ]
+}

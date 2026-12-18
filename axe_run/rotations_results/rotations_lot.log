@@ -1,0 +1,520 @@
+[done] res_rot_pas_s3000_F1_reel 782s (test parent-coordinateur, promu)
+=== rotations V1.4 démarrage 2026-12-17T11:47:47Z ===
+[skip] res_rot_pas_s3000_F1_reel
+SHA256 82936b1c7a90f09ba46cc17fa12e71bfa7ea8f1fa1c8ef53bbb7baac9f46c6e6 /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/nul_r0_s5001.csv
+
+[CIBLE-FIXE-GLOBALE] politique=fixed mode=single cible_demandee='F0' -> cible_globale='F0' methode=user_requested_target controles=['F1'] | Cette cible unique sera reutilisee pour TOUS les controles. Le run ou controle == cible sera signale explicitement comme diagonal, avec cible_demandee ET cible_utilisee.
+
+================================================================================
+UNIVERSAL_LOG v6.2.0-L7aL7b-CohenD-short — RUNNING MASTER PIPELINE
+File: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/nul_r0_s5001.csv | Domain: generic | Mode: fast
+================================================================================
+
+[CIBLE-FIXE] politique=fixed controle=F1 cible_demandee='F0' -> cible_utilisee='F0' | Cible fixee conservee pour ce run.
+Target Observable: F0 | Control Parameter: F1
+Execution Route: MODE 'FAST'
+Optimisation Monte Carlo HARMONIQUE GUIDÉ v1 (12 itérations, P_harmonique=0.45)...
+  Sequentiel: workers=1 (parallelisme si workers>1 et iterations>=20)
+✓ Optimisation terminée - Meilleur score: 0.324
+  règle: uniform
+  n_candidates: 115, resolution: 0.877%
+  w_size: 35, min_grp: 6
+[T0-VALEUR-BRUTE] controle=F1 T0=95.07% -> valeur brute controle=1.95503 (median_near=1.955029383581549, min_near=1.9089508282749512, max_near=1.98935883675503, spread=0.08040800848007867, ambiguous=False)
+✓ Paysage des 29 estimateurs sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5001.tmp/landscape_complexity.png
+Paysage ameliore v4.4.3 sauvegarde: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5001.tmp/landscape_complexity_improved.png
+Clustermap separation v4.4.3: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5001.tmp/separation_clustermap.png
+Tension holographique sauvegardee: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5001.tmp/holographic_tension.png
+✓ Courbe de scan sauvegardée: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5001.tmp/threshold_scan.png
+✓ Graphique diagnostic bruit sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5001.tmp/noise_diagnostic.png
+✓ Graphique des flux sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5001.tmp/raw_fluxes.png
+✓ Heatmaps de séparation par classe sauvegardées: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5001.tmp/separation_heatmap.png
+✓ Graphique post-seuil sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5001.tmp/post_threshold.png
+✓ Graphique de corrélation CSD vs f' sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5001.tmp/csd_correlation.png
+
+✓ Pipeline Master completed successfully!
+✓ L7a-COHERENCE: UP (15.72%) | cible=down regime=up disagreement=True | L7a = vote interne, ne prouve rien.
+✓ L7b-ROBUSTESSE: FRAGILE (mode=light) | Au moins un check light FAIL. Ne pas utiliser L7a seul pour decider. Passer en --l7b-full pour confirmer.
+    L7b check stabilite_horizon: FAIL | Stabilite horizon entre 0.50 et 0.80 : fragile, ne pas trancher.
+    L7b check stabilite_walkforward: FAIL | T0 moyennement variable en walk-forward (10 < t0_std <= 20).
+    L7b check coherence_interne: FAIL | Cible (L1) et regime (L3/L6) ne disent pas la meme chose. Reporter les deux, ne pas forcer un seul sens.
+✓ 5-Threshold T_0: 95.07%
+✓ T_0 en valeur brute du controle 'F1': 1.955029383581549 (median_near=1.955029383581549, min_near=1.9089508282749512, max_near=1.98935883675503, spread=0.08040800848007867, ambiguous=False)
+✓ Cible: demandee=F0 | utilisee=F0 | politique=fixed | repli_diagonal=False
+✓ Tool Footprint: IEEE 754 Mantissa Truncation Detected (Katz FD = 5.17)
+✓ Holographic Tension: divergence|control=F1 (Delta=4.22, D_vec=[1.611507, 3.13154, 5.829417, 2.460817])
+✓ Results exported to: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5001.tmp
+[done] res_rot_pas_s3000_F1_nul_s5001 733s
+SHA256 04eb91f09dcb5b67f3521f29372e3abe195522da7c39c1138ed243795203147c /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/nul_r0_s5002.csv
+
+[CIBLE-FIXE-GLOBALE] politique=fixed mode=single cible_demandee='F0' -> cible_globale='F0' methode=user_requested_target controles=['F1'] | Cette cible unique sera reutilisee pour TOUS les controles. Le run ou controle == cible sera signale explicitement comme diagonal, avec cible_demandee ET cible_utilisee.
+
+================================================================================
+UNIVERSAL_LOG v6.2.0-L7aL7b-CohenD-short — RUNNING MASTER PIPELINE
+File: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/nul_r0_s5002.csv | Domain: generic | Mode: fast
+================================================================================
+
+[CIBLE-FIXE] politique=fixed controle=F1 cible_demandee='F0' -> cible_utilisee='F0' | Cible fixee conservee pour ce run.
+Target Observable: F0 | Control Parameter: F1
+Execution Route: MODE 'FAST'
+Optimisation Monte Carlo HARMONIQUE GUIDÉ v1 (12 itérations, P_harmonique=0.45)...
+  Sequentiel: workers=1 (parallelisme si workers>1 et iterations>=20)
+✓ Optimisation terminée - Meilleur score: 0.328
+  règle: uniform
+  n_candidates: 115, resolution: 0.877%
+  w_size: 35, min_grp: 6
+[T0-VALEUR-BRUTE] controle=F1 T0=68.90% -> valeur brute controle=1.3127 (median_near=1.3127047273288273, min_near=1.3042241098804468, max_near=1.3178191277072215, spread=0.013595017826774747, ambiguous=False)
+✓ Paysage des 29 estimateurs sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5002.tmp/landscape_complexity.png
+Paysage ameliore v4.4.3 sauvegarde: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5002.tmp/landscape_complexity_improved.png
+Clustermap separation v4.4.3: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5002.tmp/separation_clustermap.png
+Tension holographique sauvegardee: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5002.tmp/holographic_tension.png
+✓ Courbe de scan sauvegardée: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5002.tmp/threshold_scan.png
+✓ Graphique diagnostic bruit sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5002.tmp/noise_diagnostic.png
+✓ Graphique des flux sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5002.tmp/raw_fluxes.png
+✓ Heatmaps de séparation par classe sauvegardées: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5002.tmp/separation_heatmap.png
+✓ Graphique post-seuil sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5002.tmp/post_threshold.png
+✓ Graphique de corrélation CSD vs f' sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5002.tmp/csd_correlation.png
+
+✓ Pipeline Master completed successfully!
+✓ L7a-COHERENCE: DOWN (40.21%) | cible=down regime=down disagreement=False | L7a = vote interne, ne prouve rien.
+✓ L7b-ROBUSTESSE: FRAGILE (mode=light) | Au moins un check light FAIL. Ne pas utiliser L7a seul pour decider. Passer en --l7b-full pour confirmer.
+    L7b check stabilite_horizon: PASS | Stabilite horizon >= 0.80 sur L1/L3/L5.
+    L7b check stabilite_walkforward: FAIL | T0 tres variable en walk-forward (t0_std > 20).
+    L7b check coherence_interne: PASS | Cible et regime alignes ou non-informes, pas de desaccord directionnel.
+✓ 5-Threshold T_0: 68.90%
+✓ T_0 en valeur brute du controle 'F1': 1.3127047273288273 (median_near=1.3127047273288273, min_near=1.3042241098804468, max_near=1.3178191277072215, spread=0.013595017826774747, ambiguous=False)
+✓ Cible: demandee=F0 | utilisee=F0 | politique=fixed | repli_diagonal=False
+✓ Tool Footprint: IEEE 754 Mantissa Truncation Detected (Katz FD = 8.57)
+✓ Holographic Tension: divergence|control=F1 (Delta=4.25, D_vec=[1.616599, 3.124393, 5.871239, 2.51677])
+✓ Results exported to: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5002.tmp
+[done] res_rot_pas_s3000_F1_nul_s5002 847s
+SHA256 7fafa34de0a2ffd9b2ff0d5ad9618da75f561690db674f78b5a4624ef4b5ed07 /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/nul_r0_s5003.csv
+
+[CIBLE-FIXE-GLOBALE] politique=fixed mode=single cible_demandee='F0' -> cible_globale='F0' methode=user_requested_target controles=['F1'] | Cette cible unique sera reutilisee pour TOUS les controles. Le run ou controle == cible sera signale explicitement comme diagonal, avec cible_demandee ET cible_utilisee.
+
+================================================================================
+UNIVERSAL_LOG v6.2.0-L7aL7b-CohenD-short — RUNNING MASTER PIPELINE
+File: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/nul_r0_s5003.csv | Domain: generic | Mode: fast
+================================================================================
+
+[CIBLE-FIXE] politique=fixed controle=F1 cible_demandee='F0' -> cible_utilisee='F0' | Cible fixee conservee pour ce run.
+Target Observable: F0 | Control Parameter: F1
+Execution Route: MODE 'FAST'
+Optimisation Monte Carlo HARMONIQUE GUIDÉ v1 (12 itérations, P_harmonique=0.45)...
+  Sequentiel: workers=1 (parallelisme si workers>1 et iterations>=20)
+✓ Optimisation terminée - Meilleur score: 0.330
+  règle: uniform
+  n_candidates: 115, resolution: 0.877%
+  w_size: 35, min_grp: 6
+[T0-VALEUR-BRUTE] controle=F1 T0=93.84% -> valeur brute controle=1.89465 (median_near=1.8946546265269808, min_near=1.8767668954742127, max_near=1.9511667007387947, spread=0.07439980526458201, ambiguous=False)
+✓ Paysage des 29 estimateurs sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5003.tmp/landscape_complexity.png
+Paysage ameliore v4.4.3 sauvegarde: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5003.tmp/landscape_complexity_improved.png
+Clustermap separation v4.4.3: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5003.tmp/separation_clustermap.png
+Tension holographique sauvegardee: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5003.tmp/holographic_tension.png
+✓ Courbe de scan sauvegardée: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5003.tmp/threshold_scan.png
+✓ Graphique diagnostic bruit sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5003.tmp/noise_diagnostic.png
+✓ Graphique des flux sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5003.tmp/raw_fluxes.png
+✓ Heatmaps de séparation par classe sauvegardées: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5003.tmp/separation_heatmap.png
+✓ Graphique post-seuil sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5003.tmp/post_threshold.png
+✓ Graphique de corrélation CSD vs f' sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5003.tmp/csd_correlation.png
+
+✓ Pipeline Master completed successfully!
+✓ L7a-COHERENCE: UP (38.96%) | cible=up regime=up disagreement=False | L7a = vote interne, ne prouve rien.
+✓ L7b-ROBUSTESSE: FRAGILE (mode=light) | Au moins un check light FAIL. Ne pas utiliser L7a seul pour decider. Passer en --l7b-full pour confirmer.
+    L7b check stabilite_horizon: FAIL | Stabilite horizon entre 0.50 et 0.80 : fragile, ne pas trancher.
+    L7b check stabilite_walkforward: FAIL | T0 tres variable en walk-forward (t0_std > 20).
+    L7b check coherence_interne: PASS | Cible et regime alignes ou non-informes, pas de desaccord directionnel.
+✓ 5-Threshold T_0: 93.84%
+✓ T_0 en valeur brute du controle 'F1': 1.8946546265269808 (median_near=1.8946546265269808, min_near=1.8767668954742127, max_near=1.9511667007387947, spread=0.07439980526458201, ambiguous=False)
+✓ Cible: demandee=F0 | utilisee=F0 | politique=fixed | repli_diagonal=False
+✓ Tool Footprint: IEEE 754 Mantissa Truncation Detected (Katz FD = 4.62)
+✓ Holographic Tension: divergence|control=F1 (Delta=4.21, D_vec=[1.595517, 3.244186, 5.803143, 2.470849])
+✓ Results exported to: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5003.tmp
+[done] res_rot_pas_s3000_F1_nul_s5003 832s
+SHA256 9dc8cb8802d099591f3190bdf3f4af01c1c5883e3b8a4efcd748b356a115bd80 /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/nul_r0_s5004.csv
+
+[CIBLE-FIXE-GLOBALE] politique=fixed mode=single cible_demandee='F0' -> cible_globale='F0' methode=user_requested_target controles=['F1'] | Cette cible unique sera reutilisee pour TOUS les controles. Le run ou controle == cible sera signale explicitement comme diagonal, avec cible_demandee ET cible_utilisee.
+
+================================================================================
+UNIVERSAL_LOG v6.2.0-L7aL7b-CohenD-short — RUNNING MASTER PIPELINE
+File: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/nul_r0_s5004.csv | Domain: generic | Mode: fast
+================================================================================
+
+[CIBLE-FIXE] politique=fixed controle=F1 cible_demandee='F0' -> cible_utilisee='F0' | Cible fixee conservee pour ce run.
+Target Observable: F0 | Control Parameter: F1
+Execution Route: MODE 'FAST'
+Optimisation Monte Carlo HARMONIQUE GUIDÉ v1 (12 itérations, P_harmonique=0.45)...
+  Sequentiel: workers=1 (parallelisme si workers>1 et iterations>=20)
+✓ Optimisation terminée - Meilleur score: 0.497
+  règle: uniform
+  n_candidates: 33, resolution: 3.125%
+  w_size: 31, min_grp: 6
+[T0-VALEUR-BRUTE] controle=F1 T0=67.65% -> valeur brute controle=1.28657 (median_near=1.2865686601397868, min_near=1.2843858701973654, max_near=1.3049563875520365, spread=0.02057051735467108, ambiguous=False)
+✓ Paysage des 29 estimateurs sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5004.tmp/landscape_complexity.png
+Paysage ameliore v4.4.3 sauvegarde: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5004.tmp/landscape_complexity_improved.png
+Clustermap separation v4.4.3: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5004.tmp/separation_clustermap.png
+Tension holographique sauvegardee: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5004.tmp/holographic_tension.png
+✓ Courbe de scan sauvegardée: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5004.tmp/threshold_scan.png
+✓ Graphique diagnostic bruit sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5004.tmp/noise_diagnostic.png
+✓ Graphique des flux sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5004.tmp/raw_fluxes.png
+✓ Heatmaps de séparation par classe sauvegardées: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5004.tmp/separation_heatmap.png
+✓ Graphique post-seuil sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5004.tmp/post_threshold.png
+✓ Graphique de corrélation CSD vs f' sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5004.tmp/csd_correlation.png
+
+✓ Pipeline Master completed successfully!
+✓ L7a-COHERENCE: DOWN (23.83%) | cible=up regime=down disagreement=True | L7a = vote interne, ne prouve rien.
+✓ L7b-ROBUSTESSE: FRAGILE (mode=light) | Au moins un check light FAIL. Ne pas utiliser L7a seul pour decider. Passer en --l7b-full pour confirmer.
+    L7b check stabilite_horizon: PASS | Stabilite horizon >= 0.80 sur L1/L3/L5.
+    L7b check stabilite_walkforward: FAIL | T0 tres variable en walk-forward (t0_std > 20).
+    L7b check coherence_interne: FAIL | Cible (L1) et regime (L3/L6) ne disent pas la meme chose. Reporter les deux, ne pas forcer un seul sens.
+✓ 5-Threshold T_0: 67.65%
+✓ T_0 en valeur brute du controle 'F1': 1.2865686601397868 (median_near=1.2865686601397868, min_near=1.2843858701973654, max_near=1.3049563875520365, spread=0.02057051735467108, ambiguous=False)
+✓ Cible: demandee=F0 | utilisee=F0 | politique=fixed | repli_diagonal=False
+✓ Tool Footprint: IEEE 754 Mantissa Truncation Detected (Katz FD = 4.53)
+✓ Holographic Tension: criticality|control=F1 (Delta=1.62, D_vec=[1.630871, 3.887155, 3.252358, 2.485434])
+✓ Results exported to: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5004.tmp
+[done] res_rot_pas_s3000_F1_nul_s5004 779s
+SHA256 843909ac63fb18c897ce1fb74699f4a2b944512c58ef717c3528ee2526e92960 /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/nul_r0_s5005.csv
+
+[CIBLE-FIXE-GLOBALE] politique=fixed mode=single cible_demandee='F0' -> cible_globale='F0' methode=user_requested_target controles=['F1'] | Cette cible unique sera reutilisee pour TOUS les controles. Le run ou controle == cible sera signale explicitement comme diagonal, avec cible_demandee ET cible_utilisee.
+
+================================================================================
+UNIVERSAL_LOG v6.2.0-L7aL7b-CohenD-short — RUNNING MASTER PIPELINE
+File: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/nul_r0_s5005.csv | Domain: generic | Mode: fast
+================================================================================
+
+[CIBLE-FIXE] politique=fixed controle=F1 cible_demandee='F0' -> cible_utilisee='F0' | Cible fixee conservee pour ce run.
+Target Observable: F0 | Control Parameter: F1
+Execution Route: MODE 'FAST'
+Optimisation Monte Carlo HARMONIQUE GUIDÉ v1 (12 itérations, P_harmonique=0.45)...
+  Sequentiel: workers=1 (parallelisme si workers>1 et iterations>=20)
+✓ Optimisation terminée - Meilleur score: 0.352
+  règle: uniform
+  n_candidates: 115, resolution: 0.877%
+  w_size: 35, min_grp: 6
+[T0-VALEUR-BRUTE] controle=F1 T0=44.02% -> valeur brute controle=0.459049 (median_near=0.459048830235129, min_near=0.442035634883053, max_near=0.4901891802187378, spread=0.04815354533568483, ambiguous=False)
+✓ Paysage des 29 estimateurs sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5005.tmp/landscape_complexity.png
+Paysage ameliore v4.4.3 sauvegarde: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5005.tmp/landscape_complexity_improved.png
+Clustermap separation v4.4.3: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5005.tmp/separation_clustermap.png
+Tension holographique sauvegardee: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5005.tmp/holographic_tension.png
+✓ Courbe de scan sauvegardée: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5005.tmp/threshold_scan.png
+✓ Graphique diagnostic bruit sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5005.tmp/noise_diagnostic.png
+✓ Graphique des flux sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5005.tmp/raw_fluxes.png
+✓ Heatmaps de séparation par classe sauvegardées: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5005.tmp/separation_heatmap.png
+✓ Graphique post-seuil sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5005.tmp/post_threshold.png
+✓ Graphique de corrélation CSD vs f' sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5005.tmp/csd_correlation.png
+
+✓ Pipeline Master completed successfully!
+✓ L7a-COHERENCE: UP (19.03%) | cible=down regime=up disagreement=True | L7a = vote interne, ne prouve rien.
+✓ L7b-ROBUSTESSE: FRAGILE (mode=light) | Au moins un check light FAIL. Ne pas utiliser L7a seul pour decider. Passer en --l7b-full pour confirmer.
+    L7b check stabilite_horizon: PASS | Stabilite horizon >= 0.80 sur L1/L3/L5.
+    L7b check stabilite_walkforward: FAIL | T0 tres variable en walk-forward (t0_std > 20).
+    L7b check coherence_interne: FAIL | Cible (L1) et regime (L3/L6) ne disent pas la meme chose. Reporter les deux, ne pas forcer un seul sens.
+✓ 5-Threshold T_0: 44.02%
+✓ T_0 en valeur brute du controle 'F1': 0.459048830235129 (median_near=0.459048830235129, min_near=0.442035634883053, max_near=0.4901891802187378, spread=0.04815354533568483, ambiguous=False)
+✓ Cible: demandee=F0 | utilisee=F0 | politique=fixed | repli_diagonal=False
+✓ Tool Footprint: IEEE 754 Mantissa Truncation Detected (Katz FD = 4.95)
+✓ Holographic Tension: divergence|control=F1 (Delta=4.21, D_vec=[1.597411, 3.192427, 5.81197, 2.470193])
+✓ Results exported to: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5005.tmp
+[done] res_rot_pas_s3000_F1_nul_s5005 836s
+SHA256 922803bc37fcb75880d361170601be7747c38e67d1d4e8d5aa468796742d0ddc /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/nul_r0_s5006.csv
+
+[CIBLE-FIXE-GLOBALE] politique=fixed mode=single cible_demandee='F0' -> cible_globale='F0' methode=user_requested_target controles=['F1'] | Cette cible unique sera reutilisee pour TOUS les controles. Le run ou controle == cible sera signale explicitement comme diagonal, avec cible_demandee ET cible_utilisee.
+
+================================================================================
+UNIVERSAL_LOG v6.2.0-L7aL7b-CohenD-short — RUNNING MASTER PIPELINE
+File: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/nul_r0_s5006.csv | Domain: generic | Mode: fast
+================================================================================
+
+[CIBLE-FIXE] politique=fixed controle=F1 cible_demandee='F0' -> cible_utilisee='F0' | Cible fixee conservee pour ce run.
+Target Observable: F0 | Control Parameter: F1
+Execution Route: MODE 'FAST'
+Optimisation Monte Carlo HARMONIQUE GUIDÉ v1 (12 itérations, P_harmonique=0.45)...
+  Sequentiel: workers=1 (parallelisme si workers>1 et iterations>=20)
+✓ Optimisation terminée - Meilleur score: 0.331
+  règle: uniform
+  n_candidates: 115, resolution: 0.877%
+  w_size: 35, min_grp: 6
+[T0-VALEUR-BRUTE] controle=F1 T0=98.77% -> valeur brute controle=2.15571 (median_near=2.1557051117616544, min_near=2.0701768338731696, max_near=2.260360354811437, spread=0.1901835209382674, ambiguous=False)
+✓ Paysage des 29 estimateurs sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5006.tmp/landscape_complexity.png
+Paysage ameliore v4.4.3 sauvegarde: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5006.tmp/landscape_complexity_improved.png
+Clustermap separation v4.4.3: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5006.tmp/separation_clustermap.png
+Tension holographique sauvegardee: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5006.tmp/holographic_tension.png
+✓ Courbe de scan sauvegardée: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5006.tmp/threshold_scan.png
+✓ Graphique diagnostic bruit sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5006.tmp/noise_diagnostic.png
+✓ Graphique des flux sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5006.tmp/raw_fluxes.png
+✓ Heatmaps de séparation par classe sauvegardées: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5006.tmp/separation_heatmap.png
+✓ Graphique post-seuil sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5006.tmp/post_threshold.png
+✓ Graphique de corrélation CSD vs f' sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5006.tmp/csd_correlation.png
+
+✓ Pipeline Master completed successfully!
+✓ L7a-COHERENCE: DOWN (37.24%) | cible=down regime=down disagreement=False | L7a = vote interne, ne prouve rien.
+✓ L7b-ROBUSTESSE: FRAGILE (mode=light) | Au moins un check light FAIL. Ne pas utiliser L7a seul pour decider. Passer en --l7b-full pour confirmer.
+    L7b check stabilite_horizon: FAIL | Stabilite horizon entre 0.50 et 0.80 : fragile, ne pas trancher.
+    L7b check stabilite_walkforward: FAIL | T0 tres variable en walk-forward (t0_std > 20).
+    L7b check coherence_interne: PASS | Cible et regime alignes ou non-informes, pas de desaccord directionnel.
+✓ 5-Threshold T_0: 98.77%
+✓ T_0 en valeur brute du controle 'F1': 2.1557051117616544 (median_near=2.1557051117616544, min_near=2.0701768338731696, max_near=2.260360354811437, spread=0.1901835209382674, ambiguous=False)
+✓ Cible: demandee=F0 | utilisee=F0 | politique=fixed | repli_diagonal=False
+✓ Tool Footprint: IEEE 754 Mantissa Truncation Detected (Katz FD = 6.55)
+✓ Holographic Tension: divergence|control=F1 (Delta=4.17, D_vec=[1.619407, 3.102076, 5.7941, 2.525234])
+✓ Results exported to: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5006.tmp
+[done] res_rot_pas_s3000_F1_nul_s5006 829s
+SHA256 0ed1e5340654bf213dad29ca1ca1996177e2b5cb421214a804a4dda7dbefc42b /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/nul_r0_s5007.csv
+
+[CIBLE-FIXE-GLOBALE] politique=fixed mode=single cible_demandee='F0' -> cible_globale='F0' methode=user_requested_target controles=['F1'] | Cette cible unique sera reutilisee pour TOUS les controles. Le run ou controle == cible sera signale explicitement comme diagonal, avec cible_demandee ET cible_utilisee.
+
+================================================================================
+UNIVERSAL_LOG v6.2.0-L7aL7b-CohenD-short — RUNNING MASTER PIPELINE
+File: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/nul_r0_s5007.csv | Domain: generic | Mode: fast
+================================================================================
+
+[CIBLE-FIXE] politique=fixed controle=F1 cible_demandee='F0' -> cible_utilisee='F0' | Cible fixee conservee pour ce run.
+Target Observable: F0 | Control Parameter: F1
+Execution Route: MODE 'FAST'
+Optimisation Monte Carlo HARMONIQUE GUIDÉ v1 (12 itérations, P_harmonique=0.45)...
+  Sequentiel: workers=1 (parallelisme si workers>1 et iterations>=20)
+✓ Optimisation terminée - Meilleur score: 0.341
+  règle: sqrt3
+  n_candidates: 31, resolution: 3.333%
+  w_size: 72, min_grp: 2
+[T0-VALEUR-BRUTE] controle=F1 T0=59.52% -> valeur brute controle=1.14471 (median_near=1.144713486034096, min_near=1.123273520358982, max_near=1.1957502682080337, spread=0.07247674784905156, ambiguous=False)
+✓ Paysage des 29 estimateurs sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5007.tmp/landscape_complexity.png
+Paysage ameliore v4.4.3 sauvegarde: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5007.tmp/landscape_complexity_improved.png
+Clustermap separation v4.4.3: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5007.tmp/separation_clustermap.png
+Tension holographique sauvegardee: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5007.tmp/holographic_tension.png
+✓ Courbe de scan sauvegardée: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5007.tmp/threshold_scan.png
+✓ Graphique diagnostic bruit sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5007.tmp/noise_diagnostic.png
+✓ Graphique des flux sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5007.tmp/raw_fluxes.png
+✓ Heatmaps de séparation par classe sauvegardées: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5007.tmp/separation_heatmap.png
+✓ Graphique post-seuil sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5007.tmp/post_threshold.png
+✓ Graphique de corrélation CSD vs f' sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5007.tmp/csd_correlation.png
+
+✓ Pipeline Master completed successfully!
+✓ L7a-COHERENCE: DOWN (22.23%) | cible=down regime=up disagreement=True | L7a = vote interne, ne prouve rien.
+✓ L7b-ROBUSTESSE: FRAGILE (mode=light) | Au moins un check light FAIL. Ne pas utiliser L7a seul pour decider. Passer en --l7b-full pour confirmer.
+    L7b check stabilite_horizon: PASS | Stabilite horizon >= 0.80 sur L1/L3/L5.
+    L7b check stabilite_walkforward: FAIL | T0 tres variable en walk-forward (t0_std > 20).
+    L7b check coherence_interne: FAIL | Cible (L1) et regime (L3/L6) ne disent pas la meme chose. Reporter les deux, ne pas forcer un seul sens.
+✓ 5-Threshold T_0: 59.52%
+✓ T_0 en valeur brute du controle 'F1': 1.144713486034096 (median_near=1.144713486034096, min_near=1.123273520358982, max_near=1.1957502682080337, spread=0.07247674784905156, ambiguous=False)
+✓ Cible: demandee=F0 | utilisee=F0 | politique=fixed | repli_diagonal=False
+✓ Tool Footprint: IEEE 754 Mantissa Truncation Detected (Katz FD = 5.51)
+✓ Holographic Tension: divergence|control=F1 (Delta=5.13, D_vec=[1.537371, 3.866225, 6.664706, 2.465457])
+✓ Results exported to: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5007.tmp
+[done] res_rot_pas_s3000_F1_nul_s5007 984s
+SHA256 87fd7f753be7c72bb53166d72c2b03bfdd0045cce93de3439328ed360b08c778 /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/nul_r0_s5008.csv
+
+[CIBLE-FIXE-GLOBALE] politique=fixed mode=single cible_demandee='F0' -> cible_globale='F0' methode=user_requested_target controles=['F1'] | Cette cible unique sera reutilisee pour TOUS les controles. Le run ou controle == cible sera signale explicitement comme diagonal, avec cible_demandee ET cible_utilisee.
+
+================================================================================
+UNIVERSAL_LOG v6.2.0-L7aL7b-CohenD-short — RUNNING MASTER PIPELINE
+File: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/nul_r0_s5008.csv | Domain: generic | Mode: fast
+================================================================================
+
+[CIBLE-FIXE] politique=fixed controle=F1 cible_demandee='F0' -> cible_utilisee='F0' | Cible fixee conservee pour ce run.
+Target Observable: F0 | Control Parameter: F1
+Execution Route: MODE 'FAST'
+Optimisation Monte Carlo HARMONIQUE GUIDÉ v1 (12 itérations, P_harmonique=0.45)...
+  Sequentiel: workers=1 (parallelisme si workers>1 et iterations>=20)
+✓ Optimisation terminée - Meilleur score: 0.325
+  règle: uniform
+  n_candidates: 115, resolution: 0.877%
+  w_size: 35, min_grp: 6
+[T0-VALEUR-BRUTE] controle=F1 T0=68.01% -> valeur brute controle=1.30422 (median_near=1.3042241098804468, min_near=1.285735330618868, max_near=1.3127047273288273, spread=0.026969396709959348, ambiguous=False)
+✓ Paysage des 29 estimateurs sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5008.tmp/landscape_complexity.png
+Paysage ameliore v4.4.3 sauvegarde: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5008.tmp/landscape_complexity_improved.png
+Clustermap separation v4.4.3: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5008.tmp/separation_clustermap.png
+Tension holographique sauvegardee: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5008.tmp/holographic_tension.png
+✓ Courbe de scan sauvegardée: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5008.tmp/threshold_scan.png
+✓ Graphique diagnostic bruit sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5008.tmp/noise_diagnostic.png
+✓ Graphique des flux sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5008.tmp/raw_fluxes.png
+✓ Heatmaps de séparation par classe sauvegardées: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5008.tmp/separation_heatmap.png
+✓ Graphique post-seuil sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5008.tmp/post_threshold.png
+✓ Graphique de corrélation CSD vs f' sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5008.tmp/csd_correlation.png
+
+✓ Pipeline Master completed successfully!
+✓ L7a-COHERENCE: UP (41.60%) | cible=up regime=up disagreement=False | L7a = vote interne, ne prouve rien.
+✓ L7b-ROBUSTESSE: FRAGILE (mode=light) | Au moins un check light FAIL. Ne pas utiliser L7a seul pour decider. Passer en --l7b-full pour confirmer.
+    L7b check stabilite_horizon: PASS | Stabilite horizon >= 0.80 sur L1/L3/L5.
+    L7b check stabilite_walkforward: FAIL | T0 tres variable en walk-forward (t0_std > 20).
+    L7b check coherence_interne: PASS | Cible et regime alignes ou non-informes, pas de desaccord directionnel.
+✓ 5-Threshold T_0: 68.01%
+✓ T_0 en valeur brute du controle 'F1': 1.3042241098804468 (median_near=1.3042241098804468, min_near=1.285735330618868, max_near=1.3127047273288273, spread=0.026969396709959348, ambiguous=False)
+✓ Cible: demandee=F0 | utilisee=F0 | politique=fixed | repli_diagonal=False
+✓ Tool Footprint: IEEE 754 Mantissa Truncation Detected (Katz FD = 7.26)
+✓ Holographic Tension: divergence|control=F1 (Delta=4.01, D_vec=[1.642765, 3.114616, 5.651039, 2.481484])
+✓ Results exported to: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5008.tmp
+[done] res_rot_pas_s3000_F1_nul_s5008 757s
+SHA256 229a2c51561ea95c7deea438abad5b328b9c83c12c9247a5c5b99b98126e10fc /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/nul_r0_s5009.csv
+
+[CIBLE-FIXE-GLOBALE] politique=fixed mode=single cible_demandee='F0' -> cible_globale='F0' methode=user_requested_target controles=['F1'] | Cette cible unique sera reutilisee pour TOUS les controles. Le run ou controle == cible sera signale explicitement comme diagonal, avec cible_demandee ET cible_utilisee.
+
+================================================================================
+UNIVERSAL_LOG v6.2.0-L7aL7b-CohenD-short — RUNNING MASTER PIPELINE
+File: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/nul_r0_s5009.csv | Domain: generic | Mode: fast
+================================================================================
+
+[CIBLE-FIXE] politique=fixed controle=F1 cible_demandee='F0' -> cible_utilisee='F0' | Cible fixee conservee pour ce run.
+Target Observable: F0 | Control Parameter: F1
+Execution Route: MODE 'FAST'
+Optimisation Monte Carlo HARMONIQUE GUIDÉ v1 (12 itérations, P_harmonique=0.45)...
+  Sequentiel: workers=1 (parallelisme si workers>1 et iterations>=20)
+✓ Optimisation terminée - Meilleur score: 0.321
+  règle: uniform
+  n_candidates: 115, resolution: 0.877%
+  w_size: 35, min_grp: 6
+[T0-VALEUR-BRUTE] controle=F1 T0=42.83% -> valeur brute controle=0.439396 (median_near=0.4393963658568991, min_near=0.4076494554699925, max_near=0.4542459868479456, spread=0.04659653137795311, ambiguous=False)
+✓ Paysage des 29 estimateurs sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5009.tmp/landscape_complexity.png
+Paysage ameliore v4.4.3 sauvegarde: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5009.tmp/landscape_complexity_improved.png
+Clustermap separation v4.4.3: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5009.tmp/separation_clustermap.png
+Tension holographique sauvegardee: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5009.tmp/holographic_tension.png
+✓ Courbe de scan sauvegardée: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5009.tmp/threshold_scan.png
+✓ Graphique diagnostic bruit sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5009.tmp/noise_diagnostic.png
+✓ Graphique des flux sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5009.tmp/raw_fluxes.png
+✓ Heatmaps de séparation par classe sauvegardées: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5009.tmp/separation_heatmap.png
+✓ Graphique post-seuil sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5009.tmp/post_threshold.png
+✓ Graphique de corrélation CSD vs f' sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5009.tmp/csd_correlation.png
+
+✓ Pipeline Master completed successfully!
+✓ L7a-COHERENCE: UP (17.51%) | cible=down regime=up disagreement=True | L7a = vote interne, ne prouve rien.
+✓ L7b-ROBUSTESSE: FRAGILE (mode=light) | Au moins un check light FAIL. Ne pas utiliser L7a seul pour decider. Passer en --l7b-full pour confirmer.
+    L7b check stabilite_horizon: PASS | Stabilite horizon >= 0.80 sur L1/L3/L5.
+    L7b check stabilite_walkforward: FAIL | T0 tres variable en walk-forward (t0_std > 20).
+    L7b check coherence_interne: FAIL | Cible (L1) et regime (L3/L6) ne disent pas la meme chose. Reporter les deux, ne pas forcer un seul sens.
+✓ 5-Threshold T_0: 42.83%
+✓ T_0 en valeur brute du controle 'F1': 0.4393963658568991 (median_near=0.4393963658568991, min_near=0.4076494554699925, max_near=0.4542459868479456, spread=0.04659653137795311, ambiguous=False)
+✓ Cible: demandee=F0 | utilisee=F0 | politique=fixed | repli_diagonal=False
+✓ Tool Footprint: IEEE 754 Mantissa Truncation Detected (Katz FD = 9.12)
+✓ Holographic Tension: divergence|control=F1 (Delta=4.09, D_vec=[1.653348, 3.039663, 5.740769, 2.552387])
+✓ Results exported to: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5009.tmp
+[done] res_rot_pas_s3000_F1_nul_s5009 496s
+SHA256 1244be13034e9db9e773dbc92a435d0423a3debcc5b77d7fab4cde68ac1442b4 /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/nul_r0_s5010.csv
+
+[CIBLE-FIXE-GLOBALE] politique=fixed mode=single cible_demandee='F0' -> cible_globale='F0' methode=user_requested_target controles=['F1'] | Cette cible unique sera reutilisee pour TOUS les controles. Le run ou controle == cible sera signale explicitement comme diagonal, avec cible_demandee ET cible_utilisee.
+
+================================================================================
+UNIVERSAL_LOG v6.2.0-L7aL7b-CohenD-short — RUNNING MASTER PIPELINE
+File: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/nul_r0_s5010.csv | Domain: generic | Mode: fast
+================================================================================
+
+[CIBLE-FIXE] politique=fixed controle=F1 cible_demandee='F0' -> cible_utilisee='F0' | Cible fixee conservee pour ce run.
+Target Observable: F0 | Control Parameter: F1
+Execution Route: MODE 'FAST'
+Optimisation Monte Carlo HARMONIQUE GUIDÉ v1 (12 itérations, P_harmonique=0.45)...
+  Sequentiel: workers=1 (parallelisme si workers>1 et iterations>=20)
+✓ Optimisation terminée - Meilleur score: 0.326
+  règle: uniform
+  n_candidates: 115, resolution: 0.877%
+  w_size: 35, min_grp: 6
+[T0-VALEUR-BRUTE] controle=F1 T0=98.77% -> valeur brute controle=2.15571 (median_near=2.1557051117616544, min_near=2.0701768338731696, max_near=2.260360354811437, spread=0.1901835209382674, ambiguous=False)
+✓ Paysage des 29 estimateurs sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5010.tmp/landscape_complexity.png
+Paysage ameliore v4.4.3 sauvegarde: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5010.tmp/landscape_complexity_improved.png
+Clustermap separation v4.4.3: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5010.tmp/separation_clustermap.png
+Tension holographique sauvegardee: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5010.tmp/holographic_tension.png
+✓ Courbe de scan sauvegardée: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5010.tmp/threshold_scan.png
+✓ Graphique diagnostic bruit sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5010.tmp/noise_diagnostic.png
+✓ Graphique des flux sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5010.tmp/raw_fluxes.png
+✓ Heatmaps de séparation par classe sauvegardées: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5010.tmp/separation_heatmap.png
+✓ Graphique post-seuil sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5010.tmp/post_threshold.png
+✓ Graphique de corrélation CSD vs f' sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5010.tmp/csd_correlation.png
+
+✓ Pipeline Master completed successfully!
+✓ L7a-COHERENCE: DOWN (16.68%) | cible=up regime=down disagreement=True | L7a = vote interne, ne prouve rien.
+✓ L7b-ROBUSTESSE: FRAGILE (mode=light) | Au moins un check light FAIL. Ne pas utiliser L7a seul pour decider. Passer en --l7b-full pour confirmer.
+    L7b check stabilite_horizon: FAIL | Stabilite horizon entre 0.50 et 0.80 : fragile, ne pas trancher.
+    L7b check stabilite_walkforward: FAIL | T0 tres variable en walk-forward (t0_std > 20).
+    L7b check coherence_interne: FAIL | Cible (L1) et regime (L3/L6) ne disent pas la meme chose. Reporter les deux, ne pas forcer un seul sens.
+✓ 5-Threshold T_0: 98.77%
+✓ T_0 en valeur brute du controle 'F1': 2.1557051117616544 (median_near=2.1557051117616544, min_near=2.0701768338731696, max_near=2.260360354811437, spread=0.1901835209382674, ambiguous=False)
+✓ Cible: demandee=F0 | utilisee=F0 | politique=fixed | repli_diagonal=False
+✓ Tool Footprint: IEEE 754 Mantissa Truncation Detected (Katz FD = 7.31)
+✓ Holographic Tension: divergence|control=F1 (Delta=4.21, D_vec=[1.625946, 3.262779, 5.839133, 2.51164])
+✓ Results exported to: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5010.tmp
+[done] res_rot_pas_s3000_F1_nul_s5010 505s
+SHA256 40e78415f324e1a32a36e7ca5852e7f9c186cfa84b93a6a1200192a7b8b63114 /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/nul_r0_s5011.csv
+
+[CIBLE-FIXE-GLOBALE] politique=fixed mode=single cible_demandee='F0' -> cible_globale='F0' methode=user_requested_target controles=['F1'] | Cette cible unique sera reutilisee pour TOUS les controles. Le run ou controle == cible sera signale explicitement comme diagonal, avec cible_demandee ET cible_utilisee.
+
+================================================================================
+UNIVERSAL_LOG v6.2.0-L7aL7b-CohenD-short — RUNNING MASTER PIPELINE
+File: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/nul_r0_s5011.csv | Domain: generic | Mode: fast
+================================================================================
+
+[CIBLE-FIXE] politique=fixed controle=F1 cible_demandee='F0' -> cible_utilisee='F0' | Cible fixee conservee pour ce run.
+Target Observable: F0 | Control Parameter: F1
+Execution Route: MODE 'FAST'
+Optimisation Monte Carlo HARMONIQUE GUIDÉ v1 (12 itérations, P_harmonique=0.45)...
+  Sequentiel: workers=1 (parallelisme si workers>1 et iterations>=20)
+✓ Optimisation terminée - Meilleur score: 0.326
+  règle: uniform
+  n_candidates: 115, resolution: 0.877%
+  w_size: 35, min_grp: 6
+[T0-VALEUR-BRUTE] controle=F1 T0=66.88% -> valeur brute controle=1.28439 (median_near=1.2843858701973654, min_near=1.2726288161817498, max_near=1.2865686601397868, spread=0.013939843958036935, ambiguous=False)
+✓ Paysage des 29 estimateurs sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5011.tmp/landscape_complexity.png
+Paysage ameliore v4.4.3 sauvegarde: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5011.tmp/landscape_complexity_improved.png
+Clustermap separation v4.4.3: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5011.tmp/separation_clustermap.png
+Tension holographique sauvegardee: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5011.tmp/holographic_tension.png
+✓ Courbe de scan sauvegardée: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5011.tmp/threshold_scan.png
+✓ Graphique diagnostic bruit sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5011.tmp/noise_diagnostic.png
+✓ Graphique des flux sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5011.tmp/raw_fluxes.png
+✓ Heatmaps de séparation par classe sauvegardées: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5011.tmp/separation_heatmap.png
+✓ Graphique post-seuil sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5011.tmp/post_threshold.png
+✓ Graphique de corrélation CSD vs f' sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5011.tmp/csd_correlation.png
+
+✓ Pipeline Master completed successfully!
+✓ L7a-COHERENCE: UP (17.13%) | cible=down regime=up disagreement=True | L7a = vote interne, ne prouve rien.
+✓ L7b-ROBUSTESSE: FRAGILE (mode=light) | Au moins un check light FAIL. Ne pas utiliser L7a seul pour decider. Passer en --l7b-full pour confirmer.
+    L7b check stabilite_horizon: FAIL | Stabilite horizon entre 0.50 et 0.80 : fragile, ne pas trancher.
+    L7b check stabilite_walkforward: FAIL | T0 tres variable en walk-forward (t0_std > 20).
+    L7b check coherence_interne: FAIL | Cible (L1) et regime (L3/L6) ne disent pas la meme chose. Reporter les deux, ne pas forcer un seul sens.
+✓ 5-Threshold T_0: 66.88%
+✓ T_0 en valeur brute du controle 'F1': 1.2843858701973654 (median_near=1.2843858701973654, min_near=1.2726288161817498, max_near=1.2865686601397868, spread=0.013939843958036935, ambiguous=False)
+✓ Cible: demandee=F0 | utilisee=F0 | politique=fixed | repli_diagonal=False
+✓ Tool Footprint: IEEE 754 Mantissa Truncation Detected (Katz FD = 7.68)
+✓ Holographic Tension: divergence|control=F1 (Delta=4.28, D_vec=[1.60084, 3.168863, 5.877748, 2.539326])
+✓ Results exported to: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5011.tmp
+[done] res_rot_pas_s3000_F1_nul_s5011 495s
+SHA256 78949ddc61d3c5d71c07e442ea85942d217d3f86bbc6b07c153d29ea2702f478 /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/nul_r0_s5012.csv
+
+[CIBLE-FIXE-GLOBALE] politique=fixed mode=single cible_demandee='F0' -> cible_globale='F0' methode=user_requested_target controles=['F1'] | Cette cible unique sera reutilisee pour TOUS les controles. Le run ou controle == cible sera signale explicitement comme diagonal, avec cible_demandee ET cible_utilisee.
+
+================================================================================
+UNIVERSAL_LOG v6.2.0-L7aL7b-CohenD-short — RUNNING MASTER PIPELINE
+File: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/nul_r0_s5012.csv | Domain: generic | Mode: fast
+================================================================================
+
+[CIBLE-FIXE] politique=fixed controle=F1 cible_demandee='F0' -> cible_utilisee='F0' | Cible fixee conservee pour ce run.
+Target Observable: F0 | Control Parameter: F1
+Execution Route: MODE 'FAST'
+Optimisation Monte Carlo HARMONIQUE GUIDÉ v1 (12 itérations, P_harmonique=0.45)...
+  Sequentiel: workers=1 (parallelisme si workers>1 et iterations>=20)
+✓ Optimisation terminée - Meilleur score: 0.334
+  règle: uniform
+  n_candidates: 115, resolution: 0.877%
+  w_size: 35, min_grp: 6
+[T0-VALEUR-BRUTE] controle=F1 T0=98.77% -> valeur brute controle=2.15571 (median_near=2.1557051117616544, min_near=2.0701768338731696, max_near=2.260360354811437, spread=0.1901835209382674, ambiguous=False)
+✓ Paysage des 29 estimateurs sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5012.tmp/landscape_complexity.png
+Paysage ameliore v4.4.3 sauvegarde: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5012.tmp/landscape_complexity_improved.png
+Clustermap separation v4.4.3: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5012.tmp/separation_clustermap.png
+Tension holographique sauvegardee: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5012.tmp/holographic_tension.png
+✓ Courbe de scan sauvegardée: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5012.tmp/threshold_scan.png
+✓ Graphique diagnostic bruit sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5012.tmp/noise_diagnostic.png
+✓ Graphique des flux sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5012.tmp/raw_fluxes.png
+✓ Heatmaps de séparation par classe sauvegardées: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5012.tmp/separation_heatmap.png
+✓ Graphique post-seuil sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5012.tmp/post_threshold.png
+✓ Graphique de corrélation CSD vs f' sauvegardé: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5012.tmp/csd_correlation.png
+
+✓ Pipeline Master completed successfully!
+✓ L7a-COHERENCE: DOWN (17.67%) | cible=up regime=down disagreement=True | L7a = vote interne, ne prouve rien.
+✓ L7b-ROBUSTESSE: FRAGILE (mode=light) | Au moins un check light FAIL. Ne pas utiliser L7a seul pour decider. Passer en --l7b-full pour confirmer.
+    L7b check stabilite_horizon: PASS | Stabilite horizon >= 0.80 sur L1/L3/L5.
+    L7b check stabilite_walkforward: FAIL | T0 tres variable en walk-forward (t0_std > 20).
+    L7b check coherence_interne: FAIL | Cible (L1) et regime (L3/L6) ne disent pas la meme chose. Reporter les deux, ne pas forcer un seul sens.
+✓ 5-Threshold T_0: 98.77%
+✓ T_0 en valeur brute du controle 'F1': 2.1557051117616544 (median_near=2.1557051117616544, min_near=2.0701768338731696, max_near=2.260360354811437, spread=0.1901835209382674, ambiguous=False)
+✓ Cible: demandee=F0 | utilisee=F0 | politique=fixed | repli_diagonal=False
+✓ Tool Footprint: IEEE 754 Mantissa Truncation Detected (Katz FD = 4.41)
+✓ Holographic Tension: divergence|control=F1 (Delta=4.24, D_vec=[1.614777, 3.180233, 5.851628, 2.489339])
+✓ Results exported to: /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/res_rot_pas_s3000_F1_nul_s5012.tmp
+[done] res_rot_pas_s3000_F1_nul_s5012 496s
+SHA256 50a8bd748eaf1927a61f16b8fdce342ee7a6fa6511cea08d120a303446b1cee7 /home/hatch/workspace/goals/chatgpt-tlog-project-recovery-and-audit/files/monolithe-v14/axe_run/rotations_results/nul_r0_s5013.csv

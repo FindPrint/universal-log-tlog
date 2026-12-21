@@ -1,0 +1,60 @@
+# Complément rotations axe-externe TLog V1.4 — descriptif, protocole gelé
+# 16 déc. 2026 (clause « Rotations : 3 contrôles tournants rapportés en
+# descriptif »). 6 rotations : (pas s3000, sanspas s3100) × contrôles
+# (F1 avec pas, F6 et F11 sans pas), cible F0, 1 réel + 200 nuls 894 par
+# rotation, graines 5001+r*200…5200+r*200. Déclenchement MANUEL uniquement.
+# 60 jobs (6 rotations × 10 blocs de 20 nuls), bloc 0 inclut le réel.
+# CSV de rotation attendus dans data_flux/ (axe_v14_<kind>_s<seed>_rot_<ctrl>.csv,
+# SHA dans rotations_v14_sha.json du lot local).
+name: pipeline-axe-v14-rotations
+
+on:
+  workflow_dispatch:
+
+jobs:
+  rotations:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        rotation: [0, 1, 2, 3, 4, 5]
+        block: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy==1.26.4 pandas==2.1.4 scipy==1.11.4 matplotlib==3.6.3 seaborn==0.13.2
+      - name: Vérifier les empreintes
+        run: |
+          echo "f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf  universal_v6.2.0_cohen.py" | sha256sum -c -
+          echo "298a7791b3c91cd4f9f4d49a077d0ffc5ed686fa43124be3168b2195fa3ce683  scripts/build_null_894.py" | sha256sum -c -
+      - name: Réel (bloc 0) et nuls du bloc
+        run: |
+          R=${{ matrix.rotation }}; BLOCK=${{ matrix.block }}
+          case $R in
+            0) KIND=pas; SEED=3000; CTRL=F1 ;;
+            1) KIND=pas; SEED=3000; CTRL=F6 ;;
+            2) KIND=pas; SEED=3000; CTRL=F11 ;;
+            3) KIND=sanspas; SEED=3100; CTRL=F1 ;;
+            4) KIND=sanspas; SEED=3100; CTRL=F6 ;;
+            5) KIND=sanspas; SEED=3100; CTRL=F11 ;;
+          esac
+          CSV="data_flux/axe_v14_${KIND}_s${SEED}_rot_${CTRL}.csv"
+          if [ "$BLOCK" = "0" ]; then
+            python3 universal_v6.2.0_cohen.py --input "$CSV" --mode fast --output "res_rot_${KIND}_s${SEED}_${CTRL}_reel" --control-mode single --control "$CTRL" --target F0 --no-telemetry --no-dashboard --max-workers 1
+          fi
+          for i in $(seq 0 19); do
+            S=$((5001 + R * 200 + BLOCK * 20 + i))
+            python3 scripts/build_null_894.py --real "$CSV" --seed "$S" --control "$CTRL" --out "nul_${S}.csv"
+            python3 universal_v6.2.0_cohen.py --input "nul_${S}.csv" --mode fast --output "res_rot_${KIND}_s${SEED}_${CTRL}_nul_s${S}" --control-mode single --control "$CTRL" --target F0 --no-telemetry --no-dashboard --max-workers 1
+          done
+          gzip -k res_rot_${KIND}_s${SEED}_${CTRL}_*/master_results.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: axe-rot-r${{ matrix.rotation }}-b${{ matrix.block }}
+          path: res_rot_*_*/master_results.json.gz
+          retention-days: 7
+          if-no-files-found: error

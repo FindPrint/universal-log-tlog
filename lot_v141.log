@@ -1,0 +1,2289 @@
+=== 2026-12-18T16:31:17Z phase A ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+porte auto-test : lancement --self-test…
+=== 2026-12-18T17:03:09Z phase A ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+porte auto-test : lancement --self-test…
+=== 2026-12-18T17:19:19Z phase A ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+porte auto-test : lancement --self-test…
+=== 2026-12-18T17:44:59Z phase A ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+porte auto-test : lancement --self-test…
+=== 2026-12-18T17:50:54Z phase A ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+porte auto-test : lancement --self-test…
+=== 2026-12-18T17:55:49Z phase A ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+porte auto-test : 18/18 établi par l'évidence gelée du protocole §2 (17 tests + axe, 0 échec, SHA candidate identique) — passage consigné
+phase A : bruit_blanc_n800_s2100.json done duree=262.8839285373688
+phase A : bruit_blanc_n2000_s2100.json done duree=266.0028221607208
+=== 2026-12-18T18:45:04Z phase A ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+porte auto-test : enregistrement durable (base gelée §2) vérifié — ré-exécution sautée
+phase A : bruit_blanc_n800_s2100.json skip duree=262.8839285373688
+phase A : bruit_blanc_n2000_s2100.json skip duree=266.0028221607208
+phase A : ar1_05_n800_s2100.json done duree=256.0959746837616
+phase A : ar1_05_n2000_s2100.json done duree=350.79989290237427
+=== 2026-12-18T19:33:03Z phase A ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+porte auto-test : enregistrement durable (base gelée §2) vérifié — ré-exécution sautée
+phase A : bruit_blanc_n800_s2100.json skip duree=262.8839285373688
+phase A : bruit_blanc_n2000_s2100.json skip duree=266.0028221607208
+phase A : ar1_05_n800_s2100.json skip duree=256.0959746837616
+phase A : ar1_05_n2000_s2100.json skip duree=350.79989290237427
+phase A : ar1_09_n800_s2100.json done duree=339.5173647403717
+phase A : ar1_09_n2000_s2100.json done duree=461.1249611377716
+phase A : sinus_n800_s2100.json done duree=782.8207595348358
+=== 2026-12-18T20:03:03Z phase A ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+porte auto-test : enregistrement durable (base gelée §2) vérifié — ré-exécution sautée
+phase A : bruit_blanc_n800_s2100.json skip duree=262.8839285373688
+phase A : bruit_blanc_n2000_s2100.json skip duree=266.0028221607208
+phase A : ar1_05_n800_s2100.json skip duree=256.0959746837616
+phase A : ar1_05_n2000_s2100.json skip duree=350.79989290237427
+phase A : ar1_09_n800_s2100.json skip duree=339.5173647403717
+phase A : ar1_09_n2000_s2100.json skip duree=461.1249611377716
+phase A : sinus_n800_s2100.json skip duree=782.8207595348358
+phase A : sinus_n2000_s2100.json done duree=480.498188495636
+phase A : lorenz_n800_s2100.json done duree=296.02617359161377
+phase A : lorenz_n2000_s2100.json done duree=227.52582383155823
+phase A : logistique_n800_s2100.json done duree=216.51204919815063
+phase A : logistique_n2000_s2100.json done duree=278.97837376594543
+phase A : cube3_n800_s2100.json done duree=2.91221284866333
+phase A : cube3_n2000_s2100.json done duree=7.905336618423462
+phase A : cube4_n800_s2100.json done duree=3.88311505317688
+phase A : cube4_n2000_s2100.json done duree=9.320108652114868
+PHASE A TERMINÉE — estimation calcul total 23.6 h (somme des durées, avant parallélisme)
+=== 2026-12-18T21:26:07Z phase B ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+phase B : 320 trajectoires (reprenable)
+[1/320] bruit_blanc_n800_s2100.json skip
+=== 2026-12-18T21:49:23Z phase B ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+phase B : 320 trajectoires (reprenable)
+[1/320] bruit_blanc_n800_s2100.json skip
+=== 2026-12-18T22:34:25Z phase B ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+phase B : 320 trajectoires (reprenable)
+[1/320] bruit_blanc_n800_s2100.json skip
+=== 2026-12-18T23:19:18Z phase B ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+phase B : 320 trajectoires (reprenable)
+[1/320] bruit_blanc_n800_s2100.json skip
+=== 2026-12-19T00:04:18Z phase B ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+phase B : 320 trajectoires (reprenable)
+[1/320] bruit_blanc_n800_s2100.json skip
+[2/320] bruit_blanc_n800_s2101.json done
+[3/320] bruit_blanc_n800_s2103.json done
+[4/320] bruit_blanc_n800_s2102.json done
+[5/320] bruit_blanc_n800_s2104.json done
+=== 2026-12-19T00:49:18Z phase B ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+phase B : 320 trajectoires (reprenable)
+[1/320] bruit_blanc_n800_s2102.json skip
+[2/320] bruit_blanc_n800_s2103.json skip
+[3/320] bruit_blanc_n800_s2104.json skip
+[4/320] bruit_blanc_n800_s2101.json skip
+[5/320] bruit_blanc_n800_s2100.json skip
+=== 2026-12-19T01:34:18Z phase B ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+phase B : 320 trajectoires (reprenable)
+[1/320] bruit_blanc_n800_s2101.json skip
+[2/320] bruit_blanc_n800_s2102.json skip
+[3/320] bruit_blanc_n800_s2100.json skip
+[4/320] bruit_blanc_n800_s2103.json skip
+[5/320] bruit_blanc_n800_s2104.json skip
+=== 2026-12-19T02:19:18Z phase B ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+phase B : 320 trajectoires (reprenable)
+[1/320] bruit_blanc_n800_s2102.json skip
+[2/320] bruit_blanc_n800_s2101.json skip
+[3/320] bruit_blanc_n800_s2103.json skip
+[4/320] bruit_blanc_n800_s2104.json skip
+[5/320] bruit_blanc_n800_s2100.json skip
+[6/320] bruit_blanc_n800_s2105.json done
+=== 2026-12-19T03:04:18Z phase B ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+phase B : 320 trajectoires (reprenable)
+[1/320] bruit_blanc_n800_s2100.json skip
+[2/320] bruit_blanc_n800_s2103.json skip
+[3/320] bruit_blanc_n800_s2101.json skip
+[4/320] bruit_blanc_n800_s2104.json skip
+[5/320] bruit_blanc_n800_s2102.json skip
+[6/320] bruit_blanc_n800_s2105.json skip
+=== 2026-12-19T03:43:17Z phase B ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+phase B : 320 trajectoires (reprenable)
+[1/320] bruit_blanc_n800_s2100.json skip
+[2/320] bruit_blanc_n800_s2101.json skip
+[3/320] bruit_blanc_n800_s2102.json skip
+[4/320] bruit_blanc_n800_s2103.json skip
+[5/320] bruit_blanc_n800_s2104.json skip
+[6/320] bruit_blanc_n800_s2105.json skip
+[7/320] bruit_blanc_n800_s2106.json done
+[8/320] bruit_blanc_n800_s2107.json done
+[9/320] bruit_blanc_n800_s2108.json done
+[10/320] bruit_blanc_n800_s2110.json done
+[11/320] bruit_blanc_n800_s2109.json done
+[12/320] bruit_blanc_n800_s2111.json done
+=== 2026-12-19T03:52:20Z phase B ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+phase B : 320 trajectoires (reprenable)
+[1/320] bruit_blanc_n800_s2100.json skip
+[2/320] bruit_blanc_n800_s2103.json skip
+[3/320] bruit_blanc_n800_s2101.json skip
+[4/320] bruit_blanc_n800_s2102.json skip
+[5/320] bruit_blanc_n800_s2104.json skip
+[6/320] bruit_blanc_n800_s2106.json skip
+[7/320] bruit_blanc_n800_s2107.json skip
+[8/320] bruit_blanc_n800_s2105.json skip
+[9/320] bruit_blanc_n800_s2108.json skip
+[10/320] bruit_blanc_n800_s2109.json skip
+[11/320] bruit_blanc_n800_s2110.json skip
+[12/320] bruit_blanc_n800_s2111.json skip
+=== 2026-12-19T04:34:18Z phase B ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+phase B : 320 trajectoires (reprenable)
+[1/320] bruit_blanc_n800_s2101.json skip
+[2/320] bruit_blanc_n800_s2103.json skip
+[3/320] bruit_blanc_n800_s2104.json skip
+[4/320] bruit_blanc_n800_s2102.json skip
+[5/320] bruit_blanc_n800_s2100.json skip
+[6/320] bruit_blanc_n800_s2105.json skip
+[7/320] bruit_blanc_n800_s2108.json skip
+[8/320] bruit_blanc_n800_s2106.json skip
+[9/320] bruit_blanc_n800_s2107.json skip
+[10/320] bruit_blanc_n800_s2109.json skip
+[11/320] bruit_blanc_n800_s2111.json skip
+[12/320] bruit_blanc_n800_s2110.json skip
+=== 2026-12-19T05:19:18Z phase B ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+phase B : 320 trajectoires (reprenable)
+[1/320] bruit_blanc_n800_s2102.json skip
+[2/320] bruit_blanc_n800_s2101.json skip
+[3/320] bruit_blanc_n800_s2103.json skip
+[4/320] bruit_blanc_n800_s2100.json skip
+[5/320] bruit_blanc_n800_s2104.json skip
+[6/320] bruit_blanc_n800_s2105.json skip
+[7/320] bruit_blanc_n800_s2108.json skip
+[8/320] bruit_blanc_n800_s2107.json skip
+[9/320] bruit_blanc_n800_s2106.json skip
+[10/320] bruit_blanc_n800_s2109.json skip
+[11/320] bruit_blanc_n800_s2111.json skip
+[12/320] bruit_blanc_n800_s2110.json skip
+=== 2026-12-19T05:47:32Z phase B ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+phase B : 320 trajectoires (reprenable)
+[1/320] bruit_blanc_n800_s2101.json skip
+[2/320] bruit_blanc_n800_s2102.json skip
+[3/320] bruit_blanc_n800_s2100.json skip
+[4/320] bruit_blanc_n800_s2104.json skip
+[5/320] bruit_blanc_n800_s2105.json skip
+[6/320] bruit_blanc_n800_s2103.json skip
+[7/320] bruit_blanc_n800_s2106.json skip
+[8/320] bruit_blanc_n800_s2107.json skip
+[9/320] bruit_blanc_n800_s2108.json skip
+[10/320] bruit_blanc_n800_s2109.json skip
+[11/320] bruit_blanc_n800_s2110.json skip
+[12/320] bruit_blanc_n800_s2111.json skip
+[13/320] bruit_blanc_n800_s2113.json done
+[14/320] bruit_blanc_n800_s2112.json done
+[15/320] bruit_blanc_n800_s2114.json done
+=== 2026-12-19T06:04:18Z phase B ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+phase B : 320 trajectoires (reprenable)
+[1/320] bruit_blanc_n800_s2102.json skip
+[2/320] bruit_blanc_n800_s2101.json skip
+[3/320] bruit_blanc_n800_s2103.json skip
+[4/320] bruit_blanc_n800_s2104.json skip
+[5/320] bruit_blanc_n800_s2100.json skip
+[6/320] bruit_blanc_n800_s2105.json skip
+[7/320] bruit_blanc_n800_s2106.json skip
+[8/320] bruit_blanc_n800_s2107.json skip
+[9/320] bruit_blanc_n800_s2109.json skip
+[10/320] bruit_blanc_n800_s2108.json skip
+[11/320] bruit_blanc_n800_s2111.json skip
+[12/320] bruit_blanc_n800_s2110.json skip
+[13/320] bruit_blanc_n800_s2113.json skip
+[14/320] bruit_blanc_n800_s2112.json skip
+[15/320] bruit_blanc_n800_s2114.json skip
+=== 2026-12-19T06:44:58Z phase B ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+phase B : 320 trajectoires (reprenable)
+[1/320] bruit_blanc_n800_s2101.json skip
+[2/320] bruit_blanc_n800_s2102.json skip
+[3/320] bruit_blanc_n800_s2103.json skip
+[4/320] bruit_blanc_n800_s2104.json skip
+[5/320] bruit_blanc_n800_s2100.json skip
+[6/320] bruit_blanc_n800_s2105.json skip
+[7/320] bruit_blanc_n800_s2106.json skip
+[8/320] bruit_blanc_n800_s2108.json skip
+[9/320] bruit_blanc_n800_s2107.json skip
+[10/320] bruit_blanc_n800_s2109.json skip
+[11/320] bruit_blanc_n800_s2110.json skip
+[12/320] bruit_blanc_n800_s2111.json skip
+[13/320] bruit_blanc_n800_s2113.json skip
+[14/320] bruit_blanc_n800_s2112.json skip
+[15/320] bruit_blanc_n800_s2114.json skip
+[16/320] bruit_blanc_n800_s2115.json done
+[17/320] bruit_blanc_n800_s2117.json done
+[18/320] bruit_blanc_n800_s2116.json done
+[19/320] bruit_blanc_n2000_s2100.json skip
+[20/320] bruit_blanc_n800_s2118.json done
+[21/320] bruit_blanc_n800_s2119.json done
+[22/320] bruit_blanc_n2000_s2101.json done
+[23/320] bruit_blanc_n2000_s2102.json done
+[24/320] bruit_blanc_n2000_s2103.json done
+[25/320] bruit_blanc_n2000_s2104.json done
+[26/320] bruit_blanc_n2000_s2105.json done
+[27/320] bruit_blanc_n2000_s2106.json done
+[28/320] bruit_blanc_n2000_s2107.json done
+[29/320] bruit_blanc_n2000_s2108.json done
+[30/320] bruit_blanc_n2000_s2109.json done
+[31/320] bruit_blanc_n2000_s2110.json done
+=== 2026-12-19T09:22:42Z phase B ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+phase B : 320 trajectoires (reprenable)
+[1/320] bruit_blanc_n800_s2102.json skip
+[2/320] bruit_blanc_n800_s2103.json skip
+[3/320] bruit_blanc_n800_s2101.json skip
+[4/320] bruit_blanc_n800_s2100.json skip
+[5/320] bruit_blanc_n800_s2104.json skip
+[6/320] bruit_blanc_n800_s2105.json skip
+[7/320] bruit_blanc_n800_s2108.json skip
+[8/320] bruit_blanc_n800_s2107.json skip
+[9/320] bruit_blanc_n800_s2106.json skip
+[10/320] bruit_blanc_n800_s2110.json skip
+[11/320] bruit_blanc_n800_s2109.json skip
+[12/320] bruit_blanc_n800_s2111.json skip
+[13/320] bruit_blanc_n800_s2112.json skip
+[14/320] bruit_blanc_n800_s2113.json skip
+[15/320] bruit_blanc_n800_s2114.json skip
+[16/320] bruit_blanc_n800_s2116.json skip
+[17/320] bruit_blanc_n800_s2118.json skip
+[18/320] bruit_blanc_n800_s2117.json skip
+[19/320] bruit_blanc_n800_s2115.json skip
+[20/320] bruit_blanc_n800_s2119.json skip
+[21/320] bruit_blanc_n2000_s2100.json skip
+[22/320] bruit_blanc_n2000_s2102.json skip
+[23/320] bruit_blanc_n2000_s2101.json skip
+[24/320] bruit_blanc_n2000_s2103.json skip
+[25/320] bruit_blanc_n2000_s2104.json skip
+[26/320] bruit_blanc_n2000_s2105.json skip
+[27/320] bruit_blanc_n2000_s2107.json skip
+[28/320] bruit_blanc_n2000_s2106.json skip
+[29/320] bruit_blanc_n2000_s2108.json skip
+[30/320] bruit_blanc_n2000_s2109.json skip
+[31/320] bruit_blanc_n2000_s2110.json skip
+=== 2026-12-19T09:49:18Z phase B ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+phase B : 320 trajectoires (reprenable)
+[1/320] bruit_blanc_n800_s2100.json skip
+[2/320] bruit_blanc_n800_s2103.json skip
+[3/320] bruit_blanc_n800_s2104.json skip
+[4/320] bruit_blanc_n800_s2102.json skip
+[5/320] bruit_blanc_n800_s2101.json skip
+[6/320] bruit_blanc_n800_s2105.json skip
+[7/320] bruit_blanc_n800_s2108.json skip
+[8/320] bruit_blanc_n800_s2107.json skip
+[9/320] bruit_blanc_n800_s2106.json skip
+[10/320] bruit_blanc_n800_s2109.json skip
+[11/320] bruit_blanc_n800_s2110.json skip
+[12/320] bruit_blanc_n800_s2111.json skip
+[13/320] bruit_blanc_n800_s2112.json skip
+[14/320] bruit_blanc_n800_s2113.json skip
+[15/320] bruit_blanc_n800_s2115.json skip
+[16/320] bruit_blanc_n800_s2114.json skip
+[17/320] bruit_blanc_n800_s2116.json skip
+[18/320] bruit_blanc_n800_s2117.json skip
+[19/320] bruit_blanc_n800_s2118.json skip
+[20/320] bruit_blanc_n800_s2119.json skip
+[21/320] bruit_blanc_n2000_s2100.json skip
+[22/320] bruit_blanc_n2000_s2103.json skip
+[23/320] bruit_blanc_n2000_s2102.json skip
+[24/320] bruit_blanc_n2000_s2104.json skip
+[25/320] bruit_blanc_n2000_s2101.json skip
+[26/320] bruit_blanc_n2000_s2105.json skip
+[27/320] bruit_blanc_n2000_s2106.json skip
+[28/320] bruit_blanc_n2000_s2107.json skip
+[29/320] bruit_blanc_n2000_s2108.json skip
+[30/320] bruit_blanc_n2000_s2109.json skip
+[31/320] bruit_blanc_n2000_s2110.json skip
+=== 2026-12-19T10:34:18Z phase B ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+phase B : 320 trajectoires (reprenable)
+[1/320] bruit_blanc_n800_s2100.json skip
+[2/320] bruit_blanc_n800_s2103.json skip
+[3/320] bruit_blanc_n800_s2104.json skip
+[4/320] bruit_blanc_n800_s2102.json skip
+[5/320] bruit_blanc_n800_s2101.json skip
+[6/320] bruit_blanc_n800_s2105.json skip
+[7/320] bruit_blanc_n800_s2106.json skip
+[8/320] bruit_blanc_n800_s2108.json skip
+[9/320] bruit_blanc_n800_s2107.json skip
+[10/320] bruit_blanc_n800_s2111.json skip
+[11/320] bruit_blanc_n800_s2110.json skip
+[12/320] bruit_blanc_n800_s2109.json skip
+[13/320] bruit_blanc_n800_s2112.json skip
+[14/320] bruit_blanc_n800_s2113.json skip
+[15/320] bruit_blanc_n800_s2114.json skip
+[16/320] bruit_blanc_n800_s2115.json skip
+[17/320] bruit_blanc_n800_s2116.json skip
+[18/320] bruit_blanc_n800_s2117.json skip
+[19/320] bruit_blanc_n800_s2118.json skip
+[20/320] bruit_blanc_n800_s2119.json skip
+[21/320] bruit_blanc_n2000_s2100.json skip
+[22/320] bruit_blanc_n2000_s2101.json skip
+[23/320] bruit_blanc_n2000_s2102.json skip
+[24/320] bruit_blanc_n2000_s2103.json skip
+[25/320] bruit_blanc_n2000_s2104.json skip
+[26/320] bruit_blanc_n2000_s2106.json skip
+[27/320] bruit_blanc_n2000_s2107.json skip
+[28/320] bruit_blanc_n2000_s2105.json skip
+[29/320] bruit_blanc_n2000_s2108.json skip
+[30/320] bruit_blanc_n2000_s2109.json skip
+[31/320] bruit_blanc_n2000_s2110.json skip
+=== 2026-12-19T11:19:18Z phase B ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+phase B : 320 trajectoires (reprenable)
+[1/320] bruit_blanc_n800_s2101.json skip
+[2/320] bruit_blanc_n800_s2103.json skip
+[3/320] bruit_blanc_n800_s2102.json skip
+[4/320] bruit_blanc_n800_s2104.json skip
+[5/320] bruit_blanc_n800_s2105.json skip
+[6/320] bruit_blanc_n800_s2100.json skip
+[7/320] bruit_blanc_n800_s2108.json skip
+[8/320] bruit_blanc_n800_s2106.json skip
+[9/320] bruit_blanc_n800_s2107.json skip
+[10/320] bruit_blanc_n800_s2110.json skip
+[11/320] bruit_blanc_n800_s2109.json skip
+[12/320] bruit_blanc_n800_s2112.json skip
+[13/320] bruit_blanc_n800_s2111.json skip
+[14/320] bruit_blanc_n800_s2113.json skip
+[15/320] bruit_blanc_n800_s2114.json skip
+[16/320] bruit_blanc_n800_s2115.json skip
+[17/320] bruit_blanc_n800_s2117.json skip
+[18/320] bruit_blanc_n800_s2118.json skip
+[19/320] bruit_blanc_n800_s2116.json skip
+[20/320] bruit_blanc_n800_s2119.json skip
+[21/320] bruit_blanc_n2000_s2100.json skip
+[22/320] bruit_blanc_n2000_s2102.json skip
+[23/320] bruit_blanc_n2000_s2101.json skip
+[24/320] bruit_blanc_n2000_s2103.json skip
+[25/320] bruit_blanc_n2000_s2105.json skip
+[26/320] bruit_blanc_n2000_s2106.json skip
+[27/320] bruit_blanc_n2000_s2104.json skip
+[28/320] bruit_blanc_n2000_s2107.json skip
+[29/320] bruit_blanc_n2000_s2108.json skip
+[30/320] bruit_blanc_n2000_s2109.json skip
+[31/320] bruit_blanc_n2000_s2110.json skip
+=== 2026-12-19T11:45:25Z phase B ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+phase B : 320 trajectoires (reprenable)
+[1/320] bruit_blanc_n800_s2101.json skip
+[2/320] bruit_blanc_n800_s2103.json skip
+[3/320] bruit_blanc_n800_s2104.json skip
+[4/320] bruit_blanc_n800_s2100.json skip
+[5/320] bruit_blanc_n800_s2102.json skip
+[6/320] bruit_blanc_n800_s2105.json skip
+[7/320] bruit_blanc_n800_s2107.json skip
+[8/320] bruit_blanc_n800_s2108.json skip
+[9/320] bruit_blanc_n800_s2106.json skip
+[10/320] bruit_blanc_n800_s2109.json skip
+[11/320] bruit_blanc_n800_s2110.json skip
+[12/320] bruit_blanc_n800_s2111.json skip
+[13/320] bruit_blanc_n800_s2112.json skip
+[14/320] bruit_blanc_n800_s2113.json skip
+[15/320] bruit_blanc_n800_s2114.json skip
+[16/320] bruit_blanc_n800_s2116.json skip
+[17/320] bruit_blanc_n800_s2115.json skip
+[18/320] bruit_blanc_n800_s2117.json skip
+[19/320] bruit_blanc_n800_s2118.json skip
+[20/320] bruit_blanc_n2000_s2100.json skip
+[21/320] bruit_blanc_n800_s2119.json skip
+[22/320] bruit_blanc_n2000_s2101.json skip
+[23/320] bruit_blanc_n2000_s2102.json skip
+[24/320] bruit_blanc_n2000_s2103.json skip
+[25/320] bruit_blanc_n2000_s2104.json skip
+[26/320] bruit_blanc_n2000_s2105.json skip
+[27/320] bruit_blanc_n2000_s2106.json skip
+[28/320] bruit_blanc_n2000_s2107.json skip
+[29/320] bruit_blanc_n2000_s2108.json skip
+[30/320] bruit_blanc_n2000_s2110.json skip
+[31/320] bruit_blanc_n2000_s2109.json skip
+[32/320] bruit_blanc_n2000_s2111.json done
+[33/320] bruit_blanc_n2000_s2113.json done
+[34/320] bruit_blanc_n2000_s2112.json done
+=== 2026-12-19T12:04:18Z phase B ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+phase B : 320 trajectoires (reprenable)
+[1/320] bruit_blanc_n800_s2101.json skip
+[2/320] bruit_blanc_n800_s2103.json skip
+[3/320] bruit_blanc_n800_s2102.json skip
+[4/320] bruit_blanc_n800_s2104.json skip
+[5/320] bruit_blanc_n800_s2105.json skip
+[6/320] bruit_blanc_n800_s2100.json skip
+[7/320] bruit_blanc_n800_s2107.json skip
+[8/320] bruit_blanc_n800_s2108.json skip
+[9/320] bruit_blanc_n800_s2106.json skip
+[10/320] bruit_blanc_n800_s2109.json skip
+[11/320] bruit_blanc_n800_s2111.json skip
+[12/320] bruit_blanc_n800_s2112.json skip
+[13/320] bruit_blanc_n800_s2110.json skip
+[14/320] bruit_blanc_n800_s2113.json skip
+[15/320] bruit_blanc_n800_s2116.json skip
+[16/320] bruit_blanc_n800_s2115.json skip
+[17/320] bruit_blanc_n800_s2114.json skip
+[18/320] bruit_blanc_n800_s2117.json skip
+[19/320] bruit_blanc_n800_s2119.json skip
+[20/320] bruit_blanc_n800_s2118.json skip
+[21/320] bruit_blanc_n2000_s2100.json skip
+[22/320] bruit_blanc_n2000_s2101.json skip
+[23/320] bruit_blanc_n2000_s2102.json skip
+[24/320] bruit_blanc_n2000_s2103.json skip
+[25/320] bruit_blanc_n2000_s2104.json skip
+[26/320] bruit_blanc_n2000_s2105.json skip
+[27/320] bruit_blanc_n2000_s2106.json skip
+[28/320] bruit_blanc_n2000_s2108.json skip
+[29/320] bruit_blanc_n2000_s2109.json skip
+[30/320] bruit_blanc_n2000_s2107.json skip
+[31/320] bruit_blanc_n2000_s2110.json skip
+[32/320] bruit_blanc_n2000_s2111.json skip
+[33/320] bruit_blanc_n2000_s2112.json skip
+[34/320] bruit_blanc_n2000_s2113.json skip
+[35/320] bruit_blanc_n2000_s2114.json done
+[36/320] bruit_blanc_n2000_s2116.json done
+[37/320] bruit_blanc_n2000_s2115.json done
+=== 2026-12-19T12:44:58Z phase B ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+phase B : 320 trajectoires (reprenable)
+[1/320] bruit_blanc_n800_s2103.json skip
+[2/320] bruit_blanc_n800_s2102.json skip
+[3/320] bruit_blanc_n800_s2104.json skip
+[4/320] bruit_blanc_n800_s2101.json skip
+[5/320] bruit_blanc_n800_s2105.json skip
+[6/320] bruit_blanc_n800_s2100.json skip
+[7/320] bruit_blanc_n800_s2107.json skip
+[8/320] bruit_blanc_n800_s2106.json skip
+[9/320] bruit_blanc_n800_s2110.json skip
+[10/320] bruit_blanc_n800_s2109.json skip
+[11/320] bruit_blanc_n800_s2108.json skip
+[12/320] bruit_blanc_n800_s2111.json skip
+[13/320] bruit_blanc_n800_s2112.json skip
+[14/320] bruit_blanc_n800_s2114.json skip
+[15/320] bruit_blanc_n800_s2115.json skip
+[16/320] bruit_blanc_n800_s2116.json skip
+[17/320] bruit_blanc_n800_s2117.json skip
+[18/320] bruit_blanc_n800_s2113.json skip
+[19/320] bruit_blanc_n800_s2118.json skip
+[20/320] bruit_blanc_n800_s2119.json skip
+[21/320] bruit_blanc_n2000_s2100.json skip
+[22/320] bruit_blanc_n2000_s2101.json skip
+[23/320] bruit_blanc_n2000_s2104.json skip
+[24/320] bruit_blanc_n2000_s2102.json skip
+[25/320] bruit_blanc_n2000_s2105.json skip
+[26/320] bruit_blanc_n2000_s2107.json skip
+[27/320] bruit_blanc_n2000_s2108.json skip
+[28/320] bruit_blanc_n2000_s2106.json skip
+[29/320] bruit_blanc_n2000_s2109.json skip
+[30/320] bruit_blanc_n2000_s2110.json skip
+[31/320] bruit_blanc_n2000_s2111.json skip
+[32/320] bruit_blanc_n2000_s2103.json skip
+[33/320] bruit_blanc_n2000_s2114.json skip
+[34/320] bruit_blanc_n2000_s2113.json skip
+[35/320] bruit_blanc_n2000_s2112.json skip
+[36/320] bruit_blanc_n2000_s2115.json skip
+[37/320] bruit_blanc_n2000_s2116.json skip
+[38/320] bruit_blanc_n2000_s2119.json done
+[39/320] ar1_05_n800_s2100.json skip
+[40/320] bruit_blanc_n2000_s2118.json done
+[41/320] bruit_blanc_n2000_s2117.json done
+=== 2026-12-19T13:05:09Z phase B ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+phase B : 320 trajectoires (reprenable)
+[1/320] bruit_blanc_n800_s2100.json skip
+[2/320] bruit_blanc_n800_s2101.json skip
+[3/320] bruit_blanc_n800_s2102.json skip
+[4/320] bruit_blanc_n800_s2103.json skip
+[5/320] bruit_blanc_n800_s2104.json skip
+[6/320] bruit_blanc_n800_s2105.json skip
+[7/320] bruit_blanc_n800_s2106.json skip
+[8/320] bruit_blanc_n800_s2107.json skip
+[9/320] bruit_blanc_n800_s2109.json skip
+[10/320] bruit_blanc_n800_s2108.json skip
+[11/320] bruit_blanc_n800_s2110.json skip
+[12/320] bruit_blanc_n800_s2111.json skip
+[13/320] bruit_blanc_n800_s2112.json skip
+[14/320] bruit_blanc_n800_s2114.json skip
+[15/320] bruit_blanc_n800_s2113.json skip
+[16/320] bruit_blanc_n800_s2116.json skip
+[17/320] bruit_blanc_n800_s2115.json skip
+[18/320] bruit_blanc_n800_s2117.json skip
+[19/320] bruit_blanc_n800_s2118.json skip
+[20/320] bruit_blanc_n800_s2119.json skip
+[21/320] bruit_blanc_n2000_s2102.json skip
+[22/320] bruit_blanc_n2000_s2101.json skip
+[23/320] bruit_blanc_n2000_s2100.json skip
+[24/320] bruit_blanc_n2000_s2103.json skip
+[25/320] bruit_blanc_n2000_s2105.json skip
+[26/320] bruit_blanc_n2000_s2104.json skip
+[27/320] bruit_blanc_n2000_s2106.json skip
+[28/320] bruit_blanc_n2000_s2107.json skip
+[29/320] bruit_blanc_n2000_s2108.json skip
+[30/320] bruit_blanc_n2000_s2110.json skip
+[31/320] bruit_blanc_n2000_s2109.json skip
+[32/320] bruit_blanc_n2000_s2112.json skip
+[33/320] bruit_blanc_n2000_s2111.json skip
+[34/320] bruit_blanc_n2000_s2113.json skip
+[35/320] bruit_blanc_n2000_s2114.json skip
+[36/320] bruit_blanc_n2000_s2115.json skip
+[37/320] bruit_blanc_n2000_s2118.json skip
+[38/320] bruit_blanc_n2000_s2116.json skip
+[39/320] bruit_blanc_n2000_s2117.json skip
+[40/320] bruit_blanc_n2000_s2119.json skip
+[41/320] ar1_05_n800_s2100.json skip
+[42/320] ar1_05_n800_s2103.json done
+[43/320] ar1_05_n800_s2102.json done
+[44/320] ar1_05_n800_s2101.json done
+[45/320] ar1_05_n800_s2105.json done
+[46/320] ar1_05_n800_s2104.json done
+[47/320] ar1_05_n800_s2106.json done
+[48/320] ar1_05_n800_s2107.json done
+[49/320] ar1_05_n800_s2109.json done
+[50/320] ar1_05_n800_s2108.json done
+[51/320] ar1_05_n800_s2112.json done
+[52/320] ar1_05_n800_s2111.json done
+[53/320] ar1_05_n800_s2110.json done
+=== 2026-12-19T13:56:15Z phase B ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+phase B : 320 trajectoires (reprenable)
+[1/320] bruit_blanc_n800_s2100.json skip
+[2/320] bruit_blanc_n800_s2103.json skip
+[3/320] bruit_blanc_n800_s2104.json skip
+[4/320] bruit_blanc_n800_s2101.json skip
+[5/320] bruit_blanc_n800_s2102.json skip
+[6/320] bruit_blanc_n800_s2105.json skip
+[7/320] bruit_blanc_n800_s2108.json skip
+[8/320] bruit_blanc_n800_s2107.json skip
+[9/320] bruit_blanc_n800_s2106.json skip
+[10/320] bruit_blanc_n800_s2109.json skip
+[11/320] bruit_blanc_n800_s2110.json skip
+[12/320] bruit_blanc_n800_s2111.json skip
+[13/320] bruit_blanc_n800_s2112.json skip
+[14/320] bruit_blanc_n800_s2113.json skip
+[15/320] bruit_blanc_n800_s2116.json skip
+[16/320] bruit_blanc_n800_s2114.json skip
+[17/320] bruit_blanc_n800_s2115.json skip
+[18/320] bruit_blanc_n800_s2117.json skip
+[19/320] bruit_blanc_n800_s2118.json skip
+[20/320] bruit_blanc_n2000_s2100.json skip
+[21/320] bruit_blanc_n800_s2119.json skip
+[22/320] bruit_blanc_n2000_s2102.json skip
+[23/320] bruit_blanc_n2000_s2103.json skip
+[24/320] bruit_blanc_n2000_s2104.json skip
+[25/320] bruit_blanc_n2000_s2101.json skip
+[26/320] bruit_blanc_n2000_s2105.json skip
+[27/320] bruit_blanc_n2000_s2106.json skip
+[28/320] bruit_blanc_n2000_s2107.json skip
+[29/320] bruit_blanc_n2000_s2108.json skip
+[30/320] bruit_blanc_n2000_s2109.json skip
+[31/320] bruit_blanc_n2000_s2112.json skip
+[32/320] bruit_blanc_n2000_s2110.json skip
+[33/320] bruit_blanc_n2000_s2111.json skip
+[34/320] bruit_blanc_n2000_s2113.json skip
+[35/320] bruit_blanc_n2000_s2114.json skip
+[36/320] bruit_blanc_n2000_s2115.json skip
+[37/320] bruit_blanc_n2000_s2116.json skip
+[38/320] bruit_blanc_n2000_s2117.json skip
+[39/320] ar1_05_n800_s2100.json skip
+[40/320] bruit_blanc_n2000_s2119.json skip
+[41/320] bruit_blanc_n2000_s2118.json skip
+[42/320] ar1_05_n800_s2101.json skip
+[43/320] ar1_05_n800_s2102.json skip
+[44/320] ar1_05_n800_s2103.json skip
+[45/320] ar1_05_n800_s2104.json skip
+[46/320] ar1_05_n800_s2105.json skip
+[47/320] ar1_05_n800_s2107.json skip
+[48/320] ar1_05_n800_s2106.json skip
+[49/320] ar1_05_n800_s2109.json skip
+[50/320] ar1_05_n800_s2108.json skip
+[51/320] ar1_05_n800_s2110.json skip
+[52/320] ar1_05_n800_s2111.json skip
+[53/320] ar1_05_n800_s2112.json skip
+[54/320] ar1_05_n800_s2115.json done
+[55/320] ar1_05_n800_s2116.json skip
+[56/320] ar1_05_n800_s2117.json skip
+[57/320] ar1_05_n800_s2118.json skip
+[58/320] ar1_05_n800_s2119.json skip
+[59/320] ar1_05_n2000_s2100.json skip
+[60/320] ar1_05_n2000_s2101.json skip
+[61/320] ar1_05_n2000_s2102.json skip
+[62/320] ar1_05_n800_s2114.json done
+[63/320] ar1_05_n800_s2113.json done
+=== 2026-12-19T15:47:07Z phase B ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+phase B : 320 trajectoires (reprenable)
+[1/320] bruit_blanc_n800_s2101.json skip
+[2/320] bruit_blanc_n800_s2103.json skip
+[3/320] bruit_blanc_n800_s2100.json skip
+[4/320] bruit_blanc_n800_s2102.json skip
+[5/320] bruit_blanc_n800_s2105.json skip
+[6/320] bruit_blanc_n800_s2107.json skip
+[7/320] bruit_blanc_n800_s2108.json skip
+[8/320] bruit_blanc_n800_s2106.json skip
+[9/320] bruit_blanc_n800_s2110.json skip
+[10/320] bruit_blanc_n800_s2111.json skip
+[11/320] bruit_blanc_n800_s2109.json skip
+[12/320] bruit_blanc_n800_s2104.json skip
+[13/320] bruit_blanc_n800_s2112.json skip
+[14/320] bruit_blanc_n800_s2114.json skip
+[15/320] bruit_blanc_n800_s2113.json skip
+[16/320] bruit_blanc_n800_s2115.json skip
+[17/320] bruit_blanc_n800_s2117.json skip
+[18/320] bruit_blanc_n800_s2116.json skip
+[19/320] bruit_blanc_n800_s2119.json skip
+[20/320] bruit_blanc_n2000_s2100.json skip
+[21/320] bruit_blanc_n2000_s2101.json skip
+[22/320] bruit_blanc_n2000_s2102.json skip
+[23/320] bruit_blanc_n800_s2118.json skip
+[24/320] bruit_blanc_n2000_s2103.json skip
+[25/320] bruit_blanc_n2000_s2104.json skip
+[26/320] bruit_blanc_n2000_s2105.json skip
+[27/320] bruit_blanc_n2000_s2106.json skip
+[28/320] bruit_blanc_n2000_s2107.json skip
+[29/320] bruit_blanc_n2000_s2110.json skip
+[30/320] bruit_blanc_n2000_s2109.json skip
+[31/320] bruit_blanc_n2000_s2108.json skip
+[32/320] bruit_blanc_n2000_s2113.json skip
+[33/320] bruit_blanc_n2000_s2114.json skip
+[34/320] bruit_blanc_n2000_s2112.json skip
+[35/320] bruit_blanc_n2000_s2115.json skip
+[36/320] bruit_blanc_n2000_s2116.json skip
+[37/320] bruit_blanc_n2000_s2111.json skip
+[38/320] bruit_blanc_n2000_s2118.json skip
+[39/320] bruit_blanc_n2000_s2117.json skip
+[40/320] bruit_blanc_n2000_s2119.json skip
+[41/320] ar1_05_n800_s2101.json skip
+[42/320] ar1_05_n800_s2103.json skip
+[43/320] ar1_05_n800_s2102.json skip
+[44/320] ar1_05_n800_s2100.json skip
+[45/320] ar1_05_n800_s2106.json skip
+[46/320] ar1_05_n800_s2104.json skip
+[47/320] ar1_05_n800_s2105.json skip
+[48/320] ar1_05_n800_s2108.json skip
+[49/320] ar1_05_n800_s2109.json skip
+[50/320] ar1_05_n800_s2110.json skip
+[51/320] ar1_05_n800_s2112.json skip
+[52/320] ar1_05_n800_s2107.json skip
+[53/320] ar1_05_n800_s2113.json skip
+[54/320] ar1_05_n800_s2114.json skip
+[55/320] ar1_05_n800_s2115.json skip
+[56/320] ar1_05_n800_s2111.json skip
+[57/320] ar1_05_n800_s2118.json skip
+[58/320] ar1_05_n800_s2116.json skip
+[59/320] ar1_05_n800_s2117.json skip
+[60/320] ar1_05_n2000_s2100.json skip
+[61/320] ar1_05_n2000_s2101.json skip
+[62/320] ar1_05_n2000_s2102.json skip
+[63/320] ar1_05_n800_s2119.json skip
+[64/320] ar1_05_n2000_s2103.json done
+[65/320] ar1_05_n2000_s2105.json done
+[66/320] ar1_05_n2000_s2104.json done
+[67/320] ar1_05_n2000_s2108.json done
+[68/320] ar1_05_n2000_s2109.json skip
+[69/320] ar1_05_n2000_s2110.json skip
+[70/320] ar1_05_n2000_s2111.json skip
+[71/320] ar1_05_n2000_s2112.json skip
+[72/320] ar1_05_n2000_s2113.json skip
+[73/320] ar1_05_n2000_s2114.json skip
+[74/320] ar1_05_n2000_s2115.json skip
+[75/320] ar1_05_n2000_s2116.json skip
+[76/320] ar1_05_n2000_s2117.json skip
+[77/320] ar1_05_n2000_s2118.json skip
+[78/320] ar1_05_n2000_s2119.json skip
+[79/320] ar1_09_n800_s2100.json skip
+[80/320] ar1_09_n800_s2101.json skip
+[81/320] ar1_09_n800_s2102.json skip
+[82/320] ar1_09_n800_s2103.json skip
+[83/320] ar1_09_n800_s2104.json skip
+[84/320] ar1_05_n2000_s2107.json done
+[85/320] ar1_05_n2000_s2106.json done
+[86/320] ar1_09_n800_s2105.json done
+[87/320] ar1_09_n800_s2106.json done
+[88/320] ar1_09_n800_s2107.json done
+=== 2026-12-19T16:11:07Z phase B ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+phase B : 320 trajectoires (reprenable)
+[1/320] bruit_blanc_n800_s2100.json skip
+[2/320] bruit_blanc_n800_s2103.json skip
+[3/320] bruit_blanc_n800_s2101.json skip
+[4/320] bruit_blanc_n800_s2102.json skip
+[5/320] bruit_blanc_n800_s2104.json skip
+[6/320] bruit_blanc_n800_s2106.json skip
+[7/320] bruit_blanc_n800_s2107.json skip
+[8/320] bruit_blanc_n800_s2105.json skip
+[9/320] bruit_blanc_n800_s2108.json skip
+[10/320] bruit_blanc_n800_s2109.json skip
+[11/320] bruit_blanc_n800_s2111.json skip
+[12/320] bruit_blanc_n800_s2110.json skip
+[13/320] bruit_blanc_n800_s2113.json skip
+[14/320] bruit_blanc_n800_s2112.json skip
+[15/320] bruit_blanc_n800_s2114.json skip
+[16/320] bruit_blanc_n800_s2115.json skip
+[17/320] bruit_blanc_n800_s2118.json skip
+[18/320] bruit_blanc_n800_s2117.json skip
+[19/320] bruit_blanc_n800_s2116.json skip
+[20/320] bruit_blanc_n800_s2119.json skip
+[21/320] bruit_blanc_n2000_s2100.json skip
+[22/320] bruit_blanc_n2000_s2103.json skip
+[23/320] bruit_blanc_n2000_s2101.json skip
+[24/320] bruit_blanc_n2000_s2102.json skip
+[25/320] bruit_blanc_n2000_s2104.json skip
+[26/320] bruit_blanc_n2000_s2105.json skip
+[27/320] bruit_blanc_n2000_s2106.json skip
+[28/320] bruit_blanc_n2000_s2107.json skip
+[29/320] bruit_blanc_n2000_s2108.json skip
+[30/320] bruit_blanc_n2000_s2109.json skip
+[31/320] bruit_blanc_n2000_s2110.json skip
+[32/320] bruit_blanc_n2000_s2112.json skip
+[33/320] bruit_blanc_n2000_s2111.json skip
+[34/320] bruit_blanc_n2000_s2113.json skip
+[35/320] bruit_blanc_n2000_s2114.json skip
+[36/320] bruit_blanc_n2000_s2115.json skip
+[37/320] bruit_blanc_n2000_s2116.json skip
+[38/320] bruit_blanc_n2000_s2118.json skip
+[39/320] bruit_blanc_n2000_s2117.json skip
+[40/320] bruit_blanc_n2000_s2119.json skip
+[41/320] ar1_05_n800_s2100.json skip
+[42/320] ar1_05_n800_s2101.json skip
+[43/320] ar1_05_n800_s2103.json skip
+[44/320] ar1_05_n800_s2102.json skip
+[45/320] ar1_05_n800_s2104.json skip
+[46/320] ar1_05_n800_s2105.json skip
+[47/320] ar1_05_n800_s2106.json skip
+[48/320] ar1_05_n800_s2109.json skip
+[49/320] ar1_05_n800_s2108.json skip
+[50/320] ar1_05_n800_s2107.json skip
+[51/320] ar1_05_n800_s2110.json skip
+[52/320] ar1_05_n800_s2112.json skip
+[53/320] ar1_05_n800_s2113.json skip
+[54/320] ar1_05_n800_s2111.json skip
+[55/320] ar1_05_n800_s2115.json skip
+[56/320] ar1_05_n800_s2114.json skip
+[57/320] ar1_05_n800_s2116.json skip
+[58/320] ar1_05_n800_s2117.json skip
+[59/320] ar1_05_n800_s2119.json skip
+[60/320] ar1_05_n800_s2118.json skip
+[61/320] ar1_05_n2000_s2101.json skip
+[62/320] ar1_05_n2000_s2100.json skip
+[63/320] ar1_05_n2000_s2102.json skip
+[64/320] ar1_05_n2000_s2103.json skip
+[65/320] ar1_05_n2000_s2104.json skip
+[66/320] ar1_05_n2000_s2105.json skip
+[67/320] ar1_05_n2000_s2107.json skip
+[68/320] ar1_05_n2000_s2106.json skip
+[69/320] ar1_05_n2000_s2108.json skip
+[70/320] ar1_05_n2000_s2109.json skip
+[71/320] ar1_05_n2000_s2110.json skip
+[72/320] ar1_05_n2000_s2111.json skip
+[73/320] ar1_05_n2000_s2112.json skip
+[74/320] ar1_05_n2000_s2113.json skip
+[75/320] ar1_05_n2000_s2114.json skip
+[76/320] ar1_05_n2000_s2115.json skip
+[77/320] ar1_05_n2000_s2116.json skip
+[78/320] ar1_05_n2000_s2117.json skip
+[79/320] ar1_05_n2000_s2118.json skip
+[80/320] ar1_05_n2000_s2119.json skip
+[81/320] ar1_09_n800_s2100.json skip
+[82/320] ar1_09_n800_s2102.json skip
+[83/320] ar1_09_n800_s2103.json skip
+[84/320] ar1_09_n800_s2101.json skip
+[85/320] ar1_09_n800_s2105.json skip
+[86/320] ar1_09_n800_s2106.json skip
+[87/320] ar1_09_n800_s2104.json skip
+[88/320] ar1_09_n800_s2107.json skip
+[89/320] ar1_09_n800_s2108.json done
+[90/320] ar1_09_n800_s2109.json done
+[91/320] ar1_09_n800_s2110.json done
+[92/320] ar1_09_n800_s2111.json done
+[93/320] ar1_09_n800_s2113.json done
+[94/320] ar1_09_n800_s2112.json done
+[95/320] ar1_09_n800_s2114.json done
+[96/320] ar1_09_n800_s2115.json done
+[97/320] ar1_09_n800_s2116.json done
+[98/320] ar1_09_n800_s2117.json done
+[99/320] ar1_09_n2000_s2100.json skip
+[100/320] ar1_09_n800_s2118.json done
+[101/320] ar1_09_n800_s2119.json done
+[102/320] ar1_09_n2000_s2102.json done
+[103/320] ar1_09_n2000_s2101.json done
+[104/320] ar1_09_n2000_s2103.json done
+[105/320] ar1_09_n2000_s2105.json done
+[106/320] ar1_09_n2000_s2104.json done
+[107/320] ar1_09_n2000_s2106.json done
+[108/320] ar1_09_n2000_s2109.json done
+[109/320] ar1_09_n2000_s2107.json done
+[110/320] ar1_09_n2000_s2108.json done
+[111/320] ar1_09_n2000_s2110.json done
+[112/320] ar1_09_n2000_s2112.json done
+[113/320] ar1_09_n2000_s2111.json done
+[114/320] ar1_09_n2000_s2113.json done
+[115/320] ar1_09_n2000_s2115.json done
+[116/320] ar1_09_n2000_s2114.json done
+[117/320] ar1_09_n2000_s2116.json done
+[118/320] ar1_09_n2000_s2117.json done
+[119/320] sinus_n800_s2100.json skip
+[120/320] ar1_09_n2000_s2118.json done
+[121/320] ar1_09_n2000_s2119.json done
+[122/320] sinus_n800_s2101.json done
+[123/320] sinus_n800_s2102.json done
+[124/320] sinus_n800_s2103.json done
+[125/320] sinus_n800_s2104.json done
+[126/320] sinus_n800_s2105.json done
+=== 2026-12-19T18:17:06Z phase B ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+phase B : 320 trajectoires (reprenable)
+[1/320] bruit_blanc_n800_s2101.json skip
+[2/320] bruit_blanc_n800_s2100.json skip
+[3/320] bruit_blanc_n800_s2103.json skip
+[4/320] bruit_blanc_n800_s2104.json skip
+[5/320] bruit_blanc_n800_s2105.json skip
+[6/320] bruit_blanc_n800_s2102.json skip
+[7/320] bruit_blanc_n800_s2106.json skip
+[8/320] bruit_blanc_n800_s2107.json skip
+[9/320] bruit_blanc_n800_s2108.json skip
+[10/320] bruit_blanc_n800_s2109.json skip
+[11/320] bruit_blanc_n800_s2110.json skip
+[12/320] bruit_blanc_n800_s2111.json skip
+[13/320] bruit_blanc_n800_s2114.json skip
+[14/320] bruit_blanc_n800_s2113.json skip
+[15/320] bruit_blanc_n800_s2112.json skip
+[16/320] bruit_blanc_n800_s2115.json skip
+[17/320] bruit_blanc_n800_s2116.json skip
+[18/320] bruit_blanc_n800_s2117.json skip
+[19/320] bruit_blanc_n800_s2119.json skip
+[20/320] bruit_blanc_n800_s2118.json skip
+[21/320] bruit_blanc_n2000_s2100.json skip
+[22/320] bruit_blanc_n2000_s2101.json skip
+[23/320] bruit_blanc_n2000_s2102.json skip
+[24/320] bruit_blanc_n2000_s2103.json skip
+[25/320] bruit_blanc_n2000_s2104.json skip
+[26/320] bruit_blanc_n2000_s2106.json skip
+[27/320] bruit_blanc_n2000_s2107.json skip
+[28/320] bruit_blanc_n2000_s2105.json skip
+[29/320] bruit_blanc_n2000_s2108.json skip
+[30/320] bruit_blanc_n2000_s2109.json skip
+[31/320] bruit_blanc_n2000_s2110.json skip
+[32/320] bruit_blanc_n2000_s2112.json skip
+[33/320] bruit_blanc_n2000_s2113.json skip
+[34/320] bruit_blanc_n2000_s2111.json skip
+[35/320] bruit_blanc_n2000_s2115.json skip
+[36/320] bruit_blanc_n2000_s2114.json skip
+[37/320] bruit_blanc_n2000_s2116.json skip
+[38/320] bruit_blanc_n2000_s2117.json skip
+[39/320] bruit_blanc_n2000_s2118.json skip
+[40/320] bruit_blanc_n2000_s2119.json skip
+[41/320] ar1_05_n800_s2100.json skip
+[42/320] ar1_05_n800_s2101.json skip
+[43/320] ar1_05_n800_s2103.json skip
+[44/320] ar1_05_n800_s2102.json skip
+[45/320] ar1_05_n800_s2104.json skip
+[46/320] ar1_05_n800_s2106.json skip
+[47/320] ar1_05_n800_s2105.json skip
+[48/320] ar1_05_n800_s2107.json skip
+[49/320] ar1_05_n800_s2108.json skip
+[50/320] ar1_05_n800_s2109.json skip
+[51/320] ar1_05_n800_s2112.json skip
+[52/320] ar1_05_n800_s2111.json skip
+[53/320] ar1_05_n800_s2110.json skip
+[54/320] ar1_05_n800_s2113.json skip
+[55/320] ar1_05_n800_s2114.json skip
+[56/320] ar1_05_n800_s2115.json skip
+[57/320] ar1_05_n800_s2116.json skip
+[58/320] ar1_05_n800_s2117.json skip
+[59/320] ar1_05_n800_s2119.json skip
+[60/320] ar1_05_n800_s2118.json skip
+[61/320] ar1_05_n2000_s2101.json skip
+[62/320] ar1_05_n2000_s2100.json skip
+[63/320] ar1_05_n2000_s2102.json skip
+[64/320] ar1_05_n2000_s2103.json skip
+[65/320] ar1_05_n2000_s2104.json skip
+[66/320] ar1_05_n2000_s2105.json skip
+[67/320] ar1_05_n2000_s2106.json skip
+[68/320] ar1_05_n2000_s2107.json skip
+[69/320] ar1_05_n2000_s2108.json skip
+[70/320] ar1_05_n2000_s2109.json skip
+[71/320] ar1_05_n2000_s2110.json skip
+[72/320] ar1_05_n2000_s2111.json skip
+[73/320] ar1_05_n2000_s2112.json skip
+[74/320] ar1_05_n2000_s2114.json skip
+[75/320] ar1_05_n2000_s2113.json skip
+[76/320] ar1_05_n2000_s2115.json skip
+[77/320] ar1_05_n2000_s2116.json skip
+[78/320] ar1_05_n2000_s2119.json skip
+[79/320] ar1_05_n2000_s2118.json skip
+[80/320] ar1_09_n800_s2100.json skip
+[81/320] ar1_09_n800_s2102.json skip
+[82/320] ar1_09_n800_s2101.json skip
+[83/320] ar1_09_n800_s2103.json skip
+[84/320] ar1_05_n2000_s2117.json skip
+[85/320] ar1_09_n800_s2104.json skip
+[86/320] ar1_09_n800_s2105.json skip
+[87/320] ar1_09_n800_s2106.json skip
+[88/320] ar1_09_n800_s2107.json skip
+[89/320] ar1_09_n800_s2108.json skip
+[90/320] ar1_09_n800_s2109.json skip
+[91/320] ar1_09_n800_s2110.json skip
+[92/320] ar1_09_n800_s2111.json skip
+[93/320] ar1_09_n800_s2112.json skip
+[94/320] ar1_09_n800_s2113.json skip
+[95/320] ar1_09_n800_s2114.json skip
+[96/320] ar1_09_n800_s2115.json skip
+[97/320] ar1_09_n800_s2116.json skip
+[98/320] ar1_09_n800_s2117.json skip
+[99/320] ar1_09_n800_s2118.json skip
+[100/320] ar1_09_n800_s2119.json skip
+[101/320] ar1_09_n2000_s2100.json skip
+[102/320] ar1_09_n2000_s2101.json skip
+[103/320] ar1_09_n2000_s2102.json skip
+[104/320] ar1_09_n2000_s2103.json skip
+[105/320] ar1_09_n2000_s2106.json skip
+[106/320] ar1_09_n2000_s2105.json skip
+[107/320] ar1_09_n2000_s2104.json skip
+[108/320] ar1_09_n2000_s2107.json skip
+[109/320] ar1_09_n2000_s2110.json skip
+[110/320] ar1_09_n2000_s2109.json skip
+[111/320] ar1_09_n2000_s2108.json skip
+[112/320] ar1_09_n2000_s2113.json skip
+[113/320] ar1_09_n2000_s2112.json skip
+[114/320] ar1_09_n2000_s2111.json skip
+[115/320] ar1_09_n2000_s2114.json skip
+[116/320] ar1_09_n2000_s2117.json skip
+[117/320] ar1_09_n2000_s2115.json skip
+[118/320] ar1_09_n2000_s2116.json skip
+[119/320] ar1_09_n2000_s2118.json skip
+[120/320] ar1_09_n2000_s2119.json skip
+[121/320] sinus_n800_s2100.json skip
+[122/320] sinus_n800_s2101.json skip
+[123/320] sinus_n800_s2103.json skip
+[124/320] sinus_n800_s2104.json skip
+[125/320] sinus_n800_s2105.json skip
+[126/320] sinus_n800_s2102.json skip
+[127/320] sinus_n800_s2108.json done
+[128/320] sinus_n800_s2106.json done
+[129/320] sinus_n800_s2107.json done
+=== 2026-12-19T18:38:07Z phase B ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+phase B : 320 trajectoires (reprenable)
+[1/320] bruit_blanc_n800_s2101.json skip
+[2/320] bruit_blanc_n800_s2100.json skip
+[3/320] bruit_blanc_n800_s2103.json skip
+[4/320] bruit_blanc_n800_s2102.json skip
+[5/320] bruit_blanc_n800_s2104.json skip
+[6/320] bruit_blanc_n800_s2107.json skip
+[7/320] bruit_blanc_n800_s2106.json skip
+[8/320] bruit_blanc_n800_s2105.json skip
+[9/320] bruit_blanc_n800_s2108.json skip
+[10/320] bruit_blanc_n800_s2109.json skip
+[11/320] bruit_blanc_n800_s2110.json skip
+[12/320] bruit_blanc_n800_s2111.json skip
+[13/320] bruit_blanc_n800_s2112.json skip
+[14/320] bruit_blanc_n800_s2114.json skip
+[15/320] bruit_blanc_n800_s2113.json skip
+[16/320] bruit_blanc_n800_s2115.json skip
+[17/320] bruit_blanc_n800_s2116.json skip
+[18/320] bruit_blanc_n800_s2118.json skip
+[19/320] bruit_blanc_n800_s2117.json skip
+[20/320] bruit_blanc_n2000_s2100.json skip
+[21/320] bruit_blanc_n800_s2119.json skip
+[22/320] bruit_blanc_n2000_s2101.json skip
+[23/320] bruit_blanc_n2000_s2102.json skip
+[24/320] bruit_blanc_n2000_s2104.json skip
+[25/320] bruit_blanc_n2000_s2103.json skip
+[26/320] bruit_blanc_n2000_s2105.json skip
+[27/320] bruit_blanc_n2000_s2106.json skip
+[28/320] bruit_blanc_n2000_s2108.json skip
+[29/320] bruit_blanc_n2000_s2107.json skip
+[30/320] bruit_blanc_n2000_s2109.json skip
+[31/320] bruit_blanc_n2000_s2110.json skip
+[32/320] bruit_blanc_n2000_s2111.json skip
+[33/320] bruit_blanc_n2000_s2112.json skip
+[34/320] bruit_blanc_n2000_s2113.json skip
+[35/320] bruit_blanc_n2000_s2114.json skip
+[36/320] bruit_blanc_n2000_s2115.json skip
+[37/320] bruit_blanc_n2000_s2116.json skip
+[38/320] bruit_blanc_n2000_s2117.json skip
+[39/320] bruit_blanc_n2000_s2119.json skip
+[40/320] bruit_blanc_n2000_s2118.json skip
+[41/320] ar1_05_n800_s2100.json skip
+[42/320] ar1_05_n800_s2101.json skip
+[43/320] ar1_05_n800_s2102.json skip
+[44/320] ar1_05_n800_s2103.json skip
+[45/320] ar1_05_n800_s2104.json skip
+[46/320] ar1_05_n800_s2106.json skip
+[47/320] ar1_05_n800_s2108.json skip
+[48/320] ar1_05_n800_s2105.json skip
+[49/320] ar1_05_n800_s2107.json skip
+[50/320] ar1_05_n800_s2109.json skip
+[51/320] ar1_05_n800_s2110.json skip
+[52/320] ar1_05_n800_s2111.json skip
+[53/320] ar1_05_n800_s2112.json skip
+[54/320] ar1_05_n800_s2113.json skip
+[55/320] ar1_05_n800_s2115.json skip
+[56/320] ar1_05_n800_s2116.json skip
+[57/320] ar1_05_n800_s2117.json skip
+[58/320] ar1_05_n800_s2114.json skip
+[59/320] ar1_05_n800_s2119.json skip
+[60/320] ar1_05_n2000_s2100.json skip
+[61/320] ar1_05_n2000_s2101.json skip
+[62/320] ar1_05_n800_s2118.json skip
+[63/320] ar1_05_n2000_s2102.json skip
+[64/320] ar1_05_n2000_s2103.json skip
+[65/320] ar1_05_n2000_s2104.json skip
+[66/320] ar1_05_n2000_s2105.json skip
+[67/320] ar1_05_n2000_s2106.json skip
+[68/320] ar1_05_n2000_s2107.json skip
+[69/320] ar1_05_n2000_s2109.json skip
+[70/320] ar1_05_n2000_s2108.json skip
+[71/320] ar1_05_n2000_s2111.json skip
+[72/320] ar1_05_n2000_s2112.json skip
+[73/320] ar1_05_n2000_s2113.json skip
+[74/320] ar1_05_n2000_s2110.json skip
+[75/320] ar1_05_n2000_s2115.json skip
+[76/320] ar1_05_n2000_s2116.json skip
+[77/320] ar1_05_n2000_s2117.json skip
+[78/320] ar1_05_n2000_s2114.json skip
+[79/320] ar1_05_n2000_s2119.json skip
+[80/320] ar1_09_n800_s2101.json skip
+[81/320] ar1_09_n800_s2100.json skip
+[82/320] ar1_05_n2000_s2118.json skip
+[83/320] ar1_09_n800_s2102.json skip
+[84/320] ar1_09_n800_s2103.json skip
+[85/320] ar1_09_n800_s2105.json skip
+[86/320] ar1_09_n800_s2104.json skip
+[87/320] ar1_09_n800_s2107.json skip
+[88/320] ar1_09_n800_s2109.json skip
+[89/320] ar1_09_n800_s2108.json skip
+[90/320] ar1_09_n800_s2106.json skip
+[91/320] ar1_09_n800_s2110.json skip
+[92/320] ar1_09_n800_s2111.json skip
+[93/320] ar1_09_n800_s2112.json skip
+[94/320] ar1_09_n800_s2113.json skip
+[95/320] ar1_09_n800_s2114.json skip
+[96/320] ar1_09_n800_s2115.json skip
+[97/320] ar1_09_n800_s2117.json skip
+[98/320] ar1_09_n800_s2116.json skip
+[99/320] ar1_09_n800_s2118.json skip
+[100/320] ar1_09_n800_s2119.json skip
+[101/320] ar1_09_n2000_s2100.json skip
+[102/320] ar1_09_n2000_s2101.json skip
+[103/320] ar1_09_n2000_s2102.json skip
+[104/320] ar1_09_n2000_s2103.json skip
+[105/320] ar1_09_n2000_s2104.json skip
+[106/320] ar1_09_n2000_s2106.json skip
+[107/320] ar1_09_n2000_s2105.json skip
+[108/320] ar1_09_n2000_s2107.json skip
+[109/320] ar1_09_n2000_s2108.json skip
+[110/320] ar1_09_n2000_s2109.json skip
+[111/320] ar1_09_n2000_s2111.json skip
+[112/320] ar1_09_n2000_s2112.json skip
+[113/320] ar1_09_n2000_s2110.json skip
+[114/320] ar1_09_n2000_s2113.json skip
+[115/320] ar1_09_n2000_s2114.json skip
+[116/320] ar1_09_n2000_s2115.json skip
+[117/320] ar1_09_n2000_s2116.json skip
+[118/320] ar1_09_n2000_s2117.json skip
+[119/320] ar1_09_n2000_s2119.json skip
+[120/320] sinus_n800_s2100.json skip
+[121/320] ar1_09_n2000_s2118.json skip
+[122/320] sinus_n800_s2101.json skip
+[123/320] sinus_n800_s2104.json skip
+[124/320] sinus_n800_s2103.json skip
+[125/320] sinus_n800_s2102.json skip
+[126/320] sinus_n800_s2105.json skip
+[127/320] sinus_n800_s2107.json skip
+[128/320] sinus_n800_s2108.json skip
+[129/320] sinus_n800_s2106.json skip
+[130/320] sinus_n800_s2110.json done
+[131/320] sinus_n800_s2109.json done
+[132/320] sinus_n800_s2111.json done
+[133/320] sinus_n800_s2112.json done
+[134/320] sinus_n800_s2114.json done
+[135/320] sinus_n800_s2113.json done
+[136/320] sinus_n800_s2115.json done
+[137/320] sinus_n800_s2116.json done
+[138/320] sinus_n800_s2117.json done
+[139/320] sinus_n2000_s2100.json skip
+[140/320] sinus_n2000_s2101.json done
+[141/320] sinus_n800_s2119.json done
+=== 2026-12-19T20:11:07Z phase B ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+phase B : 320 trajectoires (reprenable)
+[1/320] bruit_blanc_n800_s2101.json skip
+[2/320] bruit_blanc_n800_s2100.json skip
+[3/320] bruit_blanc_n800_s2103.json skip
+[4/320] bruit_blanc_n800_s2102.json skip
+[5/320] bruit_blanc_n800_s2105.json skip
+[6/320] bruit_blanc_n800_s2106.json skip
+[7/320] bruit_blanc_n800_s2107.json skip
+[8/320] bruit_blanc_n800_s2104.json skip
+[9/320] bruit_blanc_n800_s2108.json skip
+[10/320] bruit_blanc_n800_s2109.json skip
+[11/320] bruit_blanc_n800_s2110.json skip
+[12/320] bruit_blanc_n800_s2111.json skip
+[13/320] bruit_blanc_n800_s2112.json skip
+[14/320] bruit_blanc_n800_s2113.json skip
+[15/320] bruit_blanc_n800_s2114.json skip
+[16/320] bruit_blanc_n800_s2115.json skip
+[17/320] bruit_blanc_n800_s2116.json skip
+[18/320] bruit_blanc_n800_s2117.json skip
+[19/320] bruit_blanc_n800_s2118.json skip
+[20/320] bruit_blanc_n800_s2119.json skip
+[21/320] bruit_blanc_n2000_s2100.json skip
+[22/320] bruit_blanc_n2000_s2101.json skip
+[23/320] bruit_blanc_n2000_s2102.json skip
+[24/320] bruit_blanc_n2000_s2103.json skip
+[25/320] bruit_blanc_n2000_s2104.json skip
+[26/320] bruit_blanc_n2000_s2105.json skip
+[27/320] bruit_blanc_n2000_s2106.json skip
+[28/320] bruit_blanc_n2000_s2107.json skip
+[29/320] bruit_blanc_n2000_s2108.json skip
+[30/320] bruit_blanc_n2000_s2109.json skip
+[31/320] bruit_blanc_n2000_s2110.json skip
+[32/320] bruit_blanc_n2000_s2111.json skip
+[33/320] bruit_blanc_n2000_s2112.json skip
+[34/320] bruit_blanc_n2000_s2113.json skip
+[35/320] bruit_blanc_n2000_s2114.json skip
+[36/320] bruit_blanc_n2000_s2115.json skip
+[37/320] bruit_blanc_n2000_s2116.json skip
+[38/320] bruit_blanc_n2000_s2117.json skip
+[39/320] bruit_blanc_n2000_s2118.json skip
+[40/320] bruit_blanc_n2000_s2119.json skip
+[41/320] ar1_05_n800_s2100.json skip
+[42/320] ar1_05_n800_s2102.json skip
+[43/320] ar1_05_n800_s2103.json skip
+[44/320] ar1_05_n800_s2104.json skip
+[45/320] ar1_05_n800_s2105.json skip
+[46/320] ar1_05_n800_s2106.json skip
+[47/320] ar1_05_n800_s2107.json skip
+[48/320] ar1_05_n800_s2108.json skip
+[49/320] ar1_05_n800_s2109.json skip
+[50/320] ar1_05_n800_s2110.json skip
+[51/320] ar1_05_n800_s2111.json skip
+[52/320] ar1_05_n800_s2112.json skip
+[53/320] ar1_05_n800_s2113.json skip
+[54/320] ar1_05_n800_s2114.json skip
+[55/320] ar1_05_n800_s2115.json skip
+[56/320] ar1_05_n800_s2116.json skip
+[57/320] ar1_05_n800_s2101.json skip
+[58/320] ar1_05_n800_s2117.json skip
+[59/320] ar1_05_n800_s2118.json skip
+[60/320] ar1_05_n800_s2119.json skip
+[61/320] ar1_05_n2000_s2100.json skip
+[62/320] ar1_05_n2000_s2102.json skip
+[63/320] ar1_05_n2000_s2101.json skip
+[64/320] ar1_05_n2000_s2103.json skip
+[65/320] ar1_05_n2000_s2104.json skip
+[66/320] ar1_05_n2000_s2105.json skip
+[67/320] ar1_05_n2000_s2106.json skip
+[68/320] ar1_05_n2000_s2107.json skip
+[69/320] ar1_05_n2000_s2108.json skip
+[70/320] ar1_05_n2000_s2109.json skip
+[71/320] ar1_05_n2000_s2110.json skip
+[72/320] ar1_05_n2000_s2111.json skip
+[73/320] ar1_05_n2000_s2112.json skip
+[74/320] ar1_05_n2000_s2113.json skip
+[75/320] ar1_05_n2000_s2114.json skip
+[76/320] ar1_05_n2000_s2115.json skip
+[77/320] ar1_05_n2000_s2116.json skip
+[78/320] ar1_05_n2000_s2117.json skip
+[79/320] ar1_05_n2000_s2118.json skip
+[80/320] ar1_05_n2000_s2119.json skip
+[81/320] ar1_09_n800_s2100.json skip
+[82/320] ar1_09_n800_s2101.json skip
+[83/320] ar1_09_n800_s2102.json skip
+[84/320] ar1_09_n800_s2103.json skip
+[85/320] ar1_09_n800_s2104.json skip
+[86/320] ar1_09_n800_s2105.json skip
+[87/320] ar1_09_n800_s2106.json skip
+[88/320] ar1_09_n800_s2107.json skip
+[89/320] ar1_09_n800_s2108.json skip
+[90/320] ar1_09_n800_s2109.json skip
+[91/320] ar1_09_n800_s2110.json skip
+[92/320] ar1_09_n800_s2111.json skip
+[93/320] ar1_09_n800_s2112.json skip
+[94/320] ar1_09_n800_s2113.json skip
+[95/320] ar1_09_n800_s2114.json skip
+[96/320] ar1_09_n800_s2115.json skip
+[97/320] ar1_09_n800_s2116.json skip
+[98/320] ar1_09_n800_s2117.json skip
+[99/320] ar1_09_n800_s2118.json skip
+[100/320] ar1_09_n800_s2119.json skip
+[101/320] ar1_09_n2000_s2100.json skip
+[102/320] ar1_09_n2000_s2101.json skip
+[103/320] ar1_09_n2000_s2102.json skip
+[104/320] ar1_09_n2000_s2103.json skip
+[105/320] ar1_09_n2000_s2104.json skip
+[106/320] ar1_09_n2000_s2105.json skip
+[107/320] ar1_09_n2000_s2106.json skip
+[108/320] ar1_09_n2000_s2107.json skip
+[109/320] ar1_09_n2000_s2108.json skip
+[110/320] ar1_09_n2000_s2109.json skip
+[111/320] ar1_09_n2000_s2110.json skip
+[112/320] ar1_09_n2000_s2111.json skip
+[113/320] ar1_09_n2000_s2112.json skip
+[114/320] ar1_09_n2000_s2113.json skip
+[115/320] ar1_09_n2000_s2114.json skip
+[116/320] ar1_09_n2000_s2115.json skip
+[117/320] ar1_09_n2000_s2116.json skip
+[118/320] ar1_09_n2000_s2117.json skip
+[119/320] ar1_09_n2000_s2118.json skip
+[120/320] ar1_09_n2000_s2119.json skip
+[121/320] sinus_n800_s2100.json skip
+[122/320] sinus_n800_s2101.json skip
+[123/320] sinus_n800_s2102.json skip
+[124/320] sinus_n800_s2103.json skip
+[125/320] sinus_n800_s2104.json skip
+[126/320] sinus_n800_s2105.json skip
+[127/320] sinus_n800_s2106.json skip
+[128/320] sinus_n800_s2107.json skip
+[129/320] sinus_n800_s2108.json skip
+[130/320] sinus_n800_s2109.json skip
+[131/320] sinus_n800_s2110.json skip
+[132/320] sinus_n800_s2111.json skip
+[133/320] sinus_n800_s2113.json skip
+[134/320] sinus_n800_s2112.json skip
+[135/320] sinus_n800_s2115.json skip
+[136/320] sinus_n800_s2116.json skip
+[137/320] sinus_n800_s2117.json skip
+[138/320] sinus_n800_s2114.json skip
+[139/320] sinus_n800_s2119.json skip
+[140/320] sinus_n2000_s2100.json skip
+[141/320] sinus_n2000_s2101.json skip
+[142/320] sinus_n2000_s2103.json done
+[143/320] sinus_n800_s2118.json done
+[144/320] sinus_n2000_s2102.json done
+[145/320] sinus_n2000_s2104.json done
+[146/320] sinus_n2000_s2105.json done
+[147/320] sinus_n2000_s2106.json done
+[148/320] sinus_n2000_s2107.json done
+[149/320] sinus_n2000_s2108.json done
+[150/320] sinus_n2000_s2109.json done
+=== 2026-12-19T22:02:07Z phase B ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+phase B : 320 trajectoires (reprenable)
+[1/320] bruit_blanc_n800_s2100.json skip
+[2/320] bruit_blanc_n800_s2101.json skip
+[3/320] bruit_blanc_n800_s2102.json skip
+[4/320] bruit_blanc_n800_s2103.json skip
+[5/320] bruit_blanc_n800_s2104.json skip
+[6/320] bruit_blanc_n800_s2105.json skip
+[7/320] bruit_blanc_n800_s2106.json skip
+[8/320] bruit_blanc_n800_s2108.json skip
+[9/320] bruit_blanc_n800_s2107.json skip
+[10/320] bruit_blanc_n800_s2109.json skip
+[11/320] bruit_blanc_n800_s2110.json skip
+[12/320] bruit_blanc_n800_s2111.json skip
+[13/320] bruit_blanc_n800_s2112.json skip
+[14/320] bruit_blanc_n800_s2113.json skip
+[15/320] bruit_blanc_n800_s2114.json skip
+[16/320] bruit_blanc_n800_s2116.json skip
+[17/320] bruit_blanc_n800_s2117.json skip
+[18/320] bruit_blanc_n800_s2115.json skip
+[19/320] bruit_blanc_n800_s2118.json skip
+[20/320] bruit_blanc_n800_s2119.json skip
+[21/320] bruit_blanc_n2000_s2100.json skip
+[22/320] bruit_blanc_n2000_s2102.json skip
+[23/320] bruit_blanc_n2000_s2101.json skip
+[24/320] bruit_blanc_n2000_s2103.json skip
+[25/320] bruit_blanc_n2000_s2104.json skip
+[26/320] bruit_blanc_n2000_s2106.json skip
+[27/320] bruit_blanc_n2000_s2105.json skip
+[28/320] bruit_blanc_n2000_s2108.json skip
+[29/320] bruit_blanc_n2000_s2109.json skip
+[30/320] bruit_blanc_n2000_s2110.json skip
+[31/320] bruit_blanc_n2000_s2107.json skip
+[32/320] bruit_blanc_n2000_s2112.json skip
+[33/320] bruit_blanc_n2000_s2113.json skip
+[34/320] bruit_blanc_n2000_s2114.json skip
+[35/320] bruit_blanc_n2000_s2111.json skip
+[36/320] bruit_blanc_n2000_s2116.json skip
+[37/320] bruit_blanc_n2000_s2117.json skip
+[38/320] bruit_blanc_n2000_s2118.json skip
+[39/320] bruit_blanc_n2000_s2115.json skip
+[40/320] ar1_05_n800_s2100.json skip
+[41/320] ar1_05_n800_s2101.json skip
+[42/320] ar1_05_n800_s2102.json skip
+[43/320] bruit_blanc_n2000_s2119.json skip
+[44/320] ar1_05_n800_s2104.json skip
+[45/320] ar1_05_n800_s2105.json skip
+[46/320] ar1_05_n800_s2106.json skip
+[47/320] ar1_05_n800_s2103.json skip
+[48/320] ar1_05_n800_s2108.json skip
+[49/320] ar1_05_n800_s2109.json skip
+[50/320] ar1_05_n800_s2110.json skip
+[51/320] ar1_05_n800_s2107.json skip
+[52/320] ar1_05_n800_s2112.json skip
+[53/320] ar1_05_n800_s2113.json skip
+[54/320] ar1_05_n800_s2114.json skip
+[55/320] ar1_05_n800_s2111.json skip
+[56/320] ar1_05_n800_s2116.json skip
+[57/320] ar1_05_n800_s2117.json skip
+[58/320] ar1_05_n800_s2118.json skip
+[59/320] ar1_05_n800_s2115.json skip
+[60/320] ar1_05_n2000_s2100.json skip
+[61/320] ar1_05_n2000_s2101.json skip
+[62/320] ar1_05_n2000_s2102.json skip
+[63/320] ar1_05_n800_s2119.json skip
+[64/320] ar1_05_n2000_s2104.json skip
+[65/320] ar1_05_n2000_s2105.json skip
+[66/320] ar1_05_n2000_s2106.json skip
+[67/320] ar1_05_n2000_s2103.json skip
+[68/320] ar1_05_n2000_s2108.json skip
+[69/320] ar1_05_n2000_s2109.json skip
+[70/320] ar1_05_n2000_s2110.json skip
+[71/320] ar1_05_n2000_s2107.json skip
+[72/320] ar1_05_n2000_s2112.json skip
+[73/320] ar1_05_n2000_s2113.json skip
+[74/320] ar1_05_n2000_s2114.json skip
+[75/320] ar1_05_n2000_s2111.json skip
+[76/320] ar1_05_n2000_s2116.json skip
+[77/320] ar1_05_n2000_s2117.json skip
+[78/320] ar1_05_n2000_s2118.json skip
+[79/320] ar1_05_n2000_s2115.json skip
+[80/320] ar1_09_n800_s2100.json skip
+[81/320] ar1_09_n800_s2101.json skip
+[82/320] ar1_09_n800_s2102.json skip
+[83/320] ar1_05_n2000_s2119.json skip
+[84/320] ar1_09_n800_s2104.json skip
+[85/320] ar1_09_n800_s2105.json skip
+[86/320] ar1_09_n800_s2106.json skip
+[87/320] ar1_09_n800_s2103.json skip
+[88/320] ar1_09_n800_s2108.json skip
+[89/320] ar1_09_n800_s2109.json skip
+[90/320] ar1_09_n800_s2110.json skip
+[91/320] ar1_09_n800_s2107.json skip
+[92/320] ar1_09_n800_s2112.json skip
+[93/320] ar1_09_n800_s2113.json skip
+[94/320] ar1_09_n800_s2114.json skip
+[95/320] ar1_09_n800_s2111.json skip
+[96/320] ar1_09_n800_s2116.json skip
+[97/320] ar1_09_n800_s2117.json skip
+[98/320] ar1_09_n800_s2118.json skip
+[99/320] ar1_09_n800_s2115.json skip
+[100/320] ar1_09_n2000_s2100.json skip
+[101/320] ar1_09_n2000_s2101.json skip
+[102/320] ar1_09_n2000_s2102.json skip
+[103/320] ar1_09_n800_s2119.json skip
+[104/320] ar1_09_n2000_s2105.json skip
+[105/320] ar1_09_n2000_s2103.json skip
+[106/320] ar1_09_n2000_s2106.json skip
+[107/320] ar1_09_n2000_s2104.json skip
+[108/320] ar1_09_n2000_s2107.json skip
+[109/320] ar1_09_n2000_s2108.json skip
+[110/320] ar1_09_n2000_s2109.json skip
+[111/320] ar1_09_n2000_s2110.json skip
+[112/320] ar1_09_n2000_s2111.json skip
+[113/320] ar1_09_n2000_s2112.json skip
+[114/320] ar1_09_n2000_s2115.json skip
+[115/320] ar1_09_n2000_s2116.json skip
+[116/320] ar1_09_n2000_s2117.json skip
+[117/320] ar1_09_n2000_s2118.json skip
+[118/320] ar1_09_n2000_s2114.json skip
+[119/320] ar1_09_n2000_s2113.json skip
+[120/320] ar1_09_n2000_s2119.json skip
+[121/320] sinus_n800_s2101.json skip
+[122/320] sinus_n800_s2102.json skip
+[123/320] sinus_n800_s2100.json skip
+[124/320] sinus_n800_s2103.json skip
+[125/320] sinus_n800_s2105.json skip
+[126/320] sinus_n800_s2106.json skip
+[127/320] sinus_n800_s2104.json skip
+[128/320] sinus_n800_s2107.json skip
+[129/320] sinus_n800_s2108.json skip
+[130/320] sinus_n800_s2110.json skip
+[131/320] sinus_n800_s2111.json skip
+[132/320] sinus_n800_s2112.json skip
+[133/320] sinus_n800_s2109.json skip
+[134/320] sinus_n800_s2114.json skip
+[135/320] sinus_n800_s2115.json skip
+[136/320] sinus_n800_s2116.json skip
+[137/320] sinus_n800_s2113.json skip
+[138/320] sinus_n800_s2118.json skip
+[139/320] sinus_n800_s2119.json skip
+[140/320] sinus_n2000_s2101.json skip
+[141/320] sinus_n2000_s2102.json skip
+[142/320] sinus_n2000_s2103.json skip
+[143/320] sinus_n800_s2117.json skip
+[144/320] sinus_n2000_s2100.json skip
+[145/320] sinus_n2000_s2104.json skip
+[146/320] sinus_n2000_s2105.json skip
+[147/320] sinus_n2000_s2107.json skip
+[148/320] sinus_n2000_s2109.json skip
+[149/320] sinus_n2000_s2106.json skip
+[150/320] sinus_n2000_s2108.json skip
+[151/320] sinus_n2000_s2112.json done
+[152/320] sinus_n2000_s2110.json done
+[153/320] sinus_n2000_s2111.json done
+[154/320] sinus_n2000_s2113.json done
+[155/320] sinus_n2000_s2114.json done
+[156/320] sinus_n2000_s2115.json done
+=== 2026-12-20T00:23:07Z phase B ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+phase B : 320 trajectoires (reprenable)
+[1/320] bruit_blanc_n800_s2100.json skip
+[2/320] bruit_blanc_n800_s2101.json skip
+[3/320] bruit_blanc_n800_s2102.json skip
+[4/320] bruit_blanc_n800_s2103.json skip
+[5/320] bruit_blanc_n800_s2104.json skip
+[6/320] bruit_blanc_n800_s2106.json skip
+[7/320] bruit_blanc_n800_s2107.json skip
+[8/320] bruit_blanc_n800_s2108.json skip
+[9/320] bruit_blanc_n800_s2105.json skip
+[10/320] bruit_blanc_n800_s2110.json skip
+[11/320] bruit_blanc_n800_s2109.json skip
+[12/320] bruit_blanc_n800_s2111.json skip
+[13/320] bruit_blanc_n800_s2112.json skip
+[14/320] bruit_blanc_n800_s2113.json skip
+[15/320] bruit_blanc_n800_s2114.json skip
+[16/320] bruit_blanc_n800_s2116.json skip
+[17/320] bruit_blanc_n800_s2117.json skip
+[18/320] bruit_blanc_n800_s2118.json skip
+[19/320] bruit_blanc_n800_s2115.json skip
+[20/320] bruit_blanc_n2000_s2100.json skip
+[21/320] bruit_blanc_n2000_s2101.json skip
+[22/320] bruit_blanc_n2000_s2102.json skip
+[23/320] bruit_blanc_n2000_s2103.json skip
+[24/320] bruit_blanc_n800_s2119.json skip
+[25/320] bruit_blanc_n2000_s2105.json skip
+[26/320] bruit_blanc_n2000_s2106.json skip
+[27/320] bruit_blanc_n2000_s2107.json skip
+[28/320] bruit_blanc_n2000_s2104.json skip
+[29/320] bruit_blanc_n2000_s2108.json skip
+[30/320] bruit_blanc_n2000_s2109.json skip
+[31/320] bruit_blanc_n2000_s2110.json skip
+[32/320] bruit_blanc_n2000_s2111.json skip
+[33/320] bruit_blanc_n2000_s2112.json skip
+[34/320] bruit_blanc_n2000_s2113.json skip
+[35/320] bruit_blanc_n2000_s2114.json skip
+[36/320] bruit_blanc_n2000_s2116.json skip
+[37/320] bruit_blanc_n2000_s2117.json skip
+[38/320] bruit_blanc_n2000_s2115.json skip
+[39/320] bruit_blanc_n2000_s2118.json skip
+[40/320] bruit_blanc_n2000_s2119.json skip
+[41/320] ar1_05_n800_s2100.json skip
+[42/320] ar1_05_n800_s2101.json skip
+[43/320] ar1_05_n800_s2103.json skip
+[44/320] ar1_05_n800_s2104.json skip
+[45/320] ar1_05_n800_s2105.json skip
+[46/320] ar1_05_n800_s2102.json skip
+[47/320] ar1_05_n800_s2106.json skip
+[48/320] ar1_05_n800_s2107.json skip
+[49/320] ar1_05_n800_s2108.json skip
+[50/320] ar1_05_n800_s2109.json skip
+[51/320] ar1_05_n800_s2111.json skip
+[52/320] ar1_05_n800_s2112.json skip
+[53/320] ar1_05_n800_s2113.json skip
+[54/320] ar1_05_n800_s2110.json skip
+[55/320] ar1_05_n800_s2114.json skip
+[56/320] ar1_05_n800_s2115.json skip
+[57/320] ar1_05_n800_s2116.json skip
+[58/320] ar1_05_n800_s2118.json skip
+[59/320] ar1_05_n800_s2119.json skip
+[60/320] ar1_05_n800_s2117.json skip
+[61/320] ar1_05_n2000_s2100.json skip
+[62/320] ar1_05_n2000_s2101.json skip
+[63/320] ar1_05_n2000_s2102.json skip
+[64/320] ar1_05_n2000_s2104.json skip
+[65/320] ar1_05_n2000_s2105.json skip
+[66/320] ar1_05_n2000_s2103.json skip
+[67/320] ar1_05_n2000_s2106.json skip
+[68/320] ar1_05_n2000_s2108.json skip
+[69/320] ar1_05_n2000_s2109.json skip
+[70/320] ar1_05_n2000_s2107.json skip
+[71/320] ar1_05_n2000_s2110.json skip
+[72/320] ar1_05_n2000_s2111.json skip
+[73/320] ar1_05_n2000_s2112.json skip
+[74/320] ar1_05_n2000_s2113.json skip
+[75/320] ar1_05_n2000_s2114.json skip
+[76/320] ar1_05_n2000_s2115.json skip
+[77/320] ar1_05_n2000_s2116.json skip
+[78/320] ar1_05_n2000_s2117.json skip
+[79/320] ar1_05_n2000_s2119.json skip
+[80/320] ar1_05_n2000_s2118.json skip
+[81/320] ar1_09_n800_s2101.json skip
+[82/320] ar1_09_n800_s2102.json skip
+[83/320] ar1_09_n800_s2103.json skip
+[84/320] ar1_09_n800_s2100.json skip
+[85/320] ar1_09_n800_s2106.json skip
+[86/320] ar1_09_n800_s2105.json skip
+[87/320] ar1_09_n800_s2107.json skip
+[88/320] ar1_09_n800_s2108.json skip
+[89/320] ar1_09_n800_s2104.json skip
+[90/320] ar1_09_n800_s2110.json skip
+[91/320] ar1_09_n800_s2111.json skip
+[92/320] ar1_09_n800_s2109.json skip
+[93/320] ar1_09_n800_s2112.json skip
+[94/320] ar1_09_n800_s2114.json skip
+[95/320] ar1_09_n800_s2115.json skip
+[96/320] ar1_09_n800_s2113.json skip
+[97/320] ar1_09_n800_s2116.json skip
+[98/320] ar1_09_n800_s2117.json skip
+[99/320] ar1_09_n800_s2118.json skip
+[100/320] ar1_09_n800_s2119.json skip
+[101/320] ar1_09_n2000_s2100.json skip
+[102/320] ar1_09_n2000_s2101.json skip
+[103/320] ar1_09_n2000_s2103.json skip
+[104/320] ar1_09_n2000_s2104.json skip
+[105/320] ar1_09_n2000_s2102.json skip
+[106/320] ar1_09_n2000_s2105.json skip
+[107/320] ar1_09_n2000_s2106.json skip
+[108/320] ar1_09_n2000_s2107.json skip
+[109/320] ar1_09_n2000_s2109.json skip
+[110/320] ar1_09_n2000_s2108.json skip
+[111/320] ar1_09_n2000_s2111.json skip
+[112/320] ar1_09_n2000_s2110.json skip
+[113/320] ar1_09_n2000_s2113.json skip
+[114/320] ar1_09_n2000_s2112.json skip
+[115/320] ar1_09_n2000_s2114.json skip
+[116/320] ar1_09_n2000_s2116.json skip
+[117/320] ar1_09_n2000_s2117.json skip
+[118/320] ar1_09_n2000_s2115.json skip
+[119/320] ar1_09_n2000_s2119.json skip
+[120/320] sinus_n800_s2100.json skip
+[121/320] ar1_09_n2000_s2118.json skip
+[122/320] sinus_n800_s2101.json skip
+[123/320] sinus_n800_s2103.json skip
+[124/320] sinus_n800_s2104.json skip
+[125/320] sinus_n800_s2105.json skip
+[126/320] sinus_n800_s2102.json skip
+[127/320] sinus_n800_s2106.json skip
+[128/320] sinus_n800_s2108.json skip
+[129/320] sinus_n800_s2109.json skip
+[130/320] sinus_n800_s2107.json skip
+[131/320] sinus_n800_s2110.json skip
+[132/320] sinus_n800_s2111.json skip
+[133/320] sinus_n800_s2112.json skip
+[134/320] sinus_n800_s2113.json skip
+[135/320] sinus_n800_s2115.json skip
+[136/320] sinus_n800_s2116.json skip
+[137/320] sinus_n800_s2117.json skip
+[138/320] sinus_n800_s2114.json skip
+[139/320] sinus_n800_s2119.json skip
+[140/320] sinus_n2000_s2100.json skip
+[141/320] sinus_n2000_s2101.json skip
+[142/320] sinus_n800_s2118.json skip
+[143/320] sinus_n2000_s2102.json skip
+[144/320] sinus_n2000_s2103.json skip
+[145/320] sinus_n2000_s2104.json skip
+[146/320] sinus_n2000_s2105.json skip
+[147/320] sinus_n2000_s2107.json skip
+[148/320] sinus_n2000_s2108.json skip
+[149/320] sinus_n2000_s2109.json skip
+[150/320] sinus_n2000_s2106.json skip
+[151/320] sinus_n2000_s2111.json skip
+[152/320] sinus_n2000_s2112.json skip
+[153/320] sinus_n2000_s2113.json skip
+[154/320] sinus_n2000_s2110.json skip
+[155/320] sinus_n2000_s2114.json skip
+[156/320] sinus_n2000_s2115.json skip
+[157/320] sinus_n2000_s2118.json done
+[158/320] sinus_n2000_s2119.json skip
+[159/320] lorenz_n800_s2100.json skip
+[160/320] lorenz_n800_s2101.json skip
+[161/320] lorenz_n800_s2102.json skip
+[162/320] lorenz_n800_s2103.json skip
+[163/320] lorenz_n800_s2104.json skip
+[164/320] lorenz_n800_s2105.json skip
+[165/320] lorenz_n800_s2106.json skip
+[166/320] lorenz_n800_s2107.json skip
+[167/320] lorenz_n800_s2108.json skip
+[168/320] sinus_n2000_s2117.json done
+[169/320] sinus_n2000_s2116.json done
+[170/320] lorenz_n800_s2109.json done
+[171/320] lorenz_n800_s2111.json done
+[172/320] lorenz_n800_s2110.json done
+[173/320] lorenz_n800_s2112.json done
+[174/320] lorenz_n800_s2113.json done
+[175/320] lorenz_n800_s2114.json done
+[176/320] lorenz_n800_s2115.json done
+[177/320] lorenz_n800_s2116.json done
+[178/320] lorenz_n800_s2117.json done
+[179/320] lorenz_n2000_s2100.json skip
+[180/320] lorenz_n800_s2118.json done
+[181/320] lorenz_n800_s2119.json done
+[182/320] lorenz_n2000_s2101.json done
+[183/320] lorenz_n2000_s2102.json done
+[184/320] lorenz_n2000_s2103.json done
+[185/320] lorenz_n2000_s2104.json done
+[186/320] lorenz_n2000_s2105.json done
+=== 2026-12-20T02:05:06Z phase B ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+phase B : 320 trajectoires (reprenable)
+[1/320] bruit_blanc_n800_s2100.json skip
+[2/320] bruit_blanc_n800_s2102.json skip
+[3/320] bruit_blanc_n800_s2103.json skip
+[4/320] bruit_blanc_n800_s2104.json skip
+[5/320] bruit_blanc_n800_s2101.json skip
+[6/320] bruit_blanc_n800_s2105.json skip
+[7/320] bruit_blanc_n800_s2107.json skip
+[8/320] bruit_blanc_n800_s2108.json skip
+[9/320] bruit_blanc_n800_s2109.json skip
+[10/320] bruit_blanc_n800_s2110.json skip
+[11/320] bruit_blanc_n800_s2111.json skip
+[12/320] bruit_blanc_n800_s2112.json skip
+[13/320] bruit_blanc_n800_s2113.json skip
+[14/320] bruit_blanc_n800_s2106.json skip
+[15/320] bruit_blanc_n800_s2114.json skip
+[16/320] bruit_blanc_n800_s2115.json skip
+[17/320] bruit_blanc_n800_s2116.json skip
+[18/320] bruit_blanc_n800_s2117.json skip
+[19/320] bruit_blanc_n800_s2118.json skip
+[20/320] bruit_blanc_n2000_s2100.json skip
+[21/320] bruit_blanc_n2000_s2101.json skip
+[22/320] bruit_blanc_n800_s2119.json skip
+[23/320] bruit_blanc_n2000_s2103.json skip
+[24/320] bruit_blanc_n2000_s2104.json skip
+[25/320] bruit_blanc_n2000_s2105.json skip
+[26/320] bruit_blanc_n2000_s2102.json skip
+[27/320] bruit_blanc_n2000_s2106.json skip
+[28/320] bruit_blanc_n2000_s2107.json skip
+[29/320] bruit_blanc_n2000_s2108.json skip
+[30/320] bruit_blanc_n2000_s2109.json skip
+[31/320] bruit_blanc_n2000_s2110.json skip
+[32/320] bruit_blanc_n2000_s2111.json skip
+[33/320] bruit_blanc_n2000_s2112.json skip
+[34/320] bruit_blanc_n2000_s2113.json skip
+[35/320] bruit_blanc_n2000_s2115.json skip
+[36/320] bruit_blanc_n2000_s2116.json skip
+[37/320] bruit_blanc_n2000_s2117.json skip
+[38/320] bruit_blanc_n2000_s2114.json skip
+[39/320] bruit_blanc_n2000_s2119.json skip
+[40/320] ar1_05_n800_s2100.json skip
+[41/320] ar1_05_n800_s2101.json skip
+[42/320] bruit_blanc_n2000_s2118.json skip
+[43/320] ar1_05_n800_s2102.json skip
+[44/320] ar1_05_n800_s2103.json skip
+[45/320] ar1_05_n800_s2104.json skip
+[46/320] ar1_05_n800_s2105.json skip
+[47/320] ar1_05_n800_s2107.json skip
+[48/320] ar1_05_n800_s2108.json skip
+[49/320] ar1_05_n800_s2109.json skip
+[50/320] ar1_05_n800_s2106.json skip
+[51/320] ar1_05_n800_s2110.json skip
+[52/320] ar1_05_n800_s2111.json skip
+[53/320] ar1_05_n800_s2112.json skip
+[54/320] ar1_05_n800_s2113.json skip
+[55/320] ar1_05_n800_s2115.json skip
+[56/320] ar1_05_n800_s2116.json skip
+[57/320] ar1_05_n800_s2117.json skip
+[58/320] ar1_05_n800_s2114.json skip
+[59/320] ar1_05_n800_s2119.json skip
+[60/320] ar1_05_n2000_s2100.json skip
+[61/320] ar1_05_n2000_s2101.json skip
+[62/320] ar1_05_n800_s2118.json skip
+[63/320] ar1_05_n2000_s2103.json skip
+[64/320] ar1_05_n2000_s2104.json skip
+[65/320] ar1_05_n2000_s2102.json skip
+[66/320] ar1_05_n2000_s2105.json skip
+[67/320] ar1_05_n2000_s2107.json skip
+[68/320] ar1_05_n2000_s2108.json skip
+[69/320] ar1_05_n2000_s2106.json skip
+[70/320] ar1_05_n2000_s2109.json skip
+[71/320] ar1_05_n2000_s2110.json skip
+[72/320] ar1_05_n2000_s2111.json skip
+[73/320] ar1_05_n2000_s2112.json skip
+[74/320] ar1_05_n2000_s2114.json skip
+[75/320] ar1_05_n2000_s2115.json skip
+[76/320] ar1_05_n2000_s2116.json skip
+[77/320] ar1_05_n2000_s2113.json skip
+[78/320] ar1_05_n2000_s2118.json skip
+[79/320] ar1_05_n2000_s2119.json skip
+[80/320] ar1_09_n800_s2100.json skip
+[81/320] ar1_05_n2000_s2117.json skip
+[82/320] ar1_09_n800_s2102.json skip
+[83/320] ar1_09_n800_s2103.json skip
+[84/320] ar1_09_n800_s2101.json skip
+[85/320] ar1_09_n800_s2104.json skip
+[86/320] ar1_09_n800_s2105.json skip
+[87/320] ar1_09_n800_s2107.json skip
+[88/320] ar1_09_n800_s2108.json skip
+[89/320] ar1_09_n800_s2109.json skip
+[90/320] ar1_09_n800_s2110.json skip
+[91/320] ar1_09_n800_s2106.json skip
+[92/320] ar1_09_n800_s2112.json skip
+[93/320] ar1_09_n800_s2113.json skip
+[94/320] ar1_09_n800_s2114.json skip
+[95/320] ar1_09_n800_s2115.json skip
+[96/320] ar1_09_n800_s2111.json skip
+[97/320] ar1_09_n800_s2117.json skip
+[98/320] ar1_09_n800_s2118.json skip
+[99/320] ar1_09_n800_s2119.json skip
+[100/320] ar1_09_n800_s2116.json skip
+[101/320] ar1_09_n2000_s2102.json skip
+[102/320] ar1_09_n2000_s2100.json skip
+[103/320] ar1_09_n2000_s2103.json skip
+[104/320] ar1_09_n2000_s2104.json skip
+[105/320] ar1_09_n2000_s2106.json skip
+[106/320] ar1_09_n2000_s2107.json skip
+[107/320] ar1_09_n2000_s2101.json skip
+[108/320] ar1_09_n2000_s2105.json skip
+[109/320] ar1_09_n2000_s2109.json skip
+[110/320] ar1_09_n2000_s2110.json skip
+[111/320] ar1_09_n2000_s2108.json skip
+[112/320] ar1_09_n2000_s2111.json skip
+[113/320] ar1_09_n2000_s2112.json skip
+[114/320] ar1_09_n2000_s2113.json skip
+[115/320] ar1_09_n2000_s2114.json skip
+[116/320] ar1_09_n2000_s2115.json skip
+[117/320] ar1_09_n2000_s2116.json skip
+[118/320] ar1_09_n2000_s2117.json skip
+[119/320] ar1_09_n2000_s2118.json skip
+[120/320] ar1_09_n2000_s2119.json skip
+[121/320] sinus_n800_s2100.json skip
+[122/320] sinus_n800_s2102.json skip
+[123/320] sinus_n800_s2103.json skip
+[124/320] sinus_n800_s2104.json skip
+[125/320] sinus_n800_s2105.json skip
+[126/320] sinus_n800_s2106.json skip
+[127/320] sinus_n800_s2108.json skip
+[128/320] sinus_n800_s2109.json skip
+[129/320] sinus_n800_s2101.json skip
+[130/320] sinus_n800_s2107.json skip
+[131/320] sinus_n800_s2110.json skip
+[132/320] sinus_n800_s2111.json skip
+[133/320] sinus_n800_s2112.json skip
+[134/320] sinus_n800_s2113.json skip
+[135/320] sinus_n800_s2116.json skip
+[136/320] sinus_n800_s2117.json skip
+[137/320] sinus_n800_s2115.json skip
+[138/320] sinus_n800_s2114.json skip
+[139/320] sinus_n800_s2118.json skip
+[140/320] sinus_n800_s2119.json skip
+[141/320] sinus_n2000_s2100.json skip
+[142/320] sinus_n2000_s2101.json skip
+[143/320] sinus_n2000_s2102.json skip
+[144/320] sinus_n2000_s2103.json skip
+[145/320] sinus_n2000_s2106.json skip
+[146/320] sinus_n2000_s2107.json skip
+[147/320] sinus_n2000_s2105.json skip
+[148/320] sinus_n2000_s2104.json skip
+[149/320] sinus_n2000_s2109.json skip
+[150/320] sinus_n2000_s2108.json skip
+[151/320] sinus_n2000_s2110.json skip
+[152/320] sinus_n2000_s2111.json skip
+[153/320] sinus_n2000_s2113.json skip
+[154/320] sinus_n2000_s2112.json skip
+[155/320] sinus_n2000_s2114.json skip
+[156/320] sinus_n2000_s2115.json skip
+[157/320] sinus_n2000_s2116.json skip
+[158/320] sinus_n2000_s2117.json skip
+[159/320] sinus_n2000_s2119.json skip
+[160/320] lorenz_n800_s2100.json skip
+[161/320] lorenz_n800_s2101.json skip
+[162/320] sinus_n2000_s2118.json skip
+[163/320] lorenz_n800_s2102.json skip
+[164/320] lorenz_n800_s2103.json skip
+[165/320] lorenz_n800_s2104.json skip
+[166/320] lorenz_n800_s2105.json skip
+[167/320] lorenz_n800_s2106.json skip
+[168/320] lorenz_n800_s2108.json skip
+[169/320] lorenz_n800_s2109.json skip
+[170/320] lorenz_n800_s2107.json skip
+[171/320] lorenz_n800_s2110.json skip
+[172/320] lorenz_n800_s2111.json skip
+[173/320] lorenz_n800_s2112.json skip
+[174/320] lorenz_n800_s2113.json skip
+[175/320] lorenz_n800_s2114.json skip
+[176/320] lorenz_n800_s2116.json skip
+[177/320] lorenz_n800_s2117.json skip
+[178/320] lorenz_n800_s2115.json skip
+[179/320] lorenz_n800_s2118.json skip
+[180/320] lorenz_n2000_s2100.json skip
+[181/320] lorenz_n2000_s2101.json skip
+[182/320] lorenz_n800_s2119.json skip
+[183/320] lorenz_n2000_s2102.json skip
+[184/320] lorenz_n2000_s2103.json skip
+[185/320] lorenz_n2000_s2104.json skip
+[186/320] lorenz_n2000_s2105.json skip
+[187/320] lorenz_n2000_s2108.json done
+[188/320] lorenz_n2000_s2106.json done
+[189/320] lorenz_n2000_s2107.json done
+[190/320] lorenz_n2000_s2109.json done
+[191/320] lorenz_n2000_s2112.json done
+[192/320] lorenz_n2000_s2110.json done
+[193/320] lorenz_n2000_s2111.json done
+[194/320] lorenz_n2000_s2113.json done
+[195/320] lorenz_n2000_s2115.json done
+[196/320] lorenz_n2000_s2114.json done
+[197/320] lorenz_n2000_s2118.json done
+[198/320] lorenz_n2000_s2116.json done
+[199/320] logistique_n800_s2100.json skip
+[200/320] lorenz_n2000_s2117.json done
+[201/320] logistique_n800_s2102.json done
+[202/320] logistique_n800_s2101.json done
+[203/320] logistique_n800_s2103.json done
+[204/320] logistique_n800_s2104.json done
+[205/320] lorenz_n2000_s2119.json done
+[206/320] logistique_n800_s2105.json done
+[207/320] logistique_n800_s2106.json done
+[208/320] logistique_n800_s2107.json done
+[209/320] logistique_n800_s2108.json done
+[210/320] logistique_n800_s2109.json done
+[211/320] logistique_n800_s2110.json done
+=== 2026-12-20T04:02:06Z phase B ===
+SHA candidate : a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04
+SHA protocole : 0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2
+portes SHA OK
+distinctivité OK (60 séries déterministes)
+phase B : 320 trajectoires (reprenable)
+[1/320] bruit_blanc_n800_s2100.json skip
+[2/320] bruit_blanc_n800_s2101.json skip
+[3/320] bruit_blanc_n800_s2102.json skip
+[4/320] bruit_blanc_n800_s2103.json skip
+[5/320] bruit_blanc_n800_s2105.json skip
+[6/320] bruit_blanc_n800_s2104.json skip
+[7/320] bruit_blanc_n800_s2106.json skip
+[8/320] bruit_blanc_n800_s2107.json skip
+[9/320] bruit_blanc_n800_s2109.json skip
+[10/320] bruit_blanc_n800_s2108.json skip
+[11/320] bruit_blanc_n800_s2110.json skip
+[12/320] bruit_blanc_n800_s2111.json skip
+[13/320] bruit_blanc_n800_s2112.json skip
+[14/320] bruit_blanc_n800_s2113.json skip
+[15/320] bruit_blanc_n800_s2115.json skip
+[16/320] bruit_blanc_n800_s2114.json skip
+[17/320] bruit_blanc_n800_s2116.json skip
+[18/320] bruit_blanc_n800_s2117.json skip
+[19/320] bruit_blanc_n800_s2119.json skip
+[20/320] bruit_blanc_n800_s2118.json skip
+[21/320] bruit_blanc_n2000_s2100.json skip
+[22/320] bruit_blanc_n2000_s2101.json skip
+[23/320] bruit_blanc_n2000_s2102.json skip
+[24/320] bruit_blanc_n2000_s2103.json skip
+[25/320] bruit_blanc_n2000_s2104.json skip
+[26/320] bruit_blanc_n2000_s2105.json skip
+[27/320] bruit_blanc_n2000_s2106.json skip
+[28/320] bruit_blanc_n2000_s2108.json skip
+[29/320] bruit_blanc_n2000_s2107.json skip
+[30/320] bruit_blanc_n2000_s2109.json skip
+[31/320] bruit_blanc_n2000_s2111.json skip
+[32/320] bruit_blanc_n2000_s2110.json skip
+[33/320] bruit_blanc_n2000_s2112.json skip
+[34/320] bruit_blanc_n2000_s2113.json skip
+[35/320] bruit_blanc_n2000_s2114.json skip
+[36/320] bruit_blanc_n2000_s2115.json skip
+[37/320] bruit_blanc_n2000_s2116.json skip
+[38/320] bruit_blanc_n2000_s2117.json skip
+[39/320] bruit_blanc_n2000_s2118.json skip
+[40/320] ar1_05_n800_s2101.json skip
+[41/320] bruit_blanc_n2000_s2119.json skip
+[42/320] ar1_05_n800_s2100.json skip
+[43/320] ar1_05_n800_s2102.json skip
+[44/320] ar1_05_n800_s2103.json skip
+[45/320] ar1_05_n800_s2105.json skip
+[46/320] ar1_05_n800_s2106.json skip
+[47/320] ar1_05_n800_s2104.json skip
+[48/320] ar1_05_n800_s2107.json skip
+[49/320] ar1_05_n800_s2109.json skip
+[50/320] ar1_05_n800_s2110.json skip
+[51/320] ar1_05_n800_s2108.json skip
+[52/320] ar1_05_n800_s2111.json skip
+[53/320] ar1_05_n800_s2113.json skip
+[54/320] ar1_05_n800_s2112.json skip
+[55/320] ar1_05_n800_s2114.json skip
+[56/320] ar1_05_n800_s2115.json skip
+[57/320] ar1_05_n800_s2117.json skip
+[58/320] ar1_05_n800_s2116.json skip
+[59/320] ar1_05_n800_s2118.json skip
+[60/320] ar1_05_n2000_s2100.json skip
+[61/320] ar1_05_n800_s2119.json skip
+[62/320] ar1_05_n2000_s2101.json skip
+[63/320] ar1_05_n2000_s2102.json skip
+[64/320] ar1_05_n2000_s2103.json skip
+[65/320] ar1_05_n2000_s2106.json skip
+[66/320] ar1_05_n2000_s2104.json skip
+[67/320] ar1_05_n2000_s2105.json skip
+[68/320] ar1_05_n2000_s2107.json skip
+[69/320] ar1_05_n2000_s2108.json skip
+[70/320] ar1_05_n2000_s2109.json skip
+[71/320] ar1_05_n2000_s2110.json skip
+[72/320] ar1_05_n2000_s2111.json skip
+[73/320] ar1_05_n2000_s2112.json skip
+[74/320] ar1_05_n2000_s2114.json skip
+[75/320] ar1_05_n2000_s2113.json skip
+[76/320] ar1_05_n2000_s2115.json skip
+[77/320] ar1_05_n2000_s2116.json skip
+[78/320] ar1_05_n2000_s2118.json skip
+[79/320] ar1_05_n2000_s2117.json skip
+[80/320] ar1_05_n2000_s2119.json skip
+[81/320] ar1_09_n800_s2100.json skip
+[82/320] ar1_09_n800_s2101.json skip
+[83/320] ar1_09_n800_s2102.json skip
+[84/320] ar1_09_n800_s2103.json skip
+[85/320] ar1_09_n800_s2104.json skip
+[86/320] ar1_09_n800_s2105.json skip
+[87/320] ar1_09_n800_s2107.json skip
+[88/320] ar1_09_n800_s2106.json skip
+[89/320] ar1_09_n800_s2108.json skip
+[90/320] ar1_09_n800_s2109.json skip
+[91/320] ar1_09_n800_s2110.json skip
+[92/320] ar1_09_n800_s2111.json skip
+[93/320] ar1_09_n800_s2112.json skip
+[94/320] ar1_09_n800_s2113.json skip
+[95/320] ar1_09_n800_s2114.json skip
+[96/320] ar1_09_n800_s2115.json skip
+[97/320] ar1_09_n800_s2117.json skip
+[98/320] ar1_09_n800_s2118.json skip
+[99/320] ar1_09_n800_s2119.json skip
+[100/320] ar1_09_n800_s2116.json skip
+[101/320] ar1_09_n2000_s2100.json skip
+[102/320] ar1_09_n2000_s2101.json skip
+[103/320] ar1_09_n2000_s2102.json skip
+[104/320] ar1_09_n2000_s2103.json skip
+[105/320] ar1_09_n2000_s2104.json skip
+[106/320] ar1_09_n2000_s2105.json skip
+[107/320] ar1_09_n2000_s2106.json skip
+[108/320] ar1_09_n2000_s2107.json skip
+[109/320] ar1_09_n2000_s2108.json skip
+[110/320] ar1_09_n2000_s2109.json skip
+[111/320] ar1_09_n2000_s2111.json skip
+[112/320] ar1_09_n2000_s2110.json skip
+[113/320] ar1_09_n2000_s2112.json skip
+[114/320] ar1_09_n2000_s2113.json skip
+[115/320] ar1_09_n2000_s2114.json skip
+[116/320] ar1_09_n2000_s2115.json skip
+[117/320] ar1_09_n2000_s2117.json skip
+[118/320] ar1_09_n2000_s2116.json skip
+[119/320] ar1_09_n2000_s2118.json skip
+[120/320] ar1_09_n2000_s2119.json skip
+[121/320] sinus_n800_s2100.json skip
+[122/320] sinus_n800_s2101.json skip
+[123/320] sinus_n800_s2102.json skip
+[124/320] sinus_n800_s2103.json skip
+[125/320] sinus_n800_s2105.json skip
+[126/320] sinus_n800_s2104.json skip
+[127/320] sinus_n800_s2106.json skip
+[128/320] sinus_n800_s2108.json skip
+[129/320] sinus_n800_s2107.json skip
+[130/320] sinus_n800_s2109.json skip
+[131/320] sinus_n800_s2110.json skip
+[132/320] sinus_n800_s2112.json skip
+[133/320] sinus_n800_s2111.json skip
+[134/320] sinus_n800_s2113.json skip
+[135/320] sinus_n800_s2115.json skip
+[136/320] sinus_n800_s2116.json skip
+[137/320] sinus_n800_s2114.json skip
+[138/320] sinus_n800_s2118.json skip
+[139/320] sinus_n800_s2119.json skip
+[140/320] sinus_n800_s2117.json skip
+[141/320] sinus_n2000_s2100.json skip
+[142/320] sinus_n2000_s2101.json skip
+[143/320] sinus_n2000_s2102.json skip
+[144/320] sinus_n2000_s2104.json skip
+[145/320] sinus_n2000_s2103.json skip
+[146/320] sinus_n2000_s2105.json skip
+[147/320] sinus_n2000_s2106.json skip
+[148/320] sinus_n2000_s2108.json skip
+[149/320] sinus_n2000_s2107.json skip
+[150/320] sinus_n2000_s2109.json skip
+[151/320] sinus_n2000_s2111.json skip
+[152/320] sinus_n2000_s2110.json skip
+[153/320] sinus_n2000_s2112.json skip
+[154/320] sinus_n2000_s2113.json skip
+[155/320] sinus_n2000_s2114.json skip
+[156/320] sinus_n2000_s2115.json skip
+[157/320] sinus_n2000_s2116.json skip
+[158/320] sinus_n2000_s2119.json skip
+[159/320] sinus_n2000_s2118.json skip
+[160/320] sinus_n2000_s2117.json skip
+[161/320] lorenz_n800_s2100.json skip
+[162/320] lorenz_n800_s2101.json skip
+[163/320] lorenz_n800_s2102.json skip
+[164/320] lorenz_n800_s2103.json skip
+[165/320] lorenz_n800_s2104.json skip
+[166/320] lorenz_n800_s2106.json skip
+[167/320] lorenz_n800_s2105.json skip
+[168/320] lorenz_n800_s2107.json skip
+[169/320] lorenz_n800_s2108.json skip
+[170/320] lorenz_n800_s2109.json skip
+[171/320] lorenz_n800_s2110.json skip
+[172/320] lorenz_n800_s2111.json skip
+[173/320] lorenz_n800_s2113.json skip
+[174/320] lorenz_n800_s2112.json skip
+[175/320] lorenz_n800_s2114.json skip
+[176/320] lorenz_n800_s2115.json skip
+[177/320] lorenz_n800_s2116.json skip
+[178/320] lorenz_n800_s2117.json skip
+[179/320] lorenz_n800_s2118.json skip
+[180/320] lorenz_n800_s2119.json skip
+[181/320] lorenz_n2000_s2100.json skip
+[182/320] lorenz_n2000_s2101.json skip
+[183/320] lorenz_n2000_s2102.json skip
+[184/320] lorenz_n2000_s2103.json skip
+[185/320] lorenz_n2000_s2104.json skip
+[186/320] lorenz_n2000_s2106.json skip
+[187/320] lorenz_n2000_s2105.json skip
+[188/320] lorenz_n2000_s2107.json skip
+[189/320] lorenz_n2000_s2108.json skip
+[190/320] lorenz_n2000_s2110.json skip
+[191/320] lorenz_n2000_s2109.json skip
+[192/320] lorenz_n2000_s2111.json skip
+[193/320] lorenz_n2000_s2112.json skip
+[194/320] lorenz_n2000_s2114.json skip
+[195/320] lorenz_n2000_s2113.json skip
+[196/320] lorenz_n2000_s2115.json skip
+[197/320] lorenz_n2000_s2116.json skip
+[198/320] lorenz_n2000_s2117.json skip
+[199/320] lorenz_n2000_s2118.json skip
+[200/320] lorenz_n2000_s2119.json skip
+[201/320] logistique_n800_s2100.json skip
+[202/320] logistique_n800_s2101.json skip
+[203/320] logistique_n800_s2102.json skip
+[204/320] logistique_n800_s2103.json skip
+[205/320] logistique_n800_s2104.json skip
+[206/320] logistique_n800_s2105.json skip
+[207/320] logistique_n800_s2107.json skip
+[208/320] logistique_n800_s2106.json skip
+[209/320] logistique_n800_s2108.json skip
+[210/320] logistique_n800_s2109.json skip
+[211/320] logistique_n800_s2110.json skip
+[212/320] logistique_n800_s2113.json done
+[213/320] logistique_n800_s2112.json done
+[214/320] logistique_n800_s2111.json done
+[215/320] logistique_n800_s2115.json done
+[216/320] logistique_n800_s2114.json done
+[217/320] logistique_n800_s2116.json done
+[218/320] logistique_n800_s2117.json done
+[219/320] logistique_n2000_s2100.json skip
+[220/320] logistique_n800_s2119.json done
+[221/320] logistique_n800_s2118.json done
+[222/320] logistique_n2000_s2101.json done
+[223/320] logistique_n2000_s2102.json done
+[224/320] logistique_n2000_s2103.json done
+[225/320] logistique_n2000_s2104.json done
+[226/320] logistique_n2000_s2106.json done
+[227/320] logistique_n2000_s2105.json done
+[228/320] logistique_n2000_s2108.json done
+[229/320] logistique_n2000_s2107.json done
+[230/320] logistique_n2000_s2109.json done
+[231/320] logistique_n2000_s2111.json done
+[232/320] logistique_n2000_s2110.json done
+[233/320] logistique_n2000_s2112.json done
+[234/320] logistique_n2000_s2113.json done
+[235/320] logistique_n2000_s2114.json done
+[236/320] logistique_n2000_s2115.json done
+[237/320] logistique_n2000_s2116.json done
+[238/320] logistique_n2000_s2117.json done
+[239/320] cube3_n800_s2100.json skip
+[240/320] cube3_n800_s2101.json done
+[241/320] cube3_n800_s2102.json done
+[242/320] cube3_n800_s2103.json done
+[243/320] cube3_n800_s2104.json done
+[244/320] cube3_n800_s2105.json done
+[245/320] cube3_n800_s2106.json done
+[246/320] cube3_n800_s2107.json done
+[247/320] cube3_n800_s2108.json done
+[248/320] cube3_n800_s2109.json done
+[249/320] cube3_n800_s2110.json done
+[250/320] cube3_n800_s2111.json done
+[251/320] cube3_n800_s2112.json done
+[252/320] cube3_n800_s2113.json done
+[253/320] cube3_n800_s2114.json done
+[254/320] cube3_n800_s2115.json done
+[255/320] cube3_n800_s2116.json done
+[256/320] cube3_n800_s2117.json done
+[257/320] cube3_n800_s2118.json done
+[258/320] cube3_n800_s2119.json done
+[259/320] cube3_n2000_s2100.json skip
+[260/320] cube3_n2000_s2101.json done
+[261/320] cube3_n2000_s2102.json done
+[262/320] logistique_n2000_s2118.json done
+[263/320] cube3_n2000_s2103.json done
+[264/320] cube3_n2000_s2105.json done
+[265/320] cube3_n2000_s2104.json done
+[266/320] cube3_n2000_s2106.json done
+[267/320] cube3_n2000_s2108.json done
+[268/320] cube3_n2000_s2107.json done
+[269/320] cube3_n2000_s2110.json done
+[270/320] cube3_n2000_s2109.json done
+[271/320] cube3_n2000_s2111.json done
+[272/320] cube3_n2000_s2113.json done
+[273/320] cube3_n2000_s2112.json done
+[274/320] cube3_n2000_s2115.json done
+[275/320] cube3_n2000_s2114.json done
+[276/320] cube3_n2000_s2116.json done
+[277/320] cube3_n2000_s2117.json done
+[278/320] cube3_n2000_s2118.json done
+[279/320] cube4_n800_s2100.json skip
+[280/320] cube3_n2000_s2119.json done
+[281/320] cube4_n800_s2102.json done
+[282/320] cube4_n800_s2103.json done
+[283/320] cube4_n800_s2101.json done
+[284/320] cube4_n800_s2104.json done
+[285/320] cube4_n800_s2106.json done
+[286/320] cube4_n800_s2105.json done
+[287/320] cube4_n800_s2107.json done
+[288/320] cube4_n800_s2108.json done
+[289/320] cube4_n800_s2109.json done
+[290/320] cube4_n800_s2110.json done
+[291/320] cube4_n800_s2111.json done
+[292/320] cube4_n800_s2113.json done
+[293/320] cube4_n800_s2112.json done
+[294/320] cube4_n800_s2114.json done
+[295/320] cube4_n800_s2115.json done
+[296/320] cube4_n800_s2117.json done
+[297/320] cube4_n800_s2116.json done
+[298/320] cube4_n800_s2118.json done
+[299/320] cube4_n2000_s2100.json skip
+[300/320] cube4_n800_s2119.json done
+[301/320] cube4_n2000_s2101.json done
+[302/320] cube4_n2000_s2102.json done
+[303/320] cube4_n2000_s2103.json done
+[304/320] cube4_n2000_s2104.json done
+[305/320] cube4_n2000_s2105.json done
+[306/320] cube4_n2000_s2106.json done
+[307/320] logistique_n2000_s2119.json done
+[308/320] cube4_n2000_s2108.json done
+[309/320] cube4_n2000_s2107.json done
+[310/320] cube4_n2000_s2110.json done
+[311/320] cube4_n2000_s2109.json done
+[312/320] cube4_n2000_s2112.json done
+[313/320] cube4_n2000_s2111.json done
+[314/320] cube4_n2000_s2113.json done
+[315/320] cube4_n2000_s2114.json done
+[316/320] cube4_n2000_s2115.json done
+[317/320] cube4_n2000_s2116.json done
+[318/320] cube4_n2000_s2118.json done
+[319/320] cube4_n2000_s2119.json done
+[320/320] cube4_n2000_s2117.json done
+checkpoints présents : 320/320
+LOT TERMINÉ 320/320

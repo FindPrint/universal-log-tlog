@@ -1,0 +1,302 @@
+{
+  "axe-rot-r0-b0": {
+    "fichier": "axe-rot-r0-b0.zip",
+    "sha256": "8795ab2e0d4769c194fbee9b502ab5a7c6da2edb320c68b2d214d123f12ea602",
+    "octets": 21420302
+  },
+  "axe-rot-r0-b1": {
+    "fichier": "axe-rot-r0-b1.zip",
+    "sha256": "bea012b854ced07f1489bba2ff3ec7f1ef1326ecff2f52239ba98377dbf54643",
+    "octets": 20229407
+  },
+  "axe-rot-r0-b2": {
+    "fichier": "axe-rot-r0-b2.zip",
+    "sha256": "b202db7d7bb6f3ddf4406c4e0afdcfb5f01a7592fc4487905dea2ebccf04dd83",
+    "octets": 20289342
+  },
+  "axe-rot-r0-b3": {
+    "fichier": "axe-rot-r0-b3.zip",
+    "sha256": "3fcd6184add6262be902d8778933c71355e94c1860aa42fce823f442f402699b",
+    "octets": 20339825
+  },
+  "axe-rot-r0-b4": {
+    "fichier": "axe-rot-r0-b4.zip",
+    "sha256": "410259ab17384e73576b40028e1d81c1be230d68f312ce73c94036d5d04cfd21",
+    "octets": 20318521
+  },
+  "axe-rot-r0-b5": {
+    "fichier": "axe-rot-r0-b5.zip",
+    "sha256": "1067f3325928f80c8cc28edef0e0801e8f3b9ec19e81805dd9e7ac2f1b82d2fa",
+    "octets": 20308368
+  },
+  "axe-rot-r0-b6": {
+    "fichier": "axe-rot-r0-b6.zip",
+    "sha256": "1a5f7e5c7da9e140cd5f02c621896ade8fa027d3e6943c3872aae449d2caf535",
+    "octets": 20389432
+  },
+  "axe-rot-r0-b7": {
+    "fichier": "axe-rot-r0-b7.zip",
+    "sha256": "482921247c9fc5fa953a8b59f379b8a95c2e20706a70c92985a7fd8bc7251de4",
+    "octets": 20277197
+  },
+  "axe-rot-r0-b8": {
+    "fichier": "axe-rot-r0-b8.zip",
+    "sha256": "1d8bcdf26a564a7e7f7a3c9c0b28ba840d8310f4811500c3c5b33ad041c6ef3b",
+    "octets": 20337510
+  },
+  "axe-rot-r0-b9": {
+    "fichier": "axe-rot-r0-b9.zip",
+    "sha256": "691d0d28424dc9f9311d07c1ef0b88b76765205b1a2b560e372688e88aa76fa3",
+    "octets": 20366665
+  },
+  "axe-rot-r1-b0": {
+    "fichier": "axe-rot-r1-b0.zip",
+    "sha256": "a4b5d3918a921433c99a9cb869dbd22bbebf5df4955a3e2a20bc085e0f5489a3",
+    "octets": 21261483
+  },
+  "axe-rot-r1-b1": {
+    "fichier": "axe-rot-r1-b1.zip",
+    "sha256": "169a02bdd00145712c48bd5ae59d27e63c751e0b4e0ff4143683c2f2de156812",
+    "octets": 20326385
+  },
+  "axe-rot-r1-b2": {
+    "fichier": "axe-rot-r1-b2.zip",
+    "sha256": "a8de26679ed8ab2700cc6bd1edf53f2c6257364127812e5b151083e4d9e5ca02",
+    "octets": 20213895
+  },
+  "axe-rot-r1-b3": {
+    "fichier": "axe-rot-r1-b3.zip",
+    "sha256": "598b765ce84a15a3d9c3527a5bd31cf45fcd7138b34202f848990650ff3950c2",
+    "octets": 20413234
+  },
+  "axe-rot-r1-b4": {
+    "fichier": "axe-rot-r1-b4.zip",
+    "sha256": "90480a8a2cf706a88ad71bba0904eda7174a5a3731cabaf86add4e00488c5972",
+    "octets": 20351296
+  },
+  "axe-rot-r1-b5": {
+    "fichier": "axe-rot-r1-b5.zip",
+    "sha256": "90879795dceb50808bb0dc4d428c19c1a42a11fc159447a7fcb9bec2e9ac87a3",
+    "octets": 20314459
+  },
+  "axe-rot-r1-b6": {
+    "fichier": "axe-rot-r1-b6.zip",
+    "sha256": "e29c959dec15e8248be025dac4717a325d88c1a6ac143ff3411e7961d3e0bec9",
+    "octets": 20382366
+  },
+  "axe-rot-r1-b7": {
+    "fichier": "axe-rot-r1-b7.zip",
+    "sha256": "726d52dd0d12e073ad42956b4b9dbeb13acfc0ecb777cb911b16436d2785de5b",
+    "octets": 20351291
+  },
+  "axe-rot-r1-b8": {
+    "fichier": "axe-rot-r1-b8.zip",
+    "sha256": "8c6078f325304d2ecd1e846d3a5220bd11de7aa42d00545b8b3899429132279e",
+    "octets": 20395417
+  },
+  "axe-rot-r1-b9": {
+    "fichier": "axe-rot-r1-b9.zip",
+    "sha256": "880c670d9c75569534ab3691ab88433a72943d64d62b27078fa6ca30ec7d0cc2",
+    "octets": 20318291
+  },
+  "axe-rot-r2-b0": {
+    "fichier": "axe-rot-r2-b0.zip",
+    "sha256": "8e92d6d81f475be6fd0e1a84bbbd12420a5fc9016883b2f3863f21f01bf90ab3",
+    "octets": 21351890
+  },
+  "axe-rot-r2-b1": {
+    "fichier": "axe-rot-r2-b1.zip",
+    "sha256": "ce98253c367dd9fd617d4008a6dfd09b404cb2d80d429b2e37004f2b0fe25d5d",
+    "octets": 20351292
+  },
+  "axe-rot-r2-b2": {
+    "fichier": "axe-rot-r2-b2.zip",
+    "sha256": "e45457fb13c35c40283c6efe6b01ab6674d77e0028c1480fedf8ed76312bfa84",
+    "octets": 20362301
+  },
+  "axe-rot-r2-b3": {
+    "fichier": "axe-rot-r2-b3.zip",
+    "sha256": "6c27517102a4319a212438833376d8c7dab374ebb26cdf1263484a5fd7a79325",
+    "octets": 20342987
+  },
+  "axe-rot-r2-b4": {
+    "fichier": "axe-rot-r2-b4.zip",
+    "sha256": "8b1857743241a840afa340d9553f6e00d4abff41da819ef759a99f045576a884",
+    "octets": 20305334
+  },
+  "axe-rot-r2-b5": {
+    "fichier": "axe-rot-r2-b5.zip",
+    "sha256": "4cea9ee30e4d8f6a44977e067b6a4cf66aaedd107a507870618f8391a1cb4843",
+    "octets": 20307087
+  },
+  "axe-rot-r2-b6": {
+    "fichier": "axe-rot-r2-b6.zip",
+    "sha256": "dbf8d680cc0447fba9a2f8d151a6cb903782d4d61bde5c91d7fb82fa423f8096",
+    "octets": 20348763
+  },
+  "axe-rot-r2-b7": {
+    "fichier": "axe-rot-r2-b7.zip",
+    "sha256": "3ba46a33f25653206e77d67a4cae149f540136d532fc0e2c9cdbc50ec1b46e69",
+    "octets": 20390413
+  },
+  "axe-rot-r2-b8": {
+    "fichier": "axe-rot-r2-b8.zip",
+    "sha256": "f14498c8873302d4f659a16d05e69c2f84221bbdd503daa3b91277fe9987d892",
+    "octets": 20340809
+  },
+  "axe-rot-r2-b9": {
+    "fichier": "axe-rot-r2-b9.zip",
+    "sha256": "a04a14a0b17609c012e9415b876607925dd22e7bcefa5368eba3df5237ed31b1",
+    "octets": 20327139
+  },
+  "axe-rot-r3-b0": {
+    "fichier": "axe-rot-r3-b0.zip",
+    "sha256": "4f4aca4ee19e741eaf702cb97c5b3f8fc2f18ad5fe2940e90a86691f721dc3ff",
+    "octets": 21151373
+  },
+  "axe-rot-r3-b1": {
+    "fichier": "axe-rot-r3-b1.zip",
+    "sha256": "b2419b0714498163ebef8d160d08e3bc11f9945d6520daaa4a0040dce811f38b",
+    "octets": 20222885
+  },
+  "axe-rot-r3-b2": {
+    "fichier": "axe-rot-r3-b2.zip",
+    "sha256": "b96731d05c6c5e402320e174fe60d8363e0537718e286cc1561eda6d9630fda2",
+    "octets": 20124254
+  },
+  "axe-rot-r3-b3": {
+    "fichier": "axe-rot-r3-b3.zip",
+    "sha256": "b94726a4045a64cd7f63261f4633ef8ce916bc25e7d8de1fdef4e2fab7d22035",
+    "octets": 20111355
+  },
+  "axe-rot-r3-b4": {
+    "fichier": "axe-rot-r3-b4.zip",
+    "sha256": "906cc628bff53250ffa93c99fd96a52aa1fe7ec2c39a5179cef4305a0908709c",
+    "octets": 20119484
+  },
+  "axe-rot-r3-b5": {
+    "fichier": "axe-rot-r3-b5.zip",
+    "sha256": "59bb38197f18f3840e1e731653a7c3f5a96a9a081cd3c9e73b782bbc896f4376",
+    "octets": 20090320
+  },
+  "axe-rot-r3-b6": {
+    "fichier": "axe-rot-r3-b6.zip",
+    "sha256": "a642c4e0a70dfcfa4d8ae5c1b191215a71b2cd69e550ae2eb2a53be8c6672fa7",
+    "octets": 20068041
+  },
+  "axe-rot-r3-b7": {
+    "fichier": "axe-rot-r3-b7.zip",
+    "sha256": "c1fe425c8d9716b46561ea1a5906a219b20a034ddafff3ca178181e2dd3c417d",
+    "octets": 20252503
+  },
+  "axe-rot-r3-b8": {
+    "fichier": "axe-rot-r3-b8.zip",
+    "sha256": "86766c0ec75bd06c747df00842b5a3637f950260380b2462496351d14f0b0ca5",
+    "octets": 20178753
+  },
+  "axe-rot-r3-b9": {
+    "fichier": "axe-rot-r3-b9.zip",
+    "sha256": "5ea06dd215e8b26c00adde461ceb120c7f31ee5c7f592e72ed3ca8e66a7f699f",
+    "octets": 20136870
+  },
+  "axe-rot-r4-b0": {
+    "fichier": "axe-rot-r4-b0.zip",
+    "sha256": "7bbe73f56b23ab0423295ba7f70e363495d147d6dfe80aacc04d997c86b15d25",
+    "octets": 21177045
+  },
+  "axe-rot-r4-b1": {
+    "fichier": "axe-rot-r4-b1.zip",
+    "sha256": "3f3a3fcc352553f0e023870cd4b7c141b2ece4f7f6830053b838add40121feaa",
+    "octets": 20157141
+  },
+  "axe-rot-r4-b2": {
+    "fichier": "axe-rot-r4-b2.zip",
+    "sha256": "5db05b5409fce4260818d29c0f043d93902f9cdba5dbf56fdbe8d3cdbae523f5",
+    "octets": 20109307
+  },
+  "axe-rot-r4-b3": {
+    "fichier": "axe-rot-r4-b3.zip",
+    "sha256": "0600f815dc79d2e6b115a6ec6219f70e5cf281fb3d9e912d5cb02c726ebe7bb8",
+    "octets": 20079282
+  },
+  "axe-rot-r4-b4": {
+    "fichier": "axe-rot-r4-b4.zip",
+    "sha256": "96f7ff4b14b9296c134ce2e84b3bbe66216f15600b940319570230a3dda74645",
+    "octets": 20200172
+  },
+  "axe-rot-r4-b5": {
+    "fichier": "axe-rot-r4-b5.zip",
+    "sha256": "b846280bdfef78a9db546ad6931d354071361a552c556b1757f8e6745b23277b",
+    "octets": 20217827
+  },
+  "axe-rot-r4-b6": {
+    "fichier": "axe-rot-r4-b6.zip",
+    "sha256": "1d3f368fb65f259f101262a3151e84e2adbbc658becf92186fc43770f5664b4a",
+    "octets": 20076896
+  },
+  "axe-rot-r4-b7": {
+    "fichier": "axe-rot-r4-b7.zip",
+    "sha256": "314c81bf5421f82491e6639beef9a7ef8a55002690b8d79df8b95913bb96926c",
+    "octets": 20158587
+  },
+  "axe-rot-r4-b8": {
+    "fichier": "axe-rot-r4-b8.zip",
+    "sha256": "956ecf37360d97100e097bca19e70d88d73363210e602b1d5c094af678878921",
+    "octets": 20085148
+  },
+  "axe-rot-r4-b9": {
+    "fichier": "axe-rot-r4-b9.zip",
+    "sha256": "745b8f2cb179db83f6fdf5964fb288fe5038c746fc1c464715455a2f1bc9da6d",
+    "octets": 20158575
+  },
+  "axe-rot-r5-b0": {
+    "fichier": "axe-rot-r5-b0.zip",
+    "sha256": "6688d5f0efb8d2a71f27fc7c7093ae4f5ad9896e455d9b354208df7c54a84dbb",
+    "octets": 21143126
+  },
+  "axe-rot-r5-b1": {
+    "fichier": "axe-rot-r5-b1.zip",
+    "sha256": "11f129e550a5ac9fa3c06eadcaf72d94b61fbfa547bc3a1907bc403bfda148c6",
+    "octets": 20154085
+  },
+  "axe-rot-r5-b2": {
+    "fichier": "axe-rot-r5-b2.zip",
+    "sha256": "dc25d35dc41ee17a38ee22fffc0ad24d94278cae20c84291a2705d8cc79b8c57",
+    "octets": 20248322
+  },
+  "axe-rot-r5-b3": {
+    "fichier": "axe-rot-r5-b3.zip",
+    "sha256": "b7f5f6a12960032d08ae5bec19b9546af33f8aaaf81af10dba19b66e1b32af2c",
+    "octets": 20150033
+  },
+  "axe-rot-r5-b4": {
+    "fichier": "axe-rot-r5-b4.zip",
+    "sha256": "cdceacd8d26e6a06d4abf98f2906eeb46636c0cf24b17e2ec01d9e36b66dd3b8",
+    "octets": 20167931
+  },
+  "axe-rot-r5-b5": {
+    "fichier": "axe-rot-r5-b5.zip",
+    "sha256": "dcb7a1cf7714ddecadcea9056c2983973cc17edb1a1acea9c86b484dfc1526ca",
+    "octets": 20147030
+  },
+  "axe-rot-r5-b6": {
+    "fichier": "axe-rot-r5-b6.zip",
+    "sha256": "4bd0e2ff6507434005166e1d4776bc45f6b6014846a073ac1db4be57f68399a0",
+    "octets": 20126977
+  },
+  "axe-rot-r5-b7": {
+    "fichier": "axe-rot-r5-b7.zip",
+    "sha256": "a5c6bf90b3006712f78cce62a8a24c41a144e587a87f4fabbb7da5c69344e917",
+    "octets": 20240728
+  },
+  "axe-rot-r5-b8": {
+    "fichier": "axe-rot-r5-b8.zip",
+    "sha256": "db47e97ce4ac35e7e6d64609a0b4400b11235c442ea1c9f5470b78b1f517a58c",
+    "octets": 20126179
+  },
+  "axe-rot-r5-b9": {
+    "fichier": "axe-rot-r5-b9.zip",
+    "sha256": "e438a6eff0aad51f6c8c7833785b075a69c3f799bd19b07958cdea1ade828720",
+    "octets": 20159355
+  }
+}

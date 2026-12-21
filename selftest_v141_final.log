@@ -1,0 +1,76 @@
+PASS sinus plateau D2 — (2, 1.1535742588991325)
+PASS clause b graine 2005 plateau A2 — (9, (2, 1.146048326693008))
+PASS clause b m=3 sans repli — 1.1230073693974312
+PASS témoin D graine 2005 plateau — (2, 1.1845323730855988)
+PASS bruit blanc sans plateau — {2: 1.9746908087809882, 3: 2.853240338326406, 4: 3.90662245467623, 5: 4.6778782468741875, 6: 5.514876664021912, 7: 6.2857946348345415, 8: 6.866720501975756, 9: 7.545976556894598, 10: 8.798354270604536, 11: 9.015069467805455, 12: 9.903552272158967, 13: 10.488020753669732, 14: 10.64693685404757}
+PASS Lorenz plateau [1,3;2,8] — (4, 2.0279296137873284)
+PASS cube3D récupération — (2.9737327634676363, 2.8862154457781384)
+PASS cube4D récupération — (3.9716908358877103, 3.7688516831534535)
+PASS IAAFT spectre — 0.9999974845749579
+PASS IAAFT marginales
+PASS plancher C1 sinus — 1.924673925917806
+PASS résultante != moyenne — saturation
+PASS contradiction nommée
+PASS porte C4 sinus PASS/DEGRADED — DEGRADED
+PASS voie1 aveuglement écrit — saturation
+PASS déterminisme bit à bit — 35c7d1818795
+PASS voie2 sinus saturation (ref4) — saturation
+
+[CIBLE-FIXE-GLOBALE] politique=fixed mode=single cible_demandee='F0' -> cible_globale='F0' methode=user_requested_target controles=['ctrl'] | Cette cible unique sera reutilisee pour TOUS les controles. Le run ou controle == cible sera signale explicitement comme diagonal, avec cible_demandee ET cible_utilisee.
+
+================================================================================
+UNIVERSAL_LOG v6.2.0-L7aL7b-CohenD-short — RUNNING MASTER PIPELINE
+File: /tmp/tmpp7syzppa/step.csv | Domain: generic | Mode: fast
+================================================================================
+
+[CIBLE-FIXE] politique=fixed controle=ctrl cible_demandee='F0' -> cible_utilisee='F0' | Cible fixee conservee pour ce run.
+Target Observable: F0 | Control Parameter: ctrl
+Execution Route: MODE 'FAST'
+Optimisation Monte Carlo HARMONIQUE GUIDÉ v1 (12 itérations, P_harmonique=0.45)...
+  Sequentiel: workers=1 (parallelisme si workers>1 et iterations>=20)
+✓ Optimisation terminée - Meilleur score: 0.485
+  règle: uniform
+  n_candidates: 115, resolution: 0.877%
+  w_size: 35, min_grp: 6
+[T0-VALEUR-BRUTE] controle=ctrl T0=49.42% -> valeur brute controle=0.493088 (median_near=0.4930875576036866, min_near=0.4838709677419355, max_near=0.5023041474654378, spread=0.018433179723502335, ambiguous=False)
+✓ Paysage des 29 estimateurs sauvegardé: /tmp/tmp9khjw4_s/real_ctrl/landscape_complexity.png
+Paysage ameliore v4.4.3 sauvegarde: /tmp/tmp9khjw4_s/real_ctrl/landscape_complexity_improved.png
+Clustermap separation v4.4.3: /tmp/tmp9khjw4_s/real_ctrl/separation_clustermap.png
+Tension holographique sauvegardee: /tmp/tmp9khjw4_s/real_ctrl/holographic_tension.png
+✓ Courbe de scan sauvegardée: /tmp/tmp9khjw4_s/real_ctrl/threshold_scan.png
+✓ Graphique diagnostic bruit sauvegardé: /tmp/tmp9khjw4_s/real_ctrl/noise_diagnostic.png
+✓ Graphique des flux sauvegardé: /tmp/tmp9khjw4_s/real_ctrl/raw_fluxes.png
+✓ Heatmaps de séparation par classe sauvegardées: /tmp/tmp9khjw4_s/real_ctrl/separation_heatmap.png
+✓ Graphique post-seuil sauvegardé: /tmp/tmp9khjw4_s/real_ctrl/post_threshold.png
+✓ Graphique de corrélation CSD vs f' sauvegardé: /tmp/tmp9khjw4_s/real_ctrl/csd_correlation.png
+
+✓ Pipeline Master completed successfully!
+✓ L7a-COHERENCE: UP (40.25%) | cible=up regime=up disagreement=False | L7a = vote interne, ne prouve rien.
+✓ L7b-ROBUSTESSE: FRAGILE (mode=light) | Au moins un check light FAIL. Ne pas utiliser L7a seul pour decider. Passer en --l7b-full pour confirmer.
+    L7b check stabilite_horizon: FAIL | Stabilite horizon entre 0.50 et 0.80 : fragile, ne pas trancher.
+    L7b check stabilite_walkforward: FAIL | T0 tres variable en walk-forward (t0_std > 20).
+    L7b check coherence_interne: PASS | Cible et regime alignes ou non-informes, pas de desaccord directionnel.
+✓ 5-Threshold T_0: 49.42%
+✓ T_0 en valeur brute du controle 'ctrl': 0.4930875576036866 (median_near=0.4930875576036866, min_near=0.4838709677419355, max_near=0.5023041474654378, spread=0.018433179723502335, ambiguous=False)
+✓ Cible: demandee=F0 | utilisee=F0 | politique=fixed | repli_diagonal=False
+✓ Tool Footprint: IEEE 754 Mantissa Truncation Detected (Katz FD = 3.21)
+✓ Holographic Tension: divergence|control=ctrl (Delta=4.23, D_vec=[1.57223, 3.305433, 5.802324, 2.505521])
+✓ Results exported to: /tmp/tmp9khjw4_s/real_ctrl
+
+[CIBLE-FIXE-GLOBALE] politique=fixed mode=single cible_demandee='F0' -> cible_globale='F0' methode=user_requested_target controles=['ctrl'] | Cette cible unique sera reutilisee pour TOUS les controles. Le run ou controle == cible sera signale explicitement comme diagonal, avec cible_demandee ET cible_utilisee.
+
+================================================================================
+UNIVERSAL_LOG v6.2.0-L7aL7b-CohenD-short — RUNNING MASTER PIPELINE
+File: /tmp/tmp9khjw4_s/nul_ctrl_4000.csv | Domain: generic | Mode: fast
+================================================================================
+
+[CIBLE-FIXE] politique=fixed controle=ctrl cible_demandee='F0' -> cible_utilisee='F0' | Cible fixee conservee pour ce run.
+Target Observable: F0 | Control Parameter: ctrl
+Execution Route: MODE 'FAST'
+Optimisation Monte Carlo HARMONIQUE GUIDÉ v1 (12 itérations, P_harmonique=0.45)...
+  Sequentiel: workers=1 (parallelisme si workers>1 et iterations>=20)
+✓ Optimisation terminée - Meilleur score: 0.330
+  règle: uniform
+  n_candidates: 33, resolution: 3.125%
+  w_size: 31, min_grp: 6
+[T0-VALEUR-BRUTE] controle=ctrl T0=92.20% -> valeur brute controle=0.912442 (median_near=0.912442396313364, min_near=0.9032258064516128, max_near=0.9216589861751152, spread=0.018433179723502446, ambiguous=False)

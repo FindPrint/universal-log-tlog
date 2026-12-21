@@ -1,0 +1,44 @@
+{
+  "resultat": "PASS",
+  "ecart_max_absolu": 0.0,
+  "n_quantites_recalculees": 2436,
+  "sources": "streaming rotations_artifacts/ + 13 locaux conservés (copie datée, quota disque)",
+  "details": {
+    "r0_pas_s3000_F1": {
+      "reel_maxsep": 1.2015149778600227,
+      "rang": 201,
+      "verdict": "SOLIDE",
+      "concordance_discrete": "OK"
+    },
+    "r1_pas_s3000_F6": {
+      "reel_maxsep": 0.20260990634630183,
+      "rang": 143,
+      "verdict": "NON",
+      "concordance_discrete": "OK"
+    },
+    "r2_pas_s3000_F11": {
+      "reel_maxsep": 0.16068880074492714,
+      "rang": 85,
+      "verdict": "NON",
+      "concordance_discrete": "OK"
+    },
+    "r3_sanspas_s3100_F1": {
+      "reel_maxsep": 0.19256985924248202,
+      "rang": 169,
+      "verdict": "NON",
+      "concordance_discrete": "OK"
+    },
+    "r4_sanspas_s3100_F6": {
+      "reel_maxsep": 0.19498796794988008,
+      "rang": 172,
+      "verdict": "NON",
+      "concordance_discrete": "OK"
+    },
+    "r5_sanspas_s3100_F11": {
+      "reel_maxsep": 0.14894792588739783,
+      "rang": 55,
+      "verdict": "NON",
+      "concordance_discrete": "OK"
+    }
+  }
+}

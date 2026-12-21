@@ -1,0 +1,19 @@
+{
+  "ecarts": [],
+  "ecart_0": true,
+  "recompte": {
+    "k_cal": 0,
+    "n_nuls": 120,
+    "k_voie1": 120,
+    "sinus_n2000": 20,
+    "sinus_n800": 20,
+    "cube3_n2000": 20,
+    "cube4_n2000": 20,
+    "porte_C4": {
+      "PASS": 120,
+      "DEGRADED": 113,
+      "FAIL": 7
+    },
+    "sha_serie_ok": 320
+  }
+}

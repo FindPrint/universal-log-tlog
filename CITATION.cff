@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "TLog V1.4.1 — Monolithe unique Voie 1 + Voie 2, réparation clause (b)"
+version: "1.4.1"
+date-released: "2026-12-21"
+license: MIT
+authors:
+  - family-names: "Drasse-Ménard"
+    given-names: "Zackary"
+    orcid: "https://orcid.org/0009-0001-0166-6264"
+    affiliation: "Chercheur indépendant, Montréal"
+repository-code: "https://github.com/FindPrint/universal-log-tlog"
+abstract: >-
+  Instrument de mesure de la dimension d'un système, construit à partir
+  de la théorie de Zackary Drasse-Ménard (1er octobre 2026). V1.4.1
+  répare l'échec de la clause (b) de V1.4.0 (estimateur D2 sans repli,
+  A2) : re-validation sur graines fraîches 2100-2119, 0 faux régime
+  sur 120 nuls, sinus 20/20, cubes 20/20, vérification indépendante
+  écart 0. Rotations axe-externe pliées : 1 SOLIDE / 5 NON. TLog est
+  prouvé comme logiciel, pas scientifiquement.

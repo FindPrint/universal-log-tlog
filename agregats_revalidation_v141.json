@@ -1,0 +1,168 @@
+{
+  "n_checkpoints": 320,
+  "protocole_sha256": "0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2",
+  "candidate_sha256": "a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04",
+  "clause_a": {
+    "faux_regimes_voie2_ref_cal": 0,
+    "n_nuls": 120,
+    "ic95_clopper_pearson": [
+      0.0,
+      0.03027297257742007
+    ],
+    "borne_sup_unilaterale95": 0.024655401055656376,
+    "zone": "favorable (0/120)",
+    "faux_regimes_voie2_ref4": 0,
+    "faux_regimes_voie1": 120,
+    "critere": "0 favorable ; 1-5 non concluant ; >=6 échec (protocole §5a)"
+  },
+  "nuls_detail": {
+    "bruit_blanc": {
+      "n": 40,
+      "voie2_ref_cal": {
+        "saturation": 0,
+        "criticité": 0,
+        "divergence": 0,
+        "pas de plateau": 39,
+        "indéterminé": 0,
+        "tension contradictoire": 0,
+        "indéterminé (porte C4)": 1
+      },
+      "voie1": {
+        "saturation": 40,
+        "criticité": 0,
+        "divergence": 0
+      }
+    },
+    "ar1_05": {
+      "n": 40,
+      "voie2_ref_cal": {
+        "saturation": 0,
+        "criticité": 0,
+        "divergence": 0,
+        "pas de plateau": 40,
+        "indéterminé": 0,
+        "tension contradictoire": 0,
+        "indéterminé (porte C4)": 0
+      },
+      "voie1": {
+        "saturation": 40,
+        "criticité": 0,
+        "divergence": 0
+      }
+    },
+    "ar1_09": {
+      "n": 40,
+      "voie2_ref_cal": {
+        "saturation": 0,
+        "criticité": 0,
+        "divergence": 0,
+        "pas de plateau": 40,
+        "indéterminé": 0,
+        "tension contradictoire": 0,
+        "indéterminé (porte C4)": 0
+      },
+      "voie1": {
+        "saturation": 40,
+        "criticité": 0,
+        "divergence": 0
+      }
+    }
+  },
+  "recuperation": {
+    "sinus_n800": {
+      "retrouves": 20,
+      "n": 20
+    },
+    "sinus_n2000": {
+      "retrouves": 20,
+      "n": 20
+    },
+    "lorenz_n800": {
+      "retrouves": 9,
+      "n": 20
+    },
+    "lorenz_n2000": {
+      "retrouves": 16,
+      "n": 20
+    },
+    "logistique_n800": {
+      "retrouves": 0,
+      "n": 20
+    },
+    "logistique_n2000": {
+      "retrouves": 0,
+      "n": 20
+    },
+    "cube3_n800": {
+      "retrouves": 20,
+      "n": 20
+    },
+    "cube3_n2000": {
+      "retrouves": 20,
+      "n": 20
+    },
+    "cube4_n800": {
+      "retrouves": 20,
+      "n": 20
+    },
+    "cube4_n2000": {
+      "retrouves": 20,
+      "n": 20
+    }
+  },
+  "clause_b": {
+    "sinus_n2000_retrouves": 20,
+    "n": 20,
+    "critere": ">= 18/20 (protocole §5b, inchangé)",
+    "respectee": true,
+    "sinus_n800_retrouves": 20
+  },
+  "clause_c": {
+    "cube3_n2000": 20,
+    "cube4_n2000": 20,
+    "critere": ">= 18/20 par D (protocole §5c)",
+    "respectee": true
+  },
+  "verdicts_systemes": {
+    "sinus": {
+      "saturation": 33,
+      "criticité": 0,
+      "divergence": 0,
+      "pas de plateau": 0,
+      "indéterminé": 5,
+      "tension contradictoire": 0,
+      "indéterminé (porte C4)": 2
+    },
+    "lorenz": {
+      "saturation": 1,
+      "criticité": 0,
+      "divergence": 0,
+      "pas de plateau": 15,
+      "indéterminé": 20,
+      "tension contradictoire": 0,
+      "indéterminé (porte C4)": 4
+    },
+    "logistique": {
+      "saturation": 0,
+      "criticité": 0,
+      "divergence": 0,
+      "pas de plateau": 40,
+      "indéterminé": 0,
+      "tension contradictoire": 0,
+      "indéterminé (porte C4)": 0
+    }
+  },
+  "porte_C4": {
+    "PASS": 120,
+    "DEGRADED": 113,
+    "FAIL": 7
+  },
+  "couts_s": {
+    "mediane": 395.0108826160431,
+    "min": 2.91221284866333,
+    "max": 1860.1353073120117,
+    "total": 157630.4736533165
+  },
+  "decision_protocole_8": "RÉPARATION ACCEPTÉE — (b) >= 18/20, (a) 0/120 favorable, (c) respectée",
+  "axe": "non re-exécuté (protocole §6) : moteur byte-identique, verdict axe PASS du 18 déc. porté inchangé par construction"
+}

@@ -1,0 +1,10 @@
+{
+  "base": "evidence_gelee_protocole_S2",
+  "sha_candidate": "a59cce687af354545a42343df235958b37c11ad8873b9bb0216f967d7726fc04",
+  "sha_protocole": "0d794753e18e090590dfa5eb71b65a328d7ad2a9cd413a3fa7cf68df6f8ba3a2",
+  "sha_log_final": "2cfb762bb156dc40e83ffab24af157d0fa795bd1622ba74147e756fd4e47f874",
+  "sha_log_axe": "6d5f2f3373b9984ca9123287f8e27213b48851239faeae0aa295d2eb76bc760b",
+  "tests_final": "17 PASS / 0 FAIL",
+  "test_axe": "PASS axe externe (journal reprenable)",
+  "horodatage_utc": "2026-12-18T17:55:54Z"
+}

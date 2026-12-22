@@ -19,12 +19,20 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install "numpy==1.26.4" "scipy==1.13.1"
-      - name: Telecharger les artefacts du lot
+      - name: Telecharger les artefacts sinus et lorenz
         uses: actions/download-artifact@v4
         with:
           run-id: 51105914310
           github-token: ${{ secrets.GITHUB_TOKEN }}
-          pattern: tranche_*
+          pattern: tranche_[sl]*
+          path: tranches
+          merge-multiple: true
+      - name: Telecharger les artefacts cubes
+        uses: actions/download-artifact@v4
+        with:
+          run-id: 51105914310
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          pattern: tranche_cube*
           path: tranches
           merge-multiple: true
       - name: Assembler les 34 checkpoints

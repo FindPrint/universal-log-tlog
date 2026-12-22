@@ -1,1 +1,1 @@
-Lot complet substituts pilote TLog v2.2 — declenche le 22 dec. 2026 apres porte de concordance success (run 51087575787, identite stricte sinus n800 s1000).
+Lot complet substituts pilote TLog v2.2 — declenche le 22 dec. 2026 apres porte de concordance success (run 51087575787, identite stricte sinus n800 s1000). Relance apres correction matrice : tranches de 50, environ 150 jobs.

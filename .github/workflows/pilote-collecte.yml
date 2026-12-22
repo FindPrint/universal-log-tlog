@@ -19,22 +19,19 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install "numpy==1.26.4" "scipy==1.13.1"
-      - name: Telecharger les artefacts sinus et lorenz
-        uses: actions/download-artifact@v4
-        with:
-          run-id: 51105914310
-          github-token: ${{ secrets.GITHUB_TOKEN }}
-          pattern: tranche_[sl]*
-          path: tranches
-          merge-multiple: true
-      - name: Telecharger les artefacts cubes
-        uses: actions/download-artifact@v4
-        with:
-          run-id: 51105914310
-          github-token: ${{ secrets.GITHUB_TOKEN }}
-          pattern: tranche_cube*
-          path: tranches
-          merge-multiple: true
+      - name: Telecharger les 150 artefacts via API paginee
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p tranches
+          gh api "repos/FindPrint/universal-log-tlog/actions/runs/51105914310/artifacts?per_page=100&page=1" --jq '.artifacts[] | "\(.id) \(.name)"' > /tmp/arts.txt
+          gh api "repos/FindPrint/universal-log-tlog/actions/runs/51105914310/artifacts?per_page=100&page=2" --jq '.artifacts[] | "\(.id) \(.name)"' >> /tmp/arts.txt
+          wc -l /tmp/arts.txt
+          while read -r id name; do
+            gh api "repos/FindPrint/universal-log-tlog/actions/artifacts/$id/zip" > "/tmp/$name.zip"
+            unzip -o -q "/tmp/$name.zip" -d tranches
+          done < /tmp/arts.txt
+          ls tranches | wc -l
       - name: Assembler les 34 checkpoints
         run: |
           ls tranches | wc -l

@@ -45,7 +45,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install "numpy==1.26.4"
+      - run: pip install "numpy==1.26.4" "scipy==1.13.1"
       - name: Verifier les empreintes gelees
         run: |
           echo "8c7d229f89e0bb20b86ec8fc7b1d9ccd8654e17240eb27762820cdb55a566802  pilote_tlog_v22.py" | sha256sum -c -

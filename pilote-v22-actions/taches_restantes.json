@@ -1,0 +1,172 @@
+[
+ {
+  "system": "sinus",
+  "n": 2000,
+  "seed": 1001
+ },
+ {
+  "system": "sinus",
+  "n": 2000,
+  "seed": 1002
+ },
+ {
+  "system": "sinus",
+  "n": 2000,
+  "seed": 1003
+ },
+ {
+  "system": "sinus",
+  "n": 2000,
+  "seed": 1004
+ },
+ {
+  "system": "lorenz",
+  "n": 800,
+  "seed": 1000
+ },
+ {
+  "system": "lorenz",
+  "n": 800,
+  "seed": 1001
+ },
+ {
+  "system": "lorenz",
+  "n": 800,
+  "seed": 1002
+ },
+ {
+  "system": "lorenz",
+  "n": 800,
+  "seed": 1003
+ },
+ {
+  "system": "lorenz",
+  "n": 800,
+  "seed": 1004
+ },
+ {
+  "system": "lorenz",
+  "n": 2000,
+  "seed": 1000
+ },
+ {
+  "system": "lorenz",
+  "n": 2000,
+  "seed": 1001
+ },
+ {
+  "system": "lorenz",
+  "n": 2000,
+  "seed": 1002
+ },
+ {
+  "system": "lorenz",
+  "n": 2000,
+  "seed": 1003
+ },
+ {
+  "system": "lorenz",
+  "n": 2000,
+  "seed": 1004
+ },
+ {
+  "system": "cube3",
+  "n": 800,
+  "seed": 1000
+ },
+ {
+  "system": "cube3",
+  "n": 800,
+  "seed": 1001
+ },
+ {
+  "system": "cube3",
+  "n": 800,
+  "seed": 1002
+ },
+ {
+  "system": "cube3",
+  "n": 800,
+  "seed": 1003
+ },
+ {
+  "system": "cube3",
+  "n": 800,
+  "seed": 1004
+ },
+ {
+  "system": "cube3",
+  "n": 2000,
+  "seed": 1000
+ },
+ {
+  "system": "cube3",
+  "n": 2000,
+  "seed": 1001
+ },
+ {
+  "system": "cube3",
+  "n": 2000,
+  "seed": 1002
+ },
+ {
+  "system": "cube3",
+  "n": 2000,
+  "seed": 1003
+ },
+ {
+  "system": "cube3",
+  "n": 2000,
+  "seed": 1004
+ },
+ {
+  "system": "cube4",
+  "n": 800,
+  "seed": 1000
+ },
+ {
+  "system": "cube4",
+  "n": 800,
+  "seed": 1001
+ },
+ {
+  "system": "cube4",
+  "n": 800,
+  "seed": 1002
+ },
+ {
+  "system": "cube4",
+  "n": 800,
+  "seed": 1003
+ },
+ {
+  "system": "cube4",
+  "n": 800,
+  "seed": 1004
+ },
+ {
+  "system": "cube4",
+  "n": 2000,
+  "seed": 1000
+ },
+ {
+  "system": "cube4",
+  "n": 2000,
+  "seed": 1001
+ },
+ {
+  "system": "cube4",
+  "n": 2000,
+  "seed": 1002
+ },
+ {
+  "system": "cube4",
+  "n": 2000,
+  "seed": 1003
+ },
+ {
+  "system": "cube4",
+  "n": 2000,
+  "seed": 1004
+ }
+]

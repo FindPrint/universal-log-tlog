@@ -1,0 +1,64 @@
+# Lot complet substituts pilote TLog v2.2 — declenche par la poussee de LANCER_LOT.txt
+# (seulement apres porte de concordance passee, identite stricte).
+name: pilote-lot
+on:
+  push:
+    paths:
+      - "pilote-v22-actions/LANCER_LOT.txt"
+jobs:
+  matrice:
+    runs-on: ubuntu-latest
+    outputs:
+      tranches: ${{ steps.gen.outputs.tranches }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: gen
+        run: |
+          python3 - <<'PY'
+          import json, os
+          taches = json.load(open("pilote-v22-actions/taches_restantes.json"))
+          tranches = []
+          for t in taches:
+              fams = ["permutation_coordonnees"] if t["system"].startswith("cube") else ["iaaft", "permutation"]
+              for fam in fams:
+                  pas = 199 if fam == "permutation" else 25
+                  for b0 in range(0, 199, pas):
+                      tranches.append({**t, "fam": fam, "b_start": b0, "b_end": min(b0 + pas, 199)})
+          print(f"{len(tranches)} tranches")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write("tranches=" + json.dumps(tranches) + "\n")
+          PY
+  tranche:
+    needs: matrice
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        t: ${{ fromJSON(needs.matrice.outputs.tranches) }}
+    defaults:
+      run:
+        working-directory: pilote-v22-actions
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install "numpy==1.26.4"
+      - name: Verifier les empreintes gelees
+        run: |
+          echo "8c7d229f89e0bb20b86ec8fc7b1d9ccd8654e17240eb27762820cdb55a566802  pilote_tlog_v22.py" | sha256sum -c -
+          echo "880cfb6dc377c8730554f52b5d78bdfda2fa789ba2b56e66158cfff3afbc8d0e  TLog_V1_3_0_Monolith.py" | sha256sum -c -
+      - name: Calculer la tranche
+        run: >
+          python3 harnais_actions.py --shard
+          --system ${{ matrix.t.system }} --n ${{ matrix.t.n }} --seed ${{ matrix.t.seed }}
+          --fam ${{ matrix.t.fam }} --b-start ${{ matrix.t.b_start }} --b-end ${{ matrix.t.b_end }}
+          --monolith TLog_V1_3_0_Monolith.py --workers 4
+          --out tranche_${{ matrix.t.system }}_n${{ matrix.t.n }}_s${{ matrix.t.seed }}_${{ matrix.t.fam }}_${{ matrix.t.b_start }}_${{ matrix.t.b_end }}.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tranche_${{ matrix.t.system }}_n${{ matrix.t.n }}_s${{ matrix.t.seed }}_${{ matrix.t.fam }}_${{ matrix.t.b_start }}_${{ matrix.t.b_end }}
+          path: pilote-v22-actions/tranche_*.json
+          retention-days: 30

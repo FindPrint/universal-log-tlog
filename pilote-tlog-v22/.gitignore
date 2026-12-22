@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+smoke_out/
+run_v1/
+sondes_sortie/
+*.tmp

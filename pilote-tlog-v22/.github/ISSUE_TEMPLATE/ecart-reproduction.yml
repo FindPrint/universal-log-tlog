@@ -1,0 +1,78 @@
+name: "Écart de reproduction"
+description: "Signaler un résultat qui ne se reproduit pas : commande, environnement, sortie obtenue contre sortie attendue."
+title: "[Écart] "
+labels: ["reproduction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci de documenter l'écart de façon vérifiable. Un écart d'arrondi
+        inférieur aux tolérances de `tests/SORTIES_ATTENDUES.md` n'est pas un
+        échec (voir `ENVIRONNEMENT.md`) ; au-delà, c'est un vrai désaccord et
+        ce formulaire sert à le localiser : empreinte du dépôt, environnement,
+        commande, sortie obtenue contre attendue.
+  - type: input
+    id: empreinte-depot
+    attributes:
+      label: "Empreinte du dépôt testé"
+      description: "Commit, tag ou Release testé, et résultat de `sha256sum -c MANIFEST_SHA256.txt` (coller les lignes FAILED, ou écrire « aucun FAILED »)."
+      placeholder: "ex. tag pilote-tlog-v2.2 ; sha256sum -c : aucun FAILED"
+    validations:
+      required: true
+  - type: textarea
+    id: environnement
+    attributes:
+      label: "Environnement"
+      description: "Versions exactes : `python3 --version`, NumPy et SciPy, système d'exploitation, threads BLAS si modifiés."
+      placeholder: |
+        Python 3.12.x
+        NumPy x.y.z, SciPy x.y.z
+        OS : …
+        BLAS threads : 1 (ou valeur utilisée)
+    validations:
+      required: true
+  - type: textarea
+    id: commande
+    attributes:
+      label: "Commande exacte"
+      description: "Commande lancée, copiée telle quelle, et répertoire depuis lequel elle a été lancée."
+      placeholder: "python3 tests/verifier_depot.py"
+    validations:
+      required: true
+  - type: textarea
+    id: sortie-obtenue
+    attributes:
+      label: "Sortie obtenue"
+      description: "Sortie complète ou extrait pertinent, copié tel quel (ne pas reformuler les chiffres)."
+    validations:
+      required: true
+  - type: textarea
+    id: sortie-attendue
+    attributes:
+      label: "Sortie attendue"
+      description: "Sortie attendue et sa source : section du README, ligne de `tests/SORTIES_ATTENDUES.md`, ou champ de checkpoint."
+      placeholder: "ex. tests/SORTIES_ATTENDUES.md : D2 bruit blanc m=6 : 4,16 ± tolérance"
+    validations:
+      required: true
+  - type: input
+    id: checkpoint
+    attributes:
+      label: "Checkpoint concerné (si applicable)"
+      description: "Nom de fichier du checkpoint et champ en désaccord, le cas échéant."
+      placeholder: "ex. checkpoints/traj_sinus_n800_s1000.json — d_plateau"
+  - type: textarea
+    id: verifier-depot
+    attributes:
+      label: "Sortie de tests/verifier_depot.py"
+      description: "Coller la sortie complète : elle dit déjà si les fichiers gelés et le manifeste concordent dans votre environnement."
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: "Confirmations"
+      options:
+        - label: "J'ai vérifié que l'écart dépasse les tolérances d'arrondi de `tests/SORTIES_ATTENDUES.md`."
+          required: true
+        - label: "Les sorties collées sont copiées telles quelles, sans reformulation des chiffres."
+          required: true

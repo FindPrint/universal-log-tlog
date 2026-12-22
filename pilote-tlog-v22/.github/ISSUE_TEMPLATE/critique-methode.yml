@@ -1,0 +1,76 @@
+name: "Critique de méthode"
+description: "Critiquer un levier du protocole gelé : levier visé, alternative proposée, preuve ou test qui trancherait."
+title: "[Critique] "
+labels: ["méthode"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ce dépôt est fait pour être critiqué. Le protocole v2.2 est gelé :
+        une critique utile nomme le levier visé, propose une alternative
+        précise, et dit quelle preuve trancherait. Voir `METHODES.md`
+        (où vit chaque levier), `DECISIONS.md` (pourquoi il a été pris) et
+        `CONTRIBUTING.md` (règles d'une variante : nouveau protocole écrit
+        avant tout calcul, graines fraîches, checkpoints déposés).
+  - type: dropdown
+    id: levier
+    attributes:
+      label: "Levier critiqué"
+      description: "Choisir le levier principal visé par la critique."
+      options:
+        - "Critère de plateau (fenêtre de 4 points, |Δ| ≤ 0,15, pas ≤ 0,10)"
+        - "Bande et référence (δ = 0,5, référence 4)"
+        - "Porte de fréquence bootstrap (≥ 80 %)"
+        - "Bootstrap (blocs circulaires, exclusion des raccords, longueur L)"
+        - "Systèmes et vérités de référence (7 systèmes, n = 800 / 2 000)"
+        - "Graines et dénominateurs (120 nuls, zones de décision)"
+        - "Substituts (IAAFT, permutation, AR, cubes)"
+        - "Cubes (grille ε, admissibilité, dénominateur)"
+        - "Bras descriptifs (ancres, C4, agrégateurs, multiscale)"
+        - "Autre levier (préciser ci-dessous)"
+    validations:
+      required: true
+  - type: textarea
+    id: critique
+    attributes:
+      label: "Critique"
+      description: "En quoi le levier, tel que gelé, peut produire un verdict trompeur ou manquer un effet. Nommer le fichier et, si possible, la fonction ou la section du protocole."
+    validations:
+      required: true
+  - type: textarea
+    id: alternative
+    attributes:
+      label: "Alternative proposée"
+      description: "Valeur, règle ou système alternatif, formulé assez précisément pour être gelé dans un nouveau protocole avant tout calcul."
+      placeholder: "ex. porte de fréquence à 70 % au lieu de 80 %, tout le reste inchangé"
+    validations:
+      required: true
+  - type: textarea
+    id: preuve
+    attributes:
+      label: "Preuve ou test qui trancherait"
+      description: "Résultat, calcul, référence ou expérience qui distinguerait le levier gelé de l'alternative. Indiquer les graines fraîches et les dénominateurs envisagés ; les graines 1000–1019 du pilote ne peuvent pas servir de confirmation."
+    validations:
+      required: true
+  - type: dropdown
+    id: portee
+    attributes:
+      label: "Portée attendue si la critique est juste"
+      description: "Quel verdict changerait, selon vous ?"
+      options:
+        - "Le chiffre décisif (faux régimes sur les nuls)"
+        - "Une récupération (sinus, Lorenz, cubes)"
+        - "Le régime criticité du cube 4D"
+        - "Une lecture descriptive seulement (ancres, C4, agrégateurs)"
+        - "Je ne sais pas encore — le test proposé le dira"
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: "Confirmations"
+      options:
+        - label: "Je critique le levier et la preuve, pas les personnes (voir `CODE_OF_CONDUCT.md`)."
+          required: true
+        - label: "Je comprends que le gel v2.2 ne sera pas modifié rétroactivement : une alternative devient une nouvelle version préenregistrée."
+          required: true

@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "Si vous utilisez ce dépôt, merci de le citer comme suit."
+title: "Pilote TLog v2.2 — critère plateau D2(m) + bande autour de la référence 4, et audit de TLog V1.3.0"
+abstract: >-
+  Pilote préenregistré testant un critère de régime (plateau de la courbe
+  D2(m) puis bande d'équivalence [3,5 ; 4,5] autour de la référence 4) sur
+  sept systèmes synthétiques à vérité connue, avec bootstrap circulaire à
+  resélection de plateau, substituts IAAFT/permutation/AR, bras descriptif
+  C4 et batterie d'agrégateurs. Chiffre décisif sur les trajectoires :
+  0 faux régime sur 120 trajectoires nulles. Déposé avec l'audit corrigé
+  du logiciel TLog V1.3.0.
+authors:
+  - family-names: "Drasse-Ménard"
+    given-names: "Zackary"
+    orcid: "https://orcid.org/0009-0001-0166-6264"
+version: "2.2"
+license: MIT
+repository-code: "https://github.com/FindPrint/universal-log-tlog"
+keywords:
+  - dimension de corrélation
+  - D2(m)
+  - plateau
+  - bootstrap
+  - substituts IAAFT
+  - préenregistrement
+  - TLog
+# Aucun DOI pour l'instant : un DOI Zenodo pourra être ajouté à la publication
+# si Zackary Drasse-Ménard le choisit. Pas de date-released tant que le dépôt
+# n'est pas publié (correction C3 du 20 déc. 2026) : le gel du protocole date
+# du 14 décembre 2026, la version 2.2 est celle du pilote gelé ; la date de
+# parution sera inscrite à la publication.

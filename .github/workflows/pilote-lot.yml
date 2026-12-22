@@ -21,7 +21,7 @@ jobs:
           for t in taches:
               fams = ["permutation_coordonnees"] if t["system"].startswith("cube") else ["iaaft", "permutation"]
               for fam in fams:
-                  pas = 199 if fam == "permutation" else 25
+                  pas = 199 if fam == "permutation" else 50
                   for b0 in range(0, 199, pas):
                       tranches.append({**t, "fam": fam, "b_start": b0, "b_end": min(b0 + pas, 199)})
           print(f"{len(tranches)} tranches")

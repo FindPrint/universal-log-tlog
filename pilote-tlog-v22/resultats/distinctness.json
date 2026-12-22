@@ -1,0 +1,18 @@
+{
+ "sinus_n800": {
+  "n": 20,
+  "distinct": 20
+ },
+ "sinus_n2000": {
+  "n": 20,
+  "distinct": 20
+ },
+ "lorenz_n800": {
+  "n": 20,
+  "distinct": 20
+ },
+ "lorenz_n2000": {
+  "n": 20,
+  "distinct": 20
+ }
+}

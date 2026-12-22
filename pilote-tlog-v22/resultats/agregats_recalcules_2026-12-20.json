@@ -1,0 +1,246 @@
+{
+  "recalcule_le": "2026-12-20",
+  "source": "checkpoints traj_*.json et subs_*.json du dossier checkpoints du dépôt (lecture seule)",
+  "trajectoires": {
+    "total": 280,
+    "verdicts": {
+      "pas_de_plateau": 166,
+      "saturation": 69,
+      "indetermine": 45
+    },
+    "chiffre_decisif": {
+      "nuls_total": 120,
+      "k_faux_regimes": 0,
+      "plateaux_errones": 0,
+      "zone_gelee": "signal_favorable",
+      "ic95_clopper_pearson": [
+        0.0,
+        0.03027297257742007
+      ],
+      "borne_superieure_unilaterale_95": 0.024655401055656376
+    },
+    "cellules": [
+      {
+        "system": "ar1_phi05",
+        "n": 800,
+        "count": 20,
+        "verdicts": {
+          "pas_de_plateau": 20
+        },
+        "recovered": 0,
+        "d_min": null,
+        "d_max": null
+      },
+      {
+        "system": "ar1_phi05",
+        "n": 2000,
+        "count": 20,
+        "verdicts": {
+          "pas_de_plateau": 20
+        },
+        "recovered": 0,
+        "d_min": null,
+        "d_max": null
+      },
+      {
+        "system": "ar1_phi09",
+        "n": 800,
+        "count": 20,
+        "verdicts": {
+          "pas_de_plateau": 20
+        },
+        "recovered": 0,
+        "d_min": null,
+        "d_max": null
+      },
+      {
+        "system": "ar1_phi09",
+        "n": 2000,
+        "count": 20,
+        "verdicts": {
+          "pas_de_plateau": 20
+        },
+        "recovered": 0,
+        "d_min": null,
+        "d_max": null
+      },
+      {
+        "system": "bruit_blanc",
+        "n": 800,
+        "count": 20,
+        "verdicts": {
+          "pas_de_plateau": 20
+        },
+        "recovered": 0,
+        "d_min": null,
+        "d_max": null
+      },
+      {
+        "system": "bruit_blanc",
+        "n": 2000,
+        "count": 20,
+        "verdicts": {
+          "pas_de_plateau": 20
+        },
+        "recovered": 0,
+        "d_min": null,
+        "d_max": null
+      },
+      {
+        "system": "cube3",
+        "n": 800,
+        "count": 20,
+        "verdicts": {
+          "indetermine": 11,
+          "saturation": 9
+        },
+        "recovered": 20,
+        "d_min": 2.682296000069537,
+        "d_max": 2.9461570676734876
+      },
+      {
+        "system": "cube3",
+        "n": 2000,
+        "count": 20,
+        "verdicts": {
+          "saturation": 20
+        },
+        "recovered": 20,
+        "d_min": 2.833763071752381,
+        "d_max": 2.9976915289272457
+      },
+      {
+        "system": "cube4",
+        "n": 800,
+        "count": 20,
+        "verdicts": {
+          "pas_de_plateau": 12,
+          "indetermine": 8
+        },
+        "recovered": 8,
+        "d_min": 3.5432856335432703,
+        "d_max": 3.878977096989475
+      },
+      {
+        "system": "cube4",
+        "n": 2000,
+        "count": 20,
+        "verdicts": {
+          "indetermine": 17,
+          "pas_de_plateau": 3
+        },
+        "recovered": 17,
+        "d_min": 3.6839579403487943,
+        "d_max": 3.9263532332902855
+      },
+      {
+        "system": "lorenz",
+        "n": 800,
+        "count": 20,
+        "verdicts": {
+          "indetermine": 5,
+          "pas_de_plateau": 15
+        },
+        "recovered": 5,
+        "d_min": 1.5121426697311868,
+        "d_max": 1.804336518599277
+      },
+      {
+        "system": "lorenz",
+        "n": 2000,
+        "count": 20,
+        "verdicts": {
+          "pas_de_plateau": 16,
+          "indetermine": 4
+        },
+        "recovered": 4,
+        "d_min": 1.5128630082403771,
+        "d_max": 1.7618677731046788
+      },
+      {
+        "system": "sinus",
+        "n": 800,
+        "count": 20,
+        "verdicts": {
+          "saturation": 20
+        },
+        "recovered": 20,
+        "d_min": 1.150503125862251,
+        "d_max": 1.1558175191246582
+      },
+      {
+        "system": "sinus",
+        "n": 2000,
+        "count": 20,
+        "verdicts": {
+          "saturation": 20
+        },
+        "recovered": 20,
+        "d_min": 1.3373082574643136,
+        "d_max": 1.3501305972944833
+      }
+    ]
+  },
+  "substituts_clos": {
+    "fichiers_clos": 32,
+    "nuls": {
+      "fichiers": 30,
+      "evaluations": 15920,
+      "pas_de_plateau": 15919,
+      "indetermines": 1,
+      "regimes": 0,
+      "fichiers_avec_indetermine": [
+        "subs_ar1_phi09_n800_s1001.json"
+      ]
+    },
+    "signaux_clos": [
+      {
+        "file": "subs_sinus_n800_s1000.json",
+        "system": "sinus",
+        "n": 800,
+        "seed": 1000,
+        "familles": {
+          "iaaft": {
+            "saturation": 199
+          },
+          "permutation": {
+            "pas_de_plateau": 199
+          }
+        }
+      },
+      {
+        "file": "subs_sinus_n800_s1001.json",
+        "system": "sinus",
+        "n": 800,
+        "seed": 1001,
+        "familles": {
+          "iaaft": {
+            "saturation": 199
+          },
+          "permutation": {
+            "pas_de_plateau": 199
+          }
+        }
+      }
+    ]
+  },
+  "distinctness": {
+    "sinus_n800": {
+      "n": 20,
+      "distinct": 20
+    },
+    "sinus_n2000": {
+      "n": 20,
+      "distinct": 20
+    },
+    "lorenz_n800": {
+      "n": 20,
+      "distinct": 20
+    },
+    "lorenz_n2000": {
+      "n": 20,
+      "distinct": 20
+    }
+  },
+  "en_attente": "38 fichiers substituts signaux restants au 20 dec. 2026 ; agregation finale par le code gele a TERMINE."
+}

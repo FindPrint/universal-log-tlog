@@ -1,0 +1,29 @@
+# Porte de concordance du pilote TLog v2.2 — declenchee par la poussee du paquet.
+name: pilote-concordance
+on:
+  push:
+    paths:
+      - "pilote-v22-actions/**"
+      - ".github/workflows/pilote-concordance.yml"
+jobs:
+  concordance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    defaults:
+      run:
+        working-directory: pilote-v22-actions
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install "numpy==1.26.4" "scipy==1.13.1"
+      - name: Verifier les empreintes gelees
+        run: |
+          echo "8c7d229f89e0bb20b86ec8fc7b1d9ccd8654e17240eb27762820cdb55a566802  pilote_tlog_v22.py" | sha256sum -c -
+          echo "880cfb6dc377c8730554f52b5d78bdfda2fa789ba2b56e66158cfff3afbc8d0e  TLog_V1_3_0_Monolith.py" | sha256sum -c -
+      - name: Porte de concordance (sinus n800 s1000, deja termine en local)
+        run: >
+          python3 harnais_actions.py --concordance --system sinus --n 800 --seed 1000
+          --monolith TLog_V1_3_0_Monolith.py
+          --reference subs_sinus_n800_s1000.json --workers 4

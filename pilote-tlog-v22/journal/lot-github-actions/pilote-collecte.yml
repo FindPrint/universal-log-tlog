@@ -1,0 +1,63 @@
+# Collecte du lot pilote TLog v2.2 : telecharge les 150 artefacts du run
+# 51105914310, assemble les 34 checkpoints (couverture complete exigee par
+# harnais_actions.py --assemble) et les commit dans pilote-v22-actions/resultats/.
+name: pilote-collecte
+on:
+  push:
+    paths:
+      - "pilote-v22-actions/COLLECTER.txt"
+permissions:
+  contents: write
+  actions: read
+jobs:
+  collecte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install "numpy==1.26.4" "scipy==1.13.1"
+      # Version finale (commit a5024b7) : download-artifact plafonne a 100
+      # artefacts par run, meme en deux etapes ; API paginee a la place.
+      - name: Telecharger les 150 artefacts via API paginee
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p tranches
+          gh api "repos/FindPrint/universal-log-tlog/actions/runs/51105914310/artifacts?per_page=100&page=1" --jq '.artifacts[] | "\(.id) \(.name)"' > /tmp/arts.txt
+          gh api "repos/FindPrint/universal-log-tlog/actions/runs/51105914310/artifacts?per_page=100&page=2" --jq '.artifacts[] | "\(.id) \(.name)"' >> /tmp/arts.txt
+          wc -l /tmp/arts.txt
+          while read -r id name; do
+            gh api "repos/FindPrint/universal-log-tlog/actions/artifacts/$id/zip" > "/tmp/$name.zip"
+            unzip -o -q "/tmp/$name.zip" -d tranches
+          done < /tmp/arts.txt
+          ls tranches | wc -l
+      - name: Assembler les 34 checkpoints
+        run: |
+          ls tranches | wc -l
+          mkdir -p pilote-v22-actions/resultats
+          python3 - <<'PY'
+          import json, subprocess, sys
+          taches = json.load(open("pilote-v22-actions/taches_restantes.json"))
+          for t in taches:
+              out = f"pilote-v22-actions/resultats/subs_{t['system']}_n{t['n']}_s{t['seed']}.json"
+              r = subprocess.run([sys.executable, "pilote-v22-actions/harnais_actions.py",
+                                  "--assemble", "--system", t["system"], "--n", str(t["n"]),
+                                  "--seed", str(t["seed"]), "--shards", "tranches",
+                                  "--out", out], capture_output=True, text=True)
+              print(out, r.returncode)
+              if r.returncode != 0:
+                  print(r.stdout); print(r.stderr); sys.exit(1)
+          print("34 checkpoints assembles")
+          PY
+          ls pilote-v22-actions/resultats | wc -l
+          sha256sum pilote-v22-actions/resultats/*.json > pilote-v22-actions/resultats/SHA256.txt
+      - name: Commit des resultats
+        run: |
+          git config user.name "pilote-collecte"
+          git config user.email "actions@github.com"
+          git add pilote-v22-actions/resultats
+          git commit -m "Pilote TLog v2.2 — 34 checkpoints substituts assembles (lot 51105914310, 151/151)"
+          git push

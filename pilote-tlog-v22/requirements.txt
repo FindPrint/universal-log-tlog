@@ -1,0 +1,12 @@
+# Environnement de référence du pilote TLog v2.2 — épinglé au gel du 14 déc. 2026.
+# Installation : python3 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt
+# Le pilote gelé n'utilise que numpy et scipy ; le monolithe V1.3.0 importe AUSSI pandas
+# au chargement de ses moteurs historiques embarqués (V8) : sans pandas, 2 des 3 suites
+# du monolithe échouent à l'import (correction B1 du test étranger, 20 déc. 2026).
+numpy==1.26.4
+scipy==1.11.4
+pandas==2.1.4
+# Python 3.12.3 (version de l'interpréteur, non installable par pip).
+# Threads BLAS = 1 pour la reproduction bit à bit : OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+# Autre environnement mesuré (retest GPT du 14 déc. 2026) : Python 3.13.5, numpy 2.3.5, scipy 1.17.0 —
+# écarts d'arrondi ≤ 2,84e-14 sur les sondes ; voir ENVIRONNEMENT.md.

@@ -1,1 +1,1 @@
-Collecte du lot 51105914310 (151/151) : assemblage des 34 checkpoints substituts, declenche le 22 dec. 2026. Relance apres correction telechargement en deux lots.
+Collecte du lot 51105914310 (151/151) : assemblage des 34 checkpoints substituts, declenche le 22 dec. 2026. Relance API paginee 150 artefacts.

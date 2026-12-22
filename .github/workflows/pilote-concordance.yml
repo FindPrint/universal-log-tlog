@@ -3,7 +3,6 @@ name: pilote-concordance
 on:
   push:
     paths:
-      - "pilote-v22-actions/**"
       - ".github/workflows/pilote-concordance.yml"
 jobs:
   concordance:
